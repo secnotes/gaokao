@@ -10,9 +10,9 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# 生成产物(由爬虫产出, 体积大, 不入库; 新克隆后运行爬虫/示例脚本生成)
-data/
-raw/
+# 生成产物(由爬虫产出, 已入库供 clone 即用)
+# data/
+# raw/
 
 # 临时
 *.log
