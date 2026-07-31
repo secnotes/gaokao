@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高考投档线查询</title>
+  <link rel="stylesheet" href="css/style.css?v=24">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>🎓 高考投档线查询</h1>
+      <p class="subtitle">各省高校 · 普通批(本科 / 专科)最低投档线 / 位次</p>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="province">按省份查学校</button>
+    <button class="tab" data-tab="school">按学校查分数</button>
+  </nav>
+
+  <main>
+    <!-- ============ 视图一: 按省查校 ============ -->
+    <section id="view-province" class="view active">
+      <div class="filters">
+        <label>省份
+          <select id="f-province"></select>
+        </label>
+        <label>年份
+          <select id="f-year"></select>
+        </label>
+        <label>科类
+          <select id="f-category"></select>
+        </label>
+        <label>层次
+          <select id="f-batch"></select>
+        </label>
+        <input id="f-search" type="search" placeholder="筛选学校名…" autocomplete="off">
+      </div>
+
+      <p id="province-meta" class="meta muted"></p>
+
+      <div class="table-wrap">
+        <table id="tbl-province">
+          <thead>
+            <tr>
+              <th data-key="school_name" class="sortable">院校</th>
+              <th data-key="school_province" class="sortable">所在地</th>
+              <th>标签</th>
+              <th data-key="major_group" class="sortable">专业组</th>
+              <th class="col-note" style="display:none">备注</th>
+              <th data-key="min_score" class="sortable num col-score">最低分</th>
+              <th data-key="min_rank" class="sortable num col-rank">位次</th>
+              <th data-key="origin" class="sortable">溯源</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <p id="province-empty" class="empty hidden">该条件下暂无数据</p>
+      </div>
+    </section>
+
+    <!-- ============ 视图二: 搜校查分 ============ -->
+    <section id="view-school" class="view">
+      <div class="search-box">
+        <input id="s-input" type="search" placeholder="输入学校名称, 如 北京大学" autocomplete="off">
+        <ul id="s-suggest" class="suggest hidden"></ul>
+      </div>
+      <div id="school-detail" class="school-detail">
+        <p class="hint">搜索并选择一所学校, 查看其在各省各年的投档线与位次。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>数据仅供参考 · 普通批(本科 / 专科) · 如显示"示例数据"为虚构演示数据</small>
+  </footer>
+
+  <script src="js/constants.js?v=24"></script>
+  <script src="js/api.js?v=24"></script>
+  <script src="js/app.js?v=24"></script>
+</body>
+</html>

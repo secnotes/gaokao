@@ -1,0 +1,198 @@
+:root {
+  --bg: #f5f7fa;
+  --card: #ffffff;
+  --border: #e4e8ee;
+  --text: #1f2733;
+  --muted: #6b7785;
+  --primary: #2b6cb0;
+  --primary-soft: #eaf2fb;
+  --accent: #c53030;
+  --tag-985: #c53030;
+  --tag-211: #2b6cb0;
+  --tag-syl: #2f855a;
+  --tag-minban: #b7791f;   /* 民办: 琥珀色, 区别于 985红/211蓝/双一流绿 */
+  --shadow: 0 1px 3px rgba(16, 24, 40, .06), 0 1px 2px rgba(16, 24, 40, .04);
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+               "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ===== 顶栏 ===== */
+.topbar {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2b6cb0 100%);
+  color: #fff;
+  padding: 22px 28px;
+}
+.topbar h1 { margin: 0; font-size: 22px; font-weight: 700; }
+.subtitle { margin: 6px 0 0; opacity: .85; font-size: 13px; }
+
+/* ===== 标签页 ===== */
+.tabs {
+  display: flex;
+  gap: 4px;
+  padding: 0 28px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+.tab {
+  border: none;
+  background: transparent;
+  padding: 14px 18px;
+  font-size: 15px;
+  color: var(--muted);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color .15s;
+}
+.tab:hover { color: var(--text); }
+.tab.active { color: var(--primary); border-bottom-color: var(--primary); font-weight: 600; }
+
+/* ===== 主区域 ===== */
+main { max-width: 1100px; margin: 0 auto; padding: 22px 28px 48px; }
+.view { display: none; }
+.view.active { display: block; }
+
+/* ===== 筛选条 ===== */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+  background: var(--card);
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.filters label { display: flex; flex-direction: column; gap: 5px; font-size: 12px; color: var(--muted); }
+select, input[type="search"] {
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font-size: 14px;
+  min-width: 120px;
+}
+input#f-search { min-width: 220px; flex: 1; }
+select:focus, input:focus { outline: 2px solid var(--primary-soft); border-color: var(--primary); }
+
+.meta { margin: 12px 2px 0; font-size: 13px; }
+.muted { color: var(--muted); }
+
+/* ===== 表格 ===== */
+.table-wrap {
+  margin-top: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: auto;
+}
+table { width: 100%; border-collapse: collapse; }
+thead th {
+  position: sticky; top: 0;
+  background: #f0f4f8;
+  text-align: left;
+  padding: 11px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+tbody td { padding: 10px 14px; border-bottom: 1px solid #eef1f5; }
+tbody tr:hover { background: var(--primary-soft); }
+tbody tr:last-child td { border-bottom: none; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.sortable { cursor: pointer; user-select: none; }
+.sortable::after { content: " ⇅"; opacity: .4; font-size: 11px; }
+.sortable.asc::after  { content: " ↑"; opacity: .8; color: var(--primary); }
+.sortable.desc::after { content: " ↓"; opacity: .8; color: var(--primary); }
+
+td.name { font-weight: 600; }
+.mg-code { display: inline-block; min-width: 3ch; }   /* 专业组编号固定3字符宽, 无编号时留空占位让 note 左对齐 */
+
+/* 标签徽章 */
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 4px;
+  margin-right: 4px;
+  font-weight: 600;
+  color: #fff;
+}
+.tag.t-985 { background: var(--tag-985); }
+.tag.t-211 { background: var(--tag-211); }
+.tag.t-双一流 { background: var(--tag-syl); }
+.tag.t-民办 { background: var(--tag-minban); }
+
+/* 数据溯源角标(按列重建清洗): 绿=直出 / 蓝=规则修复 / 紫=LLM / 红=未修复 */
+.origin {
+  display: inline-block;
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: help;
+}
+.o-ocr { background: #e6f4ea; color: #1e7e34; }
+.o-pdf { background: #e0f2f1; color: #00695c; }
+.o-xls { background: #e8f5e9; color: #2e7d32; }   /* xls 直出: 绿色 */   /* PDF 直出: 青色, 区别 OCR 绿 */
+.o-cleaned { background: #e7f1ff; color: #1a5fb4; }
+.o-llm { background: #f3e8ff; color: #7c3aed; }
+.o-unrepaired { background: #fdecea; color: #c0392b; }
+
+.empty { text-align: center; color: var(--muted); padding: 40px; }
+.hidden { display: none; }   /* app.js toggle("hidden") 依赖此样式隐藏元素(暂无数据/搜索联想) */
+
+/* ===== 学校搜索 ===== */
+.search-box { position: relative; max-width: 560px; }
+#s-input { width: 100%; height: 44px; font-size: 15px; }
+.suggest {
+  position: absolute; z-index: 5; left: 0; right: 0; top: 50px;
+  list-style: none; margin: 0; padding: 0;
+  background: #fff; border: 1px solid var(--border);
+  border-radius: 0 0 8px 8px; box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.suggest li {
+  padding: 10px 14px; cursor: pointer; border-bottom: 1px solid #eef1f5;
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+}
+.suggest li:last-child { border-bottom: none; }
+.suggest li:hover { background: var(--primary-soft); }
+.suggest small { color: var(--muted); font-size: 12px; }
+
+.school-detail {
+  margin-top: 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px 22px;
+}
+.school-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.school-head h2 { margin: 0; font-size: 20px; }
+.hint { color: var(--muted); margin: 6px 0 0; }
+.school-table { box-shadow: none; border: none; }
+
+footer { text-align: center; color: var(--muted); padding: 24px; }
+
+@media (max-width: 640px) {
+  .topbar, .tabs, main { padding-left: 16px; padding-right: 16px; }
+  input#f-search { min-width: 100%; }
+}

@@ -1,0 +1,25 @@
+# 爬虫依赖(展示层为纯静态, 无需安装)
+# —— 核心(必装) ——
+requests>=2.31        # 抓取 HTML/接口
+beautifulsoup4>=4.12  # 解析 HTML 表格
+lxml>=5.0             # bs4 高速后端 + Paddle 表格 HTML 解析
+Pillow>=10.0          # 图片处理
+
+# —— OCR 后端(三选一, 爬图片类省份如安徽时需要) ——
+# 推荐: PaddleOCR 表格识别(已在 Python 3.13 + venv 验证)。
+#   paddleocr 3.x 需同时装 paddlex[ocr] 完整 extra, 否则建表识别管线会报依赖错。
+#   Kali 等 PEP668 系统须在 venv 内装, 首装先固定 numpy 2.x(cp313 无 numpy<2 的 wheel):
+#     python3 -m venv .venv
+#     .venv/bin/pip install -i https://pypi.mirrors.ustc.edu.cn/simple/ "numpy>=2.1,<2.4"
+#     .venv/bin/pip install -i https://pypi.mirrors.ustc.edu.cn/simple/ paddlepaddle paddleocr "paddlex[ocr]"
+#   之后用 .venv/bin/python 运行爬虫。
+paddlepaddle>=3.0
+paddleocr>=3.0
+# 备选1: Tesseract(需另装系统包: apt install tesseract-ocr tesseract-ocr-chi-sim)
+pytesseract>=0.3.10
+# 备选2: LLM 视觉后端(无需安装, 仅设环境变量 OCR_API_BASE/OCR_API_KEY/OCR_MODEL)
+#   也兼容 pip install openai 后调用 OpenAI 兼容接口
+
+# —— 可选(按数据源形态选用) ——
+openpyxl>=3.1         # 解析考试院发布的 Excel
+pandas>=2.0           # 表格类数据批量处理

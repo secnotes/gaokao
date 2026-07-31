@@ -1,0 +1,19 @@
+# 敏感配置(LLM 视觉后端的 API key 等, 切勿提交)
+.env
+# .env.example 是模板, 可提交(勿忽略)
+
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 生成产物(由爬虫产出, 体积大, 不入库; 新克隆后运行爬虫/示例脚本生成)
+data/
+raw/
+
+# 临时
+*.log
+.DS_Store

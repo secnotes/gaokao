@@ -1,0 +1,79 @@
+# 高考投档线查询
+
+收集各省历年高考**普通批**最低投档线, 并提供一个纯静态查询页面:
+- **按省份查学校**:选 省份 / 年份 / 科类, 列出所有高校的最低投档线与位次。
+- **按学校查分数**:搜索学校名, 查看其在各省各年的投档线 / 位次。
+
+> 技术选型: **纯静态站点 + JSON 数据**(无后端、无构建步骤)。爬虫用 Python。
+
+---
+
+## 快速开始
+
+```bash
+python3 -m http.server 8000    # 在项目根起本地服务
+# 浏览器打开 http://localhost:8000
+```
+
+> 必须通过 HTTP 服务打开(直接双击 index.html 会因 `file://` 跨域而无法读取 JSON)。
+
+---
+
+## 已收录省份
+
+| 省份 | 模式 | 数据形态 | 数据量 |
+|---|---|---|---|
+| 安徽 | 3+1+2 | 图片 OCR | 19377 条 |
+| 湖北 | 3+1+2 | PDF | 16698 条 |
+| 浙江 | 3+3 | xls | 60660 条 |
+| 江苏 | 3+1+2 | PDF + xls | 15193 条 |
+| 山东 | 3+3 | xls | 83572 条 |
+
+详见 [docs/data_sources.md](docs/data_sources.md)。
+
+---
+
+## 爬虫框架
+
+各省考试院发布形态各异(图片 / Excel / PDF / HTML 表格), 因此**每省一个独立模块**, 各写各的采集逻辑, 共享同一套导出管线。
+
+新增省份: 在 `crawler/sources/<拼音代码>.py` 中定义 `PROVINCE` 常量 + `class Crawler(BaseCrawler)`, 实现 `fetch() -> list[Record]` 即可被自动发现。
+
+```bash
+python -m crawler.cli provinces                              # 查看已注册省份
+python -m crawler.cli run-province anhui --kwargs year=2026 category=物理类  # 运行某省
+python -m crawler.cli index                                 # 重建索引
+python -m crawler.cli rebuild-schools                       # 从 by_province 重建 by_school
+```
+
+### Record 字段
+
+| 字段 | 含义 |
+|---|---|
+| `school_code` / `school_name` / `school_province` | 院校国标码 / 名称 / 所在地 |
+| `year` / `province` / `category` / `batch` | 录取年份 / 录取省份 / 科类 / 批次 |
+| `min_score` / `min_rank` | 最低投档分 / 最低位次 |
+| `tags` | 985 / 211 / 双一流 / 民办 |
+| `major_group` | 专业组(新高考, 可选) |
+| `note` | 备注(如中外合作办学, 可选) |
+| `origin` / `fixes` | 数据溯源(ocr/cleaned/llm/unrepaired) + 具体修复项 |
+
+### 科类 slug 对照(前后端必须一致)
+
+| 中文 | slug | 中文 | slug |
+|---|---|---|---|
+| 物理类 | `physics` | 理科 | `science` |
+| 历史类 | `history` | 文科 | `arts` |
+| 综合 | `comprehensive` | | |
+
+---
+
+## 教育部高校名单
+
+按年份使用对应名单(`data_ref/schools_<year>.csv`), 由 `scripts/build_schools_ref.py` 从教育部 xls 生成。名单外补充(`data_ref/extra_schools.csv`)为军队院校。
+
+```bash
+python scripts/build_schools_ref.py    # 重新生成(交互选择年份)
+```
+
+详见 [docs/data_sources.md](docs/data_sources.md)。

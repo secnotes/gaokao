@@ -1,0 +1,330 @@
+// 应用主逻辑。
+document.addEventListener("DOMContentLoaded", init);
+
+let schoolsIndex = null;   // 学校联想清单(懒加载)
+
+async function init() {
+  initTabs();
+  try {
+    await initProvinceView();
+  } catch (err) {
+    document.getElementById("province-meta").textContent =
+      "⚠️ 加载 index.json 失败, 请通过本地 HTTP 服务打开(如 python3 -m http.server)";
+    console.error(err);
+  }
+  initSchoolView();
+}
+
+/* ===================== 通用工具 ===================== */
+function esc(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function renderTags(tags) {
+  if (!tags || !tags.length) return "";
+  return tags.map(t => {
+    const cls = ["985", "211", "双一流", "民办"].includes(t) ? `t-${t}` : "";
+    return `<span class="tag ${cls}">${esc(t)}</span>`;
+  }).join("");
+}
+
+// 数据溯源角标: origin(ocr/cleaned/llm/unrepaired) + fixes(悬停看具体修复)
+const ORIGIN_LABEL = { ocr: "OCR", pdf: "PDF", xls: "XLS", cleaned: "清洗", llm: "LLM", unrepaired: "未修复" };
+function renderOrigin(r) {
+  const o = r.origin || "ocr";
+  const fixes = (r.fixes && r.fixes.length) ? "修复: " + r.fixes.join(", ") : "";
+  return `<span class="origin o-${o}"${fixes ? ` title="${esc(fixes)}"` : ""}>${esc(ORIGIN_LABEL[o] || o)}</span>`;
+}
+
+/* ===================== 标签页切换 ===================== */
+function initTabs() {
+  document.querySelectorAll(".tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const tab = btn.dataset.tab;
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      document.getElementById("view-" + tab).classList.add("active");
+    });
+  });
+}
+
+/* ===================== 视图一: 按省查校 ===================== */
+let provinceData = null;       // 当前加载的数据集
+let sortKey = "min_score";
+let sortDir = -1;              // 默认分数降序; 无分数时由 loadProvinceTable 切为 rank 降序
+
+async function initProvinceView() {
+  const idx = await GK.api.loadIndex();
+  const sel = document.getElementById("f-province");
+
+  idx.provinces.forEach(p => {
+    const o = document.createElement("option");
+    o.value = p.code;
+    o.textContent = p.name + (p.model ? ` (${p.model})` : "");
+    sel.appendChild(o);
+  });
+
+  sel.addEventListener("change", populateYearCategory);
+  document.getElementById("f-year").addEventListener("change", onComboChange);
+  document.getElementById("f-category").addEventListener("change", onComboChange);
+  document.getElementById("f-batch").addEventListener("change", onComboChange);
+  document.getElementById("f-search").addEventListener("input", renderProvinceTable);
+  document.querySelector("#tbl-province thead").addEventListener("click", onSortHeader);
+
+  if (idx.provinces.length) {
+    sel.value = idx.provinces[0].code;
+    populateYearCategory();
+  } else {
+    document.getElementById("province-meta").textContent = "暂无数据, 请先运行爬虫或示例数据脚本。";
+  }
+}
+
+// 取当前省下某(年, 科类)可用的层次列表(按 BATCH_ORDER 排序)
+function availableLevels(provCode, year, cat) {
+  const prov = GK.api._index.provinces.find(p => p.code === provCode);
+  if (!prov) return [];
+  const yearMap = prov.years[year] || {};
+  const set = new Set(yearMap[cat] || []);
+  // 按 BATCH_ORDER 顺序, 缺省补 "本科"
+  const ordered = GK.BATCH_ORDER.filter(l => set.has(l));
+  if (!ordered.length && GK.BATCH_ORDER.length) ordered.push(GK.BATCH_ORDER[0]);
+  return ordered;
+}
+
+function populateYearCategory() {
+  const prov = GK.api._index.provinces.find(p => p.code === document.getElementById("f-province").value);
+  const ysel = document.getElementById("f-year");
+  const csel = document.getElementById("f-category");
+  ysel.innerHTML = "";
+  csel.innerHTML = "";
+
+  if (!prov) return;
+  const years = Object.keys(prov.years).sort((a, b) => b - a);
+  years.forEach(y => {
+    const o = document.createElement("option");
+    o.value = y; o.textContent = y + " 年";
+    ysel.appendChild(o);
+  });
+  // 默认选最新年份, 然后让 onComboChange 推科类/层次
+  if (years.length) {
+    ysel.value = years[0];
+    onComboChange();
+  }
+}
+
+// 年份/科类/层次 任一改变后, 刷新其他下拉的可用选项并加载表格
+function onComboChange() {
+  const provCode = document.getElementById("f-province").value;
+  const prov = GK.api._index.provinces.find(p => p.code === provCode);
+  const year = document.getElementById("f-year").value;
+  const csel = document.getElementById("f-category");
+  const bsel = document.getElementById("f-batch");
+  const curCat = csel.value;
+  const curBatch = bsel.value || GK.DEFAULT_BATCH;
+
+  if (!prov || !year) return;
+
+  // 刷新科类下拉: 该年份下所有出现过的科类(并集)
+  const yearMap = prov.years[year] || {};
+  const cats = Object.keys(yearMap).sort((a, b) =>
+    GK.BATCH_ORDER.length - GK.BATCH_ORDER.length || a.localeCompare(b, "zh")
+  );
+  csel.innerHTML = "";
+  cats.forEach(c => {
+    const o = document.createElement("option");
+    o.value = c; o.textContent = c;
+    if (c === curCat || (!curCat && cats[0] === c)) o.selected = true;
+    csel.appendChild(o);
+  });
+
+  // 刷新层次下拉: 当前科类在该年份下可用层次(若没有则退到该年所有层次的并集)
+  let levels = availableLevels(provCode, year, csel.value);
+  if (!levels.length) {
+    const all = new Set();
+    Object.values(yearMap).forEach(arr => arr.forEach(l => all.add(l)));
+    levels = GK.BATCH_ORDER.filter(l => all.has(l));
+  }
+  bsel.innerHTML = "";
+  levels.forEach(l => {
+    const o = document.createElement("option");
+    o.value = l; o.textContent = l;
+    if (l === curBatch || (!curBatch && l === GK.DEFAULT_BATCH)) o.selected = true;
+    bsel.appendChild(o);
+  });
+
+  loadProvinceTable();
+}
+
+async function loadProvinceTable() {
+  const prov = document.getElementById("f-province").value;
+  const year = document.getElementById("f-year").value;
+  const cat = document.getElementById("f-category").value;
+  const batch = document.getElementById("f-batch").value || GK.DEFAULT_BATCH;
+  if (!prov || !year || !cat) return;
+  const cSlug = GK.CATEGORY_SLUG[cat] || "other";
+  const bSlug = GK.BATCH_SLUG[batch] || "benke";
+  provinceData = await GK.api.loadProvince(prov, year, cSlug, bSlug);
+  // 无分数(山东)时默认按位次升序排
+  if (provinceData && !provinceData.records.some(r => r.min_score != null)) {
+    sortKey = "min_rank"; sortDir = 1;
+  } else {
+    sortKey = "min_score"; sortDir = -1;
+  }
+  renderProvinceTable();
+}
+
+function renderProvinceTable() {
+  const body = document.querySelector("#tbl-province tbody");
+  const empty = document.getElementById("province-empty");
+  const meta = document.getElementById("province-meta");
+  body.innerHTML = "";
+
+  const q = (document.getElementById("f-search").value || "").trim().toLowerCase();
+  let recs = (provinceData && provinceData.records) || [];
+  if (q) recs = recs.filter(r => (r.school_name || "").toLowerCase().includes(q));
+
+  if (provinceData) {
+    const batchLabel = provinceData.level_name
+      || GK.BATCH_NAME[GK.BATCH_SLUG[document.getElementById("f-batch").value]] || "";
+    meta.innerHTML = `<b>${esc(provinceData.province)}</b> · ${provinceData.year} 年 · ` +
+                     `${esc(provinceData.category)} · ${esc(batchLabel || provinceData.batch || "普通批")} ` +
+                     `<span class="muted">共 ${recs.length} 所${q ? " (已筛选)" : ""}</span>`;
+  } else {
+    meta.innerHTML = `<span class="muted">该省 / 年 / 科类 / 层次 暂无数据</span>`;
+  }
+
+  if (sortKey) {
+    recs = [...recs].sort((a, b) => cmpVal(getVal(a, sortKey), getVal(b, sortKey)) * sortDir);
+  }
+
+  empty.classList.toggle("hidden", recs.length > 0);
+  const isHubei = provinceData && provinceData.province === "湖北";
+  const isJiangsu = provinceData && provinceData.province === "江苏";
+  const showNoteCol = isHubei || isJiangsu;  // 湖北/江苏显示备注列
+  const hasRank = provinceData && provinceData.records.some(r => r.min_rank != null);
+  const hasScore = provinceData && provinceData.records.some(r => r.min_score != null);
+  for (const r of recs) {
+    const tr = document.createElement("tr");
+    const mgCell = showNoteCol
+      ? `<span class="mg-code">${esc(r.major_group || "")}</span>`
+      : `<span class="mg-code">${esc(r.major_group || "")}</span>` +
+        (r.note ? ` <span class="muted" style="font-weight:400">${esc(r.note)}</span>` : "");
+    tr.innerHTML =
+      `<td class="name">${esc(r.school_name)}</td>` +
+      `<td>${esc(r.school_province || "-")}</td>` +
+      `<td>${renderTags(r.tags)}</td>` +
+      `<td class="mg">${mgCell}</td>` +
+      `<td class="note col-note">${showNoteCol ? esc(r.note || "") : ""}</td>` +
+      `<td class="num col-score">${r.min_score ?? "-"}</td>` +
+      `<td class="num col-rank">${r.min_rank ?? "-"}</td>` +
+      `<td>${renderOrigin(r)}</td>`;
+    body.appendChild(tr);
+  }
+  // 按数据显隐列: 无分数(山东)隐藏最低分; 无位次(湖北/江苏)隐藏位次; 湖北/江苏显示备注列
+  document.querySelectorAll(".col-note").forEach(el => el.style.display = showNoteCol ? "" : "none");
+  document.querySelectorAll(".col-rank").forEach(el => el.style.display = hasRank ? "" : "none");
+  document.querySelectorAll(".col-score").forEach(el => el.style.display = hasScore ? "" : "none");
+}
+
+function getVal(r, key) {
+  return r[key];
+}
+function cmpVal(a, b) {
+  // 数字比大小, 其它按字符串; null 排最后
+  const an = a == null, bn = b == null;
+  if (an && bn) return 0;
+  if (an) return 1;
+  if (bn) return -1;
+  if (typeof a === "number" && typeof b === "number") return a - b;
+  return String(a).localeCompare(String(b), "zh");
+}
+
+function onSortHeader(e) {
+  const th = e.target.closest("th.sortable");
+  if (!th) return;
+  const key = th.dataset.key;
+  if (sortKey === key) {
+    sortDir = -sortDir;
+  } else {
+    sortKey = key;
+    sortDir = (key === "school_name" || key === "school_province" || key === "major_group" || key === "origin") ? 1 : -1;
+  }
+  document.querySelectorAll("#tbl-province thead th").forEach(t => {
+    t.classList.remove("asc", "desc");
+  });
+  th.classList.add(sortDir === 1 ? "asc" : "desc");
+  renderProvinceTable();
+}
+
+/* ===================== 视图二: 搜校查分 ===================== */
+function initSchoolView() {
+  const input = document.getElementById("s-input");
+  input.addEventListener("input", onSchoolSearch);
+  input.addEventListener("focus", onSchoolSearch);
+  document.addEventListener("click", e => {
+    if (!e.target.closest(".search-box")) {
+      document.getElementById("s-suggest").classList.add("hidden");
+    }
+  });
+}
+
+async function onSchoolSearch() {
+  if (!schoolsIndex) schoolsIndex = await GK.api.loadSchoolsIndex();
+  const q = document.getElementById("s-input").value.trim().toLowerCase();
+  const ul = document.getElementById("s-suggest");
+  if (!q) { ul.classList.add("hidden"); ul.innerHTML = ""; return; }
+  const matches = schoolsIndex
+    .filter(s => (s.school_name || "").toLowerCase().includes(q))
+    .slice(0, 15);
+  ul.innerHTML = "";
+  for (const s of matches) {
+    const li = document.createElement("li");
+    li.innerHTML = `<span>${esc(s.school_name)}</span>` +
+                   `<small>${esc(s.school_province || "—")} ${renderTags(s.tags)}</small>`;
+    li.addEventListener("click", () => {
+      document.getElementById("s-input").value = s.school_name;
+      ul.classList.add("hidden");
+      showSchool(s.school_code);
+    });
+    ul.appendChild(li);
+  }
+  ul.classList.toggle("hidden", matches.length === 0);
+}
+
+async function showSchool(code) {
+  const data = await GK.api.loadSchool(code);
+  const el = document.getElementById("school-detail");
+  if (!data) { el.innerHTML = `<p class="hint">未找到该学校的数据。</p>`; return; }
+
+  // 按省 -> 科类 -> 年份(降序) 排列
+  const recs = [...(data.records || [])].sort((a, b) =>
+    String(a.province).localeCompare(String(b.province), "zh") ||
+    String(a.category).localeCompare(String(b.category), "zh") ||
+    (b.year - a.year)
+  );
+  const rows = recs.map(r =>
+    `<tr><td>${esc(r.province)}</td><td>${esc(r.category)}</td>` +
+    `<td class="num">${r.year}</td><td>${esc(r.batch || "—")}</td>` +
+    `<td class="num">${r.min_score ?? "—"}</td><td class="num">${r.min_rank ?? "—"}</td></tr>`
+  ).join("");
+
+  el.innerHTML = `
+    <div class="school-head">
+      <h2>${esc(data.school_name)}</h2>
+      <span class="muted">${esc(data.school_province || "")}</span>
+      ${renderTags(data.tags)}
+      <span class="muted" style="margin-left:auto">${data.count} 条记录</span>
+    </div>
+    <div class="table-wrap school-table">
+      <table>
+        <thead><tr>
+          <th>省份</th><th>科类</th><th class="num">年份</th>
+          <th>批次</th><th class="num">最低分</th><th class="num">位次</th>
+        </tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>`;
+}
