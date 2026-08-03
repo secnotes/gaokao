@@ -1,11 +1,11 @@
 {
   "school_code": "13589",
-  "school_name": "重庆对外经贸学院",
+  "school_name": "重庆对外经贸学院（民办）",
   "school_province": "重庆",
   "tags": [
     "民办"
   ],
-  "count": 130,
+  "count": 133,
   "records": [
     {
       "school_name": "重庆对外经贸学院",
@@ -759,6 +759,51 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "重庆对外经贸学院（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 508,
+      "min_rank": 56017,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "重庆对外经贸学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 476,
+      "min_rank": 256447,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "重庆对外经贸学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 469,
+      "min_rank": 270049,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
     },
     {
       "school_name": "重庆对外经贸学院",

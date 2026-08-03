@@ -1,9 +1,9 @@
 {
   "school_code": "13781",
-  "school_name": "南阳医学高等专科学校",
+  "school_name": "南阳理工学院（与南阳医学高等专科学校联办）",
   "school_province": "河南",
   "tags": [],
-  "count": 31,
+  "count": 32,
   "records": [
     {
       "school_name": "南阳医学高等专科学校",
@@ -257,6 +257,22 @@
       "note": "康复治疗技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南阳理工学院（与南阳医学高等专科学校联办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 550,
+      "min_rank": 117829,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
     },
     {
       "school_name": "南阳医学高等专科学校",

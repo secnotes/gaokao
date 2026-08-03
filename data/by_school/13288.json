@@ -1,11 +1,9 @@
 {
   "school_code": "13288",
-  "school_name": "绍兴文理学院元培学院",
+  "school_name": "绍兴理工学院（原绍兴文理学院元培学院）",
   "school_province": "浙江",
-  "tags": [
-    "民办"
-  ],
-  "count": 87,
+  "tags": [],
+  "count": 90,
   "records": [
     {
       "school_name": "绍兴文理学院元培学院",
@@ -498,6 +496,53 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "绍兴理工学院（原绍兴文理学院元培学院）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 545,
+      "min_rank": 29443,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": [
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "绍兴理工学院（原绍兴文理学院元培学院）",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 529,
+      "min_rank": 154977,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:core",
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "绍兴理工学院（原绍兴文理学院元培学院）",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 518,
+      "min_rank": 175267,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:core",
+        "major_group:synthetic"
       ]
     },
     {

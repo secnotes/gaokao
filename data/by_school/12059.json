@@ -1,11 +1,11 @@
 {
   "school_code": "12059",
-  "school_name": "广东培正学院",
+  "school_name": "广东培正学院（民办）",
   "school_province": "广东",
   "tags": [
     "民办"
   ],
-  "count": 42,
+  "count": 44,
   "records": [
     {
       "school_name": "广东培正学院",
@@ -261,6 +261,34 @@
       "major_group": "39 5.0",
       "note": "网络与新媒体",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广东培正学院（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 472,
+      "min_rank": 89224,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "广东培正学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 430,
+      "min_rank": 342982,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {

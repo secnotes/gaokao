@@ -1,11 +1,11 @@
 {
   "school_code": "13644",
-  "school_name": "桂林信息科技学院",
+  "school_name": "桂林信息科技学院（民办）",
   "school_province": "广西",
   "tags": [
     "民办"
   ],
-  "count": 116,
+  "count": 119,
   "records": [
     {
       "school_name": "桂林信息科技学院",
@@ -654,6 +654,51 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "桂林信息科技学院（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 475,
+      "min_rank": 86143,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "桂林信息科技学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 439,
+      "min_rank": 326806,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "桂林信息科技学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 431,
+      "min_rank": 341244,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
       ]
     },
     {

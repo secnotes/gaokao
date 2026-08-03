@@ -1,11 +1,11 @@
 {
   "school_code": "13844",
-  "school_name": "东莞城市学院",
+  "school_name": "东莞城市学院（民办）",
   "school_province": "广东",
   "tags": [
     "民办"
   ],
-  "count": 48,
+  "count": 51,
   "records": [
     {
       "school_name": "东莞城市学院",
@@ -266,6 +266,51 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "东莞城市学院（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 473,
+      "min_rank": 88177,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 501,
+      "min_rank": 207737,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 437,
+      "min_rank": 330445,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
     },
     {
       "school_name": "东莞城市学院",

@@ -3,7 +3,7 @@
   "school_name": "龙岩学院",
   "school_province": "福建",
   "tags": [],
-  "count": 45,
+  "count": 48,
   "records": [
     {
       "school_name": "龙岩学院",
@@ -273,6 +273,49 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "龙岩学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 524,
+      "min_rank": 43538,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "龙岩学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 497,
+      "min_rank": 215411,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "龙岩学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 492,
+      "min_rank": 225208,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
       ]
     },
     {

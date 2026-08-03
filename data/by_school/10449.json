@@ -3,7 +3,7 @@
   "school_name": "山东航空学院",
   "school_province": "山东",
   "tags": [],
-  "count": 176,
+  "count": 179,
   "records": [
     {
       "school_name": "山东航空学院",
@@ -1176,6 +1176,49 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "山东航空学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 547,
+      "min_rank": 28232,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "山东航空学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 552,
+      "min_rank": 114348,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "山东航空学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 525,
+      "min_rank": 162191,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
       ]
     },
     {

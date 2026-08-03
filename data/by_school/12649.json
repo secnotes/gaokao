@@ -1,11 +1,11 @@
 {
   "school_code": "12649",
-  "school_name": "湖南科技大学潇湘学院",
+  "school_name": "湖南科技大学潇湘学院（独立学院）",
   "school_province": "湖南",
   "tags": [
     "民办"
   ],
-  "count": 23,
+  "count": 25,
   "records": [
     {
       "school_name": "湖南科技大学潇湘学院",
@@ -249,6 +249,34 @@
       "major_group": "02 化学",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "湖南科技大学潇湘学院（独立学院）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 523,
+      "min_rank": 44282,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "湖南科技大学潇湘学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 494,
+      "min_rank": 221305,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {

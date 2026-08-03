@@ -1,11 +1,11 @@
 {
   "school_code": "14045",
-  "school_name": "绵阳城市学院",
+  "school_name": "绵阳城市学院（民办）",
   "school_province": "四川",
   "tags": [
     "民办"
   ],
-  "count": 51,
+  "count": 53,
   "records": [
     {
       "school_name": "绵阳城市学院",
@@ -290,6 +290,34 @@
       "major_group": "32 3.0",
       "note": "风景园林",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "绵阳城市学院（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 489,
+      "min_rank": 72634,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "绵阳城市学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 480,
+      "min_rank": 248687,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {

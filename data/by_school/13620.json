@@ -1,11 +1,11 @@
 {
   "school_code": "13620",
-  "school_name": "淮北理工学院",
+  "school_name": "淮北理工学院（民办）",
   "school_province": "安徽",
   "tags": [
     "民办"
   ],
-  "count": 16,
+  "count": 19,
   "records": [
     {
       "school_name": "淮北理工学院",
@@ -142,6 +142,51 @@
       "note": "电子商务",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "淮北理工学院（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 488,
+      "min_rank": 73552,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "淮北理工学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 476,
+      "min_rank": 256447,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "淮北理工学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 447,
+      "min_rank": 311929,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
     },
     {
       "school_name": "淮北理工学院",

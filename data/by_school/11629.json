@@ -3,7 +3,7 @@
   "school_name": "北华航天工业学院",
   "school_province": "河北",
   "tags": [],
-  "count": 129,
+  "count": 132,
   "records": [
     {
       "school_name": "北华航天工业学院",
@@ -756,6 +756,49 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "北华航天工业学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 549,
+      "min_rank": 27076,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "北华航天工业学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 545,
+      "min_rank": 126477,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "北华航天工业学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 541,
+      "min_rank": 133317,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
       ]
     },
     {

@@ -1,11 +1,11 @@
 {
   "school_code": "14172",
-  "school_name": "海南科技职业大学",
+  "school_name": "海南科技职业大学（民办）",
   "school_province": "海南",
   "tags": [
     "民办"
   ],
-  "count": 83,
+  "count": 85,
   "records": [
     {
       "school_name": "海南科技职业大学",
@@ -659,6 +659,34 @@
       "major_group": "05 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "海南科技职业大学（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 473,
+      "min_rank": 88177,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "海南科技职业大学",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 427,
+      "min_rank": 348358,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {

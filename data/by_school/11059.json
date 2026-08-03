@@ -3,7 +3,7 @@
   "school_name": "合肥大学",
   "school_province": "安徽",
   "tags": [],
-  "count": 132,
+  "count": 134,
   "records": [
     {
       "school_name": "合肥大学",
@@ -725,6 +725,36 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "合肥大学",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 560,
+      "min_rank": 101279,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "合肥大学",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 549,
+      "min_rank": 119532,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
       ]
     },
     {

@@ -1,11 +1,11 @@
 {
   "school_code": "11800",
-  "school_name": "汉口学院",
+  "school_name": "汉口学院（民办）",
   "school_province": "湖北",
   "tags": [
     "民办"
   ],
-  "count": 78,
+  "count": 80,
   "records": [
     {
       "school_name": "汉口学院",
@@ -577,6 +577,34 @@
       "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "汉口学院（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 498,
+      "min_rank": 64473,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "汉口学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 468,
+      "min_rank": 272009,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {

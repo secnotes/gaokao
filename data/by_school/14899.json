@@ -1,11 +1,11 @@
 {
   "school_code": "14899",
-  "school_name": "湖北三峡航空学院",
+  "school_name": "湖北三峡航空学院（民办）",
   "school_province": "湖北",
   "tags": [
     "民办"
   ],
-  "count": 31,
+  "count": 34,
   "records": [
     {
       "school_name": "湖北三峡航空学院",
@@ -142,6 +142,51 @@
       "note": "英语",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "湖北三峡航空学院（民办）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 483,
+      "min_rank": 78394,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "湖北三峡航空学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 459,
+      "min_rank": 289487,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "湖北三峡航空学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 450,
+      "min_rank": 306451,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
     },
     {
       "school_name": "湖北三峡航空学院",

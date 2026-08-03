@@ -1,11 +1,11 @@
 {
   "school_code": "13999",
-  "school_name": "山东财经大学东方学院",
+  "school_name": "山东财经大学东方学院（独立学院）",
   "school_province": "山东",
   "tags": [
     "民办"
   ],
-  "count": 102,
+  "count": 105,
   "records": [
     {
       "school_name": "山东财经大学东方学院",
@@ -724,6 +724,51 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "山东财经大学东方学院（独立学院）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 502,
+      "min_rank": 61064,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "山东财经大学东方学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 481,
+      "min_rank": 246710,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "山东财经大学东方学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 480,
+      "min_rank": 248687,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
     },
     {
       "school_name": "山东财经大学东方学院",

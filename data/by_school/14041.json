@@ -1,11 +1,11 @@
 {
   "school_code": "14041",
-  "school_name": "西安理工大学高科学院",
+  "school_name": "西安理工大学高科学院（独立学院）",
   "school_province": "陕西",
   "tags": [
     "民办"
   ],
-  "count": 19,
+  "count": 21,
   "records": [
     {
       "school_name": "西安理工大学高科学院",
@@ -83,6 +83,34 @@
       "major_group": "01 化学",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西安理工大学高科学院（独立学院）",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 503,
+      "min_rank": 60188,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "西安理工大学高科学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 477,
+      "min_rank": 254511,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {

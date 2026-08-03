@@ -3,7 +3,7 @@
   "school_name": "玉溪师范学院",
   "school_province": "云南",
   "tags": [],
-  "count": 51,
+  "count": 54,
   "records": [
     {
       "school_name": "玉溪师范学院",
@@ -351,6 +351,49 @@
       "major_group": "02 化学",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "玉溪师范学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 543,
+      "min_rank": 30657,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "玉溪师范学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 540,
+      "min_rank": 32472,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "玉溪师范学院",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 500,
+      "min_rank": 209695,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {
