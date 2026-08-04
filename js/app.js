@@ -13,6 +13,36 @@ async function init() {
     console.error(err);
   }
   initSchoolView();
+  initBackTop();
+  initThemeToggle();
+}
+
+/* ===================== 主题切换(白天/夜间) ===================== */
+function initThemeToggle() {
+  const btn = document.getElementById("theme-toggle");
+  if (!btn) return;
+  const sync = () => {
+    const dark = document.documentElement.dataset.theme === "dark";
+    btn.textContent = dark ? "☀️" : "🌙";
+    btn.title = (dark ? "白天" : "夜间") + "主题(当前: " + (dark ? "夜间" : "白天") + ")";
+  };
+  sync();
+  btn.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem("theme", next);
+    sync();
+  });
+}
+
+/* ===================== 回到顶部 ===================== */
+function initBackTop() {
+  const btn = document.getElementById("back-top");
+  if (!btn) return;
+  window.addEventListener("scroll", () => {
+    btn.classList.toggle("show", window.scrollY > 320);
+  }, { passive: true });
+  btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 }
 
 /* ===================== 通用工具 ===================== */
@@ -56,6 +86,14 @@ let provinceData = null;       // 当前加载的数据集
 let sortKey = "min_score";
 let sortDir = -1;              // 默认分数降序; 无分数时由 loadProvinceTable 切为 rank 降序
 
+// 分页: 3+3 省份按专业投档, 单维度可达 2 万条, 一次全渲染会卡。
+// 每页 3000 条 + 批量插入(tbody.innerHTML = rows.join(""), 单次 reflow)。
+const PAGE_SIZE = 3000;
+let pageNo = 1;                // 当前页(1-based)
+let viewRecords = [];          // 过滤+排序后的记录(翻页时复用, 不重算)
+let vShowNoteCol = false;      // 湖北/江苏 显示独立备注列
+let searchTimer = 0;
+
 async function initProvinceView() {
   const idx = await GK.api.loadIndex();
   const sel = document.getElementById("f-province");
@@ -71,8 +109,21 @@ async function initProvinceView() {
   document.getElementById("f-year").addEventListener("change", onComboChange);
   document.getElementById("f-category").addEventListener("change", onComboChange);
   document.getElementById("f-batch").addEventListener("change", onComboChange);
-  document.getElementById("f-search").addEventListener("input", renderProvinceTable);
+  // 搜索防抖: 避免每个按键都过滤+排序全集再渲染 3000 行
+  document.getElementById("f-search").addEventListener("input", () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => { computeView(); renderPage(); }, 150);
+  });
   document.querySelector("#tbl-province thead").addEventListener("click", onSortHeader);
+
+  // 分页控件
+  document.getElementById("pg-prev").addEventListener("click", () => { if (pageNo > 1) { pageNo--; renderPage(); scrollTopToTable(); } });
+  document.getElementById("pg-next").addEventListener("click", () => { pageNo++; renderPage(); scrollTopToTable(); });
+  document.getElementById("pg-jump").addEventListener("change", (e) => {
+    const totalPages = Math.max(1, Math.ceil(viewRecords.length / PAGE_SIZE));
+    const v = parseInt(e.target.value, 10);
+    if (!isNaN(v)) { pageNo = Math.min(Math.max(1, v), totalPages); renderPage(); scrollTopToTable(); }
+  });
 
   if (idx.provinces.length) {
     sel.value = idx.provinces[0].code;
@@ -173,60 +224,98 @@ async function loadProvinceTable() {
   } else {
     sortKey = "min_score"; sortDir = -1;
   }
-  renderProvinceTable();
+  computeView();
+  renderPage();
 }
 
-function renderProvinceTable() {
-  const body = document.querySelector("#tbl-province tbody");
-  const empty = document.getElementById("province-empty");
-  const meta = document.getElementById("province-meta");
-  body.innerHTML = "";
-
+// 过滤 + 排序 -> viewRecords(缓存), 更新 meta, 翻页回第 1 页。换数据/搜索/排序时调。
+function computeView() {
   const q = (document.getElementById("f-search").value || "").trim().toLowerCase();
   let recs = (provinceData && provinceData.records) || [];
   if (q) recs = recs.filter(r => (r.school_name || "").toLowerCase().includes(q));
-
-  if (provinceData) {
-    const batchLabel = provinceData.level_name
-      || GK.BATCH_NAME[GK.BATCH_SLUG[document.getElementById("f-batch").value]] || "";
-    meta.innerHTML = `<b>${esc(provinceData.province)}</b> · ${provinceData.year} 年 · ` +
-                     `${esc(provinceData.category)} · ${esc(batchLabel || provinceData.batch || "普通批")} ` +
-                     `<span class="muted">共 ${recs.length} 所${q ? " (已筛选)" : ""}</span>`;
-  } else {
-    meta.innerHTML = `<span class="muted">该省 / 年 / 科类 / 层次 暂无数据</span>`;
-  }
-
   if (sortKey) {
     recs = [...recs].sort((a, b) => cmpVal(getVal(a, sortKey), getVal(b, sortKey)) * sortDir);
   }
+  viewRecords = recs;
+  pageNo = 1;
 
-  empty.classList.toggle("hidden", recs.length > 0);
+  const meta = document.getElementById("province-meta");
+  const subtitle = document.getElementById("subtitle");
+  if (provinceData) {
+    // 副标题动态化: "山东 2024 年 综合 普通批本科投档线"
+    const levelName = provinceData.level_name
+      || GK.BATCH_NAME[GK.BATCH_SLUG[document.getElementById("f-batch").value]] || provinceData.batch || "";
+    subtitle.textContent = `${provinceData.province} ${provinceData.year} 年 ${provinceData.category} 普通批${levelName}投档线`;
+    meta.innerHTML = `<span class="muted">共 <b>${recs.length}</b> 条${q ? " (已筛选)" : ""}</span>`;
+  } else {
+    subtitle.textContent = "各省高校 · 普通批最低投档线 / 位次查询";
+    meta.innerHTML = `<span class="muted">该省 / 年 / 科类 / 层次 暂无数据</span>`;
+  }
+  document.getElementById("province-empty").classList.toggle("hidden", recs.length > 0);
+}
+
+// 渲染当前页: 切片后一次性 innerHTML(单次 reflow), 不再逐行 appendChild
+function renderPage() {
+  const body = document.querySelector("#tbl-province tbody");
+  const total = viewRecords.length;
+  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  if (pageNo > totalPages) pageNo = totalPages;
+  if (pageNo < 1) pageNo = 1;
+  const start = (pageNo - 1) * PAGE_SIZE;
+  const end = Math.min(total, start + PAGE_SIZE);
+  body.innerHTML = viewRecords.slice(start, end).map(rowHtml).join("");
+
+  applyColumnVisibility();    // 重建行后重设列显隐(原逻辑)
+  updatePager(total, totalPages);
+}
+
+function rowHtml(r) {
+  const mgCell = vShowNoteCol
+    ? `<span class="mg-code">${esc(r.major_group || "")}</span>`
+    : `<span class="mg-code">${esc(r.major_group || "")}</span>` +
+      (r.note ? ` <span class="muted" style="font-weight:400">${esc(r.note)}</span>` : "");
+  return `<tr>` +
+    `<td class="name">${esc(r.school_name)}</td>` +
+    `<td>${esc(r.school_province || "-")}</td>` +
+    `<td>${renderTags(r.tags)}</td>` +
+    `<td class="mg">${mgCell}</td>` +
+    `<td class="note col-note">${vShowNoteCol ? esc(r.note || "") : ""}</td>` +
+    `<td class="num col-score">${r.min_score ?? "-"}</td>` +
+    `<td class="num col-rank">${r.min_rank ?? "-"}</td>` +
+    `<td>${renderOrigin(r)}</td>` +
+    `</tr>`;
+}
+
+// 按数据显隐列: 无分数(山东)隐藏最低分; 无位次(湖北/江苏/福建…)隐藏位次; 湖北/江苏显示备注列
+function applyColumnVisibility() {
   const isHubei = provinceData && provinceData.province === "湖北";
   const isJiangsu = provinceData && provinceData.province === "江苏";
-  const showNoteCol = isHubei || isJiangsu;  // 湖北/江苏显示备注列
+  vShowNoteCol = isHubei || isJiangsu;
   const hasRank = provinceData && provinceData.records.some(r => r.min_rank != null);
   const hasScore = provinceData && provinceData.records.some(r => r.min_score != null);
-  for (const r of recs) {
-    const tr = document.createElement("tr");
-    const mgCell = showNoteCol
-      ? `<span class="mg-code">${esc(r.major_group || "")}</span>`
-      : `<span class="mg-code">${esc(r.major_group || "")}</span>` +
-        (r.note ? ` <span class="muted" style="font-weight:400">${esc(r.note)}</span>` : "");
-    tr.innerHTML =
-      `<td class="name">${esc(r.school_name)}</td>` +
-      `<td>${esc(r.school_province || "-")}</td>` +
-      `<td>${renderTags(r.tags)}</td>` +
-      `<td class="mg">${mgCell}</td>` +
-      `<td class="note col-note">${showNoteCol ? esc(r.note || "") : ""}</td>` +
-      `<td class="num col-score">${r.min_score ?? "-"}</td>` +
-      `<td class="num col-rank">${r.min_rank ?? "-"}</td>` +
-      `<td>${renderOrigin(r)}</td>`;
-    body.appendChild(tr);
-  }
-  // 按数据显隐列: 无分数(山东)隐藏最低分; 无位次(湖北/江苏)隐藏位次; 湖北/江苏显示备注列
-  document.querySelectorAll(".col-note").forEach(el => el.style.display = showNoteCol ? "" : "none");
+  document.querySelectorAll(".col-note").forEach(el => el.style.display = vShowNoteCol ? "" : "none");
   document.querySelectorAll(".col-rank").forEach(el => el.style.display = hasRank ? "" : "none");
   document.querySelectorAll(".col-score").forEach(el => el.style.display = hasScore ? "" : "none");
+}
+
+function updatePager(total, totalPages) {
+  const pager = document.getElementById("province-pager");
+  if (!pager) return;
+  if (total === 0 || totalPages <= 1) { pager.classList.add("hidden"); return; }
+  pager.classList.remove("hidden");
+  document.getElementById("pg-no").textContent = pageNo;
+  document.getElementById("pg-total").textContent = totalPages;
+  document.getElementById("pg-count").textContent = total;
+  document.getElementById("pg-prev").disabled = (pageNo <= 1);
+  document.getElementById("pg-next").disabled = (pageNo >= totalPages);
+  const jump = document.getElementById("pg-jump");
+  jump.max = totalPages;
+  if (parseInt(jump.value, 10) !== pageNo) jump.value = pageNo;
+}
+
+// 翻页后滚到表格顶部, 让新页首行可见(pager 为 sticky 底部, 不受影响)
+function scrollTopToTable() {
+  document.getElementById("province-meta")?.scrollIntoView({ block: "start" });
 }
 
 function getVal(r, key) {
@@ -256,7 +345,8 @@ function onSortHeader(e) {
     t.classList.remove("asc", "desc");
   });
   th.classList.add(sortDir === 1 ? "asc" : "desc");
-  renderProvinceTable();
+  computeView();
+  renderPage();
 }
 
 /* ===================== 视图二: 搜校查分 ===================== */

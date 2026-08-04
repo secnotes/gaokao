@@ -4,14 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>高考投档线查询</title>
-  <link rel="stylesheet" href="css/style.css?v=24">
+  <link rel="stylesheet" href="css/style.css?v=28">
+  <script>
+    // 渲染前定主题, 避免白屏闪烁: 读 localStorage, 缺省跟随系统偏好
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
       <h1>🎓 高考投档线查询</h1>
-      <p class="subtitle">各省高校 · 普通批(本科 / 专科)最低投档线 / 位次</p>
+      <p id="subtitle" class="subtitle">各省高校 · 普通批最低投档线 / 位次查询</p>
     </div>
+    <button id="theme-toggle" type="button" title="切换主题" aria-label="切换主题"></button>
   </header>
 
   <nav class="tabs">
@@ -58,6 +69,13 @@
         </table>
         <p id="province-empty" class="empty hidden">该条件下暂无数据</p>
       </div>
+
+      <div id="province-pager" class="pager hidden">
+        <button id="pg-prev" type="button">‹ 上一页</button>
+        <span class="pg-info">第 <b id="pg-no">1</b>/<span id="pg-total">1</span> 页 · 每页 3000 条 · 共 <span id="pg-count">0</span> 条</span>
+        <button id="pg-next" type="button">下一页 ›</button>
+        <label class="pg-jump">跳至 <input id="pg-jump" type="number" min="1" value="1"> 页</label>
+      </div>
     </section>
 
     <!-- ============ 视图二: 搜校查分 ============ -->
@@ -73,11 +91,13 @@
   </main>
 
   <footer>
-    <small>数据仅供参考 · 普通批(本科 / 专科) · 如显示"示例数据"为虚构演示数据</small>
+    <small>数据仅供参考 · 以各省考试院公布为准</small>
   </footer>
 
-  <script src="js/constants.js?v=24"></script>
-  <script src="js/api.js?v=24"></script>
-  <script src="js/app.js?v=24"></script>
+  <button id="back-top" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+
+  <script src="js/constants.js?v=28"></script>
+  <script src="js/api.js?v=28"></script>
+  <script src="js/app.js?v=28"></script>
 </body>
 </html>
