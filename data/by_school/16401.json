@@ -3,7 +3,7 @@
   "school_name": "北京师范大学-香港浸会大学联合国际学院",
   "school_province": "广东",
   "tags": [],
-  "count": 57,
+  "count": 62,
   "records": [
     {
       "school_name": "北京师范大学-香港浸会大学联合国际学院",
@@ -312,6 +312,55 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "北京师范大学香港浸会大学联合国际学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 538,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core",
+        "note"
+      ]
+    },
+    {
+      "school_name": "北京师范大学香港浸会大学联合国际学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 577,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core",
+        "note"
+      ]
+    },
+    {
+      "school_name": "北京师范大学-香港浸会大学联合国际学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 573,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
     },
     {
       "school_name": "北京师范大学-香港浸会大学联合国际学院",
@@ -764,6 +813,38 @@
       "note": "中外合作办学",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "北师香港浸会大学（中外合作）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 562,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
+    },
+    {
+      "school_name": "北师香港浸会大学（中外合作）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 559,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
     }
   ]
 }

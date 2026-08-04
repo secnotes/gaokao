@@ -3,7 +3,7 @@
   "school_name": "河南农业大学",
   "school_province": "河南",
   "tags": [],
-  "count": 209,
+  "count": 228,
   "records": [
     {
       "school_name": "河南农业大学",
@@ -377,6 +377,68 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": null,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:missing"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 541,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 537,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学（中外合作）",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core",
+        "note"
+      ]
     },
     {
       "school_name": "河南农业大学",
@@ -1102,6 +1164,37 @@
       ]
     },
     {
+      "school_name": "河南农业大学（中外合作办学）",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 527,
+      "min_rank": 158564,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "major_group:synthetic"
+      ]
+    },
+    {
+      "school_name": "河南农业大学（办学就读地쀚륬许昌）",
+      "year": 2025,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 522,
+      "min_rank": 167752,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": [
+        "school_name:core"
+      ]
+    },
+    {
       "school_name": "河南农业大学",
       "year": 2025,
       "province": "河南",
@@ -1132,37 +1225,6 @@
       ]
     },
     {
-      "school_name": "河南农业大学",
-      "year": 2025,
-      "province": "河南",
-      "category": "物理类",
-      "batch": "普通本科批",
-      "min_score": 487,
-      "min_rank": 234918,
-      "major_group": "012",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:synthetic"
-      ]
-    },
-    {
-      "school_name": "河南农业大学（中外合作办学）",
-      "year": 2025,
-      "province": "河南",
-      "category": "物理类",
-      "batch": "普通本科批",
-      "min_score": 527,
-      "min_rank": 158564,
-      "major_group": "001",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch",
-        "major_group:synthetic"
-      ]
-    },
-    {
       "school_name": "河南农业大学（中外合作办学）",
       "year": 2025,
       "province": "河南",
@@ -1179,18 +1241,18 @@
       ]
     },
     {
-      "school_name": "河南农业大学（办学就读地쀚륬许昌）",
+      "school_name": "河南农业大学",
       "year": 2025,
       "province": "河南",
       "category": "物理类",
       "batch": "普通本科批",
-      "min_score": 522,
-      "min_rank": 167752,
-      "major_group": null,
+      "min_score": 487,
+      "min_rank": 234918,
+      "major_group": "012",
       "note": null,
-      "origin": "json",
+      "origin": "cleaned",
       "fixes": [
-        "school_name:core"
+        "major_group:synthetic"
       ]
     },
     {
@@ -1465,6 +1527,112 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 508,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 523,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 521,
+      "min_rank": null,
+      "major_group": "900",
+      "note": "地理",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 519,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": null,
+      "major_group": "600",
+      "note": "生物",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学（中外合作）",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": null,
+      "major_group": "516",
+      "note": "化学+生物",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
     },
     {
       "school_name": "河南农业大学",
@@ -2800,6 +2968,129 @@
       "note": "中外合作办学",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 541,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 522,
+      "min_rank": null,
+      "major_group": "516",
+      "note": "化学+生物",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学（中外合作1）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 519,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": null,
+      "major_group": "600",
+      "note": "生物",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学（中外合作2）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
+    },
+    {
+      "school_name": "河南农业大学（中外合作）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 492,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
     }
   ]
 }

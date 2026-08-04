@@ -23,10 +23,14 @@ from .constants import (
 
 
 def _dedupe(records: list[Record]) -> list[Record]:
-    """同(年/省/科类/批次/校/专业组/校名)只保留信息最完整的一条。
+    """同(年/省/科类/批次/校/专业组/校名/分数)只保留信息最完整的一条。
 
     key 含 school_name: 区分同国标码的多招生单位(本部/校区/分校), 它们专业组
-    编号会重复(如山东大学 003 vs 山东大学威海分校 003), 不加 school_name 会丢后者。"""
+    编号会重复(如山东大学 003 vs 山东大学威海分校 003), 不加 school_name 会丢后者。
+    key 含 min_score: 福建(等)major_group 存的是选考要求代号而非唯一组号, 同校多个
+    同要求专业组会撞 (校/组/校名) 三键被合并丢分; 加分数后, 分数不同的不同专业组
+    各保留一条(仅同分才视为同一组合并)。其它省 major_group 为唯一组号/专业代号,
+    (校,组,校名) 已全省唯一, 加分数为纯 no-op。"""
     best: dict[tuple, Record] = {}
 
     def completeness(r: Record) -> int:
@@ -34,7 +38,7 @@ def _dedupe(records: list[Record]) -> list[Record]:
 
     for r in records:
         key = (r.year, r.province, r.category, r.batch,
-               r.school_code, r.major_group or "", r.school_name)
+               r.school_code, r.major_group or "", r.school_name, r.min_score)
         cur = best.get(key)
         if cur is None or completeness(r) > completeness(cur):
             best[key] = r
@@ -160,8 +164,11 @@ def write_dataset(records: list[Record], data_dir: str = "data") -> int:
 
 
 def _school_record_key(r: dict) -> tuple:
+    # 含 min_score: 与 _dedupe 一致, 防福建(要求代号型 major_group)同校多组在
+    # by_school 合并时被压成一条。其它省 (校,组,校名) 唯一, 不受影响。
     return (r.get("year"), r.get("province"), r.get("category"),
-            r.get("batch"), r.get("major_group") or "", r.get("school_name"))
+            r.get("batch"), r.get("major_group") or "", r.get("school_name"),
+            r.get("min_score"))
 
 
 def _dim_key(r: dict) -> tuple:

@@ -1,11 +1,11 @@
 {
   "school_code": "13659",
-  "school_name": "天津传媒学院（民办）",
+  "school_name": "天津传媒学院",
   "school_province": "天津",
   "tags": [
     "民办"
   ],
-  "count": 18,
+  "count": 21,
   "records": [
     {
       "school_name": "天津传媒学院",
@@ -34,6 +34,21 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "天津传媒学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 431,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
     },
     {
       "school_name": "天津传媒学院",
@@ -253,6 +268,36 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "天津传媒学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 504,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "天津传媒学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 460,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
       ]
     }
   ]

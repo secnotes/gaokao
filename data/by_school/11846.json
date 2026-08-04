@@ -3,7 +3,7 @@
   "school_name": "广东外语外贸大学",
   "school_province": "广东",
   "tags": [],
-  "count": 189,
+  "count": 199,
   "records": [
     {
       "school_name": "广东外语外贸大学",
@@ -518,6 +518,55 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "东外语外贸大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 550,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core",
+        "note"
+      ]
+    },
+    {
+      "school_name": "广东外语外贸大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "东外语外贸大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 586,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core",
+        "note"
+      ]
     },
     {
       "school_name": "广东外语外贸大学",
@@ -1464,6 +1513,51 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "广东外语外贸大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 573,
+      "min_rank": null,
+      "major_group": "700",
+      "note": "思想政治",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "广东外语外贸大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 573,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "广东外语外贸大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 564,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
     },
     {
       "school_name": "广东外语外贸大学",
@@ -2486,6 +2580,69 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "广东外语外贸大学（组1）",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 590,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
+    },
+    {
+      "school_name": "广东外语外贸大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 578,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "东外语外贸大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 577,
+      "min_rank": null,
+      "major_group": "700",
+      "note": "思想政治",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core",
+        "note"
+      ]
+    },
+    {
+      "school_name": "广东外语外贸大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 569,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
     }
   ]
 }

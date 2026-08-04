@@ -3,8 +3,25 @@
   "school_name": "滇西科技师范学院",
   "school_province": "云南",
   "tags": [],
-  "count": 8,
+  "count": 10,
   "records": [
+    {
+      "school_name": "西科技师范学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 512,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core",
+        "note"
+      ]
+    },
     {
       "school_name": "滇西科技师范学院",
       "year": 2025,
@@ -117,6 +134,23 @@
       "note": "L2 数字媒体技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西科技师范学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core",
+        "note"
+      ]
     }
   ]
 }

@@ -187,13 +187,14 @@ class UmiOCRBackend(OCRBackend):
 
     def __init__(self, base_url: str = "http://127.0.0.1:1224",
                  scale: int = 2, chunk_h: int = 1000, overlap: int = 200,
-                 y_tol: int = 8, n_cols: int = 7, **_kw):
+                 y_tol: int = 8, n_cols: int = 7, flat: bool = False, **_kw):
         self.base_url = base_url.rstrip("/")
         self.scale = int(scale)
         self.chunk_h = int(chunk_h)
         self.overlap = int(overlap)
         self.y_tol = int(y_tol)
         self.n_cols = int(n_cols)
+        self.flat = bool(flat)        # True: 不做 x 列聚类, 按 y 分行后平铺(见 _items_to_rows_flat)
 
     def _post(self, image_path: str) -> list[dict]:
         import requests
@@ -243,7 +244,10 @@ class UmiOCRBackend(OCRBackend):
         all_rows: list[list[str]] = []
         for cp in chunks:
             items = self._post(cp)
-            rows = _items_to_rows(items, y_tol=self.y_tol, n_cols=self.n_cols)
+            if self.flat:
+                rows = _items_to_rows_flat(items, y_tol=self.y_tol)
+            else:
+                rows = _items_to_rows(items, y_tol=self.y_tol, n_cols=self.n_cols)
             all_rows.extend(rows)
         return _dedup_consecutive(all_rows)
 
@@ -331,6 +335,41 @@ def _items_to_rows(items: list[dict], y_tol: int = 8, n_cols: int = 7) -> list[l
                 cols[j] = (cols[j] + t) if cols[j] else t
         if any(c for c in cols):
             rows.append(cols)
+    return rows
+
+
+def _items_to_rows_flat(items: list[dict], y_tol: int = 8) -> list[list[str]]:
+    """按 y 分行后**平铺**(不做 x 列聚类): 每行所有文本块按 x 排序拼成一行。
+
+    用于列聚类不可靠的表 —— 典型如福建专科批: 表左侧装饰列(批次名称/科类)的 x 频次
+    压过右侧数据列, n_cols 直方图会把校名列(x 与院校代号列相近)挤出列中心而整列丢失。
+    平铺后下游按"内容模式"识别的解析器(如 fujian._scan_row)不依赖列号, 自行认出
+    代号/校名/专业代号/分数; 无"代号+分数"的装饰行/表头会被解析器过滤。
+
+    与 _items_to_rows 共用按 y 聚类分行的逻辑, 区别仅是不做第 2/3 步列聚类。
+    """
+    if not items:
+        return []
+    items = sorted(items, key=lambda it: (it["box"][0][1], it["box"][0][0]))
+    groups: list[list[dict]] = []
+    cur_y, cur = None, []
+    for it in items:
+        y = it["box"][0][1]
+        if cur_y is None or abs(y - cur_y) <= y_tol:
+            cur.append(it)
+            cur_y = cur_y if cur_y is not None else y
+        else:
+            groups.append(cur)
+            cur = [it]
+            cur_y = y
+    if cur:
+        groups.append(cur)
+    rows: list[list[str]] = []
+    for g in groups:
+        cells = [(it["box"][0][0], (it.get("text") or "").strip()) for it in g]
+        cells = [t for _, t in sorted(cells) if t]
+        if cells:
+            rows.append(cells)
     return rows
 
 
@@ -503,6 +542,8 @@ def make_backend(kind: str = "auto", **kw) -> OCRBackend:
             scale=int(kw.get("scale", 2)),
             chunk_h=int(kw.get("chunk_h", 1000)),
             overlap=int(kw.get("overlap", 200)),
+            n_cols=int(kw.get("n_cols", 7)),
+            flat=kw.get("flat", False),
         )
     raise ValueError(f"未知 OCR 后端: {kind}")
 

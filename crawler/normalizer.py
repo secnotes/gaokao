@@ -200,6 +200,8 @@ def load_schools(year: int | None = None, path: str | None = None) -> dict[str, 
 _KNOWN_OCR_FIXUPS = [
     # 高频 OCR 字符错: "太学" -> "大学" (形近), 及其它基于真实样例的固定替换
     ("太学", "大学"),
+    # "复日" -> "复旦" (形近: 日/旦), 如 OCR 把"复旦大学医学院"识成"复日大学医学院"
+    ("复日", "复旦"),
     # "吉赫" / "榆棘" 字符严重切碎, fuzzy 也救不回来 — 留给人工
 ]
 
@@ -272,7 +274,7 @@ def resolve_school(name: str, fuzzy: bool = True, fuzzy_cutoff: float = 0.6) -> 
             #   - 有意义后缀(医学部/医学院/校区/分校/学院/学部/括号) → branch 保留原名
             #   - 噪声/截断尾(如"烟台大学艺") → 不直接 fuzzy(会丢尾), 进 LLM 兜底判
             if name.startswith(m) and len(name) > len(m):
-                if re.search(r"(医学部|医学院|校区|分校|学院|学部|（[^（）]+）)$", name):
+                if re.search(r"(医学部|医学院|校区|分校|学院|学部|中外合作|合作办学|（[^（）]+）)$", name):
                     return {"code": info["code"], "province": info["province"],
                             "tags": _tags_for(m), "matched": name, "match_type": "branch"}
                 return {"code": "", "province": "", "tags": _tags_for(name),
@@ -333,8 +335,35 @@ def clean_school_name(text) -> str:
     s = s.replace("【", "（").replace("】", "）")
     s = s.replace("(", "（").replace(")", "）")
     s = re.sub(r"[，,。.；;！!？?]+$", "", s)         # 去尾部标点噪声
+    # 补齐残缺备注括号(缺左, OCR 漏识左括号): 让备注回到括号内, 而非裸露
+    #   "吉林建筑大学中外合作）" -> "吉林建筑大学（中外合作）"
+    # 正常配对的"（中外合作办学）"前面已有"（", 负向后查找排除, 不重复补
+    s = re.sub(r"(?<![(（])(中外合作办学|中外合作)([)）])", r"（\1\2", s)
+    # 删除内容为空的孤立括号(OCR 噪声字符, 非备注括号):
+    #   "太原工业学院（组1）（" -> "太原工业学院（组1）"  (尾部孤立左括号, 无内容)
+    # 正常配对括号(如 "香港中文大学（深圳）")不受影响。
+    while s.endswith("（") and s.count("（") > s.count("）"):
+        s = s[:-1].rstrip()
+    while s.endswith("）") and s.count("）") > s.count("（"):
+        s = s[:-1].rstrip()
+    # 去掉"）"后的英文 OCR 噪声(如"四川大学（中外合作）TION" -> "四川大学（中外合作）")
+    s = re.sub(r"）[A-Za-z]{1,8}$", "）", s)
     if "（" in s and "）" not in s:                  # 括号配对: 有左无右 → 补右(OCR 常漏)
         s += "）"
+    return s
+
+
+def normalize_school_name(text) -> str:
+    """校名规整(供爬虫存 school_name 前清洗 OCR 原名): clean_school_name + 高频 OCR 形近字修复。
+
+    与 resolve_school 内部第一步一致, 保留括号备注(组号/中外合作/校区等), 只修字符级错误:
+        "复日大学医学院（组1）"   -> "复旦大学医学院（组1）"   (修形近字, 保留(组1)备注)
+        "太原工业学院（组1）（"   -> "太原工业学院（组1）"    (清尾部孤立括号, 保留(组1)备注)
+    """
+    s = clean_school_name(text)
+    for bad, good in _KNOWN_OCR_FIXUPS:
+        if bad in s:
+            s = s.replace(bad, good)
     return s
 
 

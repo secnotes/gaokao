@@ -12,7 +12,11 @@ __pycache__/
 
 # 生成产物(由爬虫产出, 已入库供 clone 即用)
 # data/
-# raw/
+# raw/ 只保留可离线重解析的小源(table.csv / source.json / xls / 文本 pdf),
+# 忽略 OCR 输入图与大扫描包(均可重新下载, 或由 pdf 渲染重建):
+raw/**/img/
+raw/**/*.zip
+raw/**/source.pdf
 
 # 临时
 *.log

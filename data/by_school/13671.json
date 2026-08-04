@@ -1,11 +1,11 @@
 {
   "school_code": "13671",
-  "school_name": "成都文理学院（民办）",
+  "school_name": "成都文理学院",
   "school_province": "四川",
   "tags": [
     "民办"
   ],
-  "count": 31,
+  "count": 36,
   "records": [
     {
       "school_name": "成都文理学院",
@@ -307,6 +307,36 @@
     },
     {
       "school_name": "成都文理学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 469,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都文理学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 467,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都文理学院",
       "year": 2026,
       "province": "江苏",
       "category": "历史类",
@@ -421,6 +451,53 @@
       "note": "大数据与会计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "成都文理学院（组1）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都文理学院（组2）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 481,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都文理学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 468,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
     }
   ]
 }

@@ -5,7 +5,7 @@
   "tags": [
     "双一流"
   ],
-  "count": 264,
+  "count": 272,
   "records": [
     {
       "school_name": "成都理工大学",
@@ -601,6 +601,36 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "成都理工大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都理工大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 581,
+      "min_rank": null,
+      "major_group": "900",
+      "note": "地理",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
     },
     {
       "school_name": "成都理工大学",
@@ -2370,6 +2400,36 @@
     },
     {
       "school_name": "成都理工大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 569,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都理工大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 560,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都理工大学",
       "year": 2026,
       "province": "安徽",
       "category": "历史类",
@@ -3584,6 +3644,69 @@
       "note": "中外合作办学",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "成都理工大学（中外合作）",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 532,
+      "min_rank": null,
+      "major_group": "999",
+      "note": "不限",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都理工大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 578,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都理工大学（中外合作，组1）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 572,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:core",
+        "note"
+      ]
+    },
+    {
+      "school_name": "成都理工大学（中外合作）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 558,
+      "min_rank": null,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "major_group:missing"
+      ]
     }
   ]
 }

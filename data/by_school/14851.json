@@ -1,9 +1,9 @@
 {
   "school_code": "14851",
-  "school_name": "香港城市大学（东莞）（内地与港澳地区合作办学）",
+  "school_name": "香港城市大学（东莞）",
   "school_province": "广东",
   "tags": [],
-  "count": 11,
+  "count": 14,
   "records": [
     {
       "school_name": "香港城市大学（东莞）",
@@ -17,6 +17,21 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "香港城市大学（东莞）",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 622,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
     },
     {
       "school_name": "香港城市大学（东莞）",
@@ -115,6 +130,21 @@
     },
     {
       "school_name": "香港城市大学（东莞）",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 617,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "note"
+      ]
+    },
+    {
+      "school_name": "香港城市大学（东莞）",
       "year": 2026,
       "province": "江苏",
       "category": "物理类",
@@ -151,6 +181,22 @@
       "note": "港澳合作办学",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "香港城市大学（东莞）（中外合作）",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 623,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "化学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "note"
+      ]
     }
   ]
 }
