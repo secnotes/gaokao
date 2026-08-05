@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 253,
+  "count": 265,
   "records": [
     {
       "school_name": "上海中侨职业技术大学",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 469,
       "min_rank": 42201,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 276,
       "min_rank": 121863,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -43,8 +43,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 176155,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -58,8 +58,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 361,
       "min_rank": 273467,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -350,6 +350,67 @@
       "note": "医用电子仪器技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 447,
+      "min_rank": 78953,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 312,
+      "min_rank": 214056,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 475,
+      "min_rank": 193754,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 251,
+      "min_rank": 438474,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海中侨职业技术大学",
@@ -1126,8 +1187,8 @@
       "batch": "本科批",
       "min_score": 431,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1193,8 +1254,8 @@
       "batch": "本科批",
       "min_score": 454,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1286,8 +1347,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 42089,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1299,8 +1360,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 237,
       "min_rank": 137279,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1314,8 +1375,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 363,
       "min_rank": 282862,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1698,6 +1759,81 @@
       "note": "护理(康复护理)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 464,
+      "min_rank": 91061,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 379,
+      "min_rank": 185522,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 459,
+      "min_rank": 238062,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 436,
+      "min_rank": 276052,
+      "major_group": "207",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 301,
+      "min_rank": 406895,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海中侨职业技术大学",
@@ -2441,8 +2577,8 @@
       "batch": "本科批",
       "min_score": 444,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2482,8 +2618,8 @@
       "batch": "普通本科批",
       "min_score": 493,
       "min_rank": 42647,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2961,6 +3097,51 @@
     {
       "school_name": "上海中侨职业技术大学",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 454,
+      "min_rank": 99182,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 452,
+      "min_rank": 263861,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 427,
+      "min_rank": 300738,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海中侨职业技术大学",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
@@ -3304,8 +3485,8 @@
       "batch": "本科批",
       "min_score": 459,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3319,8 +3500,8 @@
       "batch": "本科批",
       "min_score": 446,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

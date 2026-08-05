@@ -3,7 +3,7 @@
   "school_name": "山东科技大学",
   "school_province": "山东",
   "tags": [],
-  "count": 242,
+  "count": 248,
   "records": [
     {
       "school_name": "山东科技大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 575,
       "min_rank": 7271,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 590,
       "min_rank": 31937,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -43,8 +43,8 @@
       "batch": "普通本科批",
       "min_score": 588,
       "min_rank": 32724,
-      "major_group": "006",
-      "note": "地理",
+      "major_group": "006 地理",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -56,8 +56,8 @@
       "batch": "普通本科批",
       "min_score": 582,
       "min_rank": 37081,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -69,8 +69,8 @@
       "batch": "普通本科批",
       "min_score": 568,
       "min_rank": 47695,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -84,8 +84,8 @@
       "batch": "普通本科批",
       "min_score": 554,
       "min_rank": 60495,
-      "major_group": "005",
-      "note": "化学（中外合作办学）",
+      "major_group": "005 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -100,12 +100,43 @@
       "batch": "普通本科批",
       "min_score": 525,
       "min_rank": 92139,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "山东科技大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 531,
+      "min_rank": 22447,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东科技大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 550,
+      "min_rank": 70366,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -454,8 +485,8 @@
       "batch": "本科批",
       "min_score": 534,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -469,8 +500,8 @@
       "batch": "本科批",
       "min_score": 582,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -484,8 +515,8 @@
       "batch": "本科批",
       "min_score": 572,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -514,8 +545,8 @@
       "batch": "本科批",
       "min_score": 553,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -530,8 +561,8 @@
       "batch": "本科批",
       "min_score": 543,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -546,8 +577,8 @@
       "batch": "普通本科批",
       "min_score": 584,
       "min_rank": 5717,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -561,8 +592,8 @@
       "batch": "普通本科批",
       "min_score": 589,
       "min_rank": 34481,
-      "major_group": "005",
-      "note": "地理",
+      "major_group": "005 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -576,8 +607,8 @@
       "batch": "普通本科批",
       "min_score": 575,
       "min_rank": 46097,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -591,8 +622,8 @@
       "batch": "普通本科批",
       "min_score": 565,
       "min_rank": 54954,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -606,8 +637,8 @@
       "batch": "普通本科批",
       "min_score": 541,
       "min_rank": 80266,
-      "major_group": "004",
-      "note": "化学（中外合作办学）",
+      "major_group": "004 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -622,8 +653,8 @@
       "batch": "普通本科批",
       "min_score": 526,
       "min_rank": 98895,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1633,6 +1664,36 @@
     {
       "school_name": "山东科技大学",
       "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 555,
+      "min_rank": 21386,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东科技大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 557,
+      "min_rank": 71658,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东科技大学",
+      "year": 2025,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
@@ -2008,8 +2069,8 @@
       "batch": "本科批",
       "min_score": 539,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2023,8 +2084,8 @@
       "batch": "本科批",
       "min_score": 567,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2038,8 +2099,8 @@
       "batch": "本科批",
       "min_score": 552,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2053,8 +2114,8 @@
       "batch": "本科批",
       "min_score": 551,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2068,8 +2129,8 @@
       "batch": "本科批",
       "min_score": 543,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2084,8 +2145,8 @@
       "batch": "本科批",
       "min_score": 523,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2100,8 +2161,8 @@
       "batch": "普通本科批",
       "min_score": 582,
       "min_rank": 5888,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2115,8 +2176,8 @@
       "batch": "普通本科批",
       "min_score": 579,
       "min_rank": 44582,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2128,8 +2189,8 @@
       "batch": "普通本科批",
       "min_score": 566,
       "min_rank": 56251,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2141,8 +2202,8 @@
       "batch": "普通本科批",
       "min_score": 566,
       "min_rank": 55971,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2156,8 +2217,8 @@
       "batch": "普通本科批",
       "min_score": 560,
       "min_rank": 62252,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2169,8 +2230,8 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195865,
-      "major_group": null,
-      "note": "不限（中外合作办学）",
+      "major_group": "None 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group:missing",
@@ -2843,6 +2904,36 @@
     {
       "school_name": "山东科技大学",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 538,
+      "min_rank": 26780,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东科技大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 565,
+      "min_rank": 71165,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东科技大学",
+      "year": 2026,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
@@ -3147,8 +3238,8 @@
       "batch": "本科批",
       "min_score": 539,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3162,8 +3253,8 @@
       "batch": "本科批",
       "min_score": 564,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3177,8 +3268,8 @@
       "batch": "本科批",
       "min_score": 554,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3192,8 +3283,8 @@
       "batch": "本科批",
       "min_score": 553,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -3208,8 +3299,8 @@
       "batch": "本科批",
       "min_score": 544,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3223,8 +3314,8 @@
       "batch": "本科批",
       "min_score": 528,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

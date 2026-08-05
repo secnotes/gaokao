@@ -5,7 +5,7 @@
   "tags": [
     "双一流"
   ],
-  "count": 95,
+  "count": 101,
   "records": [
     {
       "school_name": "南京中医药大学",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 599,
       "min_rank": 25892,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 593,
       "min_rank": 29949,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -41,11 +41,26 @@
       "batch": "普通本科批",
       "min_score": 570,
       "min_rank": 45926,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "南京中医药大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 556,
+      "min_rank": 63237,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -303,8 +318,8 @@
       "batch": "普通本科批",
       "min_score": 583,
       "min_rank": 5941,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -389,6 +404,37 @@
       "note": "L医学信息工程",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南京中医药大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 591,
+      "min_rank": 33726,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南京中医药大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 551,
+      "min_rank": 79280,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "南京中医药大学",
@@ -772,8 +818,8 @@
       "batch": "本科批",
       "min_score": 615,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -787,8 +833,8 @@
       "batch": "普通本科批",
       "min_score": 581,
       "min_rank": 6177,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -800,8 +846,8 @@
       "batch": "普通本科批",
       "min_score": 618,
       "min_rank": 18497,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -816,8 +862,8 @@
       "batch": "普通本科批",
       "min_score": 592,
       "min_rank": 34256,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -831,8 +877,8 @@
       "batch": "普通本科批",
       "min_score": 590,
       "min_rank": 36170,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -846,8 +892,8 @@
       "batch": "普通本科批",
       "min_score": 585,
       "min_rank": 40043,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -928,6 +974,51 @@
       "note": "A 药学(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南京中医药大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 588,
+      "min_rank": 42363,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南京中医药大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 564,
+      "min_rank": 72169,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南京中医药大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 548,
+      "min_rank": 96310,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "南京中医药大学",
@@ -1266,8 +1357,8 @@
       "batch": "本科批",
       "min_score": 616,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 172,
+  "count": 175,
   "records": [
     {
       "school_name": "漳州科技职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 259,
       "min_rank": 307444,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -125,6 +125,21 @@
       "note": "学前教育",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "漳州科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 341,
+      "min_rank": 185127,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "漳州科技职业学院",
@@ -1096,8 +1111,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 200,
       "min_rank": 320762,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -1155,6 +1170,36 @@
       "note": "康复治疗技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "漳州科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 366,
+      "min_rank": 198680,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "漳州科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 267,
+      "min_rank": 423000,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "漳州科技职业学院",

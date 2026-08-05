@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 231,
+  "count": 246,
   "records": [
     {
       "school_name": "武昌理工学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 470,
       "min_rank": 42048,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 251,
       "min_rank": 127851,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 483,
       "min_rank": 149803,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -58,8 +58,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 372,
       "min_rank": 266851,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -233,6 +233,51 @@
       "note": "旅游管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 477,
+      "min_rank": 54651,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 481,
+      "min_rank": 182571,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 379,
+      "min_rank": 345694,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "武昌理工学院",
@@ -697,8 +742,8 @@
       "batch": "本科批",
       "min_score": 457,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -751,8 +796,8 @@
       "batch": "本科批",
       "min_score": 483,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -831,8 +876,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 38571,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -846,8 +891,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 315,
       "min_rank": 121720,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -861,8 +906,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 306,
       "min_rank": 124083,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -876,8 +921,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 150897,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -892,8 +937,8 @@
       "batch": "普通本科批",
       "min_score": 488,
       "min_rank": 151694,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -907,8 +952,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 375,
       "min_rank": 275217,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -922,8 +967,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 370,
       "min_rank": 278554,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1318,6 +1363,111 @@
       "note": "C1 大数据与财务管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 507,
+      "min_rank": 52636,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 385,
+      "min_rank": 177882,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 381,
+      "min_rank": 182901,
+      "major_group": "103",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 483,
+      "min_rank": 196246,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 474,
+      "min_rank": 211145,
+      "major_group": "208",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 353,
+      "min_rank": 371153,
+      "major_group": "104",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 349,
+      "min_rank": 374859,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "武昌理工学院",
@@ -2043,8 +2193,8 @@
       "batch": "本科批",
       "min_score": 470,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2110,8 +2260,8 @@
       "batch": "本科批",
       "min_score": 469,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2216,8 +2366,8 @@
       "batch": "普通本科批",
       "min_score": 495,
       "min_rank": 41399,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2231,8 +2381,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 159968,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2244,8 +2394,8 @@
       "batch": "普通本科批",
       "min_score": 458,
       "min_rank": null,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2671,6 +2821,81 @@
     {
       "school_name": "武昌理工学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 57037,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 459,
+      "min_rank": 93324,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 483,
+      "min_rank": 210893,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 478,
+      "min_rank": 219623,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 437,
+      "min_rank": 286697,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武昌理工学院",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
@@ -3016,8 +3241,8 @@
       "batch": "本科批",
       "min_score": 482,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3031,8 +3256,8 @@
       "batch": "本科批",
       "min_score": 485,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3046,8 +3271,8 @@
       "batch": "本科批",
       "min_score": 477,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -3062,8 +3287,8 @@
       "batch": "本科批",
       "min_score": 456,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

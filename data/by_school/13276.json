@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 108,
+  "count": 110,
   "records": [
     {
       "school_name": "浙江师范大学行知学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 32555,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 538,
       "min_rank": 77566,
-      "major_group": "003",
-      "note": "生物",
+      "major_group": "003 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 144108,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -58,8 +58,8 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 144269,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -474,8 +474,8 @@
       "batch": "本科批",
       "min_score": 464,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -489,8 +489,8 @@
       "batch": "本科批",
       "min_score": 497,
       "min_rank": null,
-      "major_group": "600",
-      "note": "生物",
+      "major_group": "600 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -504,8 +504,8 @@
       "batch": "本科批",
       "min_score": 490,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -519,8 +519,8 @@
       "batch": "普通本科批",
       "min_score": 531,
       "min_rank": 20155,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -534,8 +534,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 160577,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -562,12 +562,27 @@
       "batch": "普通本科批",
       "min_score": 479,
       "min_rank": 165676,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学行知学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 175097,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -974,8 +989,8 @@
       "batch": "本科批",
       "min_score": 484,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -989,8 +1004,8 @@
       "batch": "本科批",
       "min_score": 486,
       "min_rank": null,
-      "major_group": "600",
-      "note": "生物",
+      "major_group": "600 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1004,8 +1019,8 @@
       "batch": "本科批",
       "min_score": 478,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1019,8 +1034,8 @@
       "batch": "普通本科批",
       "min_score": 523,
       "min_rank": 26210,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1034,8 +1049,8 @@
       "batch": "普通本科批",
       "min_score": 483,
       "min_rank": 158987,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1049,11 +1064,26 @@
       "batch": "普通本科批",
       "min_score": 480,
       "min_rank": 162700,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学行知学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 188701,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1415,8 +1445,8 @@
       "batch": "本科批",
       "min_score": 485,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1430,8 +1460,8 @@
       "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
-      "major_group": "600",
-      "note": "生物",
+      "major_group": "600 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1445,8 +1475,8 @@
       "batch": "本科批",
       "min_score": 487,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

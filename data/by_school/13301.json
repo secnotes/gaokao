@@ -5,8 +5,24 @@
   "tags": [
     "民办"
   ],
-  "count": 20,
+  "count": 23,
   "records": [
+    {
+      "school_name": "哈尔滨远东理工学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 465,
+      "min_rank": 211164,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
     {
       "school_name": "哈尔滨远东理工学院",
       "year": 2024,
@@ -28,8 +44,8 @@
       "batch": "本科批",
       "min_score": 471,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -43,11 +59,26 @@
       "batch": "本科批",
       "min_score": 458,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
+      ]
+    },
+    {
+      "school_name": "哈尔滨远东理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 449,
+      "min_rank": 254245,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -116,8 +147,8 @@
       "batch": "本科批",
       "min_score": 445,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -131,8 +162,8 @@
       "batch": "本科批",
       "min_score": 441,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -146,8 +177,8 @@
       "batch": "普通本科批",
       "min_score": 453,
       "min_rank": 194339,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -161,8 +192,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196052,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -204,6 +235,21 @@
       "note": "B 数据科学与大数据技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨远东理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 425,
+      "min_rank": 303532,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "哈尔滨远东理工学院",
@@ -265,8 +311,8 @@
       "batch": "本科批",
       "min_score": 447,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -280,8 +326,8 @@
       "batch": "本科批",
       "min_score": 446,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

@@ -3,7 +3,7 @@
   "school_name": "重庆三峡医药高等专科学校",
   "school_province": "重庆",
   "tags": [],
-  "count": 32,
+  "count": 34,
   "records": [
     {
       "school_name": "重庆三峡医药高等专科学校",
@@ -18,6 +18,21 @@
       "origin": "cleaned",
       "fixes": [
         "major_group:missing"
+      ]
+    },
+    {
+      "school_name": "重庆三峡医药高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 465,
+      "min_rank": 211646,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -184,11 +199,27 @@
       "batch": "普通高职（专科）批",
       "min_score": 457,
       "min_rank": 195857,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "重庆三峡医药高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 464,
+      "min_rank": 229045,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {

@@ -7,7 +7,7 @@
     "211",
     "双一流"
   ],
-  "count": 40,
+  "count": 44,
   "records": [
     {
       "school_name": "中国科学技术大学",
@@ -17,10 +17,26 @@
       "batch": "普通本科批",
       "min_score": 680,
       "min_rank": null,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "中国科学技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 670,
+      "min_rank": 652,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "中国科学技术大学",
@@ -95,8 +111,8 @@
       "batch": "本科批",
       "min_score": 676,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -110,8 +126,8 @@
       "batch": "普通本科批",
       "min_score": 675,
       "min_rank": 500,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -125,8 +141,8 @@
       "batch": "普通本科批",
       "min_score": 673,
       "min_rank": 634,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -140,8 +156,8 @@
       "batch": "普通本科批",
       "min_score": 673,
       "min_rank": 686,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -185,6 +201,21 @@
       "note": "CF工科试验班(信息智能方向)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "中国科学技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 673,
+      "min_rank": 775,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "中国科学技术大学",
@@ -343,8 +374,8 @@
       "batch": "本科批",
       "min_score": 670,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -358,8 +389,8 @@
       "batch": "普通本科批",
       "min_score": 686,
       "min_rank": 504,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -373,8 +404,8 @@
       "batch": "普通本科批",
       "min_score": 683,
       "min_rank": 702,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -386,8 +417,8 @@
       "batch": "普通本科批",
       "min_score": 681,
       "min_rank": 781,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -403,6 +434,36 @@
       "note": "B2 工科试验班(力学及航天、人形机器人、未来能源及安全)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "中国科学技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 673,
+      "min_rank": 746,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国科学技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 657,
+      "min_rank": 2532,
+      "major_group": "201",
+      "note": "高校专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "中国科学技术大学",
@@ -529,8 +590,8 @@
       "batch": "本科批",
       "min_score": 666,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -544,8 +605,8 @@
       "batch": "本科批",
       "min_score": 659,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 76,
+  "count": 84,
   "records": [
     {
       "school_name": "天津财经大学珠江学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 473,
       "min_rank": 40653,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 152411,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 480,
       "min_rank": 154309,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -60,8 +60,8 @@
       "batch": "普通本科批",
       "min_score": 479,
       "min_rank": 156077,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -75,12 +75,42 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 172934,
-      "major_group": "004",
-      "note": "化学（中外合作办学）",
+      "major_group": "004 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "天津财经大学珠江学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 483,
+      "min_rank": 50677,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津财经大学珠江学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 486,
+      "min_rank": 172547,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -325,8 +355,8 @@
       "batch": "本科批",
       "min_score": 440,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -340,8 +370,8 @@
       "batch": "本科批",
       "min_score": 486,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -355,8 +385,8 @@
       "batch": "普通本科批",
       "min_score": 491,
       "min_rank": 37478,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -370,8 +400,8 @@
       "batch": "普通本科批",
       "min_score": 481,
       "min_rank": 162172,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -385,8 +415,8 @@
       "batch": "普通本科批",
       "min_score": 479,
       "min_rank": 164696,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -400,8 +430,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 189504,
-      "major_group": "003",
-      "note": "化学（中外合作办学）",
+      "major_group": "003 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -459,6 +489,36 @@
       "note": "经济统计学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "天津财经大学珠江学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": 50289,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津财经大学珠江学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 479,
+      "min_rank": 202640,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "天津财经大学珠江学院",
@@ -710,8 +770,8 @@
       "batch": "本科批",
       "min_score": 457,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -725,8 +785,8 @@
       "batch": "本科批",
       "min_score": 470,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -740,8 +800,8 @@
       "batch": "普通本科批",
       "min_score": 501,
       "min_rank": 38174,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -753,8 +813,8 @@
       "batch": "普通本科批",
       "min_score": 468,
       "min_rank": 177957,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -766,8 +826,8 @@
       "batch": "普通本科批",
       "min_score": 464,
       "min_rank": 181867,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -781,8 +841,8 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195818,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -826,6 +886,66 @@
       "note": "经济统计学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "天津财经大学珠江学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 56060,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津财经大学珠江学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 62884,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津财经大学珠江学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 479,
+      "min_rank": null,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津财经大学珠江学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 470,
+      "min_rank": 233803,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "天津财经大学珠江学院",
@@ -1017,8 +1137,8 @@
       "batch": "本科批",
       "min_score": 465,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1032,8 +1152,8 @@
       "batch": "本科批",
       "min_score": 472,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

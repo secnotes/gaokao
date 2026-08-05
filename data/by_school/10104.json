@@ -3,7 +3,7 @@
   "school_name": "邢台学院",
   "school_province": "河北",
   "tags": [],
-  "count": 70,
+  "count": 76,
   "records": [
     {
       "school_name": "邢台学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 505,
       "min_rank": 118609,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,10 +28,40 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 140065,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "邢台学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 43361,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "邢台学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 148327,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "邢台学院",
@@ -223,8 +253,8 @@
       "batch": "本科批",
       "min_score": 481,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -238,8 +268,8 @@
       "batch": "本科批",
       "min_score": 479,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -253,8 +283,8 @@
       "batch": "本科批",
       "min_score": 521,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -268,8 +298,8 @@
       "batch": "本科批",
       "min_score": 515,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -283,8 +313,8 @@
       "batch": "普通本科批",
       "min_score": 505,
       "min_rank": 30989,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -298,8 +328,8 @@
       "batch": "普通本科批",
       "min_score": 504,
       "min_rank": 31221,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -313,8 +343,8 @@
       "batch": "普通本科批",
       "min_score": 502,
       "min_rank": 32179,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -328,8 +358,8 @@
       "batch": "普通本科批",
       "min_score": 509,
       "min_rank": 121153,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -341,8 +371,8 @@
       "batch": "普通本科批",
       "min_score": 493,
       "min_rank": 143979,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -399,6 +429,36 @@
       "note": "L汉语国际教育",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "邢台学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 519,
+      "min_rank": 43678,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "邢台学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 175033,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "邢台学院",
@@ -577,8 +637,8 @@
       "batch": "本科批",
       "min_score": 488,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -592,8 +652,8 @@
       "batch": "本科批",
       "min_score": 482,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -607,8 +667,8 @@
       "batch": "本科批",
       "min_score": 504,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -622,8 +682,8 @@
       "batch": "本科批",
       "min_score": 492,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -637,8 +697,8 @@
       "batch": "普通本科批",
       "min_score": 515,
       "min_rank": 30353,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -652,8 +712,8 @@
       "batch": "普通本科批",
       "min_score": 515,
       "min_rank": 30420,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -667,8 +727,8 @@
       "batch": "普通本科批",
       "min_score": 514,
       "min_rank": 31042,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -682,8 +742,8 @@
       "batch": "普通本科批",
       "min_score": 511,
       "min_rank": 121587,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -697,8 +757,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 148969,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -755,6 +815,36 @@
       "note": "L 汉语国际教育",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "邢台学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 511,
+      "min_rank": 45800,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "邢台学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 191830,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "邢台学院",
@@ -907,8 +997,8 @@
       "batch": "本科批",
       "min_score": 496,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -922,8 +1012,8 @@
       "batch": "本科批",
       "min_score": 495,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -937,8 +1027,8 @@
       "batch": "本科批",
       "min_score": 511,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

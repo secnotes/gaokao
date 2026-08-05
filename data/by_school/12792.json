@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 223,
+  "count": 235,
   "records": [
     {
       "school_name": "浙江越秀外国语学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 45363,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 470,
       "min_rank": 169024,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 469,
       "min_rank": 170439,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -60,8 +60,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 176100,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -75,12 +75,73 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 175088,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 470,
+      "min_rank": 59918,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 459,
+      "min_rank": 69032,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 480,
+      "min_rank": 184576,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 465,
+      "min_rank": 211512,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1001,8 +1062,8 @@
       "batch": "本科批",
       "min_score": 433,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1016,8 +1077,8 @@
       "batch": "本科批",
       "min_score": 454,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1031,8 +1092,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 44743,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1046,8 +1107,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 44692,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1062,8 +1123,8 @@
       "batch": "普通本科批",
       "min_score": 471,
       "min_rank": 177345,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1077,8 +1138,8 @@
       "batch": "普通本科批",
       "min_score": 463,
       "min_rank": 188606,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1093,11 +1154,86 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 191348,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 59755,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 485,
+      "min_rank": 70769,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 488,
+      "min_rank": 187344,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 476,
+      "min_rank": 207251,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 454,
+      "min_rank": 246702,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1983,8 +2119,8 @@
       "batch": "本科批",
       "min_score": 450,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1998,8 +2134,8 @@
       "batch": "本科批",
       "min_score": 460,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2013,8 +2149,8 @@
       "batch": "本科批",
       "min_score": 444,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2028,8 +2164,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 44837,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2043,8 +2179,8 @@
       "batch": "普通本科批",
       "min_score": 460,
       "min_rank": 186358,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2059,8 +2195,8 @@
       "batch": "普通本科批",
       "min_score": 460,
       "min_rank": 186358,
-      "major_group": null,
-      "note": "不限（中外合作办学）",
+      "major_group": "None 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group:missing",
@@ -2075,8 +2211,8 @@
       "batch": "普通本科批",
       "min_score": 457,
       "min_rank": 189814,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2088,8 +2224,8 @@
       "batch": "普通本科批",
       "min_score": 453,
       "min_rank": 194518,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2104,11 +2240,56 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196914,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": 70664,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 464,
+      "min_rank": 243241,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江越秀外国语学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 450,
+      "min_rank": 265671,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -2925,8 +3106,8 @@
       "batch": "本科批",
       "min_score": 458,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2940,8 +3121,8 @@
       "batch": "本科批",
       "min_score": 464,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

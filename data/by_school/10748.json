@@ -3,7 +3,7 @@
   "school_name": "青海民族大学",
   "school_province": "青海",
   "tags": [],
-  "count": 142,
+  "count": 147,
   "records": [
     {
       "school_name": "青海民族大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 514,
       "min_rank": 24164,
-      "major_group": "002",
-      "note": "思想政治",
+      "major_group": "002 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -29,8 +29,8 @@
       "batch": "普通本科批",
       "min_score": 493,
       "min_rank": 32344,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -44,8 +44,8 @@
       "batch": "普通本科批",
       "min_score": 514,
       "min_rank": 107170,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -59,8 +59,8 @@
       "batch": "普通本科批",
       "min_score": 511,
       "min_rank": 111344,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -74,8 +74,8 @@
       "batch": "普通本科批",
       "min_score": 506,
       "min_rank": 118102,
-      "major_group": "004",
-      "note": "思想政治",
+      "major_group": "004 思想政治",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -87,8 +87,8 @@
       "batch": "普通本科批",
       "min_score": 500,
       "min_rank": 125982,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -102,12 +102,27 @@
       "batch": "普通本科批",
       "min_score": 475,
       "min_rank": 162030,
-      "major_group": "005",
-      "note": "地理（中外合作办学）",
+      "major_group": "005 地理",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "青海民族大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 137235,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -456,8 +471,8 @@
       "batch": "本科批",
       "min_score": 467,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -486,8 +501,8 @@
       "batch": "本科批",
       "min_score": 504,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -501,8 +516,8 @@
       "batch": "本科批",
       "min_score": 477,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -518,8 +533,8 @@
       "batch": "普通本科批",
       "min_score": 531,
       "min_rank": 20214,
-      "major_group": "002",
-      "note": "思想政治",
+      "major_group": "002 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -533,8 +548,8 @@
       "batch": "普通本科批",
       "min_score": 511,
       "min_rank": 28245,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -747,6 +762,36 @@
       "note": "土地资源管理(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "青海民族大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": 44563,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "青海民族大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 170577,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "青海民族大学",
@@ -1201,8 +1246,8 @@
       "batch": "本科批",
       "min_score": 484,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1216,8 +1261,8 @@
       "batch": "本科批",
       "min_score": 492,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1231,8 +1276,8 @@
       "batch": "本科批",
       "min_score": 492,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1246,8 +1291,8 @@
       "batch": "本科批",
       "min_score": 465,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -1262,8 +1307,8 @@
       "batch": "普通本科批",
       "min_score": 541,
       "min_rank": 18127,
-      "major_group": "002",
-      "note": "思想政治",
+      "major_group": "002 思想政治",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1275,8 +1320,8 @@
       "batch": "普通本科批",
       "min_score": 521,
       "min_rank": 27315,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1290,8 +1335,8 @@
       "batch": "普通本科批",
       "min_score": 509,
       "min_rank": 123885,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1303,8 +1348,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 151162,
-      "major_group": "003",
-      "note": "思想政治",
+      "major_group": "003 思想政治",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1316,8 +1361,8 @@
       "batch": "普通本科批",
       "min_score": 480,
       "min_rank": 163077,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1332,8 +1377,8 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195931,
-      "major_group": "004",
-      "note": "地理（中外合作办学）",
+      "major_group": "004 地理",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1508,6 +1553,36 @@
       "note": "土地资源管理(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "青海民族大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 508,
+      "min_rank": 48039,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "青海民族大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": 199949,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "青海民族大学",
@@ -1859,8 +1934,8 @@
       "batch": "本科批",
       "min_score": 494,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -1875,8 +1950,8 @@
       "batch": "本科批",
       "min_score": 492,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1890,8 +1965,8 @@
       "batch": "本科批",
       "min_score": 499,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1905,8 +1980,8 @@
       "batch": "本科批",
       "min_score": 496,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1920,8 +1995,8 @@
       "batch": "本科批",
       "min_score": 465,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

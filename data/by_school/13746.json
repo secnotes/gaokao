@@ -3,7 +3,7 @@
   "school_name": "台州科技职业学院",
   "school_province": "浙江",
   "tags": [],
-  "count": 91,
+  "count": 93,
   "records": [
     {
       "school_name": "台州科技职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 382,
       "min_rank": 84049,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 373,
       "min_rank": 88667,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -41,11 +41,26 @@
       "batch": "普通高职（专科）批",
       "min_score": 424,
       "min_rank": 223436,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "台州科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 413,
+      "min_rank": 300890,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -537,8 +552,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 422,
       "min_rank": 73030,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -552,8 +567,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 413,
       "min_rank": 77994,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -565,12 +580,27 @@
       "batch": "普通高职（专科）批",
       "min_score": 205,
       "min_rank": 140897,
-      "major_group": null,
-      "note": "不限（中外合作办学）",
+      "major_group": "None 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group:missing",
         "note"
+      ]
+    },
+    {
+      "school_name": "台州科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 418,
+      "min_rank": 301798,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {

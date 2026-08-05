@@ -3,7 +3,7 @@
   "school_name": "抚顺职业技术学院",
   "school_province": "辽宁",
   "tags": [],
-  "count": 5,
+  "count": 8,
   "records": [
     {
       "school_name": "抚顺职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 208,
       "min_rank": 134553,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,11 +28,26 @@
       "batch": "普通高职（专科）批",
       "min_score": 330,
       "min_rank": 288154,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "抚顺职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 354,
+      "min_rank": 171977,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -43,8 +58,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 313,
       "min_rank": 122317,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -58,8 +73,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 357,
       "min_rank": 286510,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -73,10 +88,40 @@
       "batch": "普通高职（专科）批",
       "min_score": 336,
       "min_rank": 296442,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "抚顺职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 393,
+      "min_rank": 169157,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "抚顺职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 367,
+      "min_rank": 359362,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

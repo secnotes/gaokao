@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 86,
+  "count": 87,
   "records": [
     {
       "school_name": "明达职业技术学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 253,
       "min_rank": 127317,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 274,
       "min_rank": 304705,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -128,6 +128,21 @@
       "note": "A婴幼儿托育服务与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "明达职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 382,
+      "min_rank": 342424,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "明达职业技术学院",
@@ -709,8 +724,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 208,
       "min_rank": 140639,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -724,8 +739,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 269,
       "min_rank": 314936,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"

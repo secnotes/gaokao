@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 73,
+  "count": 83,
   "records": [
     {
       "school_name": "西安科技大学高新学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 43108,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 382,
       "min_rank": 84308,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 524,
       "min_rank": 94062,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -58,8 +58,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 158434,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -71,8 +71,8 @@
       "batch": "普通本科批",
       "min_score": 470,
       "min_rank": 168749,
-      "major_group": "004",
-      "note": "化学（中外合作办学）",
+      "major_group": "004 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -87,8 +87,8 @@
       "batch": "普通本科批",
       "min_score": 468,
       "min_rank": 171053,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -100,11 +100,72 @@
       "batch": "普通高职（专科）批",
       "min_score": 404,
       "min_rank": 242246,
-      "major_group": "005",
-      "note": "不限",
+      "major_group": "005 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 477,
+      "min_rank": null,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 443,
+      "min_rank": 82164,
+      "major_group": "205",
+      "note": "国际班",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 163610,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 478,
+      "min_rank": 186530,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -245,8 +306,8 @@
       "batch": "本科批",
       "min_score": 435,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -260,8 +321,8 @@
       "batch": "本科批",
       "min_score": 486,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -275,8 +336,8 @@
       "batch": "本科批",
       "min_score": 482,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -290,8 +351,8 @@
       "batch": "普通本科批",
       "min_score": 479,
       "min_rank": 43513,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -320,8 +381,8 @@
       "batch": "普通本科批",
       "min_score": 463,
       "min_rank": 187580,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -333,8 +394,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 188991,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -348,8 +409,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 189447,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -434,6 +495,51 @@
       "note": "计算机科学与技术(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 61157,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 476,
+      "min_rank": 207958,
+      "major_group": "207",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 460,
+      "min_rank": 237251,
+      "major_group": "206",
+      "note": "国际班",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "西安科技大学高新学院",
@@ -695,8 +801,8 @@
       "batch": "本科批",
       "min_score": 469,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -710,8 +816,8 @@
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 43648,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -723,8 +829,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 44559,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -738,8 +844,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 185974,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -751,8 +857,8 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195862,
-      "major_group": "006",
-      "note": "化学（中外合作办学）",
+      "major_group": "006 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -823,6 +929,51 @@
       "note": "计算机科学与技术(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": 64472,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 470,
+      "min_rank": 232433,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安科技大学高新学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 461,
+      "min_rank": 247974,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "西安科技大学高新学院",
@@ -962,8 +1113,8 @@
       "batch": "本科批",
       "min_score": 464,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -977,8 +1128,8 @@
       "batch": "本科批",
       "min_score": 478,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -992,8 +1143,8 @@
       "batch": "本科批",
       "min_score": 477,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1007,8 +1158,8 @@
       "batch": "本科批",
       "min_score": 460,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 113,
+  "count": 117,
   "records": [
     {
       "school_name": "上海邦德职业技术学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 249,
       "min_rank": 128254,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 271,
       "min_rank": 306338,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -231,6 +231,37 @@
       "note": "护理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海邦德职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 278,
+      "min_rank": 240551,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海邦德职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 210,
+      "min_rank": 447946,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "上海邦德职业技术学院",
@@ -643,8 +674,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 203,
       "min_rank": 141054,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -658,8 +689,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 214,
       "min_rank": 320279,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -807,6 +838,36 @@
       "note": "汽车智能技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海邦德职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 325,
+      "min_rank": 239200,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海邦德职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 277,
+      "min_rank": 418584,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海邦德职业技术学院",

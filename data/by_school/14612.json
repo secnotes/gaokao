@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 45,
+  "count": 49,
   "records": [
     {
       "school_name": "三亚中瑞酒店管理职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 264,
       "min_rank": 124828,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 267,
       "min_rank": 306001,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -75,6 +75,37 @@
       "note": "工商企业管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "三亚中瑞酒店管理职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 319,
+      "min_rank": 207411,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "三亚中瑞酒店管理职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 298,
+      "min_rank": 415292,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "三亚中瑞酒店管理职业学院",
@@ -214,8 +245,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 206,
       "min_rank": 140871,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -229,8 +260,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 292,
       "min_rank": 310382,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -248,6 +279,37 @@
       "note": "A3 酒店管理与数字化运营(星级咖啡师方向)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "三亚中瑞酒店管理职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 360,
+      "min_rank": 205164,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "三亚中瑞酒店管理职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 234,
+      "min_rank": 432702,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "三亚中瑞酒店管理职业学院",

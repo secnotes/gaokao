@@ -3,7 +3,7 @@
   "school_name": "兰州石化职业技术大学",
   "school_province": "甘肃",
   "tags": [],
-  "count": 191,
+  "count": 198,
   "records": [
     {
       "school_name": "兰州石化职业技术大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 136799,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 445,
       "min_rank": 200577,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -177,6 +177,52 @@
       "note": "A5应用化工技术(公用工程)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "兰州石化职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 399,
+      "min_rank": 124370,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "兰州石化职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 490,
+      "min_rank": 164913,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "兰州石化职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 426,
+      "min_rank": 280327,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "兰州石化职业技术大学",
@@ -706,8 +752,8 @@
       "batch": "本科批",
       "min_score": 466,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -747,8 +793,8 @@
       "batch": "本科批",
       "min_score": 511,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -762,8 +808,8 @@
       "batch": "本科批",
       "min_score": 503,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -816,8 +862,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 405,
       "min_rank": 81859,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -829,8 +875,8 @@
       "batch": "普通本科批",
       "min_score": 502,
       "min_rank": 131151,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -844,8 +890,8 @@
       "batch": "普通本科批",
       "min_score": 499,
       "min_rank": 135507,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -859,8 +905,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 443,
       "min_rank": 213589,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1151,6 +1197,51 @@
       "note": "光伏工程技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "兰州石化职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 423,
+      "min_rank": 135749,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "兰州石化职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 173461,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "兰州石化职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 378,
+      "min_rank": 348009,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "兰州石化职业技术大学",
@@ -1723,8 +1814,8 @@
       "batch": "本科批",
       "min_score": 485,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1790,8 +1881,8 @@
       "batch": "本科批",
       "min_score": 497,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1805,8 +1896,8 @@
       "batch": "本科批",
       "min_score": 497,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1976,8 +2067,8 @@
       "batch": "普通本科批",
       "min_score": 501,
       "min_rank": 135234,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1991,8 +2082,8 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 152841,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -2193,6 +2284,21 @@
       "note": "A9 化工装备技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "兰州石化职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 188571,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "兰州石化职业技术大学",
@@ -2488,8 +2594,8 @@
       "batch": "本科批",
       "min_score": 495,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2503,8 +2609,8 @@
       "batch": "本科批",
       "min_score": 511,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2518,8 +2624,8 @@
       "batch": "本科批",
       "min_score": 506,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

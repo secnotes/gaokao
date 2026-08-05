@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 49,
+  "count": 50,
   "records": [
     {
       "school_name": "苏州高博职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 241,
       "min_rank": 129983,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 296,
       "min_rank": 299501,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -102,6 +102,21 @@
       "note": "护理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "苏州高博职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 338,
+      "min_rank": 188462,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "苏州高博职业学院",
@@ -280,8 +295,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 202,
       "min_rank": 141174,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -295,8 +310,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 226,
       "min_rank": 319660,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"

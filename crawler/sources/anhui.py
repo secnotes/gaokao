@@ -26,7 +26,7 @@ import sys
 from ..base import BaseCrawler, Record, to_int
 from ..constants import CATEGORY_SLUG
 from ..normalizer import (resolve_school, ensure_code,
-                          rebuild_major_group, normalize_note, fix_category, set_year)
+                          rebuild_major_group, split_major_group, fix_category, set_year)
 from ..utils.http import Site
 from ..utils.ocr import make_backend
 from ..utils.table_parse import find_header, match_columns, clean_rows, parse_rows
@@ -101,17 +101,18 @@ def _record_from_llm(d: dict, year: int, category: str, batch: str):
     if not name or not isinstance(score, int):
         return None
     info = resolve_school(name)
-    group, note_raw = rebuild_major_group(str(d.get("院校专业组") or d.get("group") or ""))
+    group, subj, beizhu = split_major_group(str(d.get("院校专业组") or d.get("group") or ""))
     _rank = to_int(d.get("投档最低分名次") or d.get("rank"))
     if _rank is not None and _rank > 500000:   # LLM 编造的大位次置 None(安徽位次上限~20万)
         _rank = None
+    mg = f"{group} {subj}".strip() or None
     return Record(
         school_code=ensure_code(info["matched"] or name, info["code"]),
         school_name=info["matched"] or name, school_province=info["province"],
         year=year, province="安徽", category=category, batch=batch or "普通本科批",
         min_score=score, min_rank=_rank,
-        tags=info["tags"], major_group=group or None,
-        note=normalize_note(note_raw) or None, origin="llm", fixes=["llm"],
+        tags=info["tags"], major_group=mg,
+        note=beizhu or None, origin="llm", fixes=["llm"],
     )
 
 
@@ -121,12 +122,13 @@ def _record_from_row(r, col_map, year, category, batch):
         i = col_map.get(f)
         return r[i] if i is not None and i < len(r) else ""
     name = (g("school_name") or "").strip()
-    group, note_raw = rebuild_major_group(g("major_group"))
+    group, subj, beizhu = split_major_group(g("major_group"))
+    mg = f"{group} {subj}".strip() or None
     return Record(
         school_code=name or "—", school_name=name, school_province="",
         year=year, province="安徽", category=category, batch=batch or "普通本科批",
         min_score=to_int(g("min_score")), min_rank=to_int(g("min_rank")),
-        tags=[], major_group=group or None, note=normalize_note(note_raw) or None,
+        tags=[], major_group=mg, note=beizhu or None,
         origin="unrepaired", fixes=[],
     )
 
@@ -276,7 +278,7 @@ class Crawler(BaseCrawler):
 
             info = resolve_school(name)
             mg_raw = g(r, "major_group")
-            group, note_raw = rebuild_major_group(mg_raw)
+            group, subj, beizhu = split_major_group(mg_raw)
 
             # 校名未命中 -> 进 LLM 兜底(校名是身份主键, 错了整条没意义)
             # 专业组提不出数字 -> 不丢, 保留(major_group=None), 标缺失
@@ -284,7 +286,8 @@ class Crawler(BaseCrawler):
                 suspect.append(r)
                 continue
 
-            note = normalize_note(note_raw)
+            mg = f"{group} {subj}".strip() or None
+            note = beizhu or None
 
             origin, fixes = "ocr", []
             if info["match_type"] in ("fixed", "fuzzy", "branch"):
@@ -293,8 +296,6 @@ class Crawler(BaseCrawler):
                 origin = "cleaned"; fixes.append("major_group:missing")
             elif not _is_clean_major(mg_raw):
                 origin = "cleaned"; fixes.append("major_group")
-            if note and note != note_raw:
-                origin = "cleaned"; fixes.append("note")
 
             sp = (g(r, "school_province") or "").strip()
             _rank = to_int(g(r, "min_rank"))
@@ -307,8 +308,8 @@ class Crawler(BaseCrawler):
                 year=self.year, province="安徽", category=self.category,
                 batch=self.batch or "普通本科批",
                 min_score=score, min_rank=_rank,
-                tags=info["tags"], major_group=group or None,
-                note=note or None, origin=origin, fixes=fixes,
+                tags=info["tags"], major_group=mg,
+                note=note, origin=origin, fixes=fixes,
             ))
 
         direct = _dedupe_records(direct)

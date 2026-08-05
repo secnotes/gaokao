@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 21,
+  "count": 23,
   "records": [
     {
       "school_name": "辽宁理工职业大学",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 260,
       "min_rank": 307284,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 232,
       "min_rank": 137981,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -43,8 +43,8 @@
       "batch": "普通本科批",
       "min_score": 469,
       "min_rank": 179732,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -58,8 +58,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 189623,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -73,8 +73,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 264,
       "min_rank": 315726,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -133,8 +133,8 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195091,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -234,6 +234,36 @@
     {
       "school_name": "辽宁理工职业大学",
       "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 429,
+      "min_rank": 298011,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "辽宁理工职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 426,
+      "min_rank": 302526,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "辽宁理工职业大学",
+      "year": 2026,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
@@ -291,8 +321,8 @@
       "batch": "本科批",
       "min_score": 450,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

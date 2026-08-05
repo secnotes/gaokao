@@ -3,7 +3,7 @@
   "school_name": "南通大学",
   "school_province": "江苏",
   "tags": [],
-  "count": 278,
+  "count": 298,
   "records": [
     {
       "school_name": "南通大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 579,
       "min_rank": 6635,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 586,
       "min_rank": 34450,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -41,8 +41,8 @@
       "batch": "普通本科批",
       "min_score": 582,
       "min_rank": 36910,
-      "major_group": "003",
-      "note": "地理",
+      "major_group": "003 地理",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -54,11 +54,102 @@
       "batch": "普通本科批",
       "min_score": 557,
       "min_rank": 57385,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 542,
+      "min_rank": 17544,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 535,
+      "min_rank": 20337,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 531,
+      "min_rank": 22199,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 530,
+      "min_rank": null,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 534,
+      "min_rank": 92770,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 532,
+      "min_rank": 95327,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -784,8 +875,8 @@
       "batch": "本科批",
       "min_score": 563,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -799,8 +890,8 @@
       "batch": "本科批",
       "min_score": 553,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -814,8 +905,8 @@
       "batch": "本科批",
       "min_score": 571,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -829,8 +920,8 @@
       "batch": "本科批",
       "min_score": 567,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -844,8 +935,8 @@
       "batch": "本科批",
       "min_score": 565,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -859,8 +950,8 @@
       "batch": "普通本科批",
       "min_score": 576,
       "min_rank": 7418,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1385,6 +1476,98 @@
       "note": "G1生物技术(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 566,
+      "min_rank": 16429,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 558,
+      "min_rank": 20324,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": 85798,
+      "major_group": "217",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 540,
+      "min_rank": 95426,
+      "major_group": "218",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 539,
+      "min_rank": 96907,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 519,
+      "min_rank": 130530,
+      "major_group": "220",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "南通大学",
@@ -2209,8 +2392,8 @@
       "batch": "本科批",
       "min_score": 574,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2224,8 +2407,8 @@
       "batch": "本科批",
       "min_score": 561,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2239,8 +2422,8 @@
       "batch": "本科批",
       "min_score": 558,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2254,8 +2437,8 @@
       "batch": "本科批",
       "min_score": 551,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2269,8 +2452,8 @@
       "batch": "本科批",
       "min_score": 551,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2284,8 +2467,8 @@
       "batch": "本科批",
       "min_score": 529,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:core",
@@ -2300,8 +2483,8 @@
       "batch": "普通本科批",
       "min_score": 574,
       "min_rank": 7845,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2315,8 +2498,8 @@
       "batch": "普通本科批",
       "min_score": 565,
       "min_rank": 56650,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2330,8 +2513,8 @@
       "batch": "普通本科批",
       "min_score": 563,
       "min_rank": 58928,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2346,8 +2529,8 @@
       "batch": "普通本科批",
       "min_score": 563,
       "min_rank": 58933,
-      "major_group": "004",
-      "note": "地理",
+      "major_group": "004 地理",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2359,8 +2542,8 @@
       "batch": "普通本科批",
       "min_score": 556,
       "min_rank": 65944,
-      "major_group": "003",
-      "note": "化学（中外合作办学）",
+      "major_group": "003 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2873,6 +3056,126 @@
       "note": "F1 英语",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 556,
+      "min_rank": 16784,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 552,
+      "min_rank": 18773,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 544,
+      "min_rank": 23019,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 555,
+      "min_rank": 84873,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 549,
+      "min_rank": 94969,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": 97070,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 541,
+      "min_rank": 108059,
+      "major_group": "207",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 537,
+      "min_rank": 114986,
+      "major_group": "208",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "南通大学",
@@ -3612,8 +3915,8 @@
       "batch": "本科批",
       "min_score": 572,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3627,8 +3930,8 @@
       "batch": "本科批",
       "min_score": 557,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3657,8 +3960,8 @@
       "batch": "本科批",
       "min_score": 552,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3672,8 +3975,8 @@
       "batch": "本科批",
       "min_score": 552,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3687,8 +3990,8 @@
       "batch": "本科批",
       "min_score": 546,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:core",

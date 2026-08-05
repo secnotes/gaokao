@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 70,
+  "count": 75,
   "records": [
     {
       "school_name": "长江大学文理学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 475,
       "min_rank": 39817,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 363,
       "min_rank": 93189,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 139636,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -61,8 +61,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 147182,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -78,11 +78,26 @@
       "batch": "普通高职（专科）批",
       "min_score": 437,
       "min_rank": 210277,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "长江大学文理学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 487,
+      "min_rank": 47733,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -264,8 +279,8 @@
       "batch": "本科批",
       "min_score": 497,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -279,8 +294,8 @@
       "batch": "本科批",
       "min_score": 488,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -294,8 +309,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 38099,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -307,8 +322,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 376,
       "min_rank": 96992,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -322,8 +337,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 156566,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -338,8 +353,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 160832,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fixed",
@@ -370,12 +385,42 @@
       "batch": "普通高职（专科）批",
       "min_score": 433,
       "min_rank": 225697,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "长江大学文理学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 514,
+      "min_rank": 47358,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长江大学文理学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 490,
+      "min_rank": 183284,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -671,8 +716,8 @@
       "batch": "本科批",
       "min_score": 471,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -686,8 +731,8 @@
       "batch": "本科批",
       "min_score": 465,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -701,8 +746,8 @@
       "batch": "本科批",
       "min_score": 484,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -729,8 +774,8 @@
       "batch": "普通本科批",
       "min_score": 505,
       "min_rank": 35958,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -744,8 +789,8 @@
       "batch": "普通本科批",
       "min_score": 481,
       "min_rank": 161883,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -760,11 +805,41 @@
       "batch": "普通本科批",
       "min_score": 469,
       "min_rank": 176242,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "长江大学文理学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 49914,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长江大学文理学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 478,
+      "min_rank": 218712,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -944,8 +1019,8 @@
       "batch": "本科批",
       "min_score": 487,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -959,8 +1034,8 @@
       "batch": "本科批",
       "min_score": 472,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -974,8 +1049,8 @@
       "batch": "本科批",
       "min_score": 476,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

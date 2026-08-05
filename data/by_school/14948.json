@@ -3,7 +3,7 @@
   "school_name": "海南洛桑旅游大学",
   "school_province": "海南",
   "tags": [],
-  "count": 10,
+  "count": 13,
   "records": [
     {
       "school_name": "海南洛桑旅游大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 506,
       "min_rank": 35516,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -33,6 +33,51 @@
       "note": "酒店管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "海南洛桑旅游大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 457,
+      "min_rank": 95967,
+      "major_group": "201",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南洛桑旅游大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 449,
+      "min_rank": 268403,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南洛桑旅游大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 433,
+      "min_rank": 292594,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "海南洛桑旅游大学",
@@ -120,8 +165,8 @@
       "batch": "本科批",
       "min_score": 463,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -135,8 +180,8 @@
       "batch": "本科批",
       "min_score": 479,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

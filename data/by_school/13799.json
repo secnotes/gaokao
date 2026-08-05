@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 59,
+  "count": 63,
   "records": [
     {
       "school_name": "黄冈科技职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 250,
       "min_rank": 128134,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 295,
       "min_rank": 299652,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -75,6 +75,36 @@
       "note": "B学前教育(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黄冈科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 327,
+      "min_rank": 199151,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黄冈科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 331,
+      "min_rank": 391861,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "黄冈科技职业学院",
@@ -331,8 +361,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 259,
       "min_rank": 133843,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -344,8 +374,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 213,
       "min_rank": 320326,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -413,6 +443,37 @@
       "note": "移动应用开发",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黄冈科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 367,
+      "min_rank": 197954,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黄冈科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 321,
+      "min_rank": 394427,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "黄冈科技职业学院",

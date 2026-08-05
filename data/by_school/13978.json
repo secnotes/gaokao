@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 160,
+  "count": 164,
   "records": [
     {
       "school_name": "福州软件职业技术学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 220,
       "min_rank": 133226,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -31,10 +31,40 @@
       "batch": "普通高职（专科）批",
       "min_score": 203,
       "min_rank": 313286,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "福州软件职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 332,
+      "min_rank": 194446,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "福州软件职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 344,
+      "min_rank": 380831,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "福州软件职业技术学院",
@@ -982,8 +1012,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 203,
       "min_rank": 141109,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -997,11 +1027,42 @@
       "batch": "普通高职（专科）批",
       "min_score": 206,
       "min_rank": 320585,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "福州软件职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 378,
+      "min_rank": 186205,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "福州软件职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 330,
+      "min_rank": 388196,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {

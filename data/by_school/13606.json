@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 157,
+  "count": 163,
   "records": [
     {
       "school_name": "长春科技学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 474,
       "min_rank": 163192,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -31,8 +31,8 @@
       "batch": "普通本科批",
       "min_score": 472,
       "min_rank": 165527,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -141,6 +141,37 @@
       "note": "大数据与会计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长春科技学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 164024,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长春科技学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 468,
+      "min_rank": 205116,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "长春科技学院",
@@ -774,8 +805,8 @@
       "batch": "本科批",
       "min_score": 494,
       "min_rank": null,
-      "major_group": "600",
-      "note": "生物",
+      "major_group": "600 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -789,8 +820,8 @@
       "batch": "本科批",
       "min_score": 475,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -804,8 +835,8 @@
       "batch": "普通本科批",
       "min_score": 480,
       "min_rank": 42893,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -819,8 +850,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 189350,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -834,8 +865,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 190791,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -996,6 +1027,36 @@
       "note": "大数据与会计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长春科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 470,
+      "min_rank": 218497,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长春科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 466,
+      "min_rank": 225664,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "长春科技学院",
@@ -1546,8 +1607,8 @@
       "batch": "本科批",
       "min_score": 475,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1561,8 +1622,8 @@
       "batch": "本科批",
       "min_score": 453,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1576,8 +1637,8 @@
       "batch": "普通本科批",
       "min_score": 493,
       "min_rank": 42801,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1591,8 +1652,8 @@
       "batch": "普通本科批",
       "min_score": 453,
       "min_rank": 194702,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1604,8 +1665,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196771,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1699,6 +1760,36 @@
       "note": "动物医学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长春科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 480,
+      "min_rank": 216312,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长春科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 471,
+      "min_rank": 231627,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "长春科技学院",
@@ -2059,8 +2150,8 @@
       "batch": "本科批",
       "min_score": 470,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2074,8 +2165,8 @@
       "batch": "本科批",
       "min_score": 462,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

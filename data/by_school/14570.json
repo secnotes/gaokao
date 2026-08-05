@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 27,
+  "count": 28,
   "records": [
     {
       "school_name": "烟台黄金职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 213,
       "min_rank": 134136,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 279,
       "min_rank": 303636,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -62,6 +62,21 @@
       "note": "A首饰设计与工艺",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "烟台黄金职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 318,
+      "min_rank": 401632,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "烟台黄金职业学院",
@@ -162,8 +177,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 210,
       "min_rank": 140437,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -177,8 +192,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 227,
       "min_rank": 319585,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },

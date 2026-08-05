@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 76,
+  "count": 78,
   "records": [
     {
       "school_name": "青岛航空科技职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 349,
       "min_rank": 279724,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -129,6 +129,21 @@
     {
       "school_name": "青岛航空科技职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 326,
+      "min_rank": 395690,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "青岛航空科技职业学院",
+      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -212,8 +227,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 251,
       "min_rank": 135092,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -227,8 +242,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 381,
       "min_rank": 271154,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -504,6 +519,21 @@
       "note": "机场运行服务与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "青岛航空科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 328,
+      "min_rank": 389715,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "青岛航空科技职业学院",

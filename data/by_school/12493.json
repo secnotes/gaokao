@@ -3,7 +3,7 @@
   "school_name": "上海行健职业学院",
   "school_province": "上海",
   "tags": [],
-  "count": 85,
+  "count": 88,
   "records": [
     {
       "school_name": "上海行健职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 374,
       "min_rank": 87977,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 335,
       "min_rank": 104611,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -44,8 +44,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 419,
       "min_rank": 229062,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -60,8 +60,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 400,
       "min_rank": 245688,
-      "major_group": null,
-      "note": "不限（中外合作办学）",
+      "major_group": "None 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group:missing",
@@ -132,6 +132,36 @@
       "note": "工商企业管理(中外合作办学)(中法合作)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海行健职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 377,
+      "min_rank": 147111,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海行健职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 421,
+      "min_rank": 288370,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海行健职业学院",
@@ -427,8 +457,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 434,
       "min_rank": 66832,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -443,8 +473,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 404,
       "min_rank": 82777,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -458,8 +488,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 437,
       "min_rank": 220924,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -473,8 +503,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 420,
       "min_rank": 239317,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -571,6 +601,21 @@
       "note": "工商企业管理(中外合作办学)(中法合作)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海行健职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 445,
+      "min_rank": 261698,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海行健职业学院",

@@ -3,7 +3,7 @@
   "school_name": "漳州城市职业学院",
   "school_province": "福建",
   "tags": [],
-  "count": 83,
+  "count": 86,
   "records": [
     {
       "school_name": "漳州城市职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 262,
       "min_rank": 125212,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,11 +28,26 @@
       "batch": "普通高职（专科）批",
       "min_score": 338,
       "min_rank": 284716,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "漳州城市职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 357,
+      "min_rank": 368680,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -654,8 +669,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 332,
       "min_rank": 116237,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -667,11 +682,42 @@
       "batch": "普通高职（专科）批",
       "min_score": 362,
       "min_rank": 283606,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "漳州城市职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 437,
+      "min_rank": 119638,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "漳州城市职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 366,
+      "min_rank": 359983,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {

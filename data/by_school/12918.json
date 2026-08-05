@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 20,
+  "count": 23,
   "records": [
     {
       "school_name": "太湖创意职业技术学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 232,
       "min_rank": 131538,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,11 +30,42 @@
       "batch": "普通高职（专科）批",
       "min_score": 400,
       "min_rank": 246271,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "太湖创意职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 338,
+      "min_rank": 188403,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "太湖创意职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 367,
+      "min_rank": 359187,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -149,8 +180,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 256,
       "min_rank": 134250,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -162,11 +193,26 @@
       "batch": "普通高职（专科）批",
       "min_score": 368,
       "min_rank": 280295,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "太湖创意职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 377,
+      "min_rank": 187061,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {

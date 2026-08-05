@@ -3,7 +3,7 @@
   "school_name": "海南热带海洋学院",
   "school_province": "海南",
   "tags": [],
-  "count": 237,
+  "count": 260,
   "records": [
     {
       "school_name": "海南热带海洋学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 493,
       "min_rank": 32085,
-      "major_group": "004",
-      "note": "思想政治",
+      "major_group": "004 思想政治",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -26,8 +26,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 33786,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -41,8 +41,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 44171,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -57,8 +57,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 320,
       "min_rank": 109842,
-      "major_group": "006",
-      "note": "不限",
+      "major_group": "006 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -70,8 +70,8 @@
       "batch": "普通本科批",
       "min_score": 499,
       "min_rank": 127897,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -85,8 +85,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 141827,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -98,8 +98,8 @@
       "batch": "普通本科批",
       "min_score": 476,
       "min_rank": 160541,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -113,11 +113,102 @@
       "batch": "普通高职（专科）批",
       "min_score": 386,
       "min_rank": 256628,
-      "major_group": "005",
-      "note": "不限",
+      "major_group": "005 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 39136,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 41798,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": 51318,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 136746,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 154668,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 488,
+      "min_rank": 169201,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -661,8 +752,8 @@
       "batch": "本科批",
       "min_score": 481,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -676,8 +767,8 @@
       "batch": "本科批",
       "min_score": 473,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -691,8 +782,8 @@
       "batch": "本科批",
       "min_score": 443,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -772,8 +863,8 @@
       "batch": "本科批",
       "min_score": 525,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -787,8 +878,8 @@
       "batch": "本科批",
       "min_score": 508,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -802,8 +893,8 @@
       "batch": "本科批",
       "min_score": 486,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -884,8 +975,8 @@
       "batch": "普通本科批",
       "min_score": 503,
       "min_rank": 31670,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -899,8 +990,8 @@
       "batch": "普通本科批",
       "min_score": 503,
       "min_rank": 31773,
-      "major_group": "003",
-      "note": "思想政治",
+      "major_group": "003 思想政治",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -912,8 +1003,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 42147,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -928,8 +1019,8 @@
       "batch": "普通本科批",
       "min_score": 502,
       "min_rank": 131212,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -943,8 +1034,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 149950,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -958,8 +1049,8 @@
       "batch": "普通本科批",
       "min_score": 478,
       "min_rank": 166489,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1355,6 +1446,126 @@
       "note": "海事管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 521,
+      "min_rank": 42408,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 51186,
+      "major_group": "215",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": 134232,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 140846,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 512,
+      "min_rank": 143298,
+      "major_group": "221",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 154082,
+      "major_group": "218",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 502,
+      "min_rank": 161459,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": 197762,
+      "major_group": "217",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "海南热带海洋学院",
@@ -1939,8 +2150,8 @@
       "batch": "本科批",
       "min_score": 486,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1954,8 +2165,8 @@
       "batch": "本科批",
       "min_score": 450,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -1970,8 +2181,8 @@
       "batch": "本科批",
       "min_score": 501,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1985,8 +2196,8 @@
       "batch": "本科批",
       "min_score": 489,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2000,8 +2211,8 @@
       "batch": "本科批",
       "min_score": 464,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2016,8 +2227,8 @@
       "batch": "普通本科批",
       "min_score": 514,
       "min_rank": 30887,
-      "major_group": "003",
-      "note": "思想政治",
+      "major_group": "003 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2031,8 +2242,8 @@
       "batch": "普通本科批",
       "min_score": 513,
       "min_rank": 31407,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2046,8 +2257,8 @@
       "batch": "普通本科批",
       "min_score": 501,
       "min_rank": 38368,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2062,8 +2273,8 @@
       "batch": "普通本科批",
       "min_score": 488,
       "min_rank": 152442,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2077,8 +2288,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 156343,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2090,8 +2301,8 @@
       "batch": "普通本科批",
       "min_score": 473,
       "min_rank": 171379,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2552,6 +2763,141 @@
       "note": "市场营销(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 41546,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 52057,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 492,
+      "min_rank": 61746,
+      "major_group": "202",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 526,
+      "min_rank": 133757,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 520,
+      "min_rank": 144490,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 179806,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 182853,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 478,
+      "min_rank": 220005,
+      "major_group": "213",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南热带海洋学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 478,
+      "min_rank": 220197,
+      "major_group": "214",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "海南热带海洋学院",
@@ -3094,8 +3440,8 @@
       "batch": "本科批",
       "min_score": 505,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3109,8 +3455,8 @@
       "batch": "本科批",
       "min_score": 500,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3124,8 +3470,8 @@
       "batch": "本科批",
       "min_score": 466,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -3140,8 +3486,8 @@
       "batch": "本科批",
       "min_score": 512,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3155,8 +3501,8 @@
       "batch": "本科批",
       "min_score": 506,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3170,8 +3516,8 @@
       "batch": "本科批",
       "min_score": 483,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

@@ -3,7 +3,7 @@
   "school_name": "芜湖职业技术学院",
   "school_province": "安徽",
   "tags": [],
-  "count": 31,
+  "count": 33,
   "records": [
     {
       "school_name": "芜湖职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 441,
       "min_rank": 54974,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 431,
       "min_rank": 59515,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -44,8 +44,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 447,
       "min_rank": 197842,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -59,8 +59,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 443,
       "min_rank": 203308,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -179,8 +179,8 @@
       "batch": "普通本科批",
       "min_score": 500,
       "min_rank": 33354,
-      "major_group": "021",
-      "note": "不限",
+      "major_group": "021 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -194,8 +194,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 469,
       "min_rank": 48570,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -209,8 +209,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 149172,
-      "major_group": "021",
-      "note": "不限",
+      "major_group": "021 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -224,8 +224,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 454,
       "min_rank": 200480,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -239,8 +239,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 447,
       "min_rank": 209011,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -333,8 +333,8 @@
       "batch": "普通本科批",
       "min_score": 514,
       "min_rank": 31017,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -346,8 +346,8 @@
       "batch": "普通本科批",
       "min_score": 496,
       "min_rank": 141958,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -359,8 +359,8 @@
       "batch": "普通本科批",
       "min_score": 493,
       "min_rank": 145308,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -391,6 +391,36 @@
       "note": "智能物流技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "芜湖职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 511,
+      "min_rank": 45734,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "芜湖职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 184805,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "芜湖职业技术大学",

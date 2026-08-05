@@ -3,7 +3,7 @@
   "school_name": "漯河职业技术学院",
   "school_province": "河南",
   "tags": [],
-  "count": 80,
+  "count": 86,
   "records": [
     {
       "school_name": "漯河职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 272,
       "min_rank": 122937,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 345,
       "min_rank": 281659,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -99,6 +99,22 @@
       "note": "L学前教育(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "漯河职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 357,
+      "min_rank": null,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "漯河职业技术学院",
@@ -303,8 +319,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 310,
       "min_rank": 123109,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -426,6 +442,82 @@
       "note": "A 商务英语",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "漯河职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 397,
+      "min_rank": 164481,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "漯河职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 395,
+      "min_rank": 167383,
+      "major_group": "508",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "漯河职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 386,
+      "min_rank": 177239,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "漯河职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 365,
+      "min_rank": 360576,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "漯河职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 344,
+      "min_rank": 377967,
+      "major_group": "510",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "漯河职业技术学院",

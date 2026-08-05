@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 93,
+  "count": 106,
   "records": [
     {
       "school_name": "扬州大学广陵学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 33745,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 496,
       "min_rank": 132154,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -41,11 +41,87 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 144356,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 485,
+      "min_rank": 48844,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 492,
+      "min_rank": 162534,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 486,
+      "min_rank": 173074,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 485,
+      "min_rank": 175369,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 472,
+      "min_rank": 197758,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -329,8 +405,8 @@
       "batch": "本科批",
       "min_score": 463,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -344,8 +420,8 @@
       "batch": "本科批",
       "min_score": 493,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -359,8 +435,8 @@
       "batch": "普通本科批",
       "min_score": 499,
       "min_rank": 33499,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -374,8 +450,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 149366,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -389,8 +465,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 157231,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -460,6 +536,81 @@
       "note": "电气工程及其自动化",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 511,
+      "min_rank": 49116,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": 50133,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": 185604,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 484,
+      "min_rank": 193896,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": 196582,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "扬州大学广陵学院",
@@ -800,8 +951,8 @@
       "batch": "本科批",
       "min_score": 472,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -815,8 +966,8 @@
       "batch": "本科批",
       "min_score": 499,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -830,8 +981,8 @@
       "batch": "普通本科批",
       "min_score": 513,
       "min_rank": 31270,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -843,8 +994,8 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 153406,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -856,8 +1007,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 155403,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -927,6 +1078,52 @@
       "note": "园林",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 504,
+      "min_rank": 51688,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 476,
+      "min_rank": 222321,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "扬州大学广陵学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 476,
+      "min_rank": 223583,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "扬州大学广陵学院",
@@ -1226,8 +1423,8 @@
       "batch": "本科批",
       "min_score": 483,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1241,8 +1438,8 @@
       "batch": "本科批",
       "min_score": 512,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

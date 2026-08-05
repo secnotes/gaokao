@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 80,
+  "count": 85,
   "records": [
     {
       "school_name": "长沙医学院",
@@ -15,11 +15,26 @@
       "batch": "普通本科批",
       "min_score": 535,
       "min_rank": 80192,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "长沙医学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": 167625,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -472,8 +487,8 @@
       "batch": "本科批",
       "min_score": 479,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -487,8 +502,8 @@
       "batch": "普通本科批",
       "min_score": 517,
       "min_rank": 110381,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -545,6 +560,36 @@
       "note": "中医学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长沙医学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 159774,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙医学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": 196477,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "长沙医学院",
@@ -818,8 +863,8 @@
       "batch": "本科批",
       "min_score": 488,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -833,8 +878,8 @@
       "batch": "本科批",
       "min_score": 477,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -848,8 +893,8 @@
       "batch": "普通本科批",
       "min_score": 491,
       "min_rank": 147857,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -904,6 +949,36 @@
       "note": "中医学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长沙医学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 193096,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙医学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": null,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "长沙医学院",
@@ -1045,8 +1120,8 @@
       "batch": "本科批",
       "min_score": 475,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1060,8 +1135,8 @@
       "batch": "本科批",
       "min_score": 468,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

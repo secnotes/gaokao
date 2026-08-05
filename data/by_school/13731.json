@@ -3,7 +3,7 @@
   "school_name": "黑龙江生态工程职业学院",
   "school_province": "黑龙江",
   "tags": [],
-  "count": 19,
+  "count": 23,
   "records": [
     {
       "school_name": "黑龙江生态工程职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 214,
       "min_rank": 134033,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 324,
       "min_rank": 290393,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -63,14 +63,45 @@
     },
     {
       "school_name": "黑龙江生态工程职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 352,
+      "min_rank": 173967,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "黑龙江生态工程职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 370,
+      "min_rank": 355949,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黑龙江生态工程职业学院",
       "year": 2025,
       "province": "安徽",
       "category": "历史类",
       "batch": "普通高职（专科）批",
       "min_score": 302,
       "min_rank": 125175,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -84,8 +115,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 329,
       "min_rank": 299186,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -116,6 +147,36 @@
       "note": "人工智能技术应用",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黑龙江生态工程职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 379,
+      "min_rank": 185212,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黑龙江生态工程职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 307,
+      "min_rank": 403375,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "黑龙江生态工程职业学院",

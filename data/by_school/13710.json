@@ -3,7 +3,7 @@
   "school_name": "中山火炬职业技术学院",
   "school_province": "广东",
   "tags": [],
-  "count": 3,
+  "count": 9,
   "records": [
     {
       "school_name": "中山火炬职业技术学院",
@@ -13,11 +13,57 @@
       "batch": "普通高职（专科）批",
       "min_score": 347,
       "min_rank": 280500,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 458,
+      "min_rank": 69341,
+      "major_group": "505",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 393,
+      "min_rank": 130749,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 394,
+      "min_rank": 327502,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -28,8 +74,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 287,
       "min_rank": 128647,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -41,12 +87,57 @@
       "batch": "普通高职（专科）批",
       "min_score": 393,
       "min_rank": 262971,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "major_group"
+      ]
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 500,
+      "min_rank": 57622,
+      "major_group": "503",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 438,
+      "min_rank": 118489,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 399,
+      "min_rank": 325767,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     }
   ]

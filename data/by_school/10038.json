@@ -3,7 +3,7 @@
   "school_name": "首都经济贸易大学",
   "school_province": "北京",
   "tags": [],
-  "count": 80,
+  "count": 87,
   "records": [
     {
       "school_name": "首都经济贸易大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 579,
       "min_rank": 6656,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 588,
       "min_rank": 33231,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -43,12 +43,27 @@
       "batch": "普通本科批",
       "min_score": 577,
       "min_rank": 40944,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "首都经济贸易大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 571,
+      "min_rank": 8355,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -202,8 +217,8 @@
       "batch": "本科批",
       "min_score": 576,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -217,8 +232,8 @@
       "batch": "本科批",
       "min_score": 595,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -232,8 +247,8 @@
       "batch": "本科批",
       "min_score": 579,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -249,8 +264,8 @@
       "batch": "普通本科批",
       "min_score": 586,
       "min_rank": 5479,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -264,8 +279,8 @@
       "batch": "普通本科批",
       "min_score": 599,
       "min_rank": 27453,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -279,8 +294,8 @@
       "batch": "普通本科批",
       "min_score": 594,
       "min_rank": 30849,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -294,8 +309,8 @@
       "batch": "普通本科批",
       "min_score": 577,
       "min_rank": 43751,
-      "major_group": "004",
-      "note": "化学（中外合作办学）",
+      "major_group": "004 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -405,6 +420,51 @@
       "note": "经济学(琢玉班)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "首都经济贸易大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 588,
+      "min_rank": 8332,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "首都经济贸易大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 587,
+      "min_rank": 37413,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "首都经济贸易大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 581,
+      "min_rank": 43252,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "首都经济贸易大学",
@@ -662,8 +722,8 @@
       "batch": "本科批",
       "min_score": 586,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -677,8 +737,8 @@
       "batch": "本科批",
       "min_score": 587,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -692,8 +752,8 @@
       "batch": "本科批",
       "min_score": 585,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -707,8 +767,8 @@
       "batch": "本科批",
       "min_score": 565,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -723,8 +783,8 @@
       "batch": "普通本科批",
       "min_score": 581,
       "min_rank": 6137,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -736,8 +796,8 @@
       "batch": "普通本科批",
       "min_score": 602,
       "min_rank": 27773,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -749,8 +809,8 @@
       "batch": "普通本科批",
       "min_score": 589,
       "min_rank": 36920,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -764,8 +824,8 @@
       "batch": "普通本科批",
       "min_score": 561,
       "min_rank": 61289,
-      "major_group": "004",
-      "note": "化学（中外合作办学）",
+      "major_group": "004 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -875,6 +935,51 @@
       "note": "统计学(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "首都经济贸易大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 577,
+      "min_rank": 8724,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "首都经济贸易大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": 35296,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "首都经济贸易大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 577,
+      "min_rank": 55088,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "首都经济贸易大学",
@@ -1055,8 +1160,8 @@
       "batch": "本科批",
       "min_score": 592,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1070,8 +1175,8 @@
       "batch": "本科批",
       "min_score": 588,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1085,8 +1190,8 @@
       "batch": "本科批",
       "min_score": 580,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1100,8 +1205,8 @@
       "batch": "本科批",
       "min_score": 561,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

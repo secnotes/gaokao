@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 15,
+  "count": 16,
   "records": [
     {
       "school_name": "南昌影视传播职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 224,
       "min_rank": 132773,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 252,
       "min_rank": 308599,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -84,8 +84,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 293,
       "min_rank": 310155,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -103,6 +103,21 @@
       "note": "数字媒体技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南昌影视传播职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 339,
+      "min_rank": 226124,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "南昌影视传播职业学院",

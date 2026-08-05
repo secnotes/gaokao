@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 69,
+  "count": 73,
   "records": [
     {
       "school_name": "西安高新科技职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 242,
       "min_rank": 129693,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 310,
       "min_rank": 295325,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -326,6 +326,37 @@
     {
       "school_name": "西安高新科技职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 338,
+      "min_rank": 188496,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "西安高新科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 369,
+      "min_rank": 356362,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安高新科技职业学院",
+      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -383,8 +414,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 252,
       "min_rank": 134945,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -398,8 +429,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 277,
       "min_rank": 313665,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -716,6 +747,37 @@
       "note": "数字媒体技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西安高新科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 364,
+      "min_rank": 200824,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "西安高新科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 367,
+      "min_rank": 359408,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "西安高新科技职业学院",

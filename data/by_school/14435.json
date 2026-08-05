@@ -3,7 +3,7 @@
   "school_name": "营口理工学院",
   "school_province": "辽宁",
   "tags": [],
-  "count": 32,
+  "count": 33,
   "records": [
     {
       "school_name": "营口理工学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 499,
       "min_rank": 127865,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -26,8 +26,8 @@
       "batch": "普通本科批",
       "min_score": 495,
       "min_rank": 132796,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -39,8 +39,8 @@
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 138069,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -93,8 +93,8 @@
       "batch": "普通本科批",
       "min_score": 493,
       "min_rank": 144519,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -108,8 +108,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 151240,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -283,8 +283,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 150755,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -298,8 +298,8 @@
       "batch": "普通本科批",
       "min_score": 488,
       "min_rank": 152124,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -408,6 +408,21 @@
       "note": "S 物流管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "营口理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 501,
+      "min_rank": 178512,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "营口理工学院",

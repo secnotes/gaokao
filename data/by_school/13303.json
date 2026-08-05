@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 12,
+  "count": 13,
   "records": [
     {
       "school_name": "哈尔滨剑桥学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 45229,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 466,
       "min_rank": 174261,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 175762,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -60,8 +60,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 191073,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -131,8 +131,8 @@
       "batch": "普通本科批",
       "min_score": 454,
       "min_rank": 193761,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -146,8 +146,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196241,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -176,6 +176,21 @@
       "note": "Y5 学前教育(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨剑桥学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 428,
+      "min_rank": 299740,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

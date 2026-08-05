@@ -30,6 +30,7 @@ python3 -m http.server 8000    # 在项目根起本地服务
 | 山东 | 3+3 | xls | 83572 条 |
 | 河南 | 3+1+2 | 接口(JSON, 字体反爬) | 6506 条 |
 | 福建 | 3+1+2 | 图片 / 图片型 PDF | 21431 条 |
+| 广东 | 3+1+2 | 文本型 PDF（2024 zip / 2025-2026 PDF 附件） | 19210 条 |
 
 详见 [docs/data_sources.md](docs/data_sources.md)。
 

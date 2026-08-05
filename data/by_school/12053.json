@@ -3,7 +3,7 @@
   "school_name": "黑龙江建筑职业技术学院",
   "school_province": "黑龙江",
   "tags": [],
-  "count": 84,
+  "count": 90,
   "records": [
     {
       "school_name": "黑龙江建筑职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 346,
       "min_rank": 281199,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 323,
       "min_rank": 291105,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -87,6 +87,36 @@
       "note": "视觉传达设计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黑龙江建筑职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 361,
+      "min_rank": 364990,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黑龙江建筑职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 331,
+      "min_rank": 392008,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "黑龙江建筑职业技术学院",
@@ -213,8 +243,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 291,
       "min_rank": 127709,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -228,8 +258,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 336,
       "min_rank": 296373,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -312,6 +342,36 @@
       "note": "计算机网络技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黑龙江建筑职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 391,
+      "min_rank": 171159,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黑龙江建筑职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 344,
+      "min_rank": 378368,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "黑龙江建筑职业技术学院",
@@ -516,8 +576,8 @@
       "batch": "普通本科批",
       "min_score": 510,
       "min_rank": 33293,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -531,8 +591,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 156559,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1070,6 +1130,37 @@
       "note": "建筑设计(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨建筑科技职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 50411,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "哈尔滨建筑科技职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 487,
+      "min_rank": 204567,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "哈尔滨建筑科技职业大学",

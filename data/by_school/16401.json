@@ -3,7 +3,7 @@
   "school_name": "北京师范大学-香港浸会大学联合国际学院",
   "school_province": "广东",
   "tags": [],
-  "count": 62,
+  "count": 69,
   "records": [
     {
       "school_name": "北京师范大学-香港浸会大学联合国际学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 541,
       "min_rank": 15137,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -29,8 +29,8 @@
       "batch": "普通本科批",
       "min_score": 563,
       "min_rank": 51724,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -45,12 +45,43 @@
       "batch": "普通本科批",
       "min_score": 555,
       "min_rank": 59164,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "北京师范大学-香港浸会大学联合国际学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 569,
+      "min_rank": 8769,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "北京师范大学-香港浸会大学联合国际学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 35270,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -321,8 +352,8 @@
       "batch": "本科批",
       "min_score": 538,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -338,8 +369,8 @@
       "batch": "本科批",
       "min_score": 577,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -355,8 +386,8 @@
       "batch": "本科批",
       "min_score": 573,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -409,14 +440,53 @@
     },
     {
       "school_name": "北师香港浸会大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 585,
+      "min_rank": 9405,
+      "major_group": "201",
+      "note": "内地香港合作办学",
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_name": "北师香港浸会大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 589,
+      "min_rank": 35286,
+      "major_group": "203",
+      "note": "内地香港合作办学",
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_name": "北师香港浸会大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 42491,
+      "major_group": "202",
+      "note": "内地香港合作办学",
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_name": "北师香港浸会大学",
       "year": 2026,
       "province": "安徽",
       "category": "历史类",
       "batch": "普通本科批",
       "min_score": 541,
       "min_rank": 17998,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -564,6 +634,36 @@
       "note": "C 金融数学(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "北师香港浸会大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 550,
+      "min_rank": 20155,
+      "major_group": "201",
+      "note": "内地香港办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北师香港浸会大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 563,
+      "min_rank": 73756,
+      "major_group": "202",
+      "note": "内地香港合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "北师香港浸会大学",
@@ -822,8 +922,8 @@
       "batch": "本科批",
       "min_score": 562,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -838,8 +938,8 @@
       "batch": "本科批",
       "min_score": 559,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

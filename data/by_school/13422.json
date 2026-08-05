@@ -3,7 +3,7 @@
   "school_name": "江西外语外贸职业学院",
   "school_province": "江西",
   "tags": [],
-  "count": 51,
+  "count": 52,
   "records": [
     {
       "school_name": "江西外语外贸职业学院",
@@ -221,8 +221,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 300,
       "min_rank": 125531,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -236,8 +236,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 274,
       "min_rank": 314113,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -266,6 +266,21 @@
       "note": "应用德语",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江西外语外贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 410,
+      "min_rank": 150370,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "江西外语外贸职业学院",

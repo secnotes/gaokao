@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 38,
+  "count": 40,
   "records": [
     {
       "school_name": "大连科技学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 474,
       "min_rank": 163590,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 295,
       "min_rank": 299817,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -186,8 +186,8 @@
       "batch": "普通本科批",
       "min_score": 469,
       "min_rank": 179698,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -201,8 +201,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 284,
       "min_rank": 312295,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -378,10 +378,40 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195360,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "大连科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 459,
+      "min_rank": 251492,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "大连科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 445,
+      "min_rank": 273973,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "大连科技学院",

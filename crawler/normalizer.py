@@ -453,6 +453,29 @@ def normalize_note(text) -> str:
     return note
 
 
+def split_major_group(text) -> tuple[str, str, str]:
+    """专业组单元格 -> (组号3位, 选科, 备注)。选科与备注**分离**。
+
+    与 rebuild_major_group+normalize_note 的区别: 后者把选科和备注揉进一个 note 字符串;
+    本函数分开返回, 供 major_group 放"组号 选科"、note 放备注(数据模型统一)。
+        "03专业组（化学中外合作办学)" -> ("003", "化学", "中外合作办学")
+        "500选考化学"               -> ("500", "化学", "")
+        "001专业组（化学）"          -> ("001", "化学", "")
+        "专业组不限"                -> ("",    "不限", "")
+    """
+    group, rest = rebuild_major_group(text)
+    s = rest or ""
+    s = s.replace("中外合作力学", "中外合作办学")
+    if "中外合作办" in s and "中外合作办学" not in s:
+        s = s.replace("中外合作办", "中外合作办学")
+    found = [sub for sub in _SELECT_SUBJECTS if sub and sub in s]
+    concrete = [x for x in found if x != "不限"]
+    parts = concrete if concrete else (["不限"] if "不限" in found else [])
+    subj = "+".join(parts)
+    beizhu = "中外合作办学" if "中外合作办学" in s else ""
+    return group, subj, beizhu
+
+
 def fix_category(text, allowed) -> str:
     """科类列固定值校正: OCR 出的形近/残缺值校正到 allowed 里的标准值。
 

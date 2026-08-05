@@ -3,7 +3,7 @@
   "school_name": "唐山幼儿师范高等专科学校",
   "school_province": "河北",
   "tags": [],
-  "count": 54,
+  "count": 59,
   "records": [
     {
       "school_name": "唐山幼儿师范高等专科学校",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 312,
       "min_rank": 112340,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 390,
       "min_rank": 254054,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -73,6 +73,52 @@
       "note": "小学语文教育(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "唐山幼儿师范高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 353,
+      "min_rank": 172542,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "唐山幼儿师范高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 408,
+      "min_rank": 306930,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "唐山幼儿师范高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 338,
+      "min_rank": 386113,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "唐山幼儿师范高等专科学校",
@@ -199,8 +245,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 307,
       "min_rank": 123981,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -214,8 +260,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 277,
       "min_rank": 313688,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -324,6 +370,36 @@
       "note": "应用英语",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "唐山幼儿师范高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 393,
+      "min_rank": 169524,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "唐山幼儿师范高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 353,
+      "min_rank": 371609,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "唐山幼儿师范高等专科学校",

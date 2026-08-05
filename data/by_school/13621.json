@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 17,
+  "count": 20,
   "records": [
     {
       "school_name": "沈阳科技学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 471,
       "min_rank": 41384,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 172736,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 466,
       "min_rank": 173771,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -58,8 +58,8 @@
       "batch": "普通本科批",
       "min_score": 480,
       "min_rank": 43078,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -73,8 +73,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 189902,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -88,8 +88,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 191238,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -146,8 +146,8 @@
       "batch": "普通本科批",
       "min_score": 495,
       "min_rank": 41557,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -159,8 +159,8 @@
       "batch": "普通本科批",
       "min_score": 453,
       "min_rank": 194230,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -243,6 +243,51 @@
       "note": "G 金融学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "沈阳科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 465,
+      "min_rank": 87466,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "沈阳科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 442,
+      "min_rank": 279024,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "沈阳科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 432,
+      "min_rank": null,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

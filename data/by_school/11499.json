@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 94,
+  "count": 98,
   "records": [
     {
       "school_name": "福建华南女子职业学院",
@@ -15,11 +15,41 @@
       "batch": "普通高职（专科）批",
       "min_score": 221,
       "min_rank": 312175,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "福建华南女子职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 295,
+      "min_rank": 228364,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "福建华南女子职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 335,
+      "min_rank": 388535,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -524,8 +554,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 251,
       "min_rank": 135196,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -539,12 +569,42 @@
       "batch": "普通高职（专科）批",
       "min_score": 253,
       "min_rank": 317338,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "major_group"
+      ]
+    },
+    {
+      "school_name": "福建华南女子职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 369,
+      "min_rank": 196472,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "福建华南女子职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 300,
+      "min_rank": 407351,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {

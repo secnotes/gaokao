@@ -3,7 +3,7 @@
   "school_name": "信阳师范大学",
   "school_province": "河南",
   "tags": [],
-  "count": 85,
+  "count": 93,
   "records": [
     {
       "school_name": "信阳师范大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 511,
       "min_rank": 25042,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -26,8 +26,8 @@
       "batch": "普通本科批",
       "min_score": 510,
       "min_rank": 112202,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -39,11 +39,41 @@
       "batch": "普通本科批",
       "min_score": 503,
       "min_rank": 122052,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "信阳师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 488,
+      "min_rank": 169311,
+      "major_group": "202",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "信阳师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 484,
+      "min_rank": 176689,
+      "major_group": "201",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -171,8 +201,8 @@
       "batch": "本科批",
       "min_score": 473,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -186,8 +216,8 @@
       "batch": "本科批",
       "min_score": 509,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -201,8 +231,8 @@
       "batch": "普通本科批",
       "min_score": 534,
       "min_rank": 19133,
-      "major_group": "002",
-      "note": "思想政治",
+      "major_group": "002 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -216,8 +246,8 @@
       "batch": "普通本科批",
       "min_score": 527,
       "min_rank": 21851,
-      "major_group": "003",
-      "note": "地理",
+      "major_group": "003 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -231,8 +261,8 @@
       "batch": "普通本科批",
       "min_score": 524,
       "min_rank": 22981,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -244,8 +274,8 @@
       "batch": "普通本科批",
       "min_score": 519,
       "min_rank": 107746,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -259,8 +289,8 @@
       "batch": "普通本科批",
       "min_score": 515,
       "min_rank": 113306,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -330,6 +360,36 @@
       "note": "生物技术(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "信阳师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 520,
+      "min_rank": 129842,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "信阳师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": 184287,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "信阳师范大学",
@@ -737,8 +797,8 @@
       "batch": "本科批",
       "min_score": 526,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -752,8 +812,8 @@
       "batch": "本科批",
       "min_score": 496,
       "min_rank": null,
-      "major_group": "900",
-      "note": "地理",
+      "major_group": "900 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -767,8 +827,8 @@
       "batch": "本科批",
       "min_score": 495,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -782,8 +842,8 @@
       "batch": "本科批",
       "min_score": 484,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -797,8 +857,8 @@
       "batch": "普通本科批",
       "min_score": 538,
       "min_rank": 19511,
-      "major_group": "001",
-      "note": "思想政治",
+      "major_group": "001 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -812,8 +872,8 @@
       "batch": "普通本科批",
       "min_score": 533,
       "min_rank": 21511,
-      "major_group": "002",
-      "note": "地理",
+      "major_group": "002 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -828,8 +888,8 @@
       "batch": "普通本科批",
       "min_score": 516,
       "min_rank": 114752,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -843,8 +903,8 @@
       "batch": "普通本科批",
       "min_score": 512,
       "min_rank": 119423,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -858,8 +918,8 @@
       "batch": "普通本科批",
       "min_score": 510,
       "min_rank": 122990,
-      "major_group": "051",
-      "note": "化学",
+      "major_group": "051 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -871,8 +931,8 @@
       "batch": "普通本科批",
       "min_score": 501,
       "min_rank": 134301,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -968,6 +1028,66 @@
       "note": "信息与计算科学(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "信阳师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 175705,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "信阳师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 181900,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "信阳师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 481,
+      "min_rank": 213511,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "信阳师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 478,
+      "min_rank": 219797,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "信阳师范大学",
@@ -1146,8 +1266,8 @@
       "batch": "本科批",
       "min_score": 525,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1161,8 +1281,8 @@
       "batch": "本科批",
       "min_score": 514,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1176,8 +1296,8 @@
       "batch": "本科批",
       "min_score": 502,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

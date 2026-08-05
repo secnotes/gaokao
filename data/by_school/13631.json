@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 82,
+  "count": 89,
   "records": [
     {
       "school_name": "大连东软信息学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 472,
       "min_rank": 40782,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -31,8 +31,8 @@
       "batch": "普通本科批",
       "min_score": 469,
       "min_rank": 170023,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -44,8 +44,8 @@
       "batch": "普通本科批",
       "min_score": 468,
       "min_rank": 170991,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -59,8 +59,8 @@
       "batch": "普通本科批",
       "min_score": 466,
       "min_rank": 173846,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -72,8 +72,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 268,
       "min_rank": 305898,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -91,6 +91,36 @@
       "note": "H1计算机应用技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "大连东软信息学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 475,
+      "min_rank": 192903,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "大连东软信息学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 468,
+      "min_rank": 205350,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "大连东软信息学院",
@@ -295,8 +325,8 @@
       "batch": "本科批",
       "min_score": 470,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -310,8 +340,8 @@
       "batch": "本科批",
       "min_score": 449,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -325,8 +355,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 44721,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -340,8 +370,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 190731,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -355,8 +385,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 190244,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -370,8 +400,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 191098,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -383,8 +413,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 272,
       "min_rank": 314596,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -428,6 +458,36 @@
       "note": "P1 计算机应用技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "大连东软信息学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 465,
+      "min_rank": 227240,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "大连东软信息学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 453,
+      "min_rank": 248815,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "大连东软信息学院",
@@ -679,8 +739,8 @@
       "batch": "本科批",
       "min_score": 463,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -709,8 +769,8 @@
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 43639,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -724,8 +784,8 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195449,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -739,8 +799,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196830,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -888,6 +948,52 @@
       "note": "P1 计算机应用技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "大连东软信息学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 446,
+      "min_rank": 107371,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "大连东软信息学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 452,
+      "min_rank": 263878,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "大连东软信息学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 435,
+      "min_rank": 289392,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "大连东软信息学院",
@@ -1094,8 +1200,8 @@
       "batch": "本科批",
       "min_score": 462,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1109,8 +1215,8 @@
       "batch": "本科批",
       "min_score": 449,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

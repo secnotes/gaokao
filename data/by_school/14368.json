@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 110,
+  "count": 116,
   "records": [
     {
       "school_name": "重庆轻工职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 200,
       "min_rank": 135231,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -365,6 +365,21 @@
     {
       "school_name": "重庆轻工职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 341,
+      "min_rank": 383325,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆轻工职业学院",
+      "year": 2024,
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
@@ -539,8 +554,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 240,
       "min_rank": 136775,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -554,8 +569,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 252,
       "min_rank": 317351,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -768,6 +783,82 @@
       "note": "跨境电子商务",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "重庆轻工职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 378,
+      "min_rank": 186110,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆轻工职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 378,
+      "min_rank": 186238,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "重庆轻工职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 357,
+      "min_rank": 208324,
+      "major_group": "508",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆轻工职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 331,
+      "min_rank": 387728,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆轻工职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 312,
+      "min_rank": 400434,
+      "major_group": "510",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "重庆轻工职业学院",

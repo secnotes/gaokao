@@ -6,7 +6,7 @@
     "211",
     "双一流"
   ],
-  "count": 323,
+  "count": 350,
   "records": [
     {
       "school_name": "中国地质大学（武汉）",
@@ -16,8 +16,8 @@
       "batch": "普通本科批",
       "min_score": 607,
       "min_rank": 2726,
-      "major_group": "002",
-      "note": "思想政治",
+      "major_group": "002 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
@@ -31,8 +31,8 @@
       "batch": "普通本科批",
       "min_score": 601,
       "min_rank": 3370,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -47,8 +47,8 @@
       "batch": "普通本科批",
       "min_score": 618,
       "min_rank": 16098,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -62,8 +62,8 @@
       "batch": "普通本科批",
       "min_score": 615,
       "min_rank": 17448,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -77,8 +77,8 @@
       "batch": "普通本科批",
       "min_score": 612,
       "min_rank": 19070,
-      "major_group": "006",
-      "note": "化学（中外合作办学）",
+      "major_group": "006 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -93,8 +93,8 @@
       "batch": "普通本科批",
       "min_score": 602,
       "min_rank": 24546,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -109,12 +109,108 @@
       "batch": "普通本科批",
       "min_score": 583,
       "min_rank": 36086,
-      "major_group": "051",
-      "note": "化学（中外合作办学）",
+      "major_group": "051 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 584,
+      "min_rank": 5430,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 576,
+      "min_rank": 7082,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 593,
+      "min_rank": 26692,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 586,
+      "min_rank": 32264,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 35425,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 572,
+      "min_rank": 44956,
+      "major_group": "206",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -697,8 +793,8 @@
       "batch": "本科批",
       "min_score": 578,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -712,8 +808,8 @@
       "batch": "本科批",
       "min_score": 611,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:core",
@@ -728,8 +824,8 @@
       "batch": "本科批",
       "min_score": 609,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -743,8 +839,8 @@
       "batch": "本科批",
       "min_score": 582,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -759,8 +855,8 @@
       "batch": "普通本科批",
       "min_score": 602,
       "min_rank": 3098,
-      "major_group": "003",
-      "note": "思想政治",
+      "major_group": "003 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -774,8 +870,8 @@
       "batch": "普通本科批",
       "min_score": 599,
       "min_rank": 3502,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -787,8 +883,8 @@
       "batch": "普通本科批",
       "min_score": 626,
       "min_rank": 12355,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -802,8 +898,8 @@
       "batch": "普通本科批",
       "min_score": 615,
       "min_rank": 17654,
-      "major_group": "052",
-      "note": "化学（中外合作办学）",
+      "major_group": "052 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -818,8 +914,8 @@
       "batch": "普通本科批",
       "min_score": 613,
       "min_rank": 18870,
-      "major_group": "053",
-      "note": "化学（中外合作办学）",
+      "major_group": "053 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -833,8 +929,8 @@
       "batch": "普通本科批",
       "min_score": 612,
       "min_rank": 19414,
-      "major_group": "006",
-      "note": "化学",
+      "major_group": "006 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -849,8 +945,8 @@
       "batch": "普通本科批",
       "min_score": 612,
       "min_rank": 19504,
-      "major_group": "054",
-      "note": "化学（中外合作办学）",
+      "major_group": "054 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -865,8 +961,8 @@
       "batch": "普通本科批",
       "min_score": 608,
       "min_rank": 21447,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -880,8 +976,8 @@
       "batch": "普通本科批",
       "min_score": 604,
       "min_rank": 24109,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -895,8 +991,8 @@
       "batch": "普通本科批",
       "min_score": 585,
       "min_rank": 37468,
-      "major_group": "051",
-      "note": "化学（中外合作办学）",
+      "major_group": "051 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1383,6 +1479,134 @@
       "note": "K地质学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": 6161,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 590,
+      "min_rank": 7614,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 593,
+      "min_rank": 32416,
+      "major_group": "220",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 592,
+      "min_rank": 33226,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 592,
+      "min_rank": 32781,
+      "major_group": "219",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 591,
+      "min_rank": 33896,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 591,
+      "min_rank": 33863,
+      "major_group": "218",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 577,
+      "min_rank": 46904,
+      "major_group": "221",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "中国地质大学（武汉）",
@@ -2278,8 +2502,8 @@
       "batch": "本科批",
       "min_score": 589,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2293,8 +2517,8 @@
       "batch": "本科批",
       "min_score": 592,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2308,8 +2532,8 @@
       "batch": "本科批",
       "min_score": 590,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2324,8 +2548,8 @@
       "batch": "本科批",
       "min_score": 587,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2340,8 +2564,8 @@
       "batch": "本科批",
       "min_score": 584,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2356,8 +2580,8 @@
       "batch": "本科批",
       "min_score": 573,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2372,8 +2596,8 @@
       "batch": "普通本科批",
       "min_score": 601,
       "min_rank": 2956,
-      "major_group": "002",
-      "note": "思想政治",
+      "major_group": "002 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2387,8 +2611,8 @@
       "batch": "普通本科批",
       "min_score": 594,
       "min_rank": 3829,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2400,8 +2624,8 @@
       "batch": "普通本科批",
       "min_score": 626,
       "min_rank": 14610,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2415,8 +2639,8 @@
       "batch": "普通本科批",
       "min_score": 614,
       "min_rank": 20725,
-      "major_group": "008",
-      "note": "化学（中外合作办学）",
+      "major_group": "008 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2431,8 +2655,8 @@
       "batch": "普通本科批",
       "min_score": 612,
       "min_rank": 21983,
-      "major_group": "009",
-      "note": "化学（中外合作办学）",
+      "major_group": "009 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2447,8 +2671,8 @@
       "batch": "普通本科批",
       "min_score": 610,
       "min_rank": 22960,
-      "major_group": "007",
-      "note": "化学（中外合作办学）",
+      "major_group": "007 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2463,8 +2687,8 @@
       "batch": "普通本科批",
       "min_score": 603,
       "min_rank": 26698,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2476,8 +2700,8 @@
       "batch": "普通本科批",
       "min_score": 602,
       "min_rank": 27295,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -2492,8 +2716,8 @@
       "batch": "普通本科批",
       "min_score": 594,
       "min_rank": 32884,
-      "major_group": "011",
-      "note": "化学",
+      "major_group": "011 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2508,8 +2732,8 @@
       "batch": "普通本科批",
       "min_score": 583,
       "min_rank": 40937,
-      "major_group": "006",
-      "note": "化学（中外合作办学）",
+      "major_group": "006 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2524,8 +2748,8 @@
       "batch": "普通本科批",
       "min_score": 581,
       "min_rank": 42467,
-      "major_group": "010",
-      "note": "化学（中外合作办学）",
+      "major_group": "010 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -3246,6 +3470,214 @@
       "note": "海洋科学(菁英班，高校专项计划)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 587,
+      "min_rank": 5982,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 579,
+      "min_rank": 7892,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 612,
+      "min_rank": 20941,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 602,
+      "min_rank": 28600,
+      "major_group": "216",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 601,
+      "min_rank": null,
+      "major_group": "212",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": 35234,
+      "major_group": "211",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 594,
+      "min_rank": 35811,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 590,
+      "min_rank": 40220,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 590,
+      "min_rank": 39899,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 585,
+      "min_rank": 45174,
+      "major_group": "213",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 585,
+      "min_rank": 45385,
+      "major_group": "214",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 583,
+      "min_rank": 47431,
+      "major_group": "206",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 574,
+      "min_rank": 58237,
+      "major_group": "204",
+      "note": "高校专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "中国地质大学（武汉）",
@@ -4208,8 +4640,8 @@
       "batch": "本科批",
       "min_score": 590,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -4223,8 +4655,8 @@
       "batch": "本科批",
       "min_score": 599,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -4240,8 +4672,8 @@
       "batch": "本科批",
       "min_score": 599,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -4256,8 +4688,8 @@
       "batch": "本科批",
       "min_score": 598,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -4271,8 +4703,8 @@
       "batch": "本科批",
       "min_score": 598,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -4287,8 +4719,8 @@
       "batch": "本科批",
       "min_score": 595,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:core",
@@ -4303,8 +4735,8 @@
       "batch": "本科批",
       "min_score": 588,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -4319,8 +4751,8 @@
       "batch": "本科批",
       "min_score": 588,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -4335,8 +4767,8 @@
       "batch": "本科批",
       "min_score": 585,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -4351,8 +4783,8 @@
       "batch": "本科批",
       "min_score": 582,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

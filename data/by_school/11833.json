@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 224,
+  "count": 236,
   "records": [
     {
       "school_name": "上海杉达学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 478,
       "min_rank": 38581,
-      "major_group": "003",
-      "note": "不限（中外合作办学）",
+      "major_group": "003 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -31,8 +31,8 @@
       "batch": "普通本科批",
       "min_score": 471,
       "min_rank": 41621,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -46,8 +46,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 45269,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -61,8 +61,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 413,
       "min_rank": 68505,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -76,8 +76,8 @@
       "batch": "普通本科批",
       "min_score": 495,
       "min_rank": 133698,
-      "major_group": "004",
-      "note": "不限（中外合作办学）",
+      "major_group": "004 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -92,8 +92,8 @@
       "batch": "普通本科批",
       "min_score": 471,
       "min_rank": 166976,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -107,8 +107,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 172204,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -122,8 +122,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 172365,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -137,8 +137,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 175900,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -152,8 +152,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 432,
       "min_rank": 215449,
-      "major_group": "006",
-      "note": "不限",
+      "major_group": "006 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -171,6 +171,66 @@
       "note": "J智能控制技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 484,
+      "min_rank": 49952,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 477,
+      "min_rank": 54693,
+      "major_group": "202",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 521,
+      "min_rank": 113126,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 132505,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海杉达学院",
@@ -1077,8 +1137,8 @@
       "batch": "本科批",
       "min_score": 463,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1092,8 +1152,8 @@
       "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1107,8 +1167,8 @@
       "batch": "本科批",
       "min_score": 492,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1122,8 +1182,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 436,
       "min_rank": 65860,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1137,8 +1197,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 167652,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1152,8 +1212,8 @@
       "batch": "普通本科批",
       "min_score": 471,
       "min_rank": 176265,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1167,8 +1227,8 @@
       "batch": "普通本科批",
       "min_score": 469,
       "min_rank": 179338,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1180,8 +1240,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 426,
       "min_rank": 232649,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1251,6 +1311,81 @@
       "note": "K 机电一体化技术(高本贯通)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 537,
+      "min_rank": 31657,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 523,
+      "min_rank": 40839,
+      "major_group": "209",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 529,
+      "min_rank": 113416,
+      "major_group": "210",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 512,
+      "min_rank": 142464,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 511,
+      "min_rank": 145364,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海杉达学院",
@@ -2118,8 +2253,8 @@
       "batch": "本科批",
       "min_score": 481,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2133,8 +2268,8 @@
       "batch": "本科批",
       "min_score": 501,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2148,8 +2283,8 @@
       "batch": "本科批",
       "min_score": 497,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2163,8 +2298,8 @@
       "batch": "普通本科批",
       "min_score": 500,
       "min_rank": 38789,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2178,8 +2313,8 @@
       "batch": "普通本科批",
       "min_score": 495,
       "min_rank": 41901,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2193,8 +2328,8 @@
       "batch": "普通本科批",
       "min_score": 474,
       "min_rank": 170101,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2208,8 +2343,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 178541,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2223,8 +2358,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 181462,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2307,6 +2442,51 @@
       "note": "R 机电一体化技术(高本贯通)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 50756,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": 149789,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海杉达学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 514,
+      "min_rank": 155491,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海杉达学院",
@@ -2957,8 +3137,8 @@
       "batch": "本科批",
       "min_score": 497,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2972,8 +3152,8 @@
       "batch": "本科批",
       "min_score": 518,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2987,8 +3167,8 @@
       "batch": "本科批",
       "min_score": 514,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

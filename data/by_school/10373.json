@@ -3,7 +3,7 @@
   "school_name": "淮北师范大学",
   "school_province": "安徽",
   "tags": [],
-  "count": 169,
+  "count": 183,
   "records": [
     {
       "school_name": "淮北师范大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 536,
       "min_rank": 16524,
-      "major_group": "006",
-      "note": "思想政治",
+      "major_group": "006 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fixed"
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 521,
       "min_rank": 21635,
-      "major_group": "005",
-      "note": "不限",
+      "major_group": "005 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -41,8 +41,8 @@
       "batch": "普通本科批",
       "min_score": 521,
       "min_rank": 21402,
-      "major_group": "007",
-      "note": "思想政治+地理",
+      "major_group": "007 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -57,8 +57,8 @@
       "batch": "普通本科批",
       "min_score": 472,
       "min_rank": 41040,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -73,8 +73,8 @@
       "batch": "普通本科批",
       "min_score": 525,
       "min_rank": 92850,
-      "major_group": "006",
-      "note": "化学",
+      "major_group": "006 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -86,8 +86,8 @@
       "batch": "普通本科批",
       "min_score": 515,
       "min_rank": 106053,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -101,8 +101,8 @@
       "batch": "普通本科批",
       "min_score": 508,
       "min_rank": 114259,
-      "major_group": "007",
-      "note": "化学+生物",
+      "major_group": "007 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -116,12 +116,73 @@
       "batch": "普通本科批",
       "min_score": 507,
       "min_rank": 115661,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 539,
+      "min_rank": 18767,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 526,
+      "min_rank": 24479,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 512,
+      "min_rank": 32015,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 512,
+      "min_rank": 127317,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -509,8 +570,8 @@
       "batch": "本科批",
       "min_score": 517,
       "min_rank": null,
-      "major_group": "719",
-      "note": "思想政治+地理",
+      "major_group": "719 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -524,8 +585,8 @@
       "batch": "本科批",
       "min_score": 493,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -539,8 +600,8 @@
       "batch": "本科批",
       "min_score": 541,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -554,8 +615,8 @@
       "batch": "本科批",
       "min_score": 524,
       "min_rank": null,
-      "major_group": "516",
-      "note": "化学+生物",
+      "major_group": "516 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -584,8 +645,8 @@
       "batch": "普通本科批",
       "min_score": 531,
       "min_rank": 20188,
-      "major_group": "005",
-      "note": "思想政治+地理",
+      "major_group": "005 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -599,8 +660,8 @@
       "batch": "普通本科批",
       "min_score": 530,
       "min_rank": 20413,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -954,6 +1015,82 @@
       "note": "应用心理学(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 554,
+      "min_rank": 22047,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 553,
+      "min_rank": 22753,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 539,
+      "min_rank": 30050,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 533,
+      "min_rank": 107668,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 148526,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "淮北师范大学",
@@ -1376,8 +1513,8 @@
       "batch": "本科批",
       "min_score": 524,
       "min_rank": null,
-      "major_group": "719",
-      "note": "思想政治+地理",
+      "major_group": "719 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1391,8 +1528,8 @@
       "batch": "本科批",
       "min_score": 509,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1406,8 +1543,8 @@
       "batch": "本科批",
       "min_score": 536,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1421,8 +1558,8 @@
       "batch": "本科批",
       "min_score": 510,
       "min_rank": null,
-      "major_group": "516",
-      "note": "化学+生物",
+      "major_group": "516 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1436,8 +1573,8 @@
       "batch": "普通本科批",
       "min_score": 546,
       "min_rank": 16395,
-      "major_group": "004",
-      "note": "思想政治",
+      "major_group": "004 思想政治",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1449,8 +1586,8 @@
       "batch": "普通本科批",
       "min_score": 541,
       "min_rank": 18113,
-      "major_group": "031",
-      "note": "思想政治",
+      "major_group": "031 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1465,8 +1602,8 @@
       "batch": "普通本科批",
       "min_score": 537,
       "min_rank": 20020,
-      "major_group": "005",
-      "note": "思想政治+地理",
+      "major_group": "005 思想政治+地理",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1478,8 +1615,8 @@
       "batch": "普通本科批",
       "min_score": 534,
       "min_rank": 20990,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1493,8 +1630,8 @@
       "batch": "普通本科批",
       "min_score": 516,
       "min_rank": 113997,
-      "major_group": "005",
-      "note": "化学+生物",
+      "major_group": "005 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1508,8 +1645,8 @@
       "batch": "普通本科批",
       "min_score": 515,
       "min_rank": 115406,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1521,8 +1658,8 @@
       "batch": "普通本科批",
       "min_score": 504,
       "min_rank": 130390,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1865,6 +2002,81 @@
       "note": "应用心理学(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 543,
+      "min_rank": 24012,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 543,
+      "min_rank": 23690,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 525,
+      "min_rank": 35282,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 536,
+      "min_rank": 116009,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 180945,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "淮北师范大学",
@@ -2212,8 +2424,8 @@
       "batch": "本科批",
       "min_score": 525,
       "min_rank": null,
-      "major_group": "719",
-      "note": "思想政治+地理",
+      "major_group": "719 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2227,8 +2439,8 @@
       "batch": "本科批",
       "min_score": 513,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2242,8 +2454,8 @@
       "batch": "本科批",
       "min_score": 544,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2257,8 +2469,8 @@
       "batch": "本科批",
       "min_score": 522,
       "min_rank": null,
-      "major_group": "516",
-      "note": "化学+生物",
+      "major_group": "516 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

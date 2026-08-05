@@ -3,7 +3,7 @@
   "school_name": "齐鲁师范学院",
   "school_province": "山东",
   "tags": [],
-  "count": 124,
+  "count": 127,
   "records": [
     {
       "school_name": "齐鲁师范学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 519,
       "min_rank": 22190,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 516,
       "min_rank": 104297,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -199,8 +199,8 @@
       "batch": "普通本科批",
       "min_score": 463,
       "min_rank": 188508,
-      "major_group": "001",
-      "note": "化学（中外合作办学）",
+      "major_group": "001 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -847,6 +847,36 @@
     {
       "school_name": "齐鲁师范学院",
       "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 172914,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "齐鲁师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": 196673,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "齐鲁师范学院",
+      "year": 2025,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
@@ -908,8 +938,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 166920,
-      "major_group": "001",
-      "note": "化学（中外合作办学）",
+      "major_group": "001 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1604,6 +1634,21 @@
       "note": "计算机网络技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "齐鲁师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 464,
+      "min_rank": 243831,
+      "major_group": "201",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "齐鲁师范学院",

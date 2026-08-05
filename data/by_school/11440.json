@@ -3,7 +3,7 @@
   "school_name": "长春金融高等专科学校",
   "school_province": "吉林",
   "tags": [],
-  "count": 143,
+  "count": 147,
   "records": [
     {
       "school_name": "长春金融高等专科学校",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 315,
       "min_rank": 111430,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 360,
       "min_rank": 274034,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -359,6 +359,36 @@
       "note": "大数据与会计(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长春金融高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 357,
+      "min_rank": 168616,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长春金融高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 354,
+      "min_rank": 372101,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "长春金融高等专科学校",
@@ -719,8 +749,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 368,
       "min_rank": 101236,
-      "major_group": null,
-      "note": "不限",
+      "major_group": "None 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group:missing"
@@ -734,8 +764,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 384,
       "min_rank": 269643,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1065,6 +1095,36 @@
       "note": "大数据与会计(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长春金融高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 410,
+      "min_rank": 150328,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长春金融高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 365,
+      "min_rank": 360508,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "长春金融高等专科学校",

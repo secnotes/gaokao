@@ -3,7 +3,7 @@
   "school_name": "苏州工业职业技术学院",
   "school_province": "江苏",
   "tags": [],
-  "count": 51,
+  "count": 55,
   "records": [
     {
       "school_name": "苏州工业职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 395,
       "min_rank": 77756,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 446,
       "min_rank": 199389,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -86,6 +86,37 @@
       "note": "D智能网联汽车技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "苏州工业职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 394,
+      "min_rank": 129331,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "苏州工业职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 414,
+      "min_rank": 298582,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "苏州工业职业技术学院",
@@ -290,8 +321,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 461,
       "min_rank": 190222,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -348,6 +379,36 @@
       "note": "C 汽车检测与维修技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "苏州工业职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 440,
+      "min_rank": 116138,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "苏州工业职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 429,
+      "min_rank": 286481,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "苏州工业职业技术学院",

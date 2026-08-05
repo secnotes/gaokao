@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 92,
+  "count": 98,
   "records": [
     {
       "school_name": "中国计量大学现代科技学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 488,
       "min_rank": 143705,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -28,11 +28,42 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 147883,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "中国计量大学现代科技学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 485,
+      "min_rank": 173992,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国计量大学现代科技学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 484,
+      "min_rank": 176927,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -381,8 +412,8 @@
       "batch": "本科批",
       "min_score": 500,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -396,8 +427,8 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 154159,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -412,8 +443,8 @@
       "batch": "普通本科批",
       "min_score": 486,
       "min_rank": 154600,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -445,6 +476,37 @@
       "note": "测控技术与仪器",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "中国计量大学现代科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 181817,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国计量大学现代科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 487,
+      "min_rank": 187786,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "中国计量大学现代科技学院",
@@ -824,8 +886,8 @@
       "batch": "本科批",
       "min_score": 494,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -839,8 +901,8 @@
       "batch": "普通本科批",
       "min_score": 483,
       "min_rank": 158817,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -855,8 +917,8 @@
       "batch": "普通本科批",
       "min_score": 483,
       "min_rank": 158920,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
@@ -887,6 +949,36 @@
       "note": "测控技术与仪器",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "中国计量大学现代科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 485,
+      "min_rank": 207516,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国计量大学现代科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 483,
+      "min_rank": 210075,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "中国计量大学现代科技学院",
@@ -1221,8 +1313,8 @@
       "batch": "本科批",
       "min_score": 505,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

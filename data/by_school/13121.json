@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 228,
+  "count": 234,
   "records": [
     {
       "school_name": "西安思源学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 43884,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -31,8 +31,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 45476,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -44,8 +44,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 236,
       "min_rank": 130807,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -59,8 +59,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 236,
       "min_rank": 130930,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -74,8 +74,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 151288,
-      "major_group": "005",
-      "note": "生物",
+      "major_group": "005 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -89,8 +89,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 158561,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -102,8 +102,8 @@
       "batch": "普通本科批",
       "min_score": 475,
       "min_rank": 161322,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -117,8 +117,8 @@
       "batch": "普通本科批",
       "min_score": 475,
       "min_rank": 161010,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -132,8 +132,8 @@
       "batch": "普通本科批",
       "min_score": 474,
       "min_rank": 162600,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -145,8 +145,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 364,
       "min_rank": 271248,
-      "major_group": null,
-      "note": "不限",
+      "major_group": "None 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group:missing"
@@ -160,8 +160,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 313,
       "min_rank": 294297,
-      "major_group": "006",
-      "note": "不限",
+      "major_group": "006 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -175,8 +175,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 289,
       "min_rank": 301282,
-      "major_group": "008",
-      "note": "不限",
+      "major_group": "008 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -400,6 +400,36 @@
       "note": "冰雪运动与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西安思源学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 488,
+      "min_rank": 46634,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安思源学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 479,
+      "min_rank": 185003,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "西安思源学院",
@@ -1150,8 +1180,8 @@
       "batch": "本科批",
       "min_score": 444,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1191,8 +1221,8 @@
       "batch": "本科批",
       "min_score": 483,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1206,8 +1236,8 @@
       "batch": "本科批",
       "min_score": 476,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1234,8 +1264,8 @@
       "batch": "普通本科批",
       "min_score": 479,
       "min_rank": 43583,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1249,8 +1279,8 @@
       "batch": "普通本科批",
       "min_score": 478,
       "min_rank": 44071,
-      "major_group": "002",
-      "note": "生物",
+      "major_group": "002 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1265,8 +1295,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 212,
       "min_rank": 140273,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1280,8 +1310,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 299,
       "min_rank": 308683,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1585,6 +1615,37 @@
       "note": "人力资源管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西安思源学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 50518,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安思源学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 463,
+      "min_rank": 230383,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "西安思源学院",
@@ -2362,8 +2423,8 @@
       "batch": "本科批",
       "min_score": 454,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2377,8 +2438,8 @@
       "batch": "本科批",
       "min_score": 465,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2392,8 +2453,8 @@
       "batch": "本科批",
       "min_score": 454,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2433,8 +2494,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 44818,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2446,8 +2507,8 @@
       "batch": "普通本科批",
       "min_score": 454,
       "min_rank": 193716,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2461,8 +2522,8 @@
       "batch": "普通本科批",
       "min_score": 453,
       "min_rank": 194434,
-      "major_group": "003",
-      "note": "生物",
+      "major_group": "003 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2477,8 +2538,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196432,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2702,6 +2763,36 @@
       "note": "冰雪运动与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西安思源学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 60266,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安思源学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 462,
+      "min_rank": 246590,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "西安思源学院",
@@ -2997,8 +3088,8 @@
       "batch": "本科批",
       "min_score": 468,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3012,8 +3103,8 @@
       "batch": "本科批",
       "min_score": 462,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3027,8 +3118,8 @@
       "batch": "本科批",
       "min_score": 454,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

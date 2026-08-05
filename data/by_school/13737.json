@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 110,
+  "count": 113,
   "records": [
     {
       "school_name": "西安海棠职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 258,
       "min_rank": 126340,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 312,
       "min_rank": 294684,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -231,6 +231,22 @@
       "note": "司法鉴定技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西安海棠职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 332,
+      "min_rank": 194230,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "西安海棠职业学院",
@@ -591,8 +607,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 308,
       "min_rank": 123471,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -606,8 +622,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 233,
       "min_rank": 319170,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -794,6 +810,36 @@
       "note": "大数据与会计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西安海棠职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 383,
+      "min_rank": 180620,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西安海棠职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 336,
+      "min_rank": 384419,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "西安海棠职业学院",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 82,
+  "count": 85,
   "records": [
     {
       "school_name": "黑龙江财经学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 464,
       "min_rank": 44481,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 466,
       "min_rank": 173947,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -227,8 +227,8 @@
       "batch": "本科批",
       "min_score": 433,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -242,8 +242,8 @@
       "batch": "本科批",
       "min_score": 456,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -257,8 +257,8 @@
       "batch": "本科批",
       "min_score": 450,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -272,8 +272,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 44679,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -287,8 +287,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 44434,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -302,8 +302,8 @@
       "batch": "普通本科批",
       "min_score": 463,
       "min_rank": 188290,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -317,8 +317,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 191038,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -617,8 +617,8 @@
       "batch": "本科批",
       "min_score": 441,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -632,8 +632,8 @@
       "batch": "本科批",
       "min_score": 441,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -647,8 +647,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 44501,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -660,8 +660,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196134,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -820,6 +820,51 @@
       "note": "审计学(数智审计方向)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黑龙江财经学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 481,
+      "min_rank": 71677,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黑龙江财经学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 442,
+      "min_rank": 279049,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黑龙江财经学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 425,
+      "min_rank": 303346,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "黑龙江财经学院",
@@ -1078,8 +1123,8 @@
       "batch": "本科批",
       "min_score": 458,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1093,8 +1138,8 @@
       "batch": "本科批",
       "min_score": 448,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1108,8 +1153,8 @@
       "batch": "本科批",
       "min_score": 446,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

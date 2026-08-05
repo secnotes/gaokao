@@ -3,7 +3,7 @@
   "school_name": "宁波诺丁汉大学",
   "school_province": "浙江",
   "tags": [],
-  "count": 131,
+  "count": 143,
   "records": [
     {
       "school_name": "宁波诺丁汉大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 532,
       "min_rank": 17896,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -29,8 +29,8 @@
       "batch": "普通本科批",
       "min_score": 528,
       "min_rank": 19143,
-      "major_group": "002",
-      "note": "思想政治（中外合作办学）",
+      "major_group": "002 思想政治",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 572,
       "min_rank": 44871,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -61,11 +61,71 @@
       "batch": "普通本科批",
       "min_score": 563,
       "min_rank": 51718,
-      "major_group": "001",
-      "note": "不限（中外合作办学）",
+      "major_group": "001 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "note"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 573,
+      "min_rank": 7901,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 561,
+      "min_rank": 10902,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 588,
+      "min_rank": 30919,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 587,
+      "min_rank": 31606,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -414,8 +474,8 @@
       "batch": "本科批",
       "min_score": 570,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -429,8 +489,8 @@
       "batch": "本科批",
       "min_score": 554,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -459,8 +519,8 @@
       "batch": "本科批",
       "min_score": 583,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -474,8 +534,8 @@
       "batch": "普通本科批",
       "min_score": 553,
       "min_rank": 12914,
-      "major_group": "002",
-      "note": "思想政治（中外合作办学）",
+      "major_group": "002 思想政治",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -491,8 +551,8 @@
       "batch": "普通本科批",
       "min_score": 543,
       "min_rank": 16160,
-      "major_group": "001",
-      "note": "不限（中外合作办学）",
+      "major_group": "001 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -507,8 +567,8 @@
       "batch": "普通本科批",
       "min_score": 556,
       "min_rank": 63888,
-      "major_group": "001",
-      "note": "不限（中外合作办学）",
+      "major_group": "001 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -524,8 +584,8 @@
       "batch": "普通本科批",
       "min_score": 552,
       "min_rank": 67836,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -752,6 +812,66 @@
       "note": "建筑学(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 574,
+      "min_rank": 13356,
+      "major_group": "206",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 568,
+      "min_rank": 15356,
+      "major_group": "205",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 587,
+      "min_rank": 36964,
+      "major_group": "208",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 580,
+      "min_rank": 44194,
+      "major_group": "207",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "宁波诺丁汉大学",
@@ -1133,8 +1253,8 @@
       "batch": "本科批",
       "min_score": 573,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1148,8 +1268,8 @@
       "batch": "本科批",
       "min_score": 557,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1163,8 +1283,8 @@
       "batch": "本科批",
       "min_score": 572,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1178,8 +1298,8 @@
       "batch": "本科批",
       "min_score": 566,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1193,8 +1313,8 @@
       "batch": "普通本科批",
       "min_score": 565,
       "min_rank": 10117,
-      "major_group": "001",
-      "note": "不限（中外合作办学）",
+      "major_group": "001 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1209,8 +1329,8 @@
       "batch": "普通本科批",
       "min_score": 564,
       "min_rank": 10212,
-      "major_group": "002",
-      "note": "思想政治（中外合作办学）",
+      "major_group": "002 思想政治",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -1225,8 +1345,8 @@
       "batch": "普通本科批",
       "min_score": 571,
       "min_rank": 51713,
-      "major_group": "003",
-      "note": "化学（中外合作办学）",
+      "major_group": "003 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1241,8 +1361,8 @@
       "batch": "普通本科批",
       "min_score": 565,
       "min_rank": 57062,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -1431,6 +1551,66 @@
       "note": "建筑学(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 574,
+      "min_rank": 9718,
+      "major_group": "201",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 570,
+      "min_rank": 11099,
+      "major_group": "202",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": 34460,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "宁波诺丁汉大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": null,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "宁波诺丁汉大学",
@@ -1726,8 +1906,8 @@
       "batch": "本科批",
       "min_score": 568,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -1742,8 +1922,8 @@
       "batch": "本科批",
       "min_score": 568,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -1758,8 +1938,8 @@
       "batch": "本科批",
       "min_score": 579,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -1774,8 +1954,8 @@
       "batch": "本科批",
       "min_score": 578,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 13,
+  "count": 14,
   "records": [
     {
       "school_name": "新疆科技职业技术学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 250,
       "min_rank": 308842,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -43,8 +43,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 233,
       "min_rank": 319144,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -62,6 +62,21 @@
       "note": "A1 智能控制技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "新疆科技职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 304,
+      "min_rank": 404741,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "新疆科技职业技术学院",

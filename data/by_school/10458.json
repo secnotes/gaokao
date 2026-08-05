@@ -3,7 +3,7 @@
   "school_name": "山东艺术学院",
   "school_province": "山东",
   "tags": [],
-  "count": 37,
+  "count": 40,
   "records": [
     {
       "school_name": "山东艺术学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 494,
       "min_rank": 32004,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,11 +28,26 @@
       "batch": "普通本科批",
       "min_score": 471,
       "min_rank": 41490,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "山东艺术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 44676,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -82,8 +97,8 @@
       "batch": "本科批",
       "min_score": 467,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -97,8 +112,8 @@
       "batch": "普通本科批",
       "min_score": 503,
       "min_rank": 31598,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -237,6 +252,21 @@
     {
       "school_name": "山东艺术学院",
       "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 523,
+      "min_rank": 41077,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东艺术学院",
+      "year": 2025,
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
@@ -300,8 +330,8 @@
       "batch": "本科批",
       "min_score": 485,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -315,8 +345,8 @@
       "batch": "普通本科批",
       "min_score": 525,
       "min_rank": 25257,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -330,8 +360,8 @@
       "batch": "普通本科批",
       "min_score": 511,
       "min_rank": 32333,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -470,6 +500,22 @@
     {
       "school_name": "山东艺术学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 515,
+      "min_rank": 42313,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "山东艺术学院",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
@@ -503,8 +549,8 @@
       "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

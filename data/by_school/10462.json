@@ -3,7 +3,7 @@
   "school_name": "郑州轻工业大学",
   "school_province": "河南",
   "tags": [],
-  "count": 253,
+  "count": 264,
   "records": [
     {
       "school_name": "郑州轻工业大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 525,
       "min_rank": 20252,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,11 +28,57 @@
       "batch": "普通本科批",
       "min_score": 531,
       "min_rank": 85312,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": 33148,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 530,
+      "min_rank": 98792,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 125434,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -485,8 +531,8 @@
       "batch": "本科批",
       "min_score": 503,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -500,8 +546,8 @@
       "batch": "本科批",
       "min_score": 544,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -516,8 +562,8 @@
       "batch": "本科批",
       "min_score": 540,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -531,8 +577,8 @@
       "batch": "普通本科批",
       "min_score": 546,
       "min_rank": 15168,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -546,8 +592,8 @@
       "batch": "普通本科批",
       "min_score": 545,
       "min_rank": 75117,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1085,6 +1131,66 @@
       "note": "W1软件工程(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 535,
+      "min_rank": 32848,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 535,
+      "min_rank": 104497,
+      "major_group": "207",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 529,
+      "min_rank": 114277,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 176464,
+      "major_group": "208",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "郑州轻工业大学",
@@ -2005,8 +2111,8 @@
       "batch": "本科批",
       "min_score": 517,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2020,8 +2126,8 @@
       "batch": "本科批",
       "min_score": 538,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2035,8 +2141,8 @@
       "batch": "本科批",
       "min_score": 532,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2051,8 +2157,8 @@
       "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -2067,8 +2173,8 @@
       "batch": "普通本科批",
       "min_score": 553,
       "min_rank": 13663,
-      "major_group": "005",
-      "note": "不限",
+      "major_group": "005 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2082,8 +2188,8 @@
       "batch": "普通本科批",
       "min_score": 549,
       "min_rank": 15031,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2097,8 +2203,8 @@
       "batch": "普通本科批",
       "min_score": 549,
       "min_rank": 15132,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2110,8 +2216,8 @@
       "batch": "普通本科批",
       "min_score": 547,
       "min_rank": 15842,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2123,8 +2229,8 @@
       "batch": "普通本科批",
       "min_score": 544,
       "min_rank": 17026,
-      "major_group": "004",
-      "note": "不限",
+      "major_group": "004 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2138,8 +2244,8 @@
       "batch": "普通本科批",
       "min_score": 580,
       "min_rank": 43536,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2153,8 +2259,8 @@
       "batch": "普通本科批",
       "min_score": 572,
       "min_rank": 50598,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2168,8 +2274,8 @@
       "batch": "普通本科批",
       "min_score": 569,
       "min_rank": 53305,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2181,8 +2287,8 @@
       "batch": "普通本科批",
       "min_score": 563,
       "min_rank": 58686,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2194,8 +2300,8 @@
       "batch": "普通本科批",
       "min_score": 562,
       "min_rank": 59629,
-      "major_group": "010",
-      "note": "化学",
+      "major_group": "010 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2209,8 +2315,8 @@
       "batch": "普通本科批",
       "min_score": 560,
       "min_rank": 61428,
-      "major_group": "012",
-      "note": "化学",
+      "major_group": "012 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2222,8 +2328,8 @@
       "batch": "普通本科批",
       "min_score": 559,
       "min_rank": 62691,
-      "major_group": "009",
-      "note": "化学",
+      "major_group": "009 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2237,8 +2343,8 @@
       "batch": "普通本科批",
       "min_score": 558,
       "min_rank": 64286,
-      "major_group": "015",
-      "note": "化学",
+      "major_group": "015 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2250,8 +2356,8 @@
       "batch": "普通本科批",
       "min_score": 556,
       "min_rank": 66169,
-      "major_group": "013",
-      "note": "化学",
+      "major_group": "013 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2266,8 +2372,8 @@
       "batch": "普通本科批",
       "min_score": 554,
       "min_rank": 68373,
-      "major_group": "008",
-      "note": "化学",
+      "major_group": "008 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2279,8 +2385,8 @@
       "batch": "普通本科批",
       "min_score": 552,
       "min_rank": 70887,
-      "major_group": "006",
-      "note": "化学",
+      "major_group": "006 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2294,8 +2400,8 @@
       "batch": "普通本科批",
       "min_score": 546,
       "min_rank": 76561,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2307,8 +2413,8 @@
       "batch": "普通本科批",
       "min_score": 546,
       "min_rank": 76547,
-      "major_group": "011",
-      "note": "化学",
+      "major_group": "011 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -2323,8 +2429,8 @@
       "batch": "普通本科批",
       "min_score": 543,
       "min_rank": 81019,
-      "major_group": "014",
-      "note": "化学",
+      "major_group": "014 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
@@ -2338,8 +2444,8 @@
       "batch": "普通本科批",
       "min_score": 540,
       "min_rank": 83466,
-      "major_group": "007",
-      "note": "化学",
+      "major_group": "007 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -2905,6 +3011,67 @@
     {
       "school_name": "郑州轻工业大学",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 522,
+      "min_rank": 37320,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 518,
+      "min_rank": 148803,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": 162259,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 189505,
+      "major_group": "205",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "郑州轻工业大学",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
@@ -3367,8 +3534,8 @@
       "batch": "本科批",
       "min_score": 519,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3382,8 +3549,8 @@
       "batch": "本科批",
       "min_score": 549,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -3397,8 +3564,8 @@
       "batch": "本科批",
       "min_score": 539,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -3413,8 +3580,8 @@
       "batch": "本科批",
       "min_score": 510,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",

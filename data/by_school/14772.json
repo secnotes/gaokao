@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 27,
+  "count": 29,
   "records": [
     {
       "school_name": "白银希望职业技术学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 211,
       "min_rank": 134248,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 297,
       "min_rank": 299065,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -136,8 +136,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 230,
       "min_rank": 138196,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -151,8 +151,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 246,
       "min_rank": 318074,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -209,6 +209,36 @@
       "note": "中医康复技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "白银希望职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 325,
+      "min_rank": 238912,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "白银希望职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 205,
+      "min_rank": 436853,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "白银希望职业技术学院",

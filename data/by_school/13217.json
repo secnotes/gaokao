@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 15,
+  "count": 18,
   "records": [
     {
       "school_name": "辽宁理工学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 43309,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 241,
       "min_rank": 129987,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 320,
       "min_rank": 292030,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -60,8 +60,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 41845,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -75,8 +75,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 226,
       "min_rank": 138749,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -90,8 +90,8 @@
       "batch": "普通本科批",
       "min_score": 463,
       "min_rank": 188287,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -105,8 +105,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 190417,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -118,8 +118,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 286,
       "min_rank": 311767,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -161,8 +161,8 @@
       "batch": "普通本科批",
       "min_score": 491,
       "min_rank": 44030,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -174,8 +174,8 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195879,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -189,8 +189,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 195997,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -221,6 +221,51 @@
       "note": "P5 大数据与会计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "辽宁理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 468,
+      "min_rank": 84091,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "辽宁理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 443,
+      "min_rank": 276368,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "辽宁理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 438,
+      "min_rank": 285192,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

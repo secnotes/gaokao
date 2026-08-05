@@ -3,7 +3,7 @@
   "school_name": "山东职业学院",
   "school_province": "山东",
   "tags": [],
-  "count": 240,
+  "count": 244,
   "records": [
     {
       "school_name": "山东职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 448,
       "min_rank": 51432,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 447,
       "min_rank": 198053,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -43,8 +43,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 443,
       "min_rank": 202434,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -794,6 +794,37 @@
     {
       "school_name": "山东职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 399,
+      "min_rank": 123824,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "山东职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 421,
+      "min_rank": 287416,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东职业学院",
+      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -1217,8 +1248,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 469,
       "min_rank": 48754,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1232,8 +1263,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 385,
       "min_rank": 92431,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1263,8 +1294,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 449,
       "min_rank": 206313,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1279,8 +1310,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 436,
       "min_rank": 221861,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1845,6 +1876,36 @@
       "note": "药品质量与安全(高职3+2贯通培养，衔接济宁学院生物制药专业)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "山东职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 448,
+      "min_rank": 107533,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 441,
+      "min_rank": 268080,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "山东职业学院",

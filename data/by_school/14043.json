@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 36,
+  "count": 41,
   "records": [
     {
       "school_name": "四川文化艺术学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 469,
       "min_rank": 42410,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 45259,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 351,
       "min_rank": 98543,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -60,8 +60,8 @@
       "batch": "普通本科批",
       "min_score": 476,
       "min_rank": 159857,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -75,8 +75,8 @@
       "batch": "普通本科批",
       "min_score": 471,
       "min_rank": 167026,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -92,6 +92,21 @@
       "note": "影视编导",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川文化艺术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 454,
+      "min_rank": 72444,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川文化艺术学院",
@@ -153,8 +168,8 @@
       "batch": "本科批",
       "min_score": 435,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -168,8 +183,8 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 39461,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -183,8 +198,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 236,
       "min_rank": 137383,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -198,8 +213,8 @@
       "batch": "普通本科批",
       "min_score": 481,
       "min_rank": 162801,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -214,8 +229,8 @@
       "batch": "普通本科批",
       "min_score": 476,
       "min_rank": 169103,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -229,8 +244,8 @@
       "batch": "普通本科批",
       "min_score": 473,
       "min_rank": 174277,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -315,6 +330,37 @@
       "fixes": []
     },
     {
+      "school_name": "四川文化艺术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 60633,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川文化艺术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 479,
+      "min_rank": 202006,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_name": "四川文化艺术学院（民办）",
       "year": 2025,
       "province": "河南",
@@ -367,8 +413,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 44842,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -380,8 +426,8 @@
       "batch": "普通本科批",
       "min_score": 470,
       "min_rank": 174763,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -395,8 +441,8 @@
       "batch": "普通本科批",
       "min_score": 458,
       "min_rank": 189038,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -505,6 +551,36 @@
       "note": "人工智能",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川文化艺术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 485,
+      "min_rank": 67625,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川文化艺术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 461,
+      "min_rank": 248909,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

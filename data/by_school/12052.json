@@ -3,7 +3,7 @@
   "school_name": "武汉船舶职业技术学院",
   "school_province": "湖北",
   "tags": [],
-  "count": 199,
+  "count": 202,
   "records": [
     {
       "school_name": "武汉船舶职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 381,
       "min_rank": 84750,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 420,
       "min_rank": 227874,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -372,6 +372,21 @@
       "note": "现代物流管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "武汉船舶职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 407,
+      "min_rank": 308534,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "武汉船舶职业技术学院",
@@ -1044,8 +1059,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 445,
       "min_rank": 60855,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1074,8 +1089,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 435,
       "min_rank": 223603,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -1471,6 +1486,36 @@
       "note": "商务数据分析与应用",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "武汉船舶职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 450,
+      "min_rank": 105785,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉船舶职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 421,
+      "min_rank": 297713,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "武汉船舶职业技术学院",

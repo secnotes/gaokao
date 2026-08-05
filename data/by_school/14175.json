@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 50,
+  "count": 56,
   "records": [
     {
       "school_name": "四川城市职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 223,
       "min_rank": 132819,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -31,8 +31,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 245,
       "min_rank": 309654,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -76,6 +76,67 @@
       "note": "口腔医学技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川城市职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 297,
+      "min_rank": 226240,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川城市职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 280,
+      "min_rank": 239333,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川城市职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 287,
+      "min_rank": 421854,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "四川城市职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 226,
+      "min_rank": 445650,
+      "major_group": "504",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川城市职业学院",
@@ -254,8 +315,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 207,
       "min_rank": null,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -282,8 +343,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 240,
       "min_rank": 318621,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -353,6 +414,36 @@
       "note": "口腔医学技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川城市职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 362,
+      "min_rank": 203345,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川城市职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 300,
+      "min_rank": 407308,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川城市职业学院",

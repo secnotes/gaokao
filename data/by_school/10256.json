@@ -3,7 +3,7 @@
   "school_name": "上海电力大学",
   "school_province": "上海",
   "tags": [],
-  "count": 112,
+  "count": 116,
   "records": [
     {
       "school_name": "上海电力大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 565,
       "min_rank": 9170,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 609,
       "min_rank": 20511,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -45,11 +45,42 @@
       "batch": "普通本科批",
       "min_score": 599,
       "min_rank": 25847,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "上海电力大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 603,
+      "min_rank": 19713,
+      "major_group": "202",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海电力大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 602,
+      "min_rank": null,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -359,8 +390,8 @@
       "batch": "本科批",
       "min_score": 613,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -375,8 +406,8 @@
       "batch": "本科批",
       "min_score": 607,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -390,8 +421,8 @@
       "batch": "普通本科批",
       "min_score": 570,
       "min_rank": 8507,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -405,8 +436,8 @@
       "batch": "普通本科批",
       "min_score": 611,
       "min_rank": 20164,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -421,8 +452,8 @@
       "batch": "普通本科批",
       "min_score": 600,
       "min_rank": 26776,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -622,6 +653,21 @@
       "note": "应用物理学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海电力大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 604,
+      "min_rank": 23867,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海电力大学",
@@ -960,8 +1006,8 @@
       "batch": "本科批",
       "min_score": 601,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -975,8 +1021,8 @@
       "batch": "普通本科批",
       "min_score": 575,
       "min_rank": 7604,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -988,8 +1034,8 @@
       "batch": "普通本科批",
       "min_score": 616,
       "min_rank": 19594,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1004,8 +1050,8 @@
       "batch": "普通本科批",
       "min_score": 603,
       "min_rank": 26844,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1205,6 +1251,21 @@
       "note": "电气工程及其自动化(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海电力大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 606,
+      "min_rank": 25447,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海电力大学",
@@ -1487,8 +1548,8 @@
       "batch": "本科批",
       "min_score": 604,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 62,
+  "count": 66,
   "records": [
     {
       "school_name": "石家庄科技信息职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 275,
       "min_rank": 122104,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 345,
       "min_rank": 281744,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -248,6 +248,37 @@
     {
       "school_name": "石家庄科技信息职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 323,
+      "min_rank": 203544,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "石家庄科技信息职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 352,
+      "min_rank": 373421,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "石家庄科技信息职业学院",
+      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -370,8 +401,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 254,
       "min_rank": 134693,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -385,8 +416,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 266,
       "min_rank": 315457,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -560,6 +591,36 @@
       "note": "B 智能互联网络技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "石家庄科技信息职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 371,
+      "min_rank": 193911,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "石家庄科技信息职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 307,
+      "min_rank": 403341,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "石家庄科技信息职业学院",

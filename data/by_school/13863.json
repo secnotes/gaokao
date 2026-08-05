@@ -3,7 +3,7 @@
   "school_name": "天津铁道职业技术学院",
   "school_province": "天津",
   "tags": [],
-  "count": 108,
+  "count": 112,
   "records": [
     {
       "school_name": "天津铁道职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 417,
       "min_rank": 66399,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 439,
       "min_rank": 207627,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -257,6 +257,37 @@
     {
       "school_name": "天津铁道职业技术学院",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 409,
+      "min_rank": 114325,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津铁道职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 413,
+      "min_rank": 300373,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "天津铁道职业技术学院",
+      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -392,8 +423,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 453,
       "min_rank": 56583,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -407,8 +438,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 448,
       "min_rank": 208242,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -712,6 +743,37 @@
       "note": "铁道机车车辆制造与维护",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "天津铁道职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 455,
+      "min_rank": 100370,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "天津铁道职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 403,
+      "min_rank": 320931,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "天津铁道职业技术学院",

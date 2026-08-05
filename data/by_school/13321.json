@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 166,
+  "count": 168,
   "records": [
     {
       "school_name": "青岛求实职业技术学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 237,
       "min_rank": 130726,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 297,
       "min_rank": 299063,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -545,6 +545,21 @@
     {
       "school_name": "青岛求实职业技术学院",
       "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 359,
+      "min_rank": 366884,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "青岛求实职业技术学院",
+      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -758,8 +773,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 243,
       "min_rank": 136261,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -773,8 +788,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 242,
       "min_rank": 318427,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1362,6 +1377,21 @@
       "note": "A2 人力资源管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "青岛求实职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 251,
+      "min_rank": 428245,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "青岛求实职业技术学院",

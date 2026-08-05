@@ -3,7 +3,7 @@
   "school_name": "吉林铁道职业技术学院",
   "school_province": "吉林",
   "tags": [],
-  "count": 148,
+  "count": 151,
   "records": [
     {
       "school_name": "吉林铁道职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 409,
       "min_rank": 70456,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 437,
       "min_rank": 210261,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -681,8 +681,8 @@
       "batch": "普通本科批",
       "min_score": 514,
       "min_rank": 113770,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -696,8 +696,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 452,
       "min_rank": 202002,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -923,6 +923,36 @@
       "note": "建筑工程技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "吉林铁道职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 458,
+      "min_rank": 97835,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林铁道职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 384,
+      "min_rank": 342200,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "吉林铁道职业技术大学",
@@ -1415,8 +1445,8 @@
       "batch": "普通本科批",
       "min_score": 518,
       "min_rank": null,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1428,8 +1458,8 @@
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 146707,
-      "major_group": "002",
-      "note": "不限（中外合作办学）",
+      "major_group": "002 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1890,6 +1920,21 @@
       "note": "铁路物流管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "吉林铁道职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 529,
+      "min_rank": 127958,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "吉林铁道职业技术大学",

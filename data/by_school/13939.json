@@ -3,7 +3,7 @@
   "school_name": "湖南水利水电职业技术学院",
   "school_province": "湖南",
   "tags": [],
-  "count": 36,
+  "count": 40,
   "records": [
     {
       "school_name": "湖南水利水电职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 349,
       "min_rank": 99188,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 405,
       "min_rank": 242086,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -71,6 +71,37 @@
       "note": "水利工程",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "湖南水利水电职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 367,
+      "min_rank": 158163,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖南水利水电职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 384,
+      "min_rank": 339481,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "湖南水利水电职业技术学院",
@@ -210,8 +241,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 399,
       "min_rank": 85365,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -225,8 +256,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 420,
       "min_rank": 238740,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -270,6 +301,36 @@
       "note": "水利工程",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "湖南水利水电职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 419,
+      "min_rank": 139742,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖南水利水电职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 366,
+      "min_rank": 359786,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "湖南水利水电职业技术学院",

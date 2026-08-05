@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 43,
+  "count": 47,
   "records": [
     {
       "school_name": "重庆智能工程职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 217,
       "min_rank": 133633,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -90,6 +90,37 @@
     {
       "school_name": "重庆智能工程职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 323,
+      "min_rank": 202974,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆智能工程职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 328,
+      "min_rank": 394354,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "重庆智能工程职业学院",
+      "year": 2024,
       "province": "湖北",
       "category": "历史类",
       "batch": "高职高专普通批",
@@ -147,8 +178,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 326,
       "min_rank": 300170,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -205,6 +236,37 @@
       "note": "医学检验技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "重庆智能工程职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 376,
+      "min_rank": 187975,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "重庆智能工程职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 336,
+      "min_rank": 384470,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "重庆智能工程职业学院",

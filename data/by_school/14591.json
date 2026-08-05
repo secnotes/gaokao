@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 83,
+  "count": 86,
   "records": [
     {
       "school_name": "武汉光谷职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 233,
       "min_rank": 131296,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 291,
       "min_rank": 300762,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -235,6 +235,21 @@
     {
       "school_name": "武汉光谷职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 327,
+      "min_rank": 199779,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉光谷职业学院",
+      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -422,8 +437,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 280,
       "min_rank": 130057,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -437,8 +452,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 291,
       "min_rank": 310753,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -664,6 +679,36 @@
       "note": "K 医学美容技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "武汉光谷职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 384,
+      "min_rank": 179504,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉光谷职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 354,
+      "min_rank": 370712,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "武汉光谷职业学院",

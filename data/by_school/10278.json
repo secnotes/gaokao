@@ -5,7 +5,7 @@
   "tags": [
     "双一流"
   ],
-  "count": 4,
+  "count": 7,
   "records": [
     {
       "school_name": "上海音乐学院",
@@ -15,11 +15,26 @@
       "batch": "普通本科批",
       "min_score": 578,
       "min_rank": 6758,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "上海音乐学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 560,
+      "min_rank": 11225,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -37,14 +52,29 @@
     },
     {
       "school_name": "上海音乐学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 574,
+      "min_rank": 13330,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海音乐学院",
       "year": 2026,
       "province": "安徽",
       "category": "历史类",
       "batch": "普通本科批",
       "min_score": 563,
       "min_rank": 10753,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -62,6 +92,21 @@
       "note": "艺术管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海音乐学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 562,
+      "min_rank": 14145,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

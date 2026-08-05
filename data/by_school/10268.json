@@ -5,7 +5,7 @@
   "tags": [
     "双一流"
   ],
-  "count": 69,
+  "count": 70,
   "records": [
     {
       "school_name": "上海中医药大学",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 598,
       "min_rank": 26551,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 583,
       "min_rank": 36391,
-      "major_group": "004",
-      "note": "化学（中外合作办学）",
+      "major_group": "004 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -213,8 +213,8 @@
       "batch": "本科批",
       "min_score": 636,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -228,8 +228,8 @@
       "batch": "本科批",
       "min_score": 588,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -244,8 +244,8 @@
       "batch": "普通本科批",
       "min_score": 579,
       "min_rank": 6745,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -611,8 +611,8 @@
       "batch": "本科批",
       "min_score": 632,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -626,8 +626,8 @@
       "batch": "本科批",
       "min_score": 575,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -698,6 +698,21 @@
       "note": "中医学(5+3一体化针推骨伤英语方向)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海中医药大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 629,
+      "min_rank": 10915,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海中医药大学",
@@ -932,8 +947,8 @@
       "batch": "本科批",
       "min_score": 619,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

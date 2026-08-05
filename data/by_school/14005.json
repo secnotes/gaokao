@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 27,
+  "count": 28,
   "records": [
     {
       "school_name": "四川华新现代职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 250,
       "min_rank": 308950,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -86,6 +86,21 @@
       "note": "烹饪工艺与营养",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川华新现代职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 339,
+      "min_rank": 385337,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川华新现代职业学院",
@@ -186,8 +201,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 244,
       "min_rank": 318244,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"

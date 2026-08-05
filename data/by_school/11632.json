@@ -3,7 +3,7 @@
   "school_name": "沈阳工程学院",
   "school_province": "辽宁",
   "tags": [],
-  "count": 61,
+  "count": 65,
   "records": [
     {
       "school_name": "沈阳工程学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 561,
       "min_rank": 54285,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -56,6 +56,21 @@
       "note": "工业过程自动化技术(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "沈阳工程学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 560,
+      "min_rank": 58033,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "沈阳工程学院",
@@ -169,8 +184,8 @@
       "batch": "本科批",
       "min_score": 573,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -223,8 +238,8 @@
       "batch": "普通本科批",
       "min_score": 564,
       "min_rank": 55319,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -333,6 +348,21 @@
       "note": "工业过程自动化技术(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "沈阳工程学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 566,
+      "min_rank": 60351,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "沈阳工程学院",
@@ -521,8 +551,8 @@
       "batch": "本科批",
       "min_score": 557,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -575,8 +605,8 @@
       "batch": "普通本科批",
       "min_score": 576,
       "min_rank": 47048,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -590,8 +620,8 @@
       "batch": "普通本科批",
       "min_score": 565,
       "min_rank": null,
-      "major_group": "002",
-      "note": "化学（中外合作办学）",
+      "major_group": "002 化学",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -688,6 +718,36 @@
       "note": "P1 发电厂及电力系统(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "沈阳工程学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 570,
+      "min_rank": 64450,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "沈阳工程学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 549,
+      "min_rank": 93881,
+      "major_group": "202",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "沈阳工程学院",
@@ -801,8 +861,8 @@
       "batch": "本科批",
       "min_score": 577,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -817,8 +877,8 @@
       "batch": "本科批",
       "min_score": 564,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

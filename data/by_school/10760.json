@@ -3,7 +3,7 @@
   "school_name": "新疆医科大学",
   "school_province": "新疆",
   "tags": [],
-  "count": 159,
+  "count": 170,
   "records": [
     {
       "school_name": "新疆医科大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 568,
       "min_rank": 47408,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -26,8 +26,8 @@
       "batch": "普通本科批",
       "min_score": 529,
       "min_rank": 87476,
-      "major_group": "004",
-      "note": "化学+生物",
+      "major_group": "004 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -41,8 +41,8 @@
       "batch": "普通本科批",
       "min_score": 507,
       "min_rank": 115717,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -54,8 +54,8 @@
       "batch": "普通本科批",
       "min_score": 488,
       "min_rank": 143213,
-      "major_group": "005",
-      "note": "化学+生物",
+      "major_group": "005 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -70,11 +70,42 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 145259,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 511,
+      "min_rank": 129079,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 507,
+      "min_rank": 135929,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -423,8 +454,8 @@
       "batch": "本科批",
       "min_score": 528,
       "min_rank": null,
-      "major_group": "516",
-      "note": "化学+生物",
+      "major_group": "516 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -438,8 +469,8 @@
       "batch": "本科批",
       "min_score": 524,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -468,8 +499,8 @@
       "batch": "普通本科批",
       "min_score": 501,
       "min_rank": 132876,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -483,8 +514,8 @@
       "batch": "普通本科批",
       "min_score": 498,
       "min_rank": 137255,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -496,8 +527,8 @@
       "batch": "普通本科批",
       "min_score": 496,
       "min_rank": 139985,
-      "major_group": "003",
-      "note": "化学+生物",
+      "major_group": "003 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -512,8 +543,8 @@
       "batch": "普通本科批",
       "min_score": 493,
       "min_rank": 144301,
-      "major_group": "004",
-      "note": "化学+生物",
+      "major_group": "004 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -870,6 +901,51 @@
       "note": "眼视光医学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 538,
+      "min_rank": 99893,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 514,
+      "min_rank": 138800,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": 184569,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "新疆医科大学",
@@ -1264,8 +1340,8 @@
       "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1279,8 +1355,8 @@
       "batch": "本科批",
       "min_score": 495,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1294,8 +1370,8 @@
       "batch": "本科批",
       "min_score": 474,
       "min_rank": null,
-      "major_group": "516",
-      "note": "化学+生物",
+      "major_group": "516 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1309,8 +1385,8 @@
       "batch": "普通本科批",
       "min_score": 519,
       "min_rank": 110765,
-      "major_group": "003",
-      "note": "化学+生物",
+      "major_group": "003 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1325,8 +1401,8 @@
       "batch": "普通本科批",
       "min_score": 514,
       "min_rank": 117406,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1338,8 +1414,8 @@
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 146599,
-      "major_group": "004",
-      "note": "化学+生物",
+      "major_group": "004 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1752,6 +1828,96 @@
     {
       "school_name": "新疆医科大学",
       "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 529,
+      "min_rank": 128512,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 525,
+      "min_rank": 135853,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 180672,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 188663,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 492,
+      "min_rank": 194722,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 196152,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆医科大学",
+      "year": 2026,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
@@ -2082,8 +2248,8 @@
       "batch": "本科批",
       "min_score": 515,
       "min_rank": null,
-      "major_group": "516",
-      "note": "化学+生物",
+      "major_group": "516 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2097,8 +2263,8 @@
       "batch": "本科批",
       "min_score": 509,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2112,8 +2278,8 @@
       "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

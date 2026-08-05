@@ -3,7 +3,7 @@
   "school_name": "江苏食品药品职业技术学院",
   "school_province": "江苏",
   "tags": [],
-  "count": 68,
+  "count": 73,
   "records": [
     {
       "school_name": "江苏食品药品职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 398,
       "min_rank": 76186,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 416,
       "min_rank": 231886,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -110,6 +110,52 @@
       "note": "护理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江苏食品药品职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 384,
+      "min_rank": null,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "江苏食品药品职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 348,
+      "min_rank": 178281,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "江苏食品药品职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 393,
+      "min_rank": null,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "江苏食品药品职业技术学院",
@@ -470,8 +516,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 434,
       "min_rank": 66711,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -485,8 +531,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 425,
       "min_rank": 233737,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -543,6 +589,36 @@
       "note": "护理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江苏食品药品职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 439,
+      "min_rank": 117691,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "江苏食品药品职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 377,
+      "min_rank": 349871,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "江苏食品药品职业技术学院",

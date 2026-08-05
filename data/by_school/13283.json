@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 125,
+  "count": 134,
   "records": [
     {
       "school_name": "浙江农林大学暨阳学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 487,
       "min_rank": 144731,
-      "major_group": "005",
-      "note": "生物",
+      "major_group": "005 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 148143,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -43,8 +43,8 @@
       "batch": "普通本科批",
       "min_score": 482,
       "min_rank": 152185,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -56,8 +56,8 @@
       "batch": "普通本科批",
       "min_score": 481,
       "min_rank": 152717,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
@@ -71,8 +71,8 @@
       "batch": "普通本科批",
       "min_score": 475,
       "min_rank": 161833,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
@@ -463,8 +463,8 @@
       "batch": "本科批",
       "min_score": 483,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -478,8 +478,8 @@
       "batch": "普通本科批",
       "min_score": 495,
       "min_rank": 35352,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -493,8 +493,8 @@
       "batch": "普通本科批",
       "min_score": 484,
       "min_rank": 157859,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -509,8 +509,8 @@
       "batch": "普通本科批",
       "min_score": 481,
       "min_rank": 162501,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -524,8 +524,8 @@
       "batch": "普通本科批",
       "min_score": 478,
       "min_rank": 167279,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -554,8 +554,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 168736,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -571,8 +571,8 @@
       "batch": "普通本科批",
       "min_score": 476,
       "min_rank": 169637,
-      "major_group": "005",
-      "note": "生物",
+      "major_group": "005 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -604,6 +604,82 @@
       "note": "计算机科学与技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 55839,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": 184462,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 471,
+      "min_rank": 217599,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 470,
+      "min_rank": 218044,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 467,
+      "min_rank": 224193,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "浙江农林大学暨阳学院",
@@ -1102,8 +1178,8 @@
       "batch": "本科批",
       "min_score": 475,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1117,8 +1193,8 @@
       "batch": "本科批",
       "min_score": 472,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1132,8 +1208,8 @@
       "batch": "普通本科批",
       "min_score": 510,
       "min_rank": 33367,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1147,8 +1223,8 @@
       "batch": "普通本科批",
       "min_score": 484,
       "min_rank": 157663,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1162,8 +1238,8 @@
       "batch": "普通本科批",
       "min_score": 478,
       "min_rank": 164897,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1175,8 +1251,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 166001,
-      "major_group": "006",
-      "note": "化学",
+      "major_group": "006 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1190,8 +1266,8 @@
       "batch": "普通本科批",
       "min_score": 476,
       "min_rank": 167380,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
@@ -1205,8 +1281,8 @@
       "batch": "普通本科批",
       "min_score": 476,
       "min_rank": 167388,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1218,8 +1294,8 @@
       "batch": "普通本科批",
       "min_score": 475,
       "min_rank": 169368,
-      "major_group": "007",
-      "note": "化学",
+      "major_group": "007 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1231,8 +1307,8 @@
       "batch": "普通本科批",
       "min_score": 472,
       "min_rank": 172073,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -1247,8 +1323,8 @@
       "batch": "普通本科批",
       "min_score": 471,
       "min_rank": 174168,
-      "major_group": "008",
-      "note": "生物",
+      "major_group": "008 生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1280,6 +1356,67 @@
       "note": "法学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 55951,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 483,
+      "min_rank": 210109,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 481,
+      "min_rank": 213443,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江农林大学暨阳学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 475,
+      "min_rank": 224142,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "浙江农林大学暨阳学院",
@@ -1685,8 +1822,8 @@
       "batch": "本科批",
       "min_score": 487,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -1701,8 +1838,8 @@
       "batch": "本科批",
       "min_score": 481,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

@@ -3,7 +3,7 @@
   "school_name": "重庆航天职业技术学院",
   "school_province": "重庆",
   "tags": [],
-  "count": 10,
+  "count": 14,
   "records": [
     {
       "school_name": "重庆航天职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 379,
       "min_rank": 85498,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -33,6 +33,37 @@
       "origin": "cleaned",
       "fixes": [
         "major_group:missing"
+      ]
+    },
+    {
+      "school_name": "重庆航天职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 416,
+      "min_rank": 107493,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆航天职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 442,
+      "min_rank": 252583,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -69,8 +100,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 416,
       "min_rank": 76414,
-      "major_group": null,
-      "note": "不限",
+      "major_group": "None 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -86,8 +117,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 416,
       "min_rank": 76414,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -102,11 +133,41 @@
       "batch": "普通高职（专科）批",
       "min_score": 445,
       "min_rank": 210902,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "重庆航天职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 475,
+      "min_rank": 80518,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆航天职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 465,
+      "min_rank": 227390,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {

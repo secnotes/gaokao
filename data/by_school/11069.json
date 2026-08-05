@@ -3,7 +3,7 @@
   "school_name": "开封大学",
   "school_province": "河南",
   "tags": [],
-  "count": 24,
+  "count": 25,
   "records": [
     {
       "school_name": "开封大学",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 436,
       "min_rank": 57245,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 458,
       "min_rank": 183985,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -147,8 +147,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 462,
       "min_rank": 51905,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -162,8 +162,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 459,
       "min_rank": 53850,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -177,8 +177,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 459,
       "min_rank": 193780,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -194,6 +194,21 @@
       "note": "C 应用化工技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "开封大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 482,
+      "min_rank": 197849,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "开封大学",

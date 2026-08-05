@@ -3,7 +3,7 @@
   "school_name": "辽宁铁道职业技术学院",
   "school_province": "辽宁",
   "tags": [],
-  "count": 72,
+  "count": 73,
   "records": [
     {
       "school_name": "辽宁铁道职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 433,
       "min_rank": 214760,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -314,8 +314,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 440,
       "min_rank": 217497,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -554,6 +554,21 @@
       "note": "机电一体化技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "辽宁铁道职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 397,
+      "min_rank": 327689,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "辽宁铁道职业技术学院",

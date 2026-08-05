@@ -3,7 +3,7 @@
   "school_name": "哈尔滨职业技术大学",
   "school_province": "黑龙江",
   "tags": [],
-  "count": 45,
+  "count": 50,
   "records": [
     {
       "school_name": "哈尔滨职业技术大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 478,
       "min_rank": 38383,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 322,
       "min_rank": 109259,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -43,8 +43,8 @@
       "batch": "普通本科批",
       "min_score": 481,
       "min_rank": 152503,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -58,8 +58,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 391,
       "min_rank": 252783,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -183,6 +183,37 @@
     {
       "school_name": "哈尔滨职业技术大学",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 363,
+      "min_rank": 161960,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 396,
+      "min_rank": null,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "哈尔滨职业技术大学",
+      "year": 2024,
       "province": "湖北",
       "category": "历史类",
       "batch": "高职高专普通批",
@@ -214,8 +245,8 @@
       "batch": "普通本科批",
       "min_score": 501,
       "min_rank": 32745,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -229,8 +260,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 148855,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -244,8 +275,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 428,
       "min_rank": 230651,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -341,6 +372,36 @@
       "note": "新能源汽车技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 175655,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 399,
+      "min_rank": 326316,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "哈尔滨职业技术大学",
@@ -441,8 +502,8 @@
       "batch": "本科批",
       "min_score": 485,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -456,8 +517,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 150380,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -514,6 +575,21 @@
       "note": "软件技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 191690,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "哈尔滨职业技术大学",
@@ -601,8 +677,8 @@
       "batch": "本科批",
       "min_score": 497,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

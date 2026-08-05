@@ -3,7 +3,7 @@
   "school_name": "上海戏剧学院",
   "school_province": "上海",
   "tags": [],
-  "count": 16,
+  "count": 18,
   "records": [
     {
       "school_name": "上海戏剧学院",
@@ -13,11 +13,26 @@
       "batch": "普通本科批",
       "min_score": 570,
       "min_rank": 8085,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "上海戏剧学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 561,
+      "min_rank": 10922,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -132,8 +147,8 @@
       "batch": "普通本科批",
       "min_score": 574,
       "min_rank": 7723,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -214,6 +229,21 @@
       "note": "影视摄影与制作",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "上海戏剧学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 562,
+      "min_rank": 14402,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

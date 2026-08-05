@@ -3,7 +3,7 @@
   "school_name": "成都航空职业技术学院",
   "school_province": "四川",
   "tags": [],
-  "count": 83,
+  "count": 88,
   "records": [
     {
       "school_name": "成都航空职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 468,
       "min_rank": 171749,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -46,6 +46,37 @@
       "note": "空中乘务",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "成都航空职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 428,
+      "min_rank": 95547,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "成都航空职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 458,
+      "min_rank": 223371,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "成都航空职业技术学院",
@@ -159,8 +190,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 458,
       "min_rank": 53930,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -174,8 +205,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 477,
       "min_rank": 168621,
-      "major_group": "051",
-      "note": "不限",
+      "major_group": "051 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -189,8 +220,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 463,
       "min_rank": 188350,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -377,6 +408,36 @@
       "note": "空中乘务",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "成都航空职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 486,
+      "min_rank": 70108,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "成都航空职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 458,
+      "min_rank": 239062,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "成都航空职业技术大学",
@@ -1031,6 +1092,21 @@
     {
       "school_name": "成都航空职业技术大学",
       "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 518,
+      "min_rank": 148446,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "成都航空职业技术大学",
+      "year": 2026,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
@@ -1088,8 +1164,8 @@
       "batch": "本科批",
       "min_score": 533,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

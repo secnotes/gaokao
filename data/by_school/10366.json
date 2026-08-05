@@ -3,7 +3,7 @@
   "school_name": "安徽医科大学",
   "school_province": "安徽",
   "tags": [],
-  "count": 108,
+  "count": 114,
   "records": [
     {
       "school_name": "安徽医科大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 551,
       "min_rank": 12419,
-      "major_group": "005",
-      "note": "不限",
+      "major_group": "005 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 517,
       "min_rank": 22866,
-      "major_group": "006",
-      "note": "不限",
+      "major_group": "006 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -44,8 +44,8 @@
       "batch": "普通本科批",
       "min_score": 478,
       "min_rank": 38292,
-      "major_group": null,
-      "note": "化学",
+      "major_group": "None 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group:missing"
@@ -59,8 +59,8 @@
       "batch": "普通本科批",
       "min_score": 478,
       "min_rank": 38292,
-      "major_group": "007",
-      "note": "化学",
+      "major_group": "007 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -74,8 +74,8 @@
       "batch": "普通本科批",
       "min_score": 629,
       "min_rank": 11626,
-      "major_group": "008",
-      "note": "化学",
+      "major_group": "008 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -87,8 +87,8 @@
       "batch": "普通本科批",
       "min_score": 539,
       "min_rank": 76174,
-      "major_group": "009",
-      "note": "化学",
+      "major_group": "009 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -100,8 +100,8 @@
       "batch": "普通本科批",
       "min_score": 533,
       "min_rank": 82423,
-      "major_group": "006",
-      "note": "不限",
+      "major_group": "006 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -115,8 +115,8 @@
       "batch": "普通本科批",
       "min_score": 527,
       "min_rank": 90099,
-      "major_group": "010",
-      "note": "化学",
+      "major_group": "010 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -130,12 +130,42 @@
       "batch": "普通本科批",
       "min_score": 519,
       "min_rank": 100510,
-      "major_group": null,
-      "note": "不限（中外合作办学）",
+      "major_group": "None 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group:missing",
         "note"
+      ]
+    },
+    {
+      "school_name": "安徽医科大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 35940,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "安徽医科大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 530,
+      "min_rank": 98343,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -276,8 +306,8 @@
       "batch": "本科批",
       "min_score": 493,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch",
@@ -292,8 +322,8 @@
       "batch": "本科批",
       "min_score": 586,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -323,8 +353,8 @@
       "batch": "普通本科批",
       "min_score": 553,
       "min_rank": 12895,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -338,8 +368,8 @@
       "batch": "普通本科批",
       "min_score": 525,
       "min_rank": 22340,
-      "major_group": "004",
-      "note": "不限（中外合作办学）",
+      "major_group": "004 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -354,8 +384,8 @@
       "batch": "普通本科批",
       "min_score": 626,
       "min_rank": 12174,
-      "major_group": "008",
-      "note": "化学",
+      "major_group": "008 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -369,8 +399,8 @@
       "batch": "普通本科批",
       "min_score": 622,
       "min_rank": 14105,
-      "major_group": "009",
-      "note": "化学",
+      "major_group": "009 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -384,8 +414,8 @@
       "batch": "普通本科批",
       "min_score": 606,
       "min_rank": 23187,
-      "major_group": "011",
-      "note": "化学",
+      "major_group": "011 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -400,8 +430,8 @@
       "batch": "普通本科批",
       "min_score": 593,
       "min_rank": 31694,
-      "major_group": "010",
-      "note": "化学",
+      "major_group": "010 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -415,8 +445,8 @@
       "batch": "普通本科批",
       "min_score": 579,
       "min_rank": 41895,
-      "major_group": "012",
-      "note": "化学",
+      "major_group": "012 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -430,8 +460,8 @@
       "batch": "普通本科批",
       "min_score": 535,
       "min_rank": 86735,
-      "major_group": "013",
-      "note": "化学",
+      "major_group": "013 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -443,8 +473,8 @@
       "batch": "普通本科批",
       "min_score": 531,
       "min_rank": 92262,
-      "major_group": "006",
-      "note": "不限",
+      "major_group": "006 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -458,8 +488,8 @@
       "batch": "普通本科批",
       "min_score": 526,
       "min_rank": 98092,
-      "major_group": "014",
-      "note": "化学",
+      "major_group": "014 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -473,8 +503,8 @@
       "batch": "普通本科批",
       "min_score": 515,
       "min_rank": 112439,
-      "major_group": null,
-      "note": "不限（中外合作办学）",
+      "major_group": "None 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group:missing",
@@ -584,6 +614,36 @@
       "note": "健康服务与管理(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "安徽医科大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 533,
+      "min_rank": 107496,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "安徽医科大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 526,
+      "min_rank": 118876,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "安徽医科大学",
@@ -928,8 +988,8 @@
       "batch": "本科批",
       "min_score": 523,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -943,8 +1003,8 @@
       "batch": "本科批",
       "min_score": 517,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -958,8 +1018,8 @@
       "batch": "普通本科批",
       "min_score": 556,
       "min_rank": 12811,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -973,8 +1033,8 @@
       "batch": "普通本科批",
       "min_score": 532,
       "min_rank": 22170,
-      "major_group": "004",
-      "note": "不限（中外合作办学）",
+      "major_group": "004 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -989,8 +1049,8 @@
       "batch": "普通本科批",
       "min_score": 621,
       "min_rank": 16791,
-      "major_group": "013",
-      "note": "化学",
+      "major_group": "013 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1004,8 +1064,8 @@
       "batch": "普通本科批",
       "min_score": 619,
       "min_rank": 18216,
-      "major_group": "011",
-      "note": "化学",
+      "major_group": "011 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1017,8 +1077,8 @@
       "batch": "普通本科批",
       "min_score": 611,
       "min_rank": 22410,
-      "major_group": "012",
-      "note": "化学",
+      "major_group": "012 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1032,8 +1092,8 @@
       "batch": "普通本科批",
       "min_score": 601,
       "min_rank": 28281,
-      "major_group": "015",
-      "note": "化学",
+      "major_group": "015 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1047,8 +1107,8 @@
       "batch": "普通本科批",
       "min_score": 581,
       "min_rank": 42899,
-      "major_group": "014",
-      "note": "化学",
+      "major_group": "014 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1062,8 +1122,8 @@
       "batch": "普通本科批",
       "min_score": 571,
       "min_rank": 51648,
-      "major_group": "016",
-      "note": "化学",
+      "major_group": "016 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1075,8 +1135,8 @@
       "batch": "普通本科批",
       "min_score": 530,
       "min_rank": 96860,
-      "major_group": "009",
-      "note": "不限",
+      "major_group": "009 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1090,8 +1150,8 @@
       "batch": "普通本科批",
       "min_score": 526,
       "min_rank": 101954,
-      "major_group": "017",
-      "note": "化学",
+      "major_group": "017 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1103,8 +1163,8 @@
       "batch": "普通本科批",
       "min_score": 524,
       "min_rank": 103998,
-      "major_group": "018",
-      "note": "化学",
+      "major_group": "018 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1116,8 +1176,8 @@
       "batch": "普通本科批",
       "min_score": 517,
       "min_rank": 113116,
-      "major_group": "010",
-      "note": "不限（中外合作办学）",
+      "major_group": "010 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -1253,6 +1313,36 @@
       "note": "运动康复",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "安徽医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 553,
+      "min_rank": 88246,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "安徽医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 549,
+      "min_rank": 94409,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "安徽医科大学",
@@ -1483,8 +1573,8 @@
       "batch": "本科批",
       "min_score": 519,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

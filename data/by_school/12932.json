@@ -3,7 +3,7 @@
   "school_name": "江西旅游商贸职业学院",
   "school_province": "江西",
   "tags": [],
-  "count": 36,
+  "count": 40,
   "records": [
     {
       "school_name": "江西旅游商贸职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 286,
       "min_rank": 119195,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 379,
       "min_rank": 261930,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -87,6 +87,37 @@
       "note": "软件技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江西旅游商贸职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 359,
+      "min_rank": 166371,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "江西旅游商贸职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 372,
+      "min_rank": 353139,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "江西旅游商贸职业学院",
@@ -226,8 +257,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 359,
       "min_rank": 105558,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -241,8 +272,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 413,
       "min_rank": 245985,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -260,6 +291,36 @@
       "note": "RB 空中乘务",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江西旅游商贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 409,
+      "min_rank": 150898,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "江西旅游商贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 361,
+      "min_rank": 364231,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "江西旅游商贸职业学院",

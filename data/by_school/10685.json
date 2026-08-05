@@ -3,7 +3,7 @@
   "school_name": "普洱学院",
   "school_province": "云南",
   "tags": [],
-  "count": 37,
+  "count": 39,
   "records": [
     {
       "school_name": "普洱学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 501,
       "min_rank": 28957,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -29,8 +29,8 @@
       "batch": "普通本科批",
       "min_score": 499,
       "min_rank": 29665,
-      "major_group": "002",
-      "note": "思想政治",
+      "major_group": "002 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
@@ -44,8 +44,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 140782,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -57,8 +57,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 141988,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
@@ -163,8 +163,8 @@
       "batch": "本科批",
       "min_score": 501,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -178,8 +178,8 @@
       "batch": "普通本科批",
       "min_score": 488,
       "min_rank": 151542,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -223,6 +223,21 @@
       "note": "中药资源与开发",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "普洱学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 173276,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "普洱学院",
@@ -325,8 +340,8 @@
       "batch": "本科批",
       "min_score": 488,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -340,8 +355,8 @@
       "batch": "普通本科批",
       "min_score": 511,
       "min_rank": 32534,
-      "major_group": "002",
-      "note": "思想政治",
+      "major_group": "002 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -355,8 +370,8 @@
       "batch": "普通本科批",
       "min_score": 510,
       "min_rank": 33141,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -370,8 +385,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 151313,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -386,8 +401,8 @@
       "batch": "普通本科批",
       "min_score": 488,
       "min_rank": 152559,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -402,8 +417,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 156342,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -434,6 +449,22 @@
       "note": "J 烹饪与营养教育",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "普洱学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 189471,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "普洱学院",
@@ -508,8 +539,8 @@
       "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

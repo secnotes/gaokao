@@ -3,7 +3,7 @@
   "school_name": "新疆艺术学院",
   "school_province": "新疆",
   "tags": [],
-  "count": 17,
+  "count": 23,
   "records": [
     {
       "school_name": "新疆艺术学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 480,
       "min_rank": 37776,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,11 +28,41 @@
       "batch": "普通本科批",
       "min_score": 481,
       "min_rank": 152936,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "新疆艺术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 486,
+      "min_rank": 48439,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆艺术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 486,
+      "min_rank": 172710,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -69,8 +99,8 @@
       "batch": "普通本科批",
       "min_score": 498,
       "min_rank": 34049,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -82,8 +112,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 156325,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -127,6 +157,36 @@
       "note": "Y0戏剧影视文学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "新疆艺术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 514,
+      "min_rank": 47038,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆艺术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 488,
+      "min_rank": 185793,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "新疆艺术学院",
@@ -177,8 +237,8 @@
       "batch": "普通本科批",
       "min_score": 508,
       "min_rank": 34002,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -192,8 +252,8 @@
       "batch": "普通本科批",
       "min_score": 481,
       "min_rank": 161689,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -211,6 +271,37 @@
       "note": "P0 非物质文化遗产保护",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "新疆艺术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 49473,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "新疆艺术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 484,
+      "min_rank": 209523,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "新疆艺术学院",

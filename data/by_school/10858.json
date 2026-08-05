@@ -3,7 +3,7 @@
   "school_name": "北京电子科技职业学院",
   "school_province": "北京",
   "tags": [],
-  "count": 59,
+  "count": 62,
   "records": [
     {
       "school_name": "北京电子科技职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 444,
       "min_rank": 53380,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 459,
       "min_rank": 182892,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -264,8 +264,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 472,
       "min_rank": 46797,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -279,8 +279,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 475,
       "min_rank": 171627,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -523,6 +523,21 @@
     {
       "school_name": "北京科技职业大学",
       "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 536,
+      "min_rank": 102763,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京科技职业大学",
+      "year": 2025,
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第一段",
@@ -740,6 +755,36 @@
       "note": "展示艺术设计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "北京科技职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 543,
+      "min_rank": 103966,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京科技职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 542,
+      "min_rank": 106068,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "北京科技职业大学",

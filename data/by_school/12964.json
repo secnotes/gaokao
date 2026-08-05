@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 53,
+  "count": 57,
   "records": [
     {
       "school_name": "四川国际标榜职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 287,
       "min_rank": 119005,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 340,
       "min_rank": 283923,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 322,
       "min_rank": 291299,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -60,8 +60,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 309,
       "min_rank": 295808,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -131,6 +131,36 @@
       "note": "烹饪工艺与营养",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川国际标榜职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 305,
+      "min_rank": 219772,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川国际标榜职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 346,
+      "min_rank": 379265,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川国际标榜职业学院",
@@ -309,8 +339,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 247,
       "min_rank": 135682,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -324,8 +354,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 301,
       "min_rank": 308080,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -419,6 +449,37 @@
       "note": "YH 人工智能技术应用",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川国际标榜职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 345,
+      "min_rank": 220084,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "四川国际标榜职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 301,
+      "min_rank": 406474,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川国际标榜职业学院",

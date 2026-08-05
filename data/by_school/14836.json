@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 63,
+  "count": 66,
   "records": [
     {
       "school_name": "遂宁职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 213,
       "min_rank": 134147,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 212,
       "min_rank": 134174,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 201,
       "min_rank": 313354,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -130,6 +130,38 @@
       "note": "电子信息工程技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "遂宁职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 313,
+      "min_rank": 212517,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "遂宁职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 317,
+      "min_rank": null,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "遂宁职业学院",
@@ -412,8 +444,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 305,
       "min_rank": 306960,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -535,6 +567,21 @@
       "note": "无人机应用技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "遂宁职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 310,
+      "min_rank": 401173,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "遂宁职业学院",

@@ -3,7 +3,7 @@
   "school_name": "苏州市职业大学",
   "school_province": "江苏",
   "tags": [],
-  "count": 134,
+  "count": 140,
   "records": [
     {
       "school_name": "苏州市职业大学",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 456,
       "min_rank": 47981,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -29,8 +29,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 474,
       "min_rank": 162887,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -245,6 +245,70 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "苏州市职业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 434,
+      "min_rank": 90023,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "苏州市职业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 417,
+      "min_rank": null,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "苏州市职业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 433,
+      "min_rank": 269128,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "苏州市职业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 431,
+      "min_rank": 272438,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -695,8 +759,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 484,
       "min_rank": 40991,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -708,8 +772,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 475,
       "min_rank": 45732,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -724,8 +788,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 469,
       "min_rank": 179535,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -913,6 +977,36 @@
       "note": "学前教育(中外合作办学)(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "苏州职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 476,
+      "min_rank": 79397,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "苏州职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 455,
+      "min_rank": 244897,
+      "major_group": "102",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "苏州职业技术大学",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 47,
+  "count": 51,
   "records": [
     {
       "school_name": "云南新兴职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 203,
       "min_rank": 134932,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -31,8 +31,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 228,
       "min_rank": 311549,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -184,6 +184,37 @@
     {
       "school_name": "云南新兴职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 331,
+      "min_rank": 195217,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "云南新兴职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 353,
+      "min_rank": 373180,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "云南新兴职业学院",
+      "year": 2024,
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
@@ -267,8 +298,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 244,
       "min_rank": 136219,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -282,8 +313,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 275,
       "min_rank": 314043,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -392,6 +423,36 @@
       "note": "口腔医学技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "云南新兴职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 396,
+      "min_rank": 165988,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "云南新兴职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 364,
+      "min_rank": 361479,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "云南新兴职业学院",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 22,
+  "count": 25,
   "records": [
     {
       "school_name": "上海兴伟学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 475,
       "min_rank": 161404,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -82,10 +82,25 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 181987,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "上海兴伟学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 475,
+      "min_rank": 79739,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海兴伟学院",
@@ -201,8 +216,8 @@
       "batch": "本科批",
       "min_score": 449,
       "min_rank": null,
-      "major_group": "009",
-      "note": "不限",
+      "major_group": "009 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -216,8 +231,8 @@
       "batch": "普通本科批",
       "min_score": 503,
       "min_rank": 36916,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -231,8 +246,8 @@
       "batch": "普通本科批",
       "min_score": 496,
       "min_rank": 40830,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -246,10 +261,40 @@
       "batch": "普通本科批",
       "min_score": 456,
       "min_rank": 190846,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "上海兴伟学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 451,
+      "min_rank": 102303,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海兴伟学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 425,
+      "min_rank": 303767,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "上海兴伟学院",

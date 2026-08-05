@@ -5,8 +5,39 @@
   "tags": [
     "民办"
   ],
-  "count": 17,
+  "count": 19,
   "records": [
+    {
+      "school_name": "湖南信息学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 362,
+      "min_rank": 162638,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖南信息学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 371,
+      "min_rank": 354730,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
     {
       "school_name": "湖南信息学院",
       "year": 2024,

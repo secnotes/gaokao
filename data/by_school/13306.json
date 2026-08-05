@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 17,
+  "count": 18,
   "records": [
     {
       "school_name": "哈尔滨广厦学院",
@@ -41,8 +41,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 44563,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -71,8 +71,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 185024,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -86,8 +86,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 190453,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -174,8 +174,8 @@
       "batch": "普通本科批",
       "min_score": 491,
       "min_rank": 44163,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -187,8 +187,8 @@
       "batch": "普通本科批",
       "min_score": 452,
       "min_rank": 195540,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -217,6 +217,21 @@
       "note": "计算机科学与技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨广厦学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 425,
+      "min_rank": 303448,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "哈尔滨广厦学院",

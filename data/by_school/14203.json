@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 83,
+  "count": 86,
   "records": [
     {
       "school_name": "皖江工学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 466,
       "min_rank": 43556,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 173222,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 175735,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -60,10 +60,26 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 176145,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "皖江工学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 472,
+      "min_rank": 198539,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "皖江工学院",
@@ -216,8 +232,8 @@
       "batch": "本科批",
       "min_score": 465,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -231,8 +247,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 40263,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -246,8 +262,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 181829,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -261,8 +277,8 @@
       "batch": "普通本科批",
       "min_score": 463,
       "min_rank": 188545,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -276,8 +292,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 191392,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -423,6 +439,21 @@
       "note": "工程管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "皖江工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 480,
+      "min_rank": 200067,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "皖江工学院",
@@ -607,8 +638,8 @@
       "batch": "本科批",
       "min_score": 461,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -622,8 +653,8 @@
       "batch": "普通本科批",
       "min_score": 496,
       "min_rank": 41159,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -637,8 +668,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196440,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -650,8 +681,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 197030,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -663,8 +694,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 197007,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -676,8 +707,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 197048,
-      "major_group": "004",
-      "note": "化学",
+      "major_group": "004 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -689,8 +720,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 197043,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -940,6 +971,21 @@
       "note": "财务管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "皖江工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 471,
+      "min_rank": 231223,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "皖江工学院",

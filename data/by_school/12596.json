@@ -3,7 +3,7 @@
   "school_name": "保险职业学院",
   "school_province": "湖南",
   "tags": [],
-  "count": 31,
+  "count": 33,
   "records": [
     {
       "school_name": "保险职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 234,
       "min_rank": 131215,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 393,
       "min_rank": 251624,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -216,6 +216,36 @@
       "note": "智慧健康养老服务与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "保险职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 352,
+      "min_rank": 173474,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "保险职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 353,
+      "min_rank": 372981,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "保险职业学院",

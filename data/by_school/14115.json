@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 109,
+  "count": 113,
   "records": [
     {
       "school_name": "漳州理工职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 238,
       "min_rank": 130442,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 275,
       "min_rank": 304541,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -49,6 +49,36 @@
       "note": "计算机网络技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "漳州理工职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 344,
+      "min_rank": 182501,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "漳州理工职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 360,
+      "min_rank": 366342,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "漳州理工职业学院",
@@ -788,8 +818,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 223,
       "min_rank": 319822,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -807,6 +837,37 @@
       "note": "机电一体化技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "漳州理工职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 386,
+      "min_rank": 177208,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "漳州理工职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 349,
+      "min_rank": 374785,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "漳州理工职业学院",

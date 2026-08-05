@@ -3,7 +3,7 @@
   "school_name": "吉安职业技术学院",
   "school_province": "江西",
   "tags": [],
-  "count": 33,
+  "count": 36,
   "records": [
     {
       "school_name": "吉安职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 320,
       "min_rank": 109717,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -29,8 +29,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 431,
       "min_rank": 216843,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -113,6 +113,22 @@
       "note": "H旅游管理(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "吉安职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 355,
+      "min_rank": 370815,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "吉安职业技术学院",
@@ -241,8 +257,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 359,
       "min_rank": 105353,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -256,8 +272,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 359,
       "min_rank": 285503,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -275,6 +291,36 @@
       "note": "R0 机电一体化技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "吉安职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 399,
+      "min_rank": 162338,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉安职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 365,
+      "min_rank": 361280,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "吉安职业技术学院",

@@ -3,7 +3,7 @@
   "school_name": "天津轻工职业技术学院",
   "school_province": "天津",
   "tags": [],
-  "count": 37,
+  "count": 41,
   "records": [
     {
       "school_name": "天津轻工职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 375,
       "min_rank": 87772,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 437,
       "min_rank": 209498,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -99,6 +99,36 @@
       "note": "金融科技应用",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "天津轻工职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 377,
+      "min_rank": 147183,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津轻工职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 401,
+      "min_rank": 317266,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "天津轻工职业技术学院",
@@ -212,8 +242,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 413,
       "min_rank": 77862,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -227,8 +257,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 434,
       "min_rank": 224635,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -311,6 +341,37 @@
       "note": "金融科技应用",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "天津轻工职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 425,
+      "min_rank": 133681,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "天津轻工职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 418,
+      "min_rank": 301445,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "天津轻工职业技术学院",

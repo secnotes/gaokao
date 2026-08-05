@@ -3,7 +3,7 @@
   "school_name": "黑龙江林业职业技术学院",
   "school_province": "黑龙江",
   "tags": [],
-  "count": 46,
+  "count": 50,
   "records": [
     {
       "school_name": "黑龙江林业职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 202,
       "min_rank": 135020,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 317,
       "min_rank": 293160,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -113,6 +113,36 @@
       "note": "学前教育(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黑龙江林业职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 345,
+      "min_rank": 180983,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黑龙江林业职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 359,
+      "min_rank": 367029,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "黑龙江林业职业技术学院",
@@ -213,8 +243,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 293,
       "min_rank": 127377,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -228,8 +258,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 326,
       "min_rank": 300273,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -310,6 +340,37 @@
       "note": "药品质量与安全",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黑龙江林业职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 379,
+      "min_rank": 184406,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "黑龙江林业职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 333,
+      "min_rank": 386596,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "黑龙江林业职业技术学院",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 73,
+  "count": 75,
   "records": [
     {
       "school_name": "重庆信息技术职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 251,
       "min_rank": 127890,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -140,6 +140,36 @@
       "note": "大数据技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "重庆信息技术职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 346,
+      "min_rank": 179990,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆信息技术职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 423,
+      "min_rank": 285373,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "重庆信息技术职业学院",
@@ -383,8 +413,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 256,
       "min_rank": 134269,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -399,8 +429,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 210,
       "min_rank": 320459,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"

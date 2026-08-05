@@ -5,7 +5,7 @@
   "tags": [
     "双一流"
   ],
-  "count": 32,
+  "count": 35,
   "records": [
     {
       "school_name": "中央戏剧学院",
@@ -15,11 +15,26 @@
       "batch": "普通本科批",
       "min_score": 590,
       "min_rank": 4905,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "中央戏剧学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 565,
+      "min_rank": 9875,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -121,8 +136,8 @@
       "batch": "本科批",
       "min_score": 581,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -136,8 +151,8 @@
       "batch": "普通本科批",
       "min_score": 587,
       "min_rank": 5248,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -181,6 +196,21 @@
       "note": "V艺术管理(影视制片)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "中央戏剧学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 10371,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "中央戏剧学院",
@@ -307,8 +337,8 @@
       "batch": "本科批",
       "min_score": 577,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -322,8 +352,8 @@
       "batch": "普通本科批",
       "min_score": 578,
       "min_rank": 6912,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -339,6 +369,21 @@
       "note": "C 戏剧学(舞台美术史论)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "中央戏剧学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 571,
+      "min_rank": 10854,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "中央戏剧学院",
@@ -428,8 +473,8 @@
       "batch": "本科批",
       "min_score": 571,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 106,
+  "count": 108,
   "records": [
     {
       "school_name": "四川文轩职业学院",
@@ -522,8 +522,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 230,
       "min_rank": 138171,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -537,8 +537,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 223,
       "min_rank": 319805,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -725,6 +725,36 @@
       "note": "数控技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川文轩职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 333,
+      "min_rank": 231707,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川文轩职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 202,
+      "min_rank": 437142,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川文轩职业学院",

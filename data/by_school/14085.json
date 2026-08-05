@@ -3,7 +3,7 @@
   "school_name": "西藏职业技术学院",
   "school_province": "西藏",
   "tags": [],
-  "count": 63,
+  "count": 70,
   "records": [
     {
       "school_name": "西藏职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 242,
       "min_rank": null,
-      "major_group": "001",
-      "note": "思想政治",
+      "major_group": "001 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 210,
       "min_rank": 134373,
-      "major_group": "002",
-      "note": "思想政治+地理",
+      "major_group": "002 思想政治+地理",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -41,8 +41,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 312,
       "min_rank": 294669,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -56,8 +56,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 298,
       "min_rank": 298986,
-      "major_group": "003",
-      "note": "化学",
+      "major_group": "003 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -84,8 +84,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 261,
       "min_rank": 307047,
-      "major_group": "004",
-      "note": "化学+生物",
+      "major_group": "004 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -100,8 +100,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 213,
       "min_rank": 312805,
-      "major_group": "005",
-      "note": "思想政治",
+      "major_group": "005 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -171,6 +171,52 @@
       "note": "B发电厂及电力系统",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 343,
+      "min_rank": 183747,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 373,
+      "min_rank": 352595,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 339,
+      "min_rank": 384869,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "西藏职业技术学院",
@@ -416,8 +462,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 330,
       "min_rank": 298868,
-      "major_group": "003",
-      "note": "化学+生物",
+      "major_group": "003 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -431,8 +477,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 327,
       "min_rank": 299921,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -446,8 +492,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 319,
       "min_rank": 302773,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -461,8 +507,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 299,
       "min_rank": 308762,
-      "major_group": "004",
-      "note": "生物+地理",
+      "major_group": "004 生物+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -477,8 +523,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 290,
       "min_rank": 310859,
-      "major_group": "005",
-      "note": "地理",
+      "major_group": "005 地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -561,6 +607,66 @@
       "note": "D 市场营销",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 380,
+      "min_rank": 183771,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 326,
+      "min_rank": 390974,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 323,
+      "min_rank": 393420,
+      "major_group": "508",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 301,
+      "min_rank": 406653,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "西藏职业技术学院",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 197,
+  "count": 200,
   "records": [
     {
       "school_name": "江西航空职业技术学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 303,
       "min_rank": 114870,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 407,
       "min_rank": 240133,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -400,6 +400,21 @@
       "note": "酒店管理与数字化运营",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江西航空职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 351,
+      "min_rank": 174732,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "江西航空职业技术学院",
@@ -1020,8 +1035,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 352,
       "min_rank": 108713,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1035,8 +1050,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 425,
       "min_rank": 234218,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1418,6 +1433,37 @@
       "note": "酒店管理与数字化运营",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江西航空职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 400,
+      "min_rank": 161750,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "江西航空职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 371,
+      "min_rank": 355580,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "江西航空职业技术学院",

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 21,
+  "count": 23,
   "records": [
     {
       "school_name": "大连工业大学艺术与信息工程学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 470,
       "min_rank": 42011,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 503,
       "min_rank": 121908,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -46,8 +46,8 @@
       "batch": "普通本科批",
       "min_score": 472,
       "min_rank": 166087,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -126,8 +126,8 @@
       "batch": "普通本科批",
       "min_score": 483,
       "min_rank": 41395,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -139,8 +139,8 @@
       "batch": "普通本科批",
       "min_score": 484,
       "min_rank": 157927,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -154,8 +154,8 @@
       "batch": "普通本科批",
       "min_score": 462,
       "min_rank": 189016,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -264,8 +264,8 @@
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 43142,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -279,11 +279,41 @@
       "batch": "普通本科批",
       "min_score": 456,
       "min_rank": 191465,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "大连工业大学艺术与信息工程学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 469,
+      "min_rank": 83245,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "大连工业大学艺术与信息工程学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 425,
+      "min_rank": 302727,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {

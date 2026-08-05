@@ -91,7 +91,7 @@ let sortDir = -1;              // 默认分数降序; 无分数时由 loadProvin
 const PAGE_SIZE = 3000;
 let pageNo = 1;                // 当前页(1-based)
 let viewRecords = [];          // 过滤+排序后的记录(翻页时复用, 不重算)
-let vShowNoteCol = false;      // 湖北/江苏 显示独立备注列
+let vShowNoteCol = false;      // 数据含 note(备注)时显示独立备注列
 let searchTimer = 0;
 
 async function initProvinceView() {
@@ -270,29 +270,26 @@ function renderPage() {
 }
 
 function rowHtml(r) {
-  const mgCell = vShowNoteCol
-    ? `<span class="mg-code">${esc(r.major_group || "")}</span>`
-    : `<span class="mg-code">${esc(r.major_group || "")}</span>` +
-      (r.note ? ` <span class="muted" style="font-weight:400">${esc(r.note)}</span>` : "");
+  // 数据层已统一: major_group 含"组号 选科"; note 只放备注(中外合作办学/专项…)。
+  // 故专业组列只放 major_group, note 进独立备注列(有 note 才显示该列)。
+  const mgCell = `<span class="mg-code">${esc(r.major_group || "")}</span>`;
   return `<tr>` +
     `<td class="name">${esc(r.school_name)}</td>` +
     `<td>${esc(r.school_province || "-")}</td>` +
     `<td>${renderTags(r.tags)}</td>` +
     `<td class="mg">${mgCell}</td>` +
-    `<td class="note col-note">${vShowNoteCol ? esc(r.note || "") : ""}</td>` +
+    `<td class="note col-note">${esc(r.note || "")}</td>` +
     `<td class="num col-score">${r.min_score ?? "-"}</td>` +
     `<td class="num col-rank">${r.min_rank ?? "-"}</td>` +
     `<td>${renderOrigin(r)}</td>` +
     `</tr>`;
 }
 
-// 按数据显隐列: 无分数(山东)隐藏最低分; 无位次(湖北/江苏/福建…)隐藏位次; 湖北/江苏显示备注列
+// 按数据显隐列: 无分数(山东)隐藏最低分; 无位次隐藏位次; 数据含 note(备注)则显示独立备注列
 function applyColumnVisibility() {
-  const isHubei = provinceData && provinceData.province === "湖北";
-  const isJiangsu = provinceData && provinceData.province === "江苏";
-  vShowNoteCol = isHubei || isJiangsu;
   const hasRank = provinceData && provinceData.records.some(r => r.min_rank != null);
   const hasScore = provinceData && provinceData.records.some(r => r.min_score != null);
+  vShowNoteCol = !!(provinceData && provinceData.records.some(r => r.note));
   document.querySelectorAll(".col-note").forEach(el => el.style.display = vShowNoteCol ? "" : "none");
   document.querySelectorAll(".col-rank").forEach(el => el.style.display = hasRank ? "" : "none");
   document.querySelectorAll(".col-score").forEach(el => el.style.display = hasScore ? "" : "none");

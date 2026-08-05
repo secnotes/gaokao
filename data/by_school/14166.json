@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 30,
+  "count": 34,
   "records": [
     {
       "school_name": "江西新能源科技职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 243,
       "min_rank": 129625,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 315,
       "min_rank": 293792,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -138,6 +138,37 @@
       "note": "学前教育",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江西新能源科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 348,
+      "min_rank": null,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "江西新能源科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 357,
+      "min_rank": 369282,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "江西新能源科技职业学院",
@@ -251,8 +282,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 277,
       "min_rank": 130532,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -266,8 +297,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 212,
       "min_rank": 320379,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -285,6 +316,36 @@
       "note": "L0 光伏工程技术(光伏发电)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江西新能源科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 365,
+      "min_rank": 200557,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "江西新能源科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 330,
+      "min_rank": 388618,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "江西新能源科技职业学院",

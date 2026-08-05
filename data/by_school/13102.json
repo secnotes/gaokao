@@ -3,7 +3,7 @@
   "school_name": "常州工程职业技术学院",
   "school_province": "江苏",
   "tags": [],
-  "count": 72,
+  "count": 74,
   "records": [
     {
       "school_name": "常州工程职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 427,
       "min_rank": 220579,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -110,6 +110,37 @@
       "note": "视觉传达设计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "常州工程职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 374,
+      "min_rank": 150143,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "常州工程职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 382,
+      "min_rank": 342268,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "常州工程职业技术学院",
@@ -392,8 +423,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 444,
       "min_rank": 61320,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -408,8 +439,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 437,
       "min_rank": 221279,
-      "major_group": null,
-      "note": "不限",
+      "major_group": "None 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group:missing"

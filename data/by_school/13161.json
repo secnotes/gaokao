@@ -3,7 +3,7 @@
   "school_name": "长春职业技术大学",
   "school_province": "吉林",
   "tags": [],
-  "count": 17,
+  "count": 18,
   "records": [
     {
       "school_name": "长春职业技术大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 488,
       "min_rank": 152043,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -29,8 +29,8 @@
       "batch": "普通本科批",
       "min_score": 486,
       "min_rank": 154522,
-      "major_group": "003",
-      "note": "化学+生物",
+      "major_group": "003 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -103,8 +103,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 150018,
-      "major_group": "005",
-      "note": "化学",
+      "major_group": "005 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -116,8 +116,8 @@
       "batch": "普通本科批",
       "min_score": 489,
       "min_rank": 150145,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -132,8 +132,8 @@
       "batch": "普通本科批",
       "min_score": 485,
       "min_rank": 156494,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -145,8 +145,8 @@
       "batch": "普通本科批",
       "min_score": 479,
       "min_rank": 164101,
-      "major_group": "004",
-      "note": "不限（中外合作办学）",
+      "major_group": "004 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -243,6 +243,21 @@
       "note": "宠物医疗技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长春职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 507,
+      "min_rank": 48970,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

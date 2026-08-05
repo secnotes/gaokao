@@ -3,7 +3,7 @@
   "school_name": "天津交通职业学院",
   "school_province": "天津",
   "tags": [],
-  "count": 73,
+  "count": 76,
   "records": [
     {
       "school_name": "天津交通职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 375,
       "min_rank": 87885,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -26,8 +26,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 409,
       "min_rank": 238198,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -231,6 +231,21 @@
     {
       "school_name": "天津交通职业学院",
       "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 391,
+      "min_rank": 330476,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津交通职业学院",
+      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -379,8 +394,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 414,
       "min_rank": 77201,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -394,8 +409,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 427,
       "min_rank": 232190,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -606,6 +621,36 @@
       "note": "建筑工程技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "天津交通职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 448,
+      "min_rank": 108117,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津交通职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 412,
+      "min_rank": 309694,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "天津交通职业学院",

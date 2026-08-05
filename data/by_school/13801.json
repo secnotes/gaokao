@@ -3,7 +3,7 @@
   "school_name": "湖北生态工程职业技术学院",
   "school_province": "湖北",
   "tags": [],
-  "count": 112,
+  "count": 116,
   "records": [
     {
       "school_name": "湖北生态工程职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 275,
       "min_rank": 122101,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 369,
       "min_rank": 268379,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -125,6 +125,37 @@
       "note": "P林草生态保护与修复",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "湖北生态工程职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 371,
+      "min_rank": 153771,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "湖北生态工程职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 369,
+      "min_rank": 356568,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "湖北生态工程职业技术学院",
@@ -602,8 +633,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 344,
       "min_rank": 111599,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -617,8 +648,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 396,
       "min_rank": 260255,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -792,6 +823,36 @@
       "note": "电子商务",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "湖北生态工程职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 405,
+      "min_rank": 156039,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖北生态工程职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 363,
+      "min_rank": 362656,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "湖北生态工程职业技术学院",

@@ -3,7 +3,7 @@
   "school_name": "辽宁工业大学",
   "school_province": "辽宁",
   "tags": [],
-  "count": 88,
+  "count": 89,
   "records": [
     {
       "school_name": "辽宁工业大学",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 508,
       "min_rank": 26221,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -221,8 +221,8 @@
       "batch": "普通本科批",
       "min_score": 518,
       "min_rank": 25116,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -725,8 +725,8 @@
       "batch": "普通本科批",
       "min_score": 524,
       "min_rank": 25676,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -738,8 +738,8 @@
       "batch": "普通本科批",
       "min_score": 525,
       "min_rank": 102090,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -751,8 +751,8 @@
       "batch": "普通本科批",
       "min_score": 520,
       "min_rank": 109667,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1004,6 +1004,21 @@
       "note": "化学工程与工艺(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "辽宁工业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 528,
+      "min_rank": 129372,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "辽宁工业大学",

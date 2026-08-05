@@ -3,7 +3,7 @@
   "school_name": "石家庄职业技术学院",
   "school_province": "河北",
   "tags": [],
-  "count": 22,
+  "count": 26,
   "records": [
     {
       "school_name": "石家庄职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 397,
       "min_rank": 76953,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 434,
       "min_rank": 213046,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -116,14 +116,44 @@
     },
     {
       "school_name": "石家庄职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 370,
+      "min_rank": 155129,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "石家庄职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 409,
+      "min_rank": 306659,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "石家庄职业技术学院",
       "year": 2025,
       "province": "安徽",
       "category": "历史类",
       "batch": "普通高职（专科）批",
       "min_score": 433,
       "min_rank": 67360,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -135,8 +165,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 441,
       "min_rank": 215891,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -219,6 +249,37 @@
       "note": "数字媒体艺术设计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "石家庄职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 425,
+      "min_rank": 133174,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "石家庄职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 383,
+      "min_rank": 343231,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "石家庄职业技术学院",

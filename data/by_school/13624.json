@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 284,
+  "count": 288,
   "records": [
     {
       "school_name": "泰山科技学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 467,
       "min_rank": 43264,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 200,
       "min_rank": 135202,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -43,8 +43,8 @@
       "batch": "普通本科批",
       "min_score": 468,
       "min_rank": 171521,
-      "major_group": null,
-      "note": "不限",
+      "major_group": "None 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group:missing",
@@ -59,8 +59,8 @@
       "batch": "普通本科批",
       "min_score": 465,
       "min_rank": 175967,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -72,8 +72,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 280,
       "min_rank": 303524,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -442,6 +442,37 @@
       "note": "现代文秘",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "泰山科技学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 304,
+      "min_rank": 220597,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "泰山科技学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 332,
+      "min_rank": 391152,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "泰山科技学院",
@@ -1088,8 +1119,8 @@
       "batch": "本科批",
       "min_score": 462,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1103,8 +1134,8 @@
       "batch": "本科批",
       "min_score": 451,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -1183,8 +1214,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 44666,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1198,8 +1229,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 200,
       "min_rank": 141394,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1213,8 +1244,8 @@
       "batch": "普通本科批",
       "min_score": 468,
       "min_rank": 181458,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -1228,8 +1259,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 190232,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -1241,8 +1272,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 262,
       "min_rank": 316095,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2109,6 +2140,36 @@
     {
       "school_name": "泰山科技学院",
       "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 349,
+      "min_rank": 216720,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "泰山科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 318,
+      "min_rank": 396607,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "泰山科技学院",
+      "year": 2025,
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
@@ -2724,8 +2785,8 @@
       "batch": "本科批",
       "min_score": 451,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2765,8 +2826,8 @@
       "batch": "本科批",
       "min_score": 452,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2780,8 +2841,8 @@
       "batch": "本科批",
       "min_score": 441,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -2886,8 +2947,8 @@
       "batch": "普通本科批",
       "min_score": 509,
       "min_rank": 33472,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2901,8 +2962,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196856,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -3738,8 +3799,8 @@
       "batch": "本科批",
       "min_score": 462,
       "min_rank": null,
-      "major_group": "500",
-      "note": "化学",
+      "major_group": "500 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

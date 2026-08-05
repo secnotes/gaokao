@@ -3,7 +3,7 @@
   "school_name": "长沙民政职业技术学院",
   "school_province": "湖南",
   "tags": [],
-  "count": 142,
+  "count": 146,
   "records": [
     {
       "school_name": "长沙民政职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 451,
       "min_rank": 49994,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 458,
       "min_rank": 184841,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -190,6 +190,37 @@
       "note": "现代殡葬技术与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长沙民政职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 457,
+      "min_rank": 70717,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙民政职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 465,
+      "min_rank": 210672,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "长沙民政职业技术学院",
@@ -786,8 +817,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 469,
       "min_rank": 48663,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -799,8 +830,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 438,
       "min_rank": 219175,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -883,6 +914,36 @@
       "note": "陵园服务与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长沙民政职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 488,
+      "min_rank": 68548,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙民政职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 448,
+      "min_rank": 255953,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "长沙民政职业技术学院",

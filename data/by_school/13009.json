@@ -3,7 +3,7 @@
   "school_name": "淄博职业学院",
   "school_province": "山东",
   "tags": [],
-  "count": 195,
+  "count": 197,
   "records": [
     {
       "school_name": "淄博职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 375,
       "min_rank": 87546,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 426,
       "min_rank": 221824,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -966,8 +966,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 422,
       "min_rank": 73154,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -981,8 +981,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 433,
       "min_rank": 224870,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -2547,6 +2547,36 @@
       "note": "大数据与会计(高职3+2贯通培养，衔接山东青年政治学院大数据与财务管",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "淄博职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 508,
+      "min_rank": 47904,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淄博职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 490,
+      "min_rank": 198277,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

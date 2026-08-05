@@ -3,7 +3,7 @@
   "school_name": "安阳职业技术学院",
   "school_province": "河南",
   "tags": [],
-  "count": 64,
+  "count": 68,
   "records": [
     {
       "school_name": "安阳职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 281,
       "min_rank": 120614,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -84,6 +84,37 @@
       "note": "康复治疗技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "安阳职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 362,
+      "min_rank": null,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "安阳职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 368,
+      "min_rank": 358138,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "安阳职业技术学院",
@@ -197,8 +228,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 338,
       "min_rank": null,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -413,6 +444,36 @@
       "note": "康复治疗技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "安阳职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 405,
+      "min_rank": 155120,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "安阳职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 356,
+      "min_rank": 369006,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "安阳职业技术学院",

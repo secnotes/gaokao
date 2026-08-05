@@ -3,7 +3,7 @@
   "school_name": "焦作大学",
   "school_province": "河南",
   "tags": [],
-  "count": 26,
+  "count": 29,
   "records": [
     {
       "school_name": "焦作大学",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 391,
       "min_rank": 79926,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 434,
       "min_rank": 212765,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -73,6 +73,22 @@
       "note": "A电子商务",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "焦作大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 428,
+      "min_rank": 276689,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "焦作大学",
@@ -160,8 +176,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 431,
       "min_rank": 68559,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -175,8 +191,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 432,
       "min_rank": 225983,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -220,6 +236,36 @@
       "note": "大数据与会计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "焦作大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 449,
+      "min_rank": 107158,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "焦作大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 431,
+      "min_rank": 282590,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "焦作大学",

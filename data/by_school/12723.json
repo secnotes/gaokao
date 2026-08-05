@@ -3,7 +3,7 @@
   "school_name": "天津公安警官职业学院",
   "school_province": "天津",
   "tags": [],
-  "count": 22,
+  "count": 23,
   "records": [
     {
       "school_name": "天津公安警官职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 349,
       "min_rank": 99424,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 371,
       "min_rank": 267466,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -61,6 +61,21 @@
       "note": "安全保卫管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "天津公安警官职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 379,
+      "min_rank": 145183,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "天津公安警官职业学院",
@@ -174,8 +189,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 418,
       "min_rank": 75120,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -189,8 +204,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 410,
       "min_rank": 248207,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },

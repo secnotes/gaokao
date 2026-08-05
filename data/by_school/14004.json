@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 33,
+  "count": 35,
   "records": [
     {
       "school_name": "四川文化传媒职业学院",
@@ -119,8 +119,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 322,
       "min_rank": 119644,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -134,8 +134,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 440,
       "min_rank": 217522,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -219,6 +219,36 @@
       "note": "艺术教育",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川文化传媒职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 336,
+      "min_rank": 229271,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川文化传媒职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 206,
+      "min_rank": 436827,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川文化传媒职业学院",

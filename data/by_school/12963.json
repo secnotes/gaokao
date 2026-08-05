@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 38,
+  "count": 40,
   "records": [
     {
       "school_name": "四川托普信息技术职业学院",
@@ -119,8 +119,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 233,
       "min_rank": 137801,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -134,8 +134,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 267,
       "min_rank": 315361,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -218,6 +218,36 @@
       "note": "护理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川托普信息技术职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 357,
+      "min_rank": 208537,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川托普信息技术职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 317,
+      "min_rank": 396997,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川托普信息技术职业学院",

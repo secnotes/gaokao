@@ -3,7 +3,7 @@
   "school_name": "湖南九嶷职业技术学院",
   "school_province": "湖南",
   "tags": [],
-  "count": 4,
+  "count": 8,
   "records": [
     {
       "school_name": "湖南九嶷职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 256,
       "min_rank": 126606,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -29,12 +29,42 @@
       "batch": "普通高职（专科）批",
       "min_score": 307,
       "min_rank": 296183,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "major_group"
+      ]
+    },
+    {
+      "school_name": "湖南九嶷职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 354,
+      "min_rank": 171280,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖南九嶷职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 360,
+      "min_rank": 365674,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -45,8 +75,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 335,
       "min_rank": 115124,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -67,6 +97,37 @@
       "fixes": [
         "school_name:fuzzy",
         "major_group:missing"
+      ]
+    },
+    {
+      "school_name": "湖南九嶷职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 395,
+      "min_rank": 166615,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖南九嶷职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 361,
+      "min_rank": 364860,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     }
   ]

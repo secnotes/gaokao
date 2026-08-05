@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 32,
+  "count": 34,
   "records": [
     {
       "school_name": "哈尔滨石油学院",
@@ -15,8 +15,8 @@
       "batch": "普通本科批",
       "min_score": 464,
       "min_rank": 44217,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通本科批",
       "min_score": 468,
       "min_rank": 171697,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -43,8 +43,8 @@
       "batch": "普通本科批",
       "min_score": 466,
       "min_rank": 174224,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -110,8 +110,8 @@
       "batch": "普通本科批",
       "min_score": 477,
       "min_rank": 44419,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -125,8 +125,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 191382,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -140,8 +140,8 @@
       "batch": "普通本科批",
       "min_score": 461,
       "min_rank": 191067,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -289,8 +289,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 44346,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -302,8 +302,8 @@
       "batch": "普通本科批",
       "min_score": 466,
       "min_rank": 180576,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -317,8 +317,8 @@
       "batch": "普通本科批",
       "min_score": 451,
       "min_rank": 196994,
-      "major_group": "002",
-      "note": "化学",
+      "major_group": "002 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -388,6 +388,36 @@
       "note": "供应链管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨石油学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": 70931,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨石油学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 452,
+      "min_rank": 262396,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "哈尔滨石油学院",

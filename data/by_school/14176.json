@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 74,
+  "count": 77,
   "records": [
     {
       "school_name": "四川现代职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 261,
       "min_rank": 125656,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 284,
       "min_rank": 302656,
-      "major_group": null,
-      "note": "不限",
+      "major_group": "None 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group:missing"
@@ -166,6 +166,21 @@
       "note": "工业产品质量检测技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川现代职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 357,
+      "min_rank": 368437,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "四川现代职业学院",
@@ -409,8 +424,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 293,
       "min_rank": 127263,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -424,8 +439,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 232,
       "min_rank": 319199,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -560,6 +575,37 @@
       "note": "数字媒体技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "四川现代职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 396,
+      "min_rank": 165344,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川现代职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 324,
+      "min_rank": 392538,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "四川现代职业学院",

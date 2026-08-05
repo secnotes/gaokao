@@ -3,7 +3,7 @@
   "school_name": "贵州师范学院",
   "school_province": "贵州",
   "tags": [],
-  "count": 46,
+  "count": 52,
   "records": [
     {
       "school_name": "贵州师范学院",
@@ -13,8 +13,8 @@
       "batch": "普通本科批",
       "min_score": 501,
       "min_rank": 29272,
-      "major_group": "004",
-      "note": "思想政治+地理",
+      "major_group": "004 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通本科批",
       "min_score": 500,
       "min_rank": 29617,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -43,8 +43,8 @@
       "batch": "普通本科批",
       "min_score": 499,
       "min_rank": 29803,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -58,8 +58,8 @@
       "batch": "普通本科批",
       "min_score": 490,
       "min_rank": 33387,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -73,8 +73,8 @@
       "batch": "普通本科批",
       "min_score": 510,
       "min_rank": 112381,
-      "major_group": "002",
-      "note": "化学+生物",
+      "major_group": "002 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -89,10 +89,41 @@
       "batch": "普通本科批",
       "min_score": 508,
       "min_rank": 114466,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "贵州师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 38912,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 148324,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "贵州师范学院",
@@ -128,8 +159,8 @@
       "batch": "本科批",
       "min_score": 506,
       "min_rank": null,
-      "major_group": "719",
-      "note": "思想政治+地理",
+      "major_group": "719 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -143,8 +174,8 @@
       "batch": "本科批",
       "min_score": 504,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -158,8 +189,8 @@
       "batch": "本科批",
       "min_score": 484,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -173,8 +204,8 @@
       "batch": "普通本科批",
       "min_score": 511,
       "min_rank": 28280,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -188,8 +219,8 @@
       "batch": "普通本科批",
       "min_score": 511,
       "min_rank": 28262,
-      "major_group": "004",
-      "note": "思想政治+地理",
+      "major_group": "004 思想政治+地理",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -201,8 +232,8 @@
       "batch": "普通本科批",
       "min_score": 510,
       "min_rank": 28819,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -216,8 +247,8 @@
       "batch": "普通本科批",
       "min_score": 506,
       "min_rank": 30441,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -229,8 +260,8 @@
       "batch": "普通本科批",
       "min_score": 519,
       "min_rank": 107839,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -244,8 +275,8 @@
       "batch": "普通本科批",
       "min_score": 514,
       "min_rank": 114725,
-      "major_group": "002",
-      "note": "化学+生物",
+      "major_group": "002 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -316,6 +347,36 @@
       "note": "旅游管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "贵州师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 530,
+      "min_rank": 36087,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 147690,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "贵州师范学院",
@@ -433,8 +494,8 @@
       "batch": "本科批",
       "min_score": 509,
       "min_rank": null,
-      "major_group": "719",
-      "note": "思想政治+地理",
+      "major_group": "719 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -448,8 +509,8 @@
       "batch": "本科批",
       "min_score": 505,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -463,8 +524,8 @@
       "batch": "本科批",
       "min_score": 473,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -478,8 +539,8 @@
       "batch": "普通本科批",
       "min_score": 520,
       "min_rank": 27884,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -493,8 +554,8 @@
       "batch": "普通本科批",
       "min_score": 517,
       "min_rank": 29193,
-      "major_group": "003",
-      "note": "不限",
+      "major_group": "003 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -506,8 +567,8 @@
       "batch": "普通本科批",
       "min_score": 517,
       "min_rank": 29565,
-      "major_group": "004",
-      "note": "思想政治+地理",
+      "major_group": "004 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -521,8 +582,8 @@
       "batch": "普通本科批",
       "min_score": 515,
       "min_rank": 30115,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -536,8 +597,8 @@
       "batch": "普通本科批",
       "min_score": 520,
       "min_rank": 109456,
-      "major_group": "002",
-      "note": "化学+生物",
+      "major_group": "002 化学+生物",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -552,10 +613,40 @@
       "batch": "普通本科批",
       "min_score": 519,
       "min_rank": 110815,
-      "major_group": "001",
-      "note": "化学",
+      "major_group": "001 化学",
+      "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "贵州师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 41394,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 184910,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "贵州师范学院",
@@ -617,8 +708,8 @@
       "batch": "本科批",
       "min_score": 517,
       "min_rank": null,
-      "major_group": "719",
-      "note": "思想政治+地理",
+      "major_group": "719 思想政治+地理",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -632,8 +723,8 @@
       "batch": "本科批",
       "min_score": 513,
       "min_rank": null,
-      "major_group": "700",
-      "note": "思想政治",
+      "major_group": "700 思想政治",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"
@@ -647,8 +738,8 @@
       "batch": "本科批",
       "min_score": 497,
       "min_rank": null,
-      "major_group": "999",
-      "note": "不限",
+      "major_group": "999 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "note"

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 40,
+  "count": 43,
   "records": [
     {
       "school_name": "南京视觉艺术职业学院",
@@ -45,6 +45,21 @@
       "note": "影视编导",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南京视觉艺术职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 337,
+      "min_rank": 189259,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "南京视觉艺术职业学院",
@@ -171,8 +186,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 200,
       "min_rank": 141390,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -256,6 +271,37 @@
       "note": "全媒体广告策划与营销",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南京视觉艺术职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 395,
+      "min_rank": 166466,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南京视觉艺术职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 381,
+      "min_rank": 183089,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "南京视觉艺术职业学院",

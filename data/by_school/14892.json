@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 17,
+  "count": 18,
   "records": [
     {
       "school_name": "长沙医药健康职业学院",
@@ -15,8 +15,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 207,
       "min_rank": 320550,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -86,6 +86,21 @@
       "note": "中药学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "长沙医药健康职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 240,
+      "min_rank": 431222,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "长沙医药健康职业学院",

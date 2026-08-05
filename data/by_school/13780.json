@@ -3,7 +3,7 @@
   "school_name": "漯河医学高等专科学校",
   "school_province": "河南",
   "tags": [],
-  "count": 63,
+  "count": 65,
   "records": [
     {
       "school_name": "漯河医学高等专科学校",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 452,
       "min_rank": 191906,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -173,8 +173,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 312,
       "min_rank": 304936,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -309,6 +309,36 @@
       "note": "康复治疗技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "漯河医学高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 399,
+      "min_rank": 325856,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "漯河医学高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 208,
+      "min_rank": 436597,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "漯河医学高等专科学校",

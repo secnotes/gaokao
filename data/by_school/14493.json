@@ -3,7 +3,7 @@
   "school_name": "南通师范高等专科学校",
   "school_province": "江苏",
   "tags": [],
-  "count": 38,
+  "count": 43,
   "records": [
     {
       "school_name": "南通师范高等专科学校",
@@ -13,11 +13,42 @@
       "batch": "普通高职（专科）批",
       "min_score": 404,
       "min_rank": 242218,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "南通师范高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 388,
+      "min_rank": 135201,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "南通师范高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 368,
+      "min_rank": 357854,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -171,8 +202,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 443,
       "min_rank": 62018,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -205,6 +236,51 @@
       "note": "A 小学语文教育(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "南通师范高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 427,
+      "min_rank": 131034,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通师范高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 415,
+      "min_rank": 144058,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南通师范高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 374,
+      "min_rank": 352913,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "南通师范高等专科学校",

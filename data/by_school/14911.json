@@ -5,8 +5,39 @@
   "tags": [
     "民办"
   ],
-  "count": 1,
+  "count": 3,
   "records": [
+    {
+      "school_name": "哈尔滨商贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 225,
+      "min_rank": 286154,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "哈尔滨商贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 206,
+      "min_rank": 436770,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
     {
       "school_name": "哈尔滨商贸职业学院",
       "year": 2026,

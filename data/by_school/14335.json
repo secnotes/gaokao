@@ -3,7 +3,7 @@
   "school_name": "廊坊卫生职业学院",
   "school_province": "河北",
   "tags": [],
-  "count": 31,
+  "count": 35,
   "records": [
     {
       "school_name": "廊坊卫生职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 302,
       "min_rank": 114902,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 406,
       "min_rank": 240955,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -99,6 +99,37 @@
       "note": "D医学美容技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "廊坊卫生职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 363,
+      "min_rank": 162114,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "廊坊卫生职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 355,
+      "min_rank": 370901,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "廊坊卫生职业学院",
@@ -202,8 +233,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 352,
       "min_rank": 108328,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -217,8 +248,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 399,
       "min_rank": 258047,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -275,6 +306,36 @@
       "note": "D 医学美容技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "廊坊卫生职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 413,
+      "min_rank": 146130,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "廊坊卫生职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 365,
+      "min_rank": null,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "廊坊卫生职业学院",

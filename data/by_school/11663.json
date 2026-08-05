@@ -3,7 +3,7 @@
   "school_name": "黔南民族医学高等专科学校",
   "school_province": "贵州",
   "tags": [],
-  "count": 31,
+  "count": 34,
   "records": [
     {
       "school_name": "黔南民族医学高等专科学校",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 406,
       "min_rank": 240626,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -126,14 +126,30 @@
     },
     {
       "school_name": "黔南民族医学高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 421,
+      "min_rank": 287172,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "黔南民族医学高等专科学校",
       "year": 2025,
       "province": "安徽",
       "category": "物理类",
       "batch": "普通高职（专科）批",
       "min_score": 407,
       "min_rank": 251176,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -255,6 +271,36 @@
       "note": "B 中医康复技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "黔南民族医学高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 365,
+      "min_rank": 361229,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "黔南民族医学高等专科学校",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 328,
+      "min_rank": 390130,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "黔南民族医学高等专科学校",

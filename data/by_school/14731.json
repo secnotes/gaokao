@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 87,
+  "count": 91,
   "records": [
     {
       "school_name": "德阳农业科技职业学院",
@@ -30,8 +30,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 274,
       "min_rank": 304844,
-      "major_group": "002",
-      "note": "不限",
+      "major_group": "002 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -45,8 +45,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 213,
       "min_rank": 312757,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -285,6 +285,36 @@
       "note": "电子竞技运动与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "德阳农业科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 305,
+      "min_rank": 220155,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "德阳农业科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 284,
+      "min_rank": 423092,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "德阳农业科技职业学院",
@@ -619,8 +649,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 233,
       "min_rank": 137775,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -635,8 +665,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 221,
       "min_rank": 319935,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -758,6 +788,37 @@
       "note": "B6 连锁经营与管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "德阳农业科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 318,
+      "min_rank": 244674,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "德阳农业科技职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 264,
+      "min_rank": 424165,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "德阳农业科技职业学院",

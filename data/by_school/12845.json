@@ -3,7 +3,7 @@
   "school_name": "湖南邮电职业技术学院",
   "school_province": "湖南",
   "tags": [],
-  "count": 18,
+  "count": 21,
   "records": [
     {
       "school_name": "湖南邮电职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 381,
       "min_rank": 84768,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 434,
       "min_rank": 213039,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -47,6 +47,21 @@
       "note": "现代通信技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "湖南邮电职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 368,
+      "min_rank": 156609,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "湖南邮电职业技术学院",
@@ -121,8 +136,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 432,
       "min_rank": 67799,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -136,8 +151,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 454,
       "min_rank": 199553,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -156,6 +171,37 @@
       "note": "现代通信技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "湖南邮电职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 414,
+      "min_rank": 144935,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "湖南邮电职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 370,
+      "min_rank": 356091,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "湖南邮电职业技术学院",

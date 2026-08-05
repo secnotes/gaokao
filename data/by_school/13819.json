@@ -3,7 +3,7 @@
   "school_name": "陕西警察学院",
   "school_province": "陕西",
   "tags": [],
-  "count": 17,
+  "count": 21,
   "records": [
     {
       "school_name": "陕西警察学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 399,
       "min_rank": 75757,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -28,8 +28,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 448,
       "min_rank": 196538,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -90,6 +90,37 @@
     {
       "school_name": "陕西警察学院",
       "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 408,
+      "min_rank": 114717,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西警察学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 416,
+      "min_rank": 296052,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "陕西警察学院",
+      "year": 2024,
       "province": "湖北",
       "category": "历史类",
       "batch": "高职高专普通批",
@@ -136,8 +167,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 452,
       "min_rank": 202017,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -182,14 +213,44 @@
     },
     {
       "school_name": "陕西警察学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 452,
+      "min_rank": 104106,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西警察学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 408,
+      "min_rank": 314974,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西警察学院",
       "year": 2026,
       "province": "安徽",
       "category": "物理类",
       "batch": "普通本科批",
       "min_score": 492,
       "min_rank": 147393,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",

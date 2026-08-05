@@ -3,7 +3,7 @@
   "school_name": "大连职业技术学院",
   "school_province": "辽宁",
   "tags": [],
-  "count": 46,
+  "count": 48,
   "records": [
     {
       "school_name": "大连职业技术学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 266,
       "min_rank": 124429,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -41,8 +41,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 355,
       "min_rank": 276603,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "ocr",
       "fixes": []
     },
@@ -205,6 +205,21 @@
     {
       "school_name": "大连职业技术学院",
       "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 383,
+      "min_rank": 340904,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "大连职业技术学院",
+      "year": 2024,
       "province": "湖北",
       "category": "物理类",
       "batch": "高职高专普通批",
@@ -249,8 +264,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 332,
       "min_rank": 116190,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -264,8 +279,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 376,
       "min_rank": 275079,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -426,6 +441,21 @@
       "note": "商务日语",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "大连职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 378,
+      "min_rank": 348746,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "大连职业技术学院",

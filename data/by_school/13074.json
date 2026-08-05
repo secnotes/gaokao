@@ -3,7 +3,7 @@
   "school_name": "河北对外经贸职业学院",
   "school_province": "河北",
   "tags": [],
-  "count": 20,
+  "count": 23,
   "records": [
     {
       "school_name": "河北对外经贸职业学院",
@@ -13,8 +13,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 219,
       "min_rank": 133305,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group",
@@ -29,8 +29,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 328,
       "min_rank": 288798,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -74,6 +74,21 @@
       "note": "学前教育(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "河北对外经贸职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 350,
+      "min_rank": 175556,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "河北对外经贸职业学院",
@@ -135,8 +150,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 294,
       "min_rank": 127014,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -150,8 +165,8 @@
       "batch": "普通高职（专科）批",
       "min_score": 325,
       "min_rank": 300483,
-      "major_group": "001",
-      "note": "不限",
+      "major_group": "001 不限",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "major_group"
@@ -182,6 +197,37 @@
       "note": "小学英语教育(师范类)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "河北对外经贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 387,
+      "min_rank": 175741,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "河北对外经贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 334,
+      "min_rank": 385627,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "河北对外经贸职业学院",
