@@ -32,6 +32,7 @@ python3 -m http.server 8000    # 在项目根起本地服务
 | 福建 | 3+1+2 | 图片 / 图片型 PDF | 21431 条 |
 | 广东 | 3+1+2 | 文本型 PDF（2024 zip / 2025-2026 PDF 附件） | 19210 条 |
 | 湖南 | 3+1+2 | xlsx（2026 zip / 2024-2025 直接附件） | 19920 条 |
+| 广西 | 3+1+2 | 文章内嵌 HTML 表格 | 19223 条 |
 
 详见 [docs/data_sources.md](docs/data_sources.md)。
 
