@@ -14,11 +14,13 @@ GK.CATEGORY_SLUG = {
 };
 
 // 层次(本科 / 专科)中文名 -> slug。与 Python 侧 BATCH_SLUG 一致。
-// 注: 项目聚焦"普通批", 因此简化为本科 / 专科 二分。
+// 老高考省份(新疆)本科分一批/二批, 作独立层次便于按批筛选。
 GK.BATCH_SLUG = {
   "本科": "benke",
+  "本科一批": "benke1",
+  "本科二批": "benke2",
   "专科": "zhuanke",
 };
-GK.BATCH_NAME = { benke: "本科", zhuanke: "专科" };
-GK.BATCH_ORDER = ["本科", "专科"];   // 默认显示顺序
+GK.BATCH_NAME = { benke: "本科", benke1: "本科一批", benke2: "本科二批", zhuanke: "专科" };
+GK.BATCH_ORDER = ["本科", "本科一批", "本科二批", "专科"];   // 默认显示顺序
 GK.DEFAULT_BATCH = "本科";            // 首次进入视图一的默认层次

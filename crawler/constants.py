@@ -40,7 +40,7 @@ PROVINCES = [
     ("neimenggu",    "内蒙古", MODEL_3_1_2),
     ("qinghai",      "青海",   MODEL_3_1_2),
     ("ningxia",      "宁夏",   MODEL_3_1_2),
-    ("xinjiang",     "新疆",   MODEL_3_1_2),
+    ("xinjiang",     "新疆",   MODEL_OLD),
     ("henan",        "河南",   MODEL_3_1_2),
     ("xizang",       "西藏",   MODEL_3_1_2),
 ]
@@ -66,8 +66,12 @@ CATEGORY_NAME = {slug: name for slug, name in CATEGORIES}   # slug -> 中文名
 # 具体名称随数据写入 Record.batch, slug 推断见 batch_slug().
 BATCH_LEVELS = [
     # (level slug, 中文标签, 匹配关键字)
-    ("benke",   "本科", ["普通本科批", "本科批", "本科一批", "本科二批",
-                         "本科批次", "本科提前批", "普通批", "第一段", "第1次"]),
+    # 老高考本科分一批/二批(新疆等)作独立层次, 便于前端按批筛选; 须在 benke 前
+    # (本科一批/二批 关键字比 本科批 更具体, 先匹配)
+    ("benke1",  "本科一批", ["本科一批次", "本科一批"]),
+    ("benke2",  "本科二批", ["本科二批次", "本科二批"]),
+    ("benke",   "本科", ["普通本科批", "本科批", "本科批次",
+                         "本科提前批", "普通批", "第一段", "第1次"]),
     ("zhuanke", "专科", ["普通高职（专科）批", "普通专科批", "专科批",
                          "高职专科批", "专科批次", "普通高职批", "专科", "高职高专", "第二段", "第2次"]),
 ]
@@ -95,4 +99,4 @@ def batch_slug(batch: str) -> str:
 # 前端常量(与 js/constants.js 保持一致):
 BATCH_NAME = {slug: label for slug, label, _kws in BATCH_LEVELS}   # slug -> 中文
 BATCH_SLUG = {label: slug for slug, label, _kws in BATCH_LEVELS}   # 中文 -> slug
-BATCH_ORDER = ["benke", "zhuanke"]                                  # 默认显示顺序
+BATCH_ORDER = ["benke", "benke1", "benke2", "zhuanke"]     # 默认显示顺序
