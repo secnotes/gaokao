@@ -1,11 +1,11 @@
 {
   "school_code": "12568",
-  "school_name": "北京汇佳职业学院",
+  "school_name": "北京汇佳职业学院（民办）",
   "school_province": "北京",
   "tags": [
     "民办"
   ],
-  "count": 72,
+  "count": 74,
   "records": [
     {
       "school_name": "北京汇佳职业学院",
@@ -344,6 +344,36 @@
       "note": "卫生信息管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "北京汇佳职业学院（民办）",
+      "year": 2025,
+      "province": "内蒙古",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 169,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "北京汇佳职业学院（民办）",
+      "year": 2025,
+      "province": "内蒙古",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 294,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "北京汇佳职业学院",

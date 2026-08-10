@@ -37,6 +37,7 @@ python3 -m http.server 8000    # 在项目根起本地服务
 | 重庆 | 3+1+2 | 文本型 PDF 附件 | 64368 条 |
 | 贵州 | 3+1+2 | 文本型 PDF 附件 | 95987 条 |
 | 新疆 | 传统高考 | 文本型 PDF 附件（2026；2024-2025 图片待 OCR） | 1537 条 |
+| 内蒙古 | 3+1+2 | AJAX 加载 td.json | 5136 条 |
 
 详见 [docs/data_sources.md](docs/data_sources.md)。
 
