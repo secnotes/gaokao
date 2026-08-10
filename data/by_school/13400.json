@@ -1,11 +1,11 @@
 {
   "school_code": "13400",
-  "school_name": "石家庄理工职业学院（民办）",
+  "school_name": "石家庄理工职业学院",
   "school_province": "河北",
   "tags": [
     "民办"
   ],
-  "count": 18,
+  "count": 22,
   "records": [
     {
       "school_name": "石家庄理工职业学院",
@@ -108,6 +108,21 @@
       "province": "内蒙古",
       "category": "历史类",
       "batch": "高职（专科）批",
+      "min_score": 351,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "石家庄理工职业学院（民办）",
+      "year": 2025,
+      "province": "内蒙古",
+      "category": "历史类",
+      "batch": "高职（专科）批",
       "min_score": 330,
       "min_rank": null,
       "major_group": "001",
@@ -121,11 +136,11 @@
       "school_name": "石家庄理工职业学院（民办）",
       "year": 2025,
       "province": "内蒙古",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 351,
+      "min_score": 329,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "004",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -148,19 +163,30 @@
       ]
     },
     {
-      "school_name": "石家庄理工职业学院（民办）",
+      "school_name": "石家庄理工职业学院",
       "year": 2025,
-      "province": "内蒙古",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 329,
+      "province": "山西",
+      "category": "历史类",
+      "batch": "普通专科批",
+      "min_score": 217,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "001",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "石家庄理工职业学院",
+      "year": 2025,
+      "province": "山西",
+      "category": "物理类",
+      "batch": "普通专科批",
+      "min_score": 286,
+      "min_rank": null,
+      "major_group": "301",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "石家庄理工职业学院",
@@ -255,6 +281,32 @@
       "major_group": "102",
       "note": null,
       "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "石家庄理工职业学院",
+      "year": 2026,
+      "province": "山西",
+      "category": "历史类",
+      "batch": "普通专科批",
+      "min_score": 195,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "石家庄理工职业学院",
+      "year": 2026,
+      "province": "山西",
+      "category": "物理类",
+      "batch": "普通专科批",
+      "min_score": 229,
+      "min_rank": null,
+      "major_group": "301",
+      "note": null,
+      "origin": "pdf",
       "fixes": []
     }
   ]

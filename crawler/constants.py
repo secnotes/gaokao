@@ -35,7 +35,7 @@ PROVINCES = [
     ("guangxi",      "广西",   MODEL_3_1_2),
     ("yunnan",       "云南",   MODEL_3_1_2),
     ("sichuan",      "四川",   MODEL_3_1_2),
-    ("shanxi",       "山西",   MODEL_3_1_2),   # 山西
+    ("shanxi",       "山西",   MODEL_3_1_2),   # 第三批新高考(2022启动, 2025首考): 2025+ 为 3+1+2; 2024 仍为传统高考(文/理, 一本A1/B、二本A/B/C)
     ("shaanxi",      "陕西",   MODEL_3_1_2),   # 陕西
     ("neimenggu",    "内蒙古", MODEL_3_1_2),
     ("qinghai",      "青海",   MODEL_3_1_2),
