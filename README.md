@@ -42,6 +42,7 @@ python3 -m http.server 8000    # 在项目根起本地服务
 | 辽宁 | 3+1+2 | xlsx 附件（OLE2 经 LibreOffice 转） | 60808 条 |
 | 黑龙江 | 3+1+2 | xlsx 附件（download.jsp 需 Referer） | 15052 条 |
 | 河北 | 3+1+2 | xlsx 附件（tzgg 当年 + wnsj 往年） | 115807 条 |
+| 北京 | 3+3 | PDF / 内嵌 HTML 表格 | 5914 条 |
 
 详见 [docs/data_sources.md](docs/data_sources.md)。
 
