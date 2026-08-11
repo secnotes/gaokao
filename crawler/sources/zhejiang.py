@@ -146,7 +146,7 @@ class Crawler(BaseCrawler):
                 origin = "cleaned"; fixes.append(f"school_name:{info['match_type']}")
             records.append(Record(
                 school_code=ensure_code(info["matched"] or name, info["code"]),
-                school_name=info["matched"] or name,
+                school_name=(info["matched"] or name).replace("(", "（").replace(")", "）"),
                 school_province=info["province"],
                 year=self.year, province="浙江", category=self.category,
                 batch=self.batch,

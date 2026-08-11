@@ -288,6 +288,7 @@ class Crawler(BaseCrawler):
             # 去掉所有非数字字符即得纯组号(水印是汉字, 不含数字, 安全)
             major_group = re.sub(r"\D", "", group) or None
             info, school_name = _resolve_name(core, kept)
+            school_name = school_name.replace("(", "（").replace(")", "）")   # 半角括号归一化为全角(PDF 偶发半角; matched 本就全角, 此处 no-op)
             if info["match_type"] == "none":
                 # 校名未命中学校库: 用 PDF 国标码 + 名字推断标签, 标 unrepaired 供复核
                 records.append(Record(

@@ -40,6 +40,8 @@ python3 -m http.server 8000    # 在项目根起本地服务
 | 内蒙古 | 3+1+2 | AJAX 加载 td.json | 5136 条 |
 | 山西 | 3+1+2 | 文本型 PDF 附件 | 15674 条 |
 | 辽宁 | 3+1+2 | xlsx 附件（OLE2 经 LibreOffice 转） | 60808 条 |
+| 黑龙江 | 3+1+2 | xlsx 附件（download.jsp 需 Referer） | 15052 条 |
+| 河北 | 3+1+2 | xlsx 附件（tzgg 当年 + wnsj 往年） | 115807 条 |
 
 详见 [docs/data_sources.md](docs/data_sources.md)。
 

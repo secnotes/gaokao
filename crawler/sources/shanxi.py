@@ -247,7 +247,7 @@ class Crawler(BaseCrawler):
 
             records.append(Record(
                 school_code=ensure_code(info["matched"] or name, info["code"]),
-                school_name=info["matched"] or name,
+                school_name=(info["matched"] or name).replace("(", "（").replace(")", "）"),
                 school_province=info["province"],
                 year=self.year, province="山西", category=self.category,
                 batch=self.batch or "普通本科批",
