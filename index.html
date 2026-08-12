@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>高考投档线查询</title>
-  <link rel="stylesheet" href="css/style.css?v=30">
+  <link rel="stylesheet" href="css/style.css?v=31">
   <script>
     // 渲染前定主题, 避免白屏闪烁: 读 localStorage, 缺省跟随系统偏好
     (function () {
@@ -17,22 +17,24 @@
   </script>
 </head>
 <body>
+  <div class="sticky-nav">
   <header class="topbar">
     <div class="brand">
-      <h1>🎓 高考投档线查询</h1>
+      <h1>全国高考投档线查询</h1>
       <p id="subtitle" class="subtitle">各省高校 · 普通批最低投档线 / 位次查询</p>
     </div>
     <button id="theme-toggle" type="button" title="切换主题" aria-label="切换主题"></button>
   </header>
 
-  <nav class="tabs">
-    <button class="tab active" data-tab="province">按省份查学校</button>
-    <button class="tab" data-tab="school">按学校查分数</button>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="province" role="tab" aria-selected="true" aria-controls="view-province" id="tab-province">按省份查学校</button>
+    <button class="tab" data-tab="school" role="tab" aria-selected="false" aria-controls="view-school" id="tab-school">按学校查分数</button>
   </nav>
+  </div>
 
   <main>
     <!-- ============ 视图一: 按省查校 ============ -->
-    <section id="view-province" class="view active">
+    <section id="view-province" class="view active" role="tabpanel" aria-labelledby="tab-province">
       <div class="filters">
         <label>省份
           <select id="f-province"></select>
@@ -79,7 +81,7 @@
     </section>
 
     <!-- ============ 视图二: 搜校查分 ============ -->
-    <section id="view-school" class="view">
+    <section id="view-school" class="view" role="tabpanel" aria-labelledby="tab-school">
       <div class="search-box">
         <input id="s-input" type="search" placeholder="输入学校名称, 如 北京大学" autocomplete="off">
         <ul id="s-suggest" class="suggest hidden"></ul>
@@ -96,8 +98,8 @@
 
   <button id="back-top" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
 
-  <script src="js/constants.js?v=30"></script>
-  <script src="js/api.js?v=30"></script>
-  <script src="js/app.js?v=30"></script>
+  <script src="js/constants.js?v=31"></script>
+  <script src="js/api.js?v=31"></script>
+  <script src="js/app.js?v=31"></script>
 </body>
 </html>

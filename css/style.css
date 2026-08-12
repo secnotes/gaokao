@@ -27,6 +27,11 @@ html, body {
   line-height: 1.5;
 }
 
+/* ===== Sticky 导航容器(topbar + tabs 一起常驻) ===== */
+.sticky-nav {
+  position: sticky; top: 0; z-index: 50;
+}
+
 /* ===== 顶栏 ===== */
 .topbar {
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
@@ -53,6 +58,7 @@ html, body {
   padding: 0 28px;
   background: var(--card);
   border-bottom: 1px solid var(--border);
+  position: relative;   /* sticky 由父容器 .sticky-nav 统一处理 */
 }
 .tab {
   border: none;
@@ -62,10 +68,11 @@ html, body {
   color: var(--muted);
   cursor: pointer;
   border-bottom: 2px solid transparent;
-  transition: color .15s;
+  transition: color .15s, border-bottom-color .15s ease;
 }
 .tab:hover { color: var(--text); }
 .tab.active { color: var(--primary); border-bottom-color: var(--primary); font-weight: 600; }
+.tab:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; border-radius: 4px 4px 0 0; }
 
 /* ===== 主区域 ===== */
 main { max-width: 1100px; margin: 0 auto; padding: 22px 28px 48px; }
@@ -243,7 +250,11 @@ td.name { font-weight: 600; }
 footer { text-align: center; color: var(--muted); padding: 24px; }
 
 @media (max-width: 640px) {
-  .topbar, .tabs, main { padding-left: 16px; padding-right: 16px; }
+  .topbar { padding: 14px 16px; }
+  .topbar h1 { font-size: 18px; }
+  .subtitle { display: none; }
+  .tabs, main { padding-left: 16px; padding-right: 16px; }
+  .tab { padding: 12px 14px; font-size: 14px; }
   input#f-search { min-width: 100%; }
 }
 
@@ -259,6 +270,11 @@ footer { text-align: center; color: var(--muted); padding: 24px; }
   --shadow: 0 1px 3px rgba(0,0,0,.35), 0 1px 2px rgba(0,0,0,.25);
 }
 /* 硬编码浅色的元素在夜间单独覆盖 */
+[data-theme="dark"] .topbar {
+  background: linear-gradient(135deg, #0d1520 0%, #16273a 100%);
+  box-shadow: 0 1px 8px rgba(0,0,0,.4);
+}
+[data-theme="dark"] .tabs { background: var(--card); }
 [data-theme="dark"] thead th { background: #1f2730; }
 [data-theme="dark"] tbody td { border-bottom-color: #262f38; }
 [data-theme="dark"] select,

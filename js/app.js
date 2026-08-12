@@ -25,6 +25,7 @@ function initThemeToggle() {
     const dark = document.documentElement.dataset.theme === "dark";
     btn.textContent = dark ? "☀️" : "🌙";
     btn.title = (dark ? "白天" : "夜间") + "主题(当前: " + (dark ? "夜间" : "白天") + ")";
+    btn.setAttribute("aria-label", (dark ? "切换到白天" : "切换到夜间") + "主题");
   };
   sync();
   btn.addEventListener("click", () => {
@@ -70,15 +71,31 @@ function renderOrigin(r) {
 
 /* ===================== 标签页切换 ===================== */
 function initTabs() {
-  document.querySelectorAll(".tab").forEach(btn => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      const tab = btn.dataset.tab;
-      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
-      document.getElementById("view-" + tab).classList.add("active");
+  const tabs = Array.from(document.querySelectorAll(".tab"));
+  tabs.forEach((btn, i) => {
+    btn.addEventListener("click", () => switchTab(btn, tabs));
+    btn.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+        e.preventDefault();
+        const dir = e.key === "ArrowRight" ? 1 : -1;
+        const next = tabs[(i + dir + tabs.length) % tabs.length];
+        next.focus();
+        switchTab(next, tabs);
+      }
     });
   });
+}
+
+function switchTab(btn, tabs) {
+  tabs.forEach(b => {
+    b.classList.remove("active");
+    b.setAttribute("aria-selected", "false");
+  });
+  btn.classList.add("active");
+  btn.setAttribute("aria-selected", "true");
+  const tab = btn.dataset.tab;
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.getElementById("view-" + tab).classList.add("active");
 }
 
 /* ===================== 视图一: 按省查校 ===================== */
