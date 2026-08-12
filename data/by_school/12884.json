@@ -3,7 +3,7 @@
   "school_name": "邢台医学院",
   "school_province": "河北",
   "tags": [],
-  "count": 236,
+  "count": 237,
   "records": [
     {
       "school_name": "邢台医学院",
@@ -2510,6 +2510,21 @@
       "note": null,
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "邢台医学院",
+      "year": 2026,
+      "province": "上海",
+      "category": "综合",
+      "batch": "专科普通批",
+      "min_score": 190,
+      "min_rank": null,
+      "major_group": "01",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "邢台医学院",
