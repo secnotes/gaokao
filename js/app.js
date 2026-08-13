@@ -126,10 +126,14 @@ async function initProvinceView() {
   document.getElementById("f-year").addEventListener("change", onComboChange);
   document.getElementById("f-category").addEventListener("change", onComboChange);
   document.getElementById("f-batch").addEventListener("change", onComboChange);
-  // 搜索防抖: 避免每个按键都过滤+排序全集再渲染 3000 行
+  // 搜索防抖
   document.getElementById("f-search").addEventListener("input", () => {
     clearTimeout(searchTimer);
     searchTimer = setTimeout(() => { computeView(); renderPage(); }, 150);
+  });
+  // 筛选开关
+  ["f-aggregate","f-exclude-special","f-local-only","f-985","f-211","f-syl"].forEach(id => {
+    document.getElementById(id).addEventListener("change", () => { computeView(); renderPage(); });
   });
   document.querySelector("#tbl-province thead").addEventListener("click", onSortHeader);
 
@@ -249,7 +253,45 @@ async function loadProvinceTable() {
 function computeView() {
   const q = (document.getElementById("f-search").value || "").trim().toLowerCase();
   let recs = (provinceData && provinceData.records) || [];
+  const provName = provinceData ? provinceData.province : "";
+
+  // --- 筛选 ---
   if (q) recs = recs.filter(r => (r.school_name || "").toLowerCase().includes(q));
+  if (document.getElementById("f-exclude-special").checked) {
+    recs = recs.filter(r => {
+      const n = r.note || "";
+      return !["中外合作","中外合办","国家专项","地方专项","高校专项","民族","预科","定向"].some(k => n.includes(k));
+    });
+  }
+  if (document.getElementById("f-local-only").checked) {
+    recs = recs.filter(r => (r.school_province || "") === provName);
+  }
+  // tag 筛选(多选 OR: 勾了 985+211 -> 含 985 或 211 的都出)
+  const tagFilters = [];
+  if (document.getElementById("f-985").checked) tagFilters.push("985");
+  if (document.getElementById("f-211").checked) tagFilters.push("211");
+  if (document.getElementById("f-syl").checked) tagFilters.push("双一流");
+  if (tagFilters.length) {
+    recs = recs.filter(r => {
+      const tags = r.tags || [];
+      return tagFilters.some(t => tags.includes(t));
+    });
+  }
+
+  // --- 聚合: 同校(按 school_name, 区分校区)取最低分 ---
+  const aggregate = document.getElementById("f-aggregate").checked;
+  if (aggregate) {
+    const best = {};
+    recs.forEach(r => {
+      const key = r.school_name;
+      if (!best[key] || (r.min_score != null && (best[key].min_score == null || r.min_score < best[key].min_score))) {
+        best[key] = r;
+      }
+    });
+    recs = Object.values(best);
+  }
+
+  // --- 排序 ---
   if (sortKey) {
     recs = [...recs].sort((a, b) => cmpVal(getVal(a, sortKey), getVal(b, sortKey)) * sortDir);
   }
@@ -259,11 +301,20 @@ function computeView() {
   const meta = document.getElementById("province-meta");
   const subtitle = document.getElementById("subtitle");
   if (provinceData) {
-    // 副标题动态化: "山东 2024 年 综合 普通批本科投档线"
     const levelName = provinceData.level_name
       || GK.BATCH_NAME[GK.BATCH_SLUG[document.getElementById("f-batch").value]] || provinceData.batch || "";
-    subtitle.textContent = `${provinceData.province} ${provinceData.year} 年 ${provinceData.category} 普通批${levelName}投档线`;
-    meta.innerHTML = `<span class="muted">共 <b>${recs.length}</b> 条${q ? " (已筛选)" : ""}</span>`;
+    const mode = aggregate ? "（每校最低分）" : "";
+    const filters = [];
+    if (document.getElementById("f-exclude-special").checked) filters.push("排除中外合作/专项");
+    if (document.getElementById("f-local-only").checked) filters.push("只看本省");
+    const tags = [];
+    if (document.getElementById("f-985").checked) tags.push("985");
+    if (document.getElementById("f-211").checked) tags.push("211");
+    if (document.getElementById("f-syl").checked) tags.push("双一流");
+    if (tags.length) filters.push("只看" + tags.join("/"));
+    const filterText = filters.length ? `（${filters.join("·")}）` : "";
+    subtitle.textContent = `${provinceData.province} ${provinceData.year} 年 ${provinceData.category} 普通批${levelName}投档线${mode}${filterText}`;
+    meta.innerHTML = `<span class="muted">共 <b>${recs.length}</b> 条${q ? " (已筛选)" : ""}${aggregate ? " · 聚合后" : ""}</span>`;
   } else {
     subtitle.textContent = "各省高校 · 普通批最低投档线 / 位次查询";
     meta.innerHTML = `<span class="muted">该省 / 年 / 科类 / 层次 暂无数据</span>`;
@@ -302,14 +353,19 @@ function rowHtml(r) {
     `</tr>`;
 }
 
-// 按数据显隐列: 无分数(山东)隐藏最低分; 无位次隐藏位次; 数据含 note(备注)则显示独立备注列
+// 按数据显隐列: 无分数(山东)隐藏最低分; 无位次隐藏位次; 数据含 note 则显示备注列;
+// 聚合模式下隐藏专业组 + 备注(已合并, 每校一行无组信息)
 function applyColumnVisibility() {
   const hasRank = provinceData && provinceData.records.some(r => r.min_rank != null);
   const hasScore = provinceData && provinceData.records.some(r => r.min_score != null);
   vShowNoteCol = !!(provinceData && provinceData.records.some(r => r.note));
-  document.querySelectorAll(".col-note").forEach(el => el.style.display = vShowNoteCol ? "" : "none");
+  const agg = document.getElementById("f-aggregate").checked;
+  document.querySelectorAll(".col-note").forEach(el => el.style.display = (vShowNoteCol && !agg) ? "" : "none");
   document.querySelectorAll(".col-rank").forEach(el => el.style.display = hasRank ? "" : "none");
   document.querySelectorAll(".col-score").forEach(el => el.style.display = hasScore ? "" : "none");
+  // 聚合模式隐藏专业组列
+  document.querySelectorAll("th[data-key='major_group']").forEach(el => el.style.display = agg ? "none" : "");
+  document.querySelectorAll("td.mg").forEach(el => el.style.display = agg ? "none" : "");
 }
 
 function updatePager(total, totalPages) {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>高考投档线查询</title>
-  <link rel="stylesheet" href="css/style.css?v=31">
+  <link rel="stylesheet" href="css/style.css?v=33">
   <script>
     // 渲染前定主题, 避免白屏闪烁: 读 localStorage, 缺省跟随系统偏好
     (function () {
@@ -49,6 +49,14 @@
           <select id="f-batch"></select>
         </label>
         <input id="f-search" type="search" placeholder="筛选学校名…" autocomplete="off">
+      </div>
+      <div class="filter-toggles">
+        <label class="toggle"><input type="checkbox" id="f-aggregate"> 每校只显示最低分</label>
+        <label class="toggle"><input type="checkbox" id="f-exclude-special" checked> 排除中外合作/专项</label>
+        <label class="toggle"><input type="checkbox" id="f-local-only"> 只看本省大学</label>
+        <label class="toggle"><input type="checkbox" id="f-985"> 985</label>
+        <label class="toggle"><input type="checkbox" id="f-211"> 211</label>
+        <label class="toggle"><input type="checkbox" id="f-syl"> 双一流</label>
       </div>
 
       <p id="province-meta" class="meta muted"></p>
@@ -98,8 +106,8 @@
 
   <button id="back-top" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
 
-  <script src="js/constants.js?v=31"></script>
-  <script src="js/api.js?v=31"></script>
-  <script src="js/app.js?v=31"></script>
+  <script src="js/constants.js?v=33"></script>
+  <script src="js/api.js?v=33"></script>
+  <script src="js/app.js?v=33"></script>
 </body>
 </html>
