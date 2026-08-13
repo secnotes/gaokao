@@ -69,7 +69,7 @@
       "batch": "普通本科批",
       "min_score": 547,
       "min_rank": 13466,
-      "major_group": "None 不限",
+      "major_group": "不限",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2792,6 +2792,21 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 489,
+      "min_rank": null,
+      "major_group": "03",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "南昌航空大学",
+      "year": 2025,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 448,
       "min_rank": null,
       "major_group": "01",
@@ -2810,21 +2825,6 @@
       "min_score": 448,
       "min_rank": null,
       "major_group": "02",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "南昌航空大学",
-      "year": 2025,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 489,
-      "min_rank": null,
-      "major_group": "03",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6408,24 +6408,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 453,
+      "min_score": 488,
       "min_rank": null,
-      "major_group": "01",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "南昌航空大学",
-      "year": 2026,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 450,
-      "min_rank": null,
-      "major_group": "02",
+      "major_group": "04",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6453,9 +6438,24 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 488,
+      "min_score": 453,
       "min_rank": null,
-      "major_group": "04",
+      "major_group": "01",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "南昌航空大学",
+      "year": 2026,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 450,
+      "min_rank": null,
+      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [

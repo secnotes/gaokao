@@ -5,10 +5,6 @@
 - **按学校查分数**:搜索学校名, 查看其在各省各年的投档线 / 位次。
 
 > 技术选型: **纯静态站点 + JSON 数据**(无后端、无构建步骤)。爬虫用 Python。
-
----
-
-
 ## 快速开始
 
 ```bash
@@ -17,11 +13,6 @@ python3 -m http.server 8000    # 在项目根起本地服务
 ```
 
 > 必须通过 HTTP 服务打开(直接双击 index.html 会因 `file://` 跨域而无法读取 JSON)。
-
----
-
----
-
 
 ## 爬虫框架
 
@@ -56,11 +47,6 @@ python -m crawler.cli rebuild-schools                       # 从 by_province �
 | 历史类 | `history` | 文科 | `arts` |
 | 综合 | `comprehensive` | | |
 
----
-
----
-
-
 ## 教育部高校名单
 
 按年份使用对应名单(`data_ref/schools_<year>.csv`), 由 `scripts/build_schools_ref.py` 从教育部 xls 生成。名单外补充(`data_ref/extra_schools.csv`)为军队院校。
@@ -68,10 +54,6 @@ python -m crawler.cli rebuild-schools                       # 从 by_province �
 ```bash
 python scripts/build_schools_ref.py    # 重新生成(交互选择年份)
 ```
-
----
-
-
 ## 已收录省份
 
 | 省份 | 模式 | 数据形态 | 数据量 |
@@ -99,11 +81,6 @@ python scripts/build_schools_ref.py    # 重新生成(交互选择年份)
 | 上海 | 3+3 | PDF 附件（cdn/www 直链） | 4376 条 |
 
 
----
-
----
-
-
 ## 未收录省份
 
 全国 31 个高考省份中，目前收录 21 个（上表），其余 10 个因以下原因暂未收录：
@@ -111,11 +88,6 @@ python scripts/build_schools_ref.py    # 重新生成(交互选择年份)
 - **官方不公布院校投档线**（仅省控线/一分段表/按考生查询，无按校投档线清单）：**陕西、四川、西藏、吉林**。
 - **官方宣布停止公布投档线**（2025/2026 起，改为考生本人查询，"破除五唯"）：**甘肃、云南、青海、江西、宁夏**。
 - **数据在志愿辅助系统（非公开文章/PDF）**：**天津**（院校录取最低分在志愿辅助系统查询，仅志愿填报期开放）。
-
----
-
----
-
 
 ## 文档
 
