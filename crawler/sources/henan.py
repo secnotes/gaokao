@@ -1,29 +1,24 @@
-"""河南省投档线爬虫(河南省阳光高考信息平台 gaokao.haedu.cn)。
+"""河南省录取分数线爬虫(河南省阳光高考信息平台 gaokao.haedu.cn)。
 
-河南官网不发布投档线; 本数据源为「河南省阳光高考」的「在豫招生院校投档分数查询」
-https://gaokao.haedu.cn/ctd/ 。该站是 Vue SPA, 数据由 4 个 POST(form-urlencoded,
-仅需 UA)接口提供:
+河南官网不发布投档线; 本数据源为「河南省阳光高考」的两个查询系统:
+  - /ctd/「在豫招生院校投档分数查询」(投档线 API: /yggk/submit/*)
+  - /clq/「历年录取分数查询」(录取分数线 API: /yggk/admission/*)
 
-    POST /api/yggk/submit/year       -> 可选年份 [2014..2025]
-    POST /api/yggk/submit/science    -> 科类 (year=) ; 2025=[历史,物理], <=2024=[文科,理科]
-    POST /api/yggk/submit/batch      -> 批次 (year=&science_class=)
-    POST /api/yggk/submit            -> 主查询 (year&science_class&batch&page&num)
-                                        返回 {list:[{school_code,school_name,min_score,
-                                        min_score_precedence,science_class,batch,...}], total}
+两个 API 都是 Vue SPA, POST form-urlencoded, 字体反爬(同 wryh.ttf)。
+2025 年 submit API 只放本科批, admission API 有本科批+高职高专批(专科)。
+**优先用 admission(/clq/)**, 因覆盖更全(有专科)。submit API 仅作为 fallback。
 
-反爬: 静态字体 wryh.ttf 把数字 + 部分高频汉字映射到韩文区码点。解码见
-``crawler/utils/henan_font.py``(数字用 year 已知明文, 汉字用学校库字典传播 +
-NCC 兜底)。school_code 为明文(河南本省院校代号)。
+admission API 接口:
+    POST /api/yggk/admission/year     -> 可选年份
+    POST /api/yggk/admission/science  -> 科类 (year=) ; 2025=[物理类,历史类,不限]
+    POST /api/yggk/admission/batch    -> 批次 (year=&science_class=); 含本科批+高职高专批
+    POST /api/yggk/admission          -> 主查询 (同 submit, 字段略多: max_score/avg_score)
 
-流程:
-    1. bootstrap 数字码点(探测多个年份的 year 已知明文, 冷启动一次, 之后走缓存)
-    2. 分页抓 /yggk/submit(num=500) -> 全量混淆记录
-    3. 建字体 char_map(字典传播, 按字体哈希缓存)
-    4. 逐条解码 + resolve_school 补国标码/省份/标签 -> Record(origin=json/cleaned)
+科类名: admission 用「物理类/历史类」(带"类"), submit 用「物理/历史」(不带)。
 
-维度: 一次 fetch() 产出一个 (year, category, batch)。河南 2025 起新高考(物理/历史),
-2024 及以前老高考(文科/理科)——科类由调用方按年份传(见 CATEGORY_TO_SCIENCE)。
+反爬/解码/流程同 submit 版(字体映射、bootstrap、resolve_school 等全部复用)。
 
+维度: 一次 fetch() 产出一个 (year, category, batch)。
 独立运行:
     python -m crawler.sources.henan --year 2025 --category 物理类
     python -m crawler.sources.henan --year 2025 --category 物理类 --list-dims
@@ -50,10 +45,24 @@ API_BASE = "https://www.gaokao.haedu.cn/api"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120 Safari/537.36")
 
-# 项目科类(Record.category 用) -> 接口 science_class 参数(裸称, 不带"类")
+# 项目科类(Record.category 用) -> submit API 的 science_class 参数(裸称, 不带"类")
 CATEGORY_TO_SCIENCE = {
     "物理类": "物理", "历史类": "历史",
     "文科": "文科", "理科": "理科", "综合": "综合",
+}
+
+# admission API 的科类名(带"类", 与 submit 不同)
+CATEGORY_TO_ADMISSION_SCI = {
+    "物理类": "物理类", "历史类": "历史类",
+    "文科": "文科", "理科": "理科", "综合": "综合",
+}
+
+# submit batch 名 -> admission batch 名(映射: submit 没有"普通"前缀)
+SUBMIT_TO_ADMISSION_BATCH = {
+    "普通本科批": "本科批",
+    "高职高专批": "高职高专批",
+    "本科一批": "本科一批",
+    "本科二批": "本科二批",
 }
 
 # 数字 bootstrap 探测年份(并集覆盖 0-9): 2014(2014) 2016 2017 2018 2019 2023 2025
@@ -108,29 +117,29 @@ def _post(path: str, params: dict, retries: int = 3,
     raise RuntimeError(f"接口请求失败 {url}: {last}")
 
 
-def _years() -> list[int]:
-    d = _post("yggk/submit/year", {})
+def _years(api: str = "admission") -> list[int]:
+    d = _post(f"yggk/{api}/year", {})
     return list(d.get("data") or [])
 
 
-def _sciences(year: int) -> list[str]:
-    d = _post("yggk/submit/science", {"year": year})
+def _sciences(year: int, api: str = "admission") -> list[str]:
+    d = _post(f"yggk/{api}/science", {"year": year})
     return list(d.get("data") or [])
 
 
-def _batches(year: int, science: str) -> list[str]:
-    d = _post("yggk/submit/batch", {"year": year, "science_class": science})
+def _batches(year: int, science: str, api: str = "admission") -> list[str]:
+    d = _post(f"yggk/{api}/batch", {"year": year, "science_class": science})
     return list(d.get("data") or [])
 
 
 def _query(year: int, science: str, batch: str, page: int,
-           num: int, school_name: str = "") -> dict:
-    """主查询, 返回 {list:[...], total}。"""
+           num: int, school_name: str = "", api: str = "admission") -> dict:
+    """主查询, 返回 {list:[...], total}。api='admission'(/clq/) 或 'submit'(/ctd/)。"""
     params = {"year": year, "science_class": science, "batch": batch,
               "page": page, "num": num}
     if school_name:
         params["school_name"] = school_name
-    d = _post("yggk/submit", params)
+    d = _post(f"yggk/{api}", params)
     data = d.get("data") or {}
     return {"list": data.get("list") or [], "total": data.get("total") or 0}
 
@@ -145,7 +154,28 @@ class Crawler(BaseCrawler):
         self.category = category
         self.batch = batch
         self.num = int(num)
-        self.science = CATEGORY_TO_SCIENCE.get(category, category.replace("类", ""))
+
+        # 策略: 先试 submit(/ctd/), 有数据就用(粒度细, 按专业组);
+        # submit 无此维度(如 2025 专科) -> 用 admission(/clq/, 按校聚合)
+        sub_sci = CATEGORY_TO_SCIENCE.get(category, category.replace("类", ""))
+        try:
+            sub_batches = _batches(self.year, sub_sci, api="submit")
+        except Exception:
+            sub_batches = []
+        submit_has = bool(sub_batches) and (batch in sub_batches or any(b in batch for b in sub_batches))
+
+        if submit_has:
+            self.api = "submit"
+            self.science = sub_sci
+            self.batch_api = batch
+        else:
+            # fallback 到 admission
+            adm_sci = CATEGORY_TO_ADMISSION_SCI.get(category, category)
+            adm_batch = SUBMIT_TO_ADMISSION_BATCH.get(batch, batch)
+            self.api = "admission"
+            self.science = adm_sci
+            self.batch_api = adm_batch
+        self.use_admission = (self.api == "admission")
         slug = CATEGORY_SLUG.get(category, "other")
         bslug = batch_slug(self.batch)
         self.raw_dir = raw_dir or os.path.join(
@@ -165,10 +195,10 @@ class Crawler(BaseCrawler):
         # 字体疑似轮换: 探测重建
         pairs = []
         for y in DIGIT_PROBE_YEARS:
-            sci = "物理" if y >= 2025 else "理科"
-            bt = "普通本科批" if y >= 2025 else "本科一批"
+            sci = "物理类" if y >= 2025 else "理科"
+            bt = "本科批" if y >= 2025 else "本科一批"
             try:
-                q = _query(y, sci, bt, page=1, num=1)
+                q = _query(y, sci, bt, page=1, num=1, api=self.api)
                 if q["list"]:
                     pairs.append((y, q["list"][0].get("year", "")))
             except RuntimeError:
@@ -186,14 +216,14 @@ class Crawler(BaseCrawler):
     # ---------- 抓全量 ----------
     def fetch_all(self) -> list[dict]:
         """分页抓本维度全量记录(混淆态)。"""
-        first = _query(self.year, self.science, self.batch, page=1, num=self.num)
+        first = _query(self.year, self.science, self.batch_api, page=1, num=self.num, api=self.api)
         total = first["total"]
         items = list(first["list"])
         pages = max(1, (total + self.num - 1) // self.num)
-        print(f"[henan] {self.year} {self.category} {self.batch}: "
+        print(f"[henan] {self.year} {self.category} {self.batch} (api={self.api}): "
               f"total={total}, 抓 {pages} 页(num={self.num})", flush=True)
         for p in range(2, pages + 1):
-            q = _query(self.year, self.science, self.batch, page=p, num=self.num)
+            q = _query(self.year, self.science, self.batch_api, page=p, num=self.num, api=self.api)
             items.extend(q["list"])
             if not q["list"]:
                 break
@@ -239,7 +269,7 @@ class Crawler(BaseCrawler):
             seed: dict[int, str] = dict(digit_map)
             it0 = items[0]
             for resp, plain in ((it0.get("science_class", ""), self.science),
-                                (it0.get("batch", ""), self.batch)):
+                                (it0.get("batch", ""), self.batch_api)):
                 for rc, pc in zip(str(resp), str(plain)):
                     if henan_font._HANGUL(ord(rc)) and pc and not pc.isdigit():
                         seed.setdefault(ord(rc), pc)
@@ -306,8 +336,8 @@ class Crawler(BaseCrawler):
         save_source_meta({
             "province": "河南", "year": self.year, "category": self.category,
             "batch": self.batch, "science_class": self.science,
-            "source": "河南省阳光高考 https://gaokao.haedu.cn/ctd/",
-            "api": f"{API_BASE}/yggk/submit",
+            "source": f"河南省阳光高考 https://gaokao.haedu.cn/{'clq' if self.use_admission else 'ctd'}/",
+            "api": f"{API_BASE}/yggk/{self.api}",
             "total": len(items), "parsed": len(records), "skipped": skipped,
             "schools": len(groups), "synthetic_major_group_schools": synthetic_groups,
             "obfuscation": "静态字体 wryh.ttf(韩文区码点), 已解码",
@@ -337,7 +367,7 @@ def _main(argv=None):
     args = p.parse_args(argv)
 
     if args.list_dims:
-        print(f"{args.year} 年科类: {', '.join(_sciences(args.year))}")
+        print(f"{args.year} 年科类(admission API): {', '.join(_sciences(args.year))}")
         for sci in _sciences(args.year):
             print(f"  {sci}: {', '.join(_batches(args.year, sci))}")
         return
