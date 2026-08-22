@@ -1,13 +1,13 @@
 # 高考投档线查询
 
-收集各省历年高考**普通批**最低投档线, 并提供一个纯静态查询页面:
-- **按省份查学校**:选 省份 / 年份 / 科类, 列出所有高校的最低投档线与位次。
-- **按学校查分数**:搜索学校名, 查看其在各省各年的投档线 / 位次。
+收集各省历年高考**普通批**最低投档线，并提供一个纯静态查询页面：
+- **按省份查学校**：选 省份 / 年份 / 科类，列出所有高校的最低投档线与位次。
+- **按学校查分数**：搜索学校名，查看其在各省各年的投档线 / 位次。
 
-> 技术选型: **纯静态站点 + JSON 数据**(无后端、无构建步骤)。爬虫用 Python。
+> 技术选型：**纯静态站点 + JSON 数据**（无后端、无构建步骤）。爬虫用 Python。
 ## 背景
 
-高考，距离我已经很遥远了，但有时也感觉很近。每年有一些亲戚朋友家的孩子高考，填报志愿，发现官方提供的投档线数据较难查询，有些省份是图片，有些省份是PDF。纵然也有各种教育机构，自己整理成表格，但原始数据往往没有免费对外公开。虽然有些省份已不再对外公开最低录取分数线（投档线），但是投档线仍然是学生填报志愿的一个重要参考。为此，我们设计了这样一个项目，自动化获取、更新并清洗全国各个省份的高考投档线数据，用户可以通过[在线网页](secnotes.github.io/gaokao)轻松筛选和查询高校投档线。
+高考，距离我已经很遥远了，但有时也感觉很近。每年有一些亲戚朋友家的孩子高考，填报志愿，发现官方提供的投档线数据较难查询，有些省份是图片，有些省份是PDF。纵然也有各种教育机构，自己整理成表格，但原始数据往往没有免费对外公开。虽然有些省份已不再对外公开最低录取分数线（投档线），但是投档线仍然是学生填报志愿的一个重要参考。为此，我们设计了这样一个项目，自动化获取、更新并清洗全国各个省份的高考投档线数据，用户可以通过[在线网页](https://secnotes.github.io/gaokao/)轻松筛选和查询高校投档线。这是一个信息爆炸且志愿容错率较高的时代，愿不再有考生因信息不对称而填错志愿。
 
 ## 快速开始
 
@@ -16,13 +16,13 @@ python3 -m http.server 8000    # 在项目根起本地服务
 # 浏览器打开 http://localhost:8000
 ```
 
-> 必须通过 HTTP 服务打开(直接双击 index.html 会因 `file://` 跨域而无法读取 JSON)。
+> 必须通过 HTTP 服务打开（直接双击 index.html 会因 `file://` 跨域而无法读取 JSON）。
 
 ## 爬虫框架
 
-各省考试院发布形态各异(图片 / Excel / PDF / HTML 表格), 因此**每省一个独立模块**, 各写各的采集逻辑, 共享同一套导出管线。
+各省考试院发布形态各异（图片 / Excel / PDF / HTML 表格），因此**每省一个独立模块**，各写各的采集逻辑，共享同一套导出管线。
 
-新增省份: 在 `crawler/sources/<拼音代码>.py` 中定义 `PROVINCE` 常量 + `class Crawler(BaseCrawler)`, 实现 `fetch() -> list[Record]` 即可被自动发现。
+新增省份：在 `crawler/sources/<拼音代码>.py` 中定义 `PROVINCE` 常量 + `class Crawler(BaseCrawler)`，实现 `fetch() -> list[Record]` 即可被自动发现。
 
 ```bash
 python -m crawler.cli provinces                              # 查看已注册省份
@@ -39,11 +39,11 @@ python -m crawler.cli rebuild-schools                       # 从 by_province �
 | `year` / `province` / `category` / `batch` | 录取年份 / 录取省份 / 科类 / 批次 |
 | `min_score` / `min_rank` | 最低投档分 / 最低位次 |
 | `tags` | 985 / 211 / 双一流 / 民办 |
-| `major_group` | 专业组(新高考, 可选) |
-| `note` | 备注(如中外合作办学, 可选) |
-| `origin` / `fixes` | 数据溯源(ocr/cleaned/llm/unrepaired) + 具体修复项 |
+| `major_group` | 专业组（新高考，可选） |
+| `note` | 备注（如中外合作办学，可选） |
+| `origin` / `fixes` | 数据溯源（ocr/cleaned/llm/unrepaired）+ 具体修复项 |
 
-### 科类 slug 对照(前后端必须一致)
+### 科类 slug 对照（前后端必须一致）
 
 | 中文 | slug | 中文 | slug |
 |---|---|---|---|
@@ -53,7 +53,7 @@ python -m crawler.cli rebuild-schools                       # 从 by_province �
 
 ## 教育部高校名单
 
-按年份使用对应名单(`data_ref/schools_<year>.csv`), 由 `scripts/build_schools_ref.py` 从教育部 xls 生成。名单外补充(`data_ref/extra_schools.csv`)为军队院校。
+按年份使用对应名单（`data_ref/schools_<year>.csv`），由 `scripts/build_schools_ref.py` 从教育部 xls 生成。名单外补充（`data_ref/extra_schools.csv`）为军队院校。
 
 ```bash
 python scripts/build_schools_ref.py    # 重新生成(交互选择年份)
@@ -67,7 +67,7 @@ python scripts/build_schools_ref.py    # 重新生成(交互选择年份)
 | 浙江 | 3+3 | xls | 67760 条 |
 | 江苏 | 3+1+2 | PDF + xls | 15495 条 |
 | 山东 | 3+3 | xls | 83572 条 |
-| 河南 | 3+1+2 | 接口(JSON, 字体反爬) | 6506 条 |
+| 河南 | 3+1+2 | 接口（JSON，字体反爬） | 6506 条 |
 | 福建 | 3+1+2 | 图片 / 图片型 PDF | 21431 条 |
 | 广东 | 3+1+2 | 文本型 PDF（2024 zip / 2025-2026 PDF 附件） | 19210 条 |
 | 湖南 | 3+1+2 | xlsx（2026 zip / 2024-2025 直接附件） | 19920 条 |
