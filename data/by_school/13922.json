@@ -3,7 +3,7 @@
   "school_name": "湖南九嶷职业技术学院",
   "school_province": "湖南",
   "tags": [],
-  "count": 51,
+  "count": 52,
   "records": [
     {
       "school_name": "湖南九嶷职业技术学院",
@@ -649,6 +649,22 @@
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "湖南九嶷职业技术学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 277,
+      "min_rank": 279168,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "major_group"
+      ]
     },
     {
       "school_name": "湖南九嶷职业技术学院",

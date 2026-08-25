@@ -3,7 +3,7 @@
   "school_name": "滁州城市职业学院",
   "school_province": "安徽",
   "tags": [],
-  "count": 21,
+  "count": 25,
   "records": [
     {
       "school_name": "滁州城市职业学院",
@@ -293,6 +293,67 @@
       "note": "医学生物技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "滁州城市职业学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "历史类",
+      "batch": "普通高职（专科）批",
+      "min_score": 388,
+      "min_rank": 104648,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "滁州城市职业学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "历史类",
+      "batch": "普通高职（专科）批",
+      "min_score": 347,
+      "min_rank": 125883,
+      "major_group": "002 不限",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "滁州城市职业学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 214,
+      "min_rank": 284803,
+      "major_group": "002 不限",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "滁州城市职业学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 205,
+      "min_rank": 285051,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group"
+      ]
     }
   ]
 }

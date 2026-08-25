@@ -3,7 +3,7 @@
   "school_name": "德州职业技术学院",
   "school_province": "山东",
   "tags": [],
-  "count": 48,
+  "count": 50,
   "records": [
     {
       "school_name": "德州职业技术学院",
@@ -528,6 +528,37 @@
       "note": "粮食储运与质量安全",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "德州职业技术学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "历史类",
+      "batch": "普通高职（专科）批",
+      "min_score": 340,
+      "min_rank": 129190,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "德州职业技术学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 275,
+      "min_rank": 279417,
+      "major_group": "不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:missing"
+      ]
     },
     {
       "school_name": "德州职业技术学院",

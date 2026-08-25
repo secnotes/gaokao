@@ -21,5 +21,6 @@ pytesseract>=0.3.10
 #   也兼容 pip install openai 后调用 OpenAI 兼容接口
 
 # —— 可选(按数据源形态选用) ——
+pdfplumber>=0.11        # 解析考试院发布的 PDF(湖北/江苏)
 openpyxl>=3.1         # 解析考试院发布的 Excel
 pandas>=2.0           # 表格类数据批量处理

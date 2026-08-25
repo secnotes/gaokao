@@ -3,7 +3,7 @@
   "school_name": "安徽警官职业学院",
   "school_province": "安徽",
   "tags": [],
-  "count": 29,
+  "count": 32,
   "records": [
     {
       "school_name": "安徽警官职业学院",
@@ -328,6 +328,37 @@
     {
       "school_name": "安徽警官职业学院",
       "year": 2026,
+      "province": "安徽",
+      "category": "历史类",
+      "batch": "普通高职（专科）批",
+      "min_score": 409,
+      "min_rank": 92629,
+      "major_group": "002 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "安徽警官职业学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 295,
+      "min_rank": 276188,
+      "major_group": "002 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "安徽警官职业学院",
+      "year": 2026,
       "province": "山东",
       "category": "综合",
       "batch": "常规批第2次志愿",
@@ -388,6 +419,19 @@
       "major_group": "504",
       "note": "计算机网络技术",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "安徽警官职业学院",
+      "year": 2026,
+      "province": "湖北",
+      "category": "历史类",
+      "batch": "高职高专普通批",
+      "min_score": 432,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
       "fixes": []
     }
   ]

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 35,
+  "count": 39,
   "records": [
     {
       "school_name": "广西工程职业学院",
@@ -436,6 +436,37 @@
     {
       "school_name": "广西工程职业学院",
       "year": 2026,
+      "province": "安徽",
+      "category": "历史类",
+      "batch": "普通高职（专科）批",
+      "min_score": 237,
+      "min_rank": 156000,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "广西工程职业学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 295,
+      "min_rank": 276198,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "广西工程职业学院",
+      "year": 2026,
       "province": "山东",
       "category": "综合",
       "batch": "常规批第2次志愿",
@@ -470,6 +501,32 @@
       "major_group": "46 不限",
       "note": "智慧健康养老服务与管理",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广西工程职业学院",
+      "year": 2026,
+      "province": "湖北",
+      "category": "历史类",
+      "batch": "高职高专普通批",
+      "min_score": 235,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广西工程职业学院",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "高职高专普通批",
+      "min_score": 315,
+      "min_rank": null,
+      "major_group": "02 不限",
+      "note": null,
+      "origin": "pdf",
       "fixes": []
     }
   ]

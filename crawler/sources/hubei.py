@@ -30,6 +30,9 @@ PROVINCE = "hubei"
 
 # 草料二维码: 普通类投档线合集(2024-2026 湖北 PDF)
 CLEWM_URL = "https://qr71.cn/oxtvgJ/q7S8cJM?format=md"
+# 湖北省教育厅"招生资料-招生服务"列表(草料未及时更新时的官方兜底源)
+OFFICIAL_LIST_URL = ("http://jyt.hubei.gov.cn/bmdt/ztzl/gxzs/"
+                     "zszy/zsfw/index.shtml")
 
 CATEGORY_KW = {
     "历史类": "首选历史",
@@ -104,6 +107,39 @@ class Crawler(BaseCrawler):
                     and "征集" not in title and "提前" not in title
                     and "单设" not in title):
                 return url
+        return None
+
+    def _match_title(self, title: str) -> bool:
+        """公告标题是否命中(年份/科类/批次/平行志愿, 排除征集/提前/单设)。"""
+        cat_kw = CATEGORY_KW.get(self.category, "")
+        batch_kw = "高职高专" if ("专科" in self.batch or "高职" in self.batch) else "本科普通批"
+        return (str(self.year) in title and cat_kw in title and batch_kw in title
+                and "平行志愿" in title
+                and "征集" not in title and "提前" not in title
+                and "单设" not in title)
+
+    def _match_pdf_from_official(self) -> str | None:
+        """湖北省教育厅"招生服务"列表 -> 公告页 -> PDF 附件 URL。
+
+        草料合集由维护者手工更新, 专科普通批等文件可能滞后(2026 年滞后 12+ 天),
+        官网当天即挂公告; 草料未收录时走这里。技能高考/艺术/体育类公告标题不含
+        "首选物理/历史", 天然被科类关键词排除。
+        """
+        import requests
+        from urllib.parse import urljoin
+        hdr = {"User-Agent": "Mozilla/5.0"}
+        r = requests.get(OFFICIAL_LIST_URL, timeout=30, headers=hdr)
+        r.encoding = r.apparent_encoding or "utf-8"
+        for href, title in re.findall(
+                r'<a[^>]+href="([^"]+)"[^>]*>([^<]*投档[^<]*)</a>', r.text):
+            if not self._match_title(title.strip()):
+                continue
+            art = requests.get(urljoin(OFFICIAL_LIST_URL, href),
+                               timeout=30, headers=hdr)
+            art.encoding = art.apparent_encoding or "utf-8"
+            m = re.search(r'href="([^"]+\.pdf)"', art.text, re.I)
+            if m:
+                return urljoin(art.url, m.group(1))
         return None
 
     # ---------- 2. 下载 PDF ----------
@@ -192,12 +228,18 @@ class Crawler(BaseCrawler):
     # ---------- 主入口 ----------
     def fetch(self) -> list[Record]:
         import requests
-        r = requests.get(CLEWM_URL, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
-        md = r.text
-        pdf_url = self._match_pdf_from_md(md)
+        pdf_url = None
+        try:
+            r = requests.get(CLEWM_URL, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+            pdf_url = self._match_pdf_from_md(r.text)
+        except requests.RequestException as e:
+            print(f"[hubei] 草料访问失败({e}), 改用教育厅官网")
+        if not pdf_url:
+            print("[hubei] 草料未收录该文件, 改用教育厅官网匹配")
+            pdf_url = self._match_pdf_from_official()
         if not pdf_url:
             raise SystemExit(
-                f"[hubei] 草料未匹配到 {self.year} 年 {self.category} {self.batch} PDF"
+                f"[hubei] 草料与教育厅官网均未匹配到 {self.year} 年 {self.category} {self.batch} PDF"
             )
         print(f"[hubei] PDF: {pdf_url}")
         pdf_path = self.download_pdf(pdf_url)

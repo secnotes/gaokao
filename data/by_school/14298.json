@@ -3,7 +3,7 @@
   "school_name": "安徽汽车职业技术学院",
   "school_province": "安徽",
   "tags": [],
-  "count": 31,
+  "count": 33,
   "records": [
     {
       "school_name": "安徽汽车职业技术学院",
@@ -401,6 +401,37 @@
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "安徽汽车职业技术学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "历史类",
+      "batch": "普通高职（专科）批",
+      "min_score": 393,
+      "min_rank": 101863,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "安徽汽车职业技术学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 320,
+      "min_rank": 270782,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group"
+      ]
     },
     {
       "school_name": "安徽汽车职业技术学院",

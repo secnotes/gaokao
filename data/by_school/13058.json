@@ -3,7 +3,7 @@
   "school_name": "合肥职业技术学院",
   "school_province": "安徽",
   "tags": [],
-  "count": 28,
+  "count": 30,
   "records": [
     {
       "school_name": "合肥职业技术学院",
@@ -353,6 +353,34 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "合肥职业技术学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "历史类",
+      "batch": "普通高职（专科）批",
+      "min_score": 463,
+      "min_rank": 60650,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥职业技术学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 420,
+      "min_rank": 224985,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group"
       ]
     },
     {

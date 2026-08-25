@@ -3,7 +3,7 @@
   "school_name": "安徽中澳科技职业学院",
   "school_province": "安徽",
   "tags": [],
-  "count": 27,
+  "count": 29,
   "records": [
     {
       "school_name": "安徽中澳科技职业学院",
@@ -363,6 +363,34 @@
       "major_group": "102",
       "note": null,
       "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "安徽中澳科技职业学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "历史类",
+      "batch": "普通高职（专科）批",
+      "min_score": 380,
+      "min_rank": 109226,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group"
+      ]
+    },
+    {
+      "school_name": "安徽中澳科技职业学院",
+      "year": 2026,
+      "province": "安徽",
+      "category": "物理类",
+      "batch": "普通高职（专科）批",
+      "min_score": 200,
+      "min_rank": 285140,
+      "major_group": "001 不限",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     }
   ]
