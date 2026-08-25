@@ -29,7 +29,7 @@ from ..normalizer import (resolve_school, ensure_code,
                           rebuild_major_group, split_major_group, fix_category, set_year)
 from ..utils.http import Site
 from ..utils.ocr import make_backend
-from ..utils.table_parse import find_header, match_columns, clean_rows, parse_rows
+from ..utils.table_parse import clean_rows
 from ..utils.io import save_table_csv, save_source_meta, img_path
 
 PROVINCE = "anhui"
@@ -51,17 +51,10 @@ CATEGORY_KW = {
 BATCH_INCLUDE = ["普通本科批"]   # 2024 标题"投档分数", 2025/2026"投档最低分", 统一只要求"普通本科批"
 BATCH_EXCLUDE = ["专项", "征集", "提前", "艺术", "体育", "定向"]   # 不含"专科"(专科批要匹配)
 
-# 安徽本科批表已知列顺序(用于: 给 LLM 后端当输出 schema, 且按期望列位解析,
-# 不依赖 OCR/模型 给的表头, 避免列名幻觉):
-#   院校代号 | 院校名称 | 科类 | 院校专业组 | 投档人数 | 投档最低分 | 投档最低分名次
+# 安徽表列(用于: 给 LLM 后端当输出 schema, 不依赖 OCR/模型 给的表头, 避免列名幻觉)。
+# 实际取值不按固定列号, 由 _align_row_cells 按内容对齐(2026 专科批少"投档人数"列):
+#   院校代号 | 院校名称 | 科类 | 院校专业组 | [投档人数] | 投档最低分 | 投档最低分名次
 COLUMNS = ["院校代号", "院校名称", "科类", "院校专业组", "投档人数", "投档最低分", "投档最低分名次"]
-DEFAULT_COLMAP = {
-    "school_code": 0,   # 院校代号(安徽本省代号, 非国标码)
-    "school_name": 1,   # 院校名称
-    "major_group": 3,   # 院校专业组
-    "min_score": 5,     # 投档最低分
-    "min_rank": 6,      # 投档最低分名次
-}
 # 院校代号(本省)正则, 用于过滤标题/合并等脏行
 LOCAL_CODE_RE = re.compile(r"^\d{3,5}$")
 
@@ -72,6 +65,93 @@ DATE_RE = re.compile(r"(\d{4}-\d{2}-\d{2})\s*$")
 CATEGORY_ALLOWED = ["物理科目组合", "历史科目组合", "物理类", "历史类", "理科", "文科", "综合"]
 
 _MG_CLEAN_RE = re.compile(r"^\d{3}专业组（[^（）]*）$|^\d{3}专业组$")
+
+# 科类列的 OCR 变体(本科布局 col2=科类, 专科布局 col2=校名; 按内容区分)。
+# 前缀形式: "物理科目组合1002专业组化学）"是科类+专业组合并进一个单元格,
+# 校名已丢失(挤进 col0), 同样不能当校名。
+_CAT_VALUES = ("物理科目组合", "历史科目组合",
+               "物理科自组合", "物理科组合", "历史科自组合", "历史科组合", "历史科月组合")
+_CAT_PREFIXES = ("物理科", "历史科")
+
+
+_GROUP_CELL_RE = re.compile(r"\d\s*专")   # 数字+专 (专业/专比组/专组… OCR 变体; 分数列不含"专")
+
+
+def _is_group_cell(v: str) -> bool:
+    """单元格是否为"专业组"列: 含"专业组"、纯数字、或 OCR 形近变体(专比组/0专业组…)。"""
+    v = (v or "").strip()
+    if not v:
+        return False
+    return ("专业组" in v or v.isdigit() or bool(_GROUP_CELL_RE.search(v)))
+
+
+def _find_group_idx(r: list[str]) -> int | None:
+    """专业组单元格列号(col3/col4)。纯数字候选仅当后面仍有数字列(否则是分数)。"""
+    for i in (3, 4):
+        v = r[i].strip() if len(r) > i else ""
+        if not v:
+            continue
+        if "专业组" in v or _GROUP_CELL_RE.search(v):
+            return i
+        if v.isdigit() and any(to_int(c) is not None for c in r[i + 1:]):
+            return i
+    return None
+
+
+def _align_row_cells(r: list[str]) -> tuple[str, str]:
+    """一行 -> (校名, 专业组原文)。在候选列里按内容特征取第一个命中:
+
+    - 校名 = col1/col2 里第一个 非科类/非纯数字/长度>=4 的文本
+    - 专业组 = col3/col4 里第一个 专业组单元格(见 _find_group_idx)
+
+    背景: 2026 起专科批表比本科批少"投档人数"列(6 列), 而 Umi 列聚类固定
+    按 7 列切, 校名会落在 col1(本科布局) 或 col2(专科布局), 专业组相应落在
+    col3/col4, 且逐行抖动(不同图片聚类边界不同)。按内容对齐, 不写死列号。
+    """
+    name = ""
+    for i in (1, 2):
+        v = r[i].strip() if len(r) > i else ""
+        if (v and v not in _CAT_VALUES and not v.isdigit() and len(v) >= 4
+                and not v.startswith(_CAT_PREFIXES)):
+            name = v
+            break
+    gi = _find_group_idx(r)
+    group = r[gi].strip() if gi is not None else ""
+    return name, group
+
+
+def _scan_score_rank(r: list[str]) -> tuple:
+    """从「专业组」单元格起按内容扫描 (分数, 名次)。
+
+    分数/名次列同样抖动(历史类出现过 分数@4|空@5|名次@6 与 分数@5|名次@6 两种
+    行形), 固定列号必丢其一。规则: 找到专业组单元格(col3/col4)后, 取其后所有
+    整数, 按个数定含义:
+      3 个 → (投档人数, 分数, 名次)   本科批布局
+      2 个 → (4,5)位且第二个≤800 是 (人数,分数)(本科批名次缺); 否则 (分数, 名次)
+      1 个 → col≥5 为分数, 否则视为人数(不可靠) 返回 None
+    """
+    gi = _find_group_idx(r)
+    if gi is None:
+        nums = [(i, to_int(c)) for i, c in enumerate(r)
+                if i >= 4 and to_int(c) is not None]
+    else:
+        nums = [(i, to_int(c)) for i, c in enumerate(r)
+                if i > gi and to_int(c) is not None]
+    if not nums:
+        return None, None
+    if len(nums) >= 3:
+        score, rank = nums[1][1], nums[2][1]
+    elif len(nums) == 2:
+        if nums[0][0] == 4 and nums[1][0] == 5 and nums[1][1] <= 800:
+            score, rank = nums[1][1], None      # (人数@4, 分数@5), 名次缺失(本科批)
+        else:
+            score, rank = nums[0][1], nums[1][1]   # (分数, 名次); 名次>800 与上分支区分
+    else:
+        i, v = nums[0]
+        score, rank = (v, None) if i >= 5 else (None, None)
+    if score is not None and not (100 <= score <= 800):
+        return None, None   # 人数/名次被误认成分数, 宁缺勿错(专科线也有 200, 不会误伤)
+    return score, rank
 
 
 def _is_clean_major(text) -> bool:
@@ -116,18 +196,19 @@ def _record_from_llm(d: dict, year: int, category: str, batch: str):
     )
 
 
-def _record_from_row(r, col_map, year, category, batch):
-    """可疑但未修复的行 -> Record(origin=unrepaired), 保留原值供人工复核。"""
-    def g(f):
-        i = col_map.get(f)
-        return r[i] if i is not None and i < len(r) else ""
-    name = (g("school_name") or "").strip()
-    group, subj, beizhu = split_major_group(g("major_group"))
+def _record_from_row(r, year, category, batch):
+    """可疑但未修复的行 -> Record(origin=unrepaired), 保留原值供人工复核。
+
+    列对齐同 _align_row_cells + _scan_score_rank(按内容, 不写死列号)。
+    """
+    name, mg_raw = _align_row_cells(r)
+    score, rank = _scan_score_rank(r)
+    group, subj, beizhu = split_major_group(mg_raw)
     mg = f"{group} {subj}".strip() or None
     return Record(
         school_code=name or "—", school_name=name, school_province="",
         year=year, province="安徽", category=category, batch=batch or "普通本科批",
-        min_score=to_int(g("min_score")), min_rank=to_int(g("min_rank")),
+        min_score=score, min_rank=rank,
         tags=[], major_group=mg, note=beizhu or None,
         origin="unrepaired", fixes=[],
     )
@@ -140,7 +221,8 @@ class Crawler(BaseCrawler):
                  batch: str = "普通本科批", ocr: str = "auto",
                  max_pages: int = 30, max_images: int = 0,   # 历史年份文章在深页(2024 在 p25)
                  scale: int = 2, raw_dir: str | None = None,
-                 lang: str | None = None, **_ignored):
+                 lang: str | None = None, base_url: str = "http://127.0.0.1:1224",
+                 **_ignored):
         self.year = int(year)
         self.category = category
         self.batch = batch
@@ -149,6 +231,7 @@ class Crawler(BaseCrawler):
         self.max_images = int(max_images)   # >0 时仅处理前 N 张图(调试/分批用)
         self.scale = int(scale)
         self.lang = lang
+        self.base_url = base_url   # umi 后端地址(无头/容器部署时端口可能非 1224)
         # raw_dir 带批次后缀: 本科/专科的图与 table.csv 分开存, 避免缓存串(专科误用本科图)
         from ..constants import batch_slug
         bslug = batch_slug(self.batch)
@@ -220,7 +303,7 @@ class Crawler(BaseCrawler):
                    start_index: int = 1) -> list[list[str]]:
         site = self._site()
         backend = make_backend(self.ocr, lang=self.lang, scale=self.scale,
-                               columns=COLUMNS)
+                               columns=COLUMNS, base_url=self.base_url)
         urls = image_urls[:self.max_images] if self.max_images else image_urls
         all_rows: list[list[str]] = []
         for i, u in enumerate(urls, start_index):
@@ -231,6 +314,10 @@ class Crawler(BaseCrawler):
         return all_rows
 
     # ---------- 6. 行 -> Record ----------
+    def _align_cells(self, r: list[str]) -> tuple[str, str]:
+        """一行 -> (校名, 专业组原文); 模块级 _align_row_cells 的方法别名。"""
+        return _align_row_cells(r)
+
     def rows_to_records(self, rows: list[list[str]]) -> list[Record]:
         """二维行 -> Record(按列类型结构化重建 + origin 溯源 + LLM 兜底 + 全局去重)。
 
@@ -238,20 +325,17 @@ class Crawler(BaseCrawler):
         """
         from ..utils import llm_text
         set_year(self.year)  # 按年份用对应教育部名单
-        col_map = match_columns(COLUMNS) or dict(DEFAULT_COLMAP)
         data_rows = clean_rows(rows)   # 去表头/空行 + 统一列宽
 
         # 预去重: 切块重叠的同(本省代号, 专业组号)保留1条, 避免 llm+unrepaired 重复
         # 代号空(OCR 漏识/列错位)不参与预去重, 交由 _dedupe 按 code+mg+name 处理, 避免误删真实数据
-        code_idx = col_map.get("school_code", 0)
-        mg_idx = col_map.get("major_group", 3)
         seen, deduped = set(), []
         for r in data_rows:
-            code = r[code_idx] if code_idx < len(r) else ""
+            code = r[0].strip() if r else ""
             if not code:
                 deduped.append(r)
                 continue
-            mg_raw = r[mg_idx] if mg_idx < len(r) else ""
+            _, mg_raw = self._align_cells(r)
             mg_num, _ = rebuild_major_group(mg_raw)
             key = (code, mg_num)
             if key in seen:
@@ -260,24 +344,19 @@ class Crawler(BaseCrawler):
             deduped.append(r)
         data_rows = deduped
 
-        def g(r, field):
-            i = col_map.get(field)
-            return r[i] if i is not None and i < len(r) else ""
-
         direct: list[Record] = []
         suspect: list[list[str]] = []   # 校名未命中/专业组提不出 -> 进 LLM 兜底
         for r in data_rows:
-            name = (g(r, "school_name") or "").strip()
-            score = to_int(g(r, "min_score"))
+            name, mg_raw = self._align_cells(r)
+            score, rank_scan = _scan_score_rank(r)
             if not name or len(name) < 2:
                 continue
             if name.isdigit():   # 纯数字=院校代号混入校名列(Umi 列错位/脏行), 丢弃
                 continue
-            if score is None or not (150 <= score <= 800):   # 脏行(含行号混入)
+            if score is None:   # 脏行(含行号混入); 分数列已按内容扫描
                 continue
 
             info = resolve_school(name)
-            mg_raw = g(r, "major_group")
             group, subj, beizhu = split_major_group(mg_raw)
 
             # 校名未命中 -> 进 LLM 兜底(校名是身份主键, 错了整条没意义)
@@ -297,8 +376,8 @@ class Crawler(BaseCrawler):
             elif not _is_clean_major(mg_raw):
                 origin = "cleaned"; fixes.append("major_group")
 
-            sp = (g(r, "school_province") or "").strip()
-            _rank = to_int(g(r, "min_rank"))
+            sp = ""   # 安徽表无院校所在地列, 用学校库的省份
+            _rank = rank_scan
             if _rank is not None and _rank > 500000:   # OCR 列错位的大位次置 None(安徽位次上限~20万)
                 _rank = None
             direct.append(Record(
@@ -321,14 +400,14 @@ class Crawler(BaseCrawler):
             for i, d in enumerate(cleaned):
                 if d is None:
                     unrepaired.append(_record_from_row(
-                        suspect[i], col_map, self.year, self.category, self.batch))
+                        suspect[i], self.year, self.category, self.batch))
                     continue
                 rec = _record_from_llm(d, self.year, self.category, self.batch)
                 if rec:
                     llm_fixed.append(rec)
                 else:
                     unrepaired.append(_record_from_row(
-                        suspect[i], col_map, self.year, self.category, self.batch))
+                        suspect[i], self.year, self.category, self.batch))
 
         out = direct + llm_fixed + unrepaired
         print(f"[anhui] 解析 {len(out)} 条: 直出/规则 {len(direct)}, "
