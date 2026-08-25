@@ -203,10 +203,13 @@ class Crawler(BaseCrawler):
                 # 2026 第2次: 选考科目在 col+3, 位次在 col+4
                 # 2025 第2次: 投档计划数在 col+3(无选考科目), 位次在 col+4
                 col_rank = offset + 4
-                # 判断是否有选考科目列: 看列内容是否像选科(含"物理"/"化学"/"不限")
+                # 判断是否有选考科目列: 看列内容是否像选科(含任一选科关键字)
+                # (如 投档计划数 等数字列则不是; "物理、化学、思想政治"等三科
+                # 组合含"+"后 isalpha 为 False, 不能用 isalpha 判断)
                 col_subj_candidate = offset + 3
                 subject_raw = r[col_subj_candidate] if len(r) > col_subj_candidate else ""
-                if subject_raw not in ("物理", "化学", "不限", "物理、化学", "物理+化学") and not subject_raw.replace("、", "+").replace(" ", "").isalpha():
+                if not any(k in subject_raw for k in
+                           ("物理", "化学", "生物", "思想政治", "历史", "地理", "技术", "不限")):
                     subject_raw = ""  # 不是选科列(如投档计划数), 置空
             else:
                 # 第1次志愿(4列)
