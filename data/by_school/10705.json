@@ -3,7 +3,7 @@
   "school_name": "西安石油大学",
   "school_province": "陕西",
   "tags": [],
-  "count": 584,
+  "count": 587,
   "records": [
     {
       "school_name": "西安石油大学",
@@ -2854,9 +2854,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 559,
+      "min_score": 550,
       "min_rank": null,
-      "major_group": "04 化学",
+      "major_group": "02 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2880,9 +2880,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 550,
+      "min_score": 559,
       "min_rank": null,
-      "major_group": "02 化学",
+      "major_group": "04 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -3590,19 +3590,6 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 553,
-      "min_rank": null,
-      "major_group": "03 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "西安石油大学",
-      "year": 2025,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
       "min_score": 542,
       "min_rank": null,
       "major_group": "02 不限",
@@ -3616,9 +3603,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 541,
+      "min_score": 553,
       "min_rank": null,
-      "major_group": "05 化学",
+      "major_group": "03 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -3632,6 +3619,19 @@
       "min_score": 539,
       "min_rank": null,
       "major_group": "04 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西安石油大学",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 541,
+      "min_rank": null,
+      "major_group": "05 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -5570,12 +5570,14 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 568,
+      "min_score": 554,
       "min_rank": null,
-      "major_group": "04 化学",
+      "major_group": "02 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "西安石油大学",
@@ -5596,9 +5598,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 556,
+      "min_score": 568,
       "min_rank": null,
-      "major_group": "05 化学",
+      "major_group": "04 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -5609,14 +5611,12 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 554,
+      "min_score": 556,
       "min_rank": null,
-      "major_group": "02 化学",
+      "major_group": "05 化学",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "西安石油大学",
@@ -6313,9 +6313,35 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 563,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "06 化学",
+      "major_group": "02 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西安石油大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "03 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西安石油大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "04 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -6329,6 +6355,19 @@
       "min_score": 562,
       "min_rank": null,
       "major_group": "05 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西安石油大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 563,
+      "min_rank": null,
+      "major_group": "06 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []

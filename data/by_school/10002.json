@@ -1,13 +1,13 @@
 {
   "school_code": "10002",
-  "school_name": "中国人民大学",
+  "school_name": "中国人民大学（苏州校区）",
   "school_province": "北京",
   "tags": [
     "985",
     "211",
     "双一流"
   ],
-  "count": 688,
+  "count": 691,
   "records": [
     {
       "school_name": "中国人民大学",
@@ -374,6 +374,21 @@
       "fixes": []
     },
     {
+      "school_name": "中国人民大学（苏州校区）",
+      "year": 2024,
+      "province": "江苏",
+      "category": "历史类",
+      "batch": "本科批次",
+      "min_score": 623,
+      "min_rank": null,
+      "major_group": "02 不限",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
       "school_name": "中国人民大学",
       "year": 2024,
       "province": "江苏",
@@ -403,42 +418,16 @@
       "school_name": "中国人民大学（苏州校区）",
       "year": 2024,
       "province": "江苏",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批次",
-      "min_score": 623,
+      "min_score": 645,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "03 不限",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "中国人民大学",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 669,
-      "min_rank": null,
-      "major_group": "05 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "中国人民大学",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 664,
-      "min_rank": null,
-      "major_group": "04 不限",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "中国人民大学（苏州校区）",
@@ -456,19 +445,30 @@
       ]
     },
     {
-      "school_name": "中国人民大学（苏州校区）",
+      "school_name": "中国人民大学",
       "year": 2024,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 645,
+      "min_score": 664,
       "min_rank": null,
-      "major_group": "03 不限",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "major_group": "04 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中国人民大学",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 669,
+      "min_rank": null,
+      "major_group": "05 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "中国人民大学",
@@ -1215,9 +1215,9 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 651,
+      "min_score": 647,
       "min_rank": null,
-      "major_group": "06 思想政治",
+      "major_group": "04 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1228,9 +1228,22 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 647,
+      "min_score": 645,
       "min_rank": null,
-      "major_group": "04 不限",
+      "major_group": "05 不限",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中国人民大学",
+      "year": 2024,
+      "province": "湖北",
+      "category": "历史类",
+      "batch": "本科普通批",
+      "min_score": 651,
+      "min_rank": null,
+      "major_group": "06 思想政治",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1257,19 +1270,6 @@
       "min_score": 647,
       "min_rank": null,
       "major_group": "08 思想政治",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "中国人民大学",
-      "year": 2024,
-      "province": "湖北",
-      "category": "历史类",
-      "batch": "本科普通批",
-      "min_score": 645,
-      "min_rank": null,
-      "major_group": "05 不限",
       "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
@@ -1321,19 +1321,6 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 671,
-      "min_rank": null,
-      "major_group": "13 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "中国人民大学",
-      "year": 2024,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
       "min_score": 666,
       "min_rank": null,
       "major_group": "11 不限",
@@ -1360,6 +1347,19 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": 671,
+      "min_rank": null,
+      "major_group": "13 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中国人民大学",
+      "year": 2024,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 646,
       "min_rank": null,
       "major_group": "14 化学",
@@ -1376,6 +1376,21 @@
       "min_score": 641,
       "min_rank": null,
       "major_group": "03 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "中国人民大学（苏州校区）",
+      "year": 2024,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "04 化学",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3416,34 +3431,6 @@
       "fixes": []
     },
     {
-      "school_name": "中国人民大学",
-      "year": 2025,
-      "province": "江苏",
-      "category": "历史类",
-      "batch": "本科批次",
-      "min_score": 657,
-      "min_rank": null,
-      "major_group": "04 思想政治",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "中国人民大学",
-      "year": 2025,
-      "province": "江苏",
-      "category": "历史类",
-      "batch": "本科批次",
-      "min_score": 653,
-      "min_rank": null,
-      "major_group": "03 不限",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
       "school_name": "中国人民大学（苏州校区）",
       "year": 2025,
       "province": "江苏",
@@ -3462,14 +3449,29 @@
       "school_name": "中国人民大学",
       "year": 2025,
       "province": "江苏",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批次",
-      "min_score": 661,
+      "min_score": 653,
       "min_rank": null,
-      "major_group": "05 化学",
+      "major_group": "03 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "中国人民大学",
+      "year": 2025,
+      "province": "江苏",
+      "category": "历史类",
+      "batch": "本科批次",
+      "min_score": 657,
+      "min_rank": null,
+      "major_group": "04 思想政治",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "中国人民大学（苏州校区）",
@@ -3477,10 +3479,10 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 658,
+      "min_score": 643,
       "min_rank": null,
-      "major_group": "05 化学",
-      "note": null,
+      "major_group": "03 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -3507,14 +3509,27 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 643,
+      "min_score": 658,
       "min_rank": null,
-      "major_group": "03 不限",
-      "note": "中外合作办学",
+      "major_group": "05 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "中国人民大学",
+      "year": 2025,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 661,
+      "min_rank": null,
+      "major_group": "05 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "中国人民大学",
@@ -4496,9 +4511,9 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 654,
+      "min_score": 652,
       "min_rank": null,
-      "major_group": "07 思想政治",
+      "major_group": "06 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -4509,9 +4524,9 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 652,
+      "min_score": 654,
       "min_rank": null,
-      "major_group": "06 不限",
+      "major_group": "07 思想政治",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -4543,14 +4558,29 @@
       "fixes": []
     },
     {
+      "school_name": "中国人民大学（苏州校区）",
+      "year": 2025,
+      "province": "湖北",
+      "category": "历史类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "02 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
       "school_name": "中国人民大学",
       "year": 2025,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 668,
+      "min_score": 660,
       "min_rank": null,
-      "major_group": "12 化学",
+      "major_group": "10 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -4574,9 +4604,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 660,
+      "min_score": 668,
       "min_rank": null,
-      "major_group": "10 不限",
+      "major_group": "12 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -4591,6 +4621,32 @@
       "min_rank": null,
       "major_group": "13 化学",
       "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中国人民大学",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 623,
+      "min_rank": null,
+      "major_group": "14 不限",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中国人民大学",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 627,
+      "min_rank": null,
+      "major_group": "15 化学",
+      "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
     },
@@ -4615,34 +4671,6 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 635,
-      "min_rank": null,
-      "major_group": "05 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "中国人民大学",
-      "year": 2025,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 627,
-      "min_rank": null,
-      "major_group": "15 化学",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "中国人民大学（苏州校区）",
-      "year": 2025,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
       "min_score": 627,
       "min_rank": null,
       "major_group": "04 不限",
@@ -4653,17 +4681,19 @@
       ]
     },
     {
-      "school_name": "中国人民大学",
+      "school_name": "中国人民大学（苏州校区）",
       "year": 2025,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 623,
+      "min_score": 635,
       "min_rank": null,
-      "major_group": "14 不限",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
+      "major_group": "05 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "中国人民大学",
@@ -6720,19 +6750,6 @@
       "fixes": []
     },
     {
-      "school_name": "中国人民大学",
-      "year": 2026,
-      "province": "江苏",
-      "category": "历史类",
-      "batch": "本科批次",
-      "min_score": 653,
-      "min_rank": null,
-      "major_group": "04 不限",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
       "school_name": "中国人民大学（苏州校区）",
       "year": 2026,
       "province": "江苏",
@@ -6751,14 +6768,44 @@
       "school_name": "中国人民大学",
       "year": 2026,
       "province": "江苏",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批次",
-      "min_score": 673,
+      "min_score": 653,
       "min_rank": null,
-      "major_group": "06 化学",
+      "major_group": "04 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "中国人民大学（苏州校区）",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 643,
+      "min_rank": null,
+      "major_group": "03 不限",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "中国人民大学（苏州校区）",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 245,
+      "min_rank": null,
+      "major_group": "04 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "中国人民大学（苏州校区）",
@@ -6776,19 +6823,17 @@
       ]
     },
     {
-      "school_name": "中国人民大学（苏州校区）",
+      "school_name": "中国人民大学",
       "year": 2026,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 643,
+      "min_score": 673,
       "min_rank": null,
-      "major_group": "03 不限",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "major_group": "06 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "中国人民大学",
@@ -7630,10 +7675,10 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 649,
+      "min_score": 648,
       "min_rank": null,
-      "major_group": "07 不限",
-      "note": "高校专项计划",
+      "major_group": "06 思想政治",
+      "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
     },
@@ -7643,10 +7688,10 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 648,
+      "min_score": 649,
       "min_rank": null,
-      "major_group": "06 思想政治",
-      "note": "国家专项计划",
+      "major_group": "07 不限",
+      "note": "高校专项计划",
       "origin": "pdf",
       "fixes": []
     },
@@ -7692,19 +7737,17 @@
       "fixes": []
     },
     {
-      "school_name": "中国人民大学（苏州校区）",
+      "school_name": "中国人民大学",
       "year": 2026,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 670,
+      "min_score": 654,
       "min_rank": null,
-      "major_group": "03 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "major_group": "10 化学",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "中国人民大学",
@@ -7720,17 +7763,19 @@
       "fixes": []
     },
     {
-      "school_name": "中国人民大学",
+      "school_name": "中国人民大学（苏州校区）",
       "year": 2026,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 654,
+      "min_score": 670,
       "min_rank": null,
-      "major_group": "10 化学",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
+      "major_group": "03 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "中国人民大学（苏州校区）",

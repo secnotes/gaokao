@@ -3,7 +3,7 @@
   "school_name": "内蒙古医科大学",
   "school_province": "内蒙古",
   "tags": [],
-  "count": 316,
+  "count": 321,
   "records": [
     {
       "school_name": "内蒙古医科大学",
@@ -397,9 +397,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 532,
+      "min_score": 490,
       "min_rank": null,
-      "major_group": "02 生物",
+      "major_group": "01 化学+生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -410,9 +410,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 490,
+      "min_score": 532,
       "min_rank": null,
-      "major_group": "01 化学+生物",
+      "major_group": "02 生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1842,9 +1842,35 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "02 化学+生物",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古医科大学",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 491,
       "min_rank": null,
       "major_group": "03 化学+生物",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古医科大学",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "04 生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -3121,12 +3147,14 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 549,
+      "min_score": 517,
       "min_rank": null,
-      "major_group": "03 化学和生物",
+      "major_group": "01 化学和生物",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "内蒙古医科大学",
@@ -3147,14 +3175,12 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 517,
+      "min_score": 549,
       "min_rank": null,
-      "major_group": "01 化学和生物",
+      "major_group": "03 化学和生物",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "内蒙古医科大学",
@@ -3513,6 +3539,19 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古医科大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 547,
       "min_rank": null,
       "major_group": "02 化学+生物",
@@ -3543,6 +3582,32 @@
       "min_rank": null,
       "major_group": "04 化学+生物",
       "note": "护理类",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古医科大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "05 化学+生物",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古医科大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "06 生物",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },

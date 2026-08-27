@@ -132,7 +132,7 @@ async function initProvinceView() {
     searchTimer = setTimeout(() => { computeView(); renderPage(); }, 150);
   });
   // 筛选开关
-  ["f-aggregate","f-exclude-special","f-local-only","f-985","f-211","f-syl"].forEach(id => {
+  ["f-aggregate","f-exclude-special","f-hide-shortfall","f-local-only","f-985","f-211","f-syl"].forEach(id => {
     document.getElementById(id).addEventListener("change", () => { computeView(); renderPage(); });
   });
   document.querySelector("#tbl-province thead").addEventListener("click", onSortHeader);
@@ -263,6 +263,9 @@ function computeView() {
       return !["中外合作","中外合办","国家专项","地方专项","高校专项","民族","预科","定向"].some(k => n.includes(k));
     });
   }
+  if (document.getElementById("f-hide-shortfall").checked) {
+    recs = recs.filter(r => r.min_score != null);   // 隐藏缺额组(无出档, min_score=null)
+  }
   if (document.getElementById("f-local-only").checked) {
     recs = recs.filter(r => (r.school_province || "") === provName);
   }
@@ -306,6 +309,7 @@ function computeView() {
     const mode = aggregate ? "（每校最低分）" : "";
     const filters = [];
     if (document.getElementById("f-exclude-special").checked) filters.push("排除中外合作/专项");
+    if (document.getElementById("f-hide-shortfall").checked) filters.push("隐藏缺额组");
     if (document.getElementById("f-local-only").checked) filters.push("只看本省");
     const tags = [];
     if (document.getElementById("f-985").checked) tags.push("985");

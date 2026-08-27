@@ -181,8 +181,11 @@ class Crawler(BaseCrawler):
             if not code or not _CODE_RE.match(code) or not full:
                 continue
             score = to_int(r[3]) if len(r) > 3 else None
-            if score is None or not (150 <= score <= 800):
-                continue
+            # 投档最低分为空 = 无出档考生(缺额, 未投出)。保留记录, min_score=null,
+            # 前端显示 "-"(同福建/广东/湖南/广西/贵州/山西/河北/北京口径)。
+            # (湖北 PDF 空=真空字符串, 非水印污染)
+            if score is not None and not (150 <= score <= 800):
+                continue   # 非法分数(解析残余)跳过; None 是缺额, 保留
             name = _school_name(full)
             group = _major_group(code)
             subject = _expand_subject(_clean_subject(r[2] if len(r) > 2 else ""))
@@ -238,11 +241,20 @@ class Crawler(BaseCrawler):
             print("[hubei] 草料未收录该文件, 改用教育厅官网匹配")
             pdf_url = self._match_pdf_from_official()
         if not pdf_url:
-            raise SystemExit(
-                f"[hubei] 草料与教育厅官网均未匹配到 {self.year} 年 {self.category} {self.batch} PDF"
-            )
-        print(f"[hubei] PDF: {pdf_url}")
-        pdf_path = self.download_pdf(pdf_url)
+            # 缓存兜底: 草料/官网都未匹配(如 2024 专科官方发图片, 早期用 bendibao
+            # PDF 补的), 若本地已有缓存 file.pdf, 直接复用重解析(支持口径升级重跑)
+            cache = os.path.join(self.raw_dir, "file.pdf")
+            if os.path.exists(cache) and os.path.getsize(cache) > 0:
+                print(f"[hubei] 草料/官网未匹配, 复用缓存 {cache}")
+                pdf_url = "(cached) " + cache
+                pdf_path = cache
+            else:
+                raise SystemExit(
+                    f"[hubei] 草料与教育厅官网均未匹配到 {self.year} 年 {self.category} {self.batch} PDF"
+                )
+        else:
+            print(f"[hubei] PDF: {pdf_url}")
+            pdf_path = self.download_pdf(pdf_url)
         print(f"[hubei] 下载: {pdf_path}")
         rows = self.parse_pdf(pdf_path)
         print(f"[hubei] PDF 解析 {len(rows)} 行")

@@ -1363,9 +1363,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 501,
+      "min_score": 496,
       "min_rank": null,
-      "major_group": "04 不限",
+      "major_group": "03 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1376,9 +1376,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 496,
+      "min_score": 501,
       "min_rank": null,
-      "major_group": "03 不限",
+      "major_group": "04 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2531,10 +2531,10 @@
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
-      "min_score": 549,
+      "min_score": 525,
       "min_rank": null,
-      "major_group": "02 不限",
-      "note": null,
+      "major_group": "01 不限",
+      "note": "中外合作办学",
       "origin": "pdf",
       "fixes": []
     },
@@ -2544,10 +2544,10 @@
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
-      "min_score": 525,
+      "min_score": 549,
       "min_rank": null,
-      "major_group": "01 不限",
-      "note": "中外合作办学",
+      "major_group": "02 不限",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -5013,12 +5013,42 @@
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
+      "min_score": 526,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "河北金融学院",
+      "year": 2026,
+      "province": "江苏",
+      "category": "历史类",
+      "batch": "本科批次",
       "min_score": 551,
       "min_rank": null,
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "河北金融学院",
+      "year": 2026,
+      "province": "江苏",
+      "category": "历史类",
+      "batch": "本科批次",
+      "min_score": 524,
+      "min_rank": null,
+      "major_group": "03 不限",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "河北金融学院",
@@ -5037,31 +5067,14 @@
       "school_name": "河北金融学院",
       "year": 2026,
       "province": "江苏",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批次",
-      "min_score": 526,
+      "min_score": 494,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "05 不限",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "河北金融学院",
-      "year": 2026,
-      "province": "江苏",
-      "category": "历史类",
-      "batch": "本科批次",
-      "min_score": 524,
-      "min_rank": null,
-      "major_group": "03 不限",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "河北金融学院",
@@ -5084,9 +5097,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 507,
+      "min_score": 504,
       "min_rank": null,
-      "major_group": "10 化学",
+      "major_group": "07 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -5097,10 +5110,10 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 504,
+      "min_score": 487,
       "min_rank": null,
-      "major_group": "07 不限",
-      "note": null,
+      "major_group": "08 不限",
+      "note": "中外合作办学",
       "origin": "pdf",
       "fixes": []
     },
@@ -5125,23 +5138,10 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 494,
+      "min_score": 507,
       "min_rank": null,
-      "major_group": "05 不限",
+      "major_group": "10 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "河北金融学院",
-      "year": 2026,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 487,
-      "min_rank": null,
-      "major_group": "08 不限",
-      "note": "中外合作办学",
       "origin": "pdf",
       "fixes": []
     },
@@ -6279,9 +6279,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 520,
+      "min_score": 519,
       "min_rank": null,
-      "major_group": "04 不限",
+      "major_group": "03 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -6292,9 +6292,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 519,
+      "min_score": 520,
       "min_rank": null,
-      "major_group": "03 不限",
+      "major_group": "04 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []

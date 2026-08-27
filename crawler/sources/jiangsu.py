@@ -237,8 +237,11 @@ class Crawler(BaseCrawler):
                     if str(r[3] or "").strip().replace(".", "").isdigit():
                         score_col = 3  # 专科
             score = to_int(re.sub(r"\s+", "", str(r[score_col])) if len(r) > score_col else "")
-            if score is None or not (150 <= score <= 800):
-                continue
+            # 投档最低分为空 = 无出档考生(缺额, 未投出; 专科批多为定向专业未投满)。
+            # 保留记录, min_score=null, 前端显示 "-"(同福建/广东/湖南/广西/贵州/
+            # 山西/河北/北京/湖北口径)。
+            if score is not None and not (150 <= score <= 800):
+                continue   # 非法分数(解析残余)跳过; None 是缺额, 保留
 
             # 页眉污染前缀处理: 尝试去首字, 用 resolve_school 验证
             name = school_raw

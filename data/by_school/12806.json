@@ -187,9 +187,22 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "专科批次",
-      "min_score": 469,
+      "min_score": 406,
       "min_rank": null,
-      "major_group": "06 不限",
+      "major_group": "02 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "江苏农牧科技职业学院",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "专科批次",
+      "min_score": 462,
+      "min_rank": null,
+      "major_group": "03 不限",
       "note": "分段培养项目",
       "origin": "pdf",
       "fixes": []
@@ -213,19 +226,6 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "专科批次",
-      "min_score": 462,
-      "min_rank": null,
-      "major_group": "03 不限",
-      "note": "分段培养项目",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "江苏农牧科技职业学院",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "专科批次",
       "min_score": 461,
       "min_rank": null,
       "major_group": "05 不限",
@@ -239,10 +239,10 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "专科批次",
-      "min_score": 406,
+      "min_score": 469,
       "min_rank": null,
-      "major_group": "02 不限",
-      "note": null,
+      "major_group": "06 不限",
+      "note": "分段培养项目",
       "origin": "pdf",
       "fixes": []
     },
@@ -1389,12 +1389,14 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "专科批次",
-      "min_score": 480,
+      "min_score": 220,
       "min_rank": null,
-      "major_group": "06 不限",
-      "note": "分段培养项目",
-      "origin": "pdf",
-      "fixes": []
+      "major_group": "02 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "江苏农牧科技职业学院",
@@ -1443,14 +1445,12 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "专科批次",
-      "min_score": 220,
+      "min_score": 480,
       "min_rank": null,
-      "major_group": "02 不限",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "major_group": "06 不限",
+      "note": "分段培养项目",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "江苏农牧科技职业学院",

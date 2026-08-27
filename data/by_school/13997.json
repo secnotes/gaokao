@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 412,
+  "count": 413,
   "records": [
     {
       "school_name": "青岛农业大学海都学院",
@@ -375,9 +375,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 490,
+      "min_score": 469,
       "min_rank": null,
-      "major_group": "05 生物",
+      "major_group": "04 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -388,9 +388,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 469,
+      "min_score": 490,
       "min_rank": null,
-      "major_group": "04 化学",
+      "major_group": "05 生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2222,16 +2222,14 @@
       "school_name": "青岛农业大学海都学院",
       "year": 2025,
       "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 486,
+      "category": "历史类",
+      "batch": "专科批次",
+      "min_score": null,
       "min_rank": null,
-      "major_group": "05 生物",
+      "major_group": "02 不限",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "青岛农业大学海都学院",
@@ -2258,6 +2256,21 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "青岛农业大学海都学院",
+      "year": 2025,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 486,
+      "min_rank": null,
+      "major_group": "05 生物",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "青岛农业大学海都学院",

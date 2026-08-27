@@ -7,7 +7,7 @@
     "211",
     "双一流"
   ],
-  "count": 1090,
+  "count": 1091,
   "records": [
     {
       "school_name": "山东大学",
@@ -438,6 +438,32 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
+      "min_score": 637,
+      "min_rank": null,
+      "major_group": "02 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 638,
+      "min_rank": null,
+      "major_group": "03 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
       "min_score": 645,
       "min_rank": null,
       "major_group": "04 化学",
@@ -459,42 +485,14 @@
       "fixes": []
     },
     {
-      "school_name": "山东大学威海分校",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 640,
-      "min_rank": null,
-      "major_group": "04 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
       "school_name": "山东大学",
       "year": 2024,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 638,
+      "min_score": 614,
       "min_rank": null,
-      "major_group": "03 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东大学",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 637,
-      "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "06 生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -515,17 +513,19 @@
       ]
     },
     {
-      "school_name": "山东大学",
+      "school_name": "山东大学威海分校",
       "year": 2024,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 614,
+      "min_score": 640,
       "min_rank": null,
-      "major_group": "06 生物",
+      "major_group": "04 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "山东大学",
@@ -2030,10 +2030,10 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 605,
+      "min_score": 603,
       "min_rank": null,
-      "major_group": "02 思想政治",
-      "note": "国家专项计划",
+      "major_group": "01 不限",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -2043,10 +2043,10 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 603,
+      "min_score": 605,
       "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
+      "major_group": "02 思想政治",
+      "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
     },
@@ -2086,9 +2086,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 639,
+      "min_score": 628,
       "min_rank": null,
-      "major_group": "07 化学+生物",
+      "major_group": "03 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2114,7 +2114,7 @@
       "batch": "本科普通批",
       "min_score": 628,
       "min_rank": null,
-      "major_group": "03 不限",
+      "major_group": "05 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2125,27 +2125,25 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 628,
+      "min_score": 615,
       "min_rank": null,
-      "major_group": "05 化学",
-      "note": null,
+      "major_group": "06 化学",
+      "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
     },
     {
-      "school_name": "山东大学威海分校",
+      "school_name": "山东大学",
       "year": 2024,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 628,
+      "min_score": 639,
       "min_rank": null,
-      "major_group": "05 化学",
+      "major_group": "07 化学+生物",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "山东大学威海分校",
@@ -2163,19 +2161,6 @@
       ]
     },
     {
-      "school_name": "山东大学",
-      "year": 2024,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 615,
-      "min_rank": null,
-      "major_group": "06 化学",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
       "school_name": "山东大学威海分校",
       "year": 2024,
       "province": "湖北",
@@ -2185,6 +2170,21 @@
       "min_rank": null,
       "major_group": "04 不限",
       "note": "国家专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "山东大学威海分校",
+      "year": 2024,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 628,
+      "min_rank": null,
+      "major_group": "05 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -6212,9 +6212,9 @@
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
-      "min_score": 627,
+      "min_score": 625,
       "min_rank": null,
-      "major_group": "03 不限",
+      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -6225,9 +6225,9 @@
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
-      "min_score": 625,
+      "min_score": 627,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "03 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -6246,6 +6246,19 @@
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2025,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 638,
+      "min_rank": null,
+      "major_group": "04 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "山东大学",
@@ -6279,6 +6292,19 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
+      "min_score": 635,
+      "min_rank": null,
+      "major_group": "07 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2025,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
       "min_score": 640,
       "min_rank": null,
       "major_group": "08 化学和生物",
@@ -6292,40 +6318,12 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 638,
+      "min_score": 612,
       "min_rank": null,
-      "major_group": "04 化学",
+      "major_group": "09 生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
-    },
-    {
-      "school_name": "山东大学",
-      "year": 2025,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 635,
-      "min_rank": null,
-      "major_group": "07 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东大学威海分校",
-      "year": 2025,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 635,
-      "min_rank": null,
-      "major_group": "03 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "山东大学威海分校",
@@ -6343,17 +6341,19 @@
       ]
     },
     {
-      "school_name": "山东大学",
+      "school_name": "山东大学威海分校",
       "year": 2025,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 612,
+      "min_score": 635,
       "min_rank": null,
-      "major_group": "09 生物",
+      "major_group": "03 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "山东大学",
@@ -7853,21 +7853,6 @@
       "fixes": []
     },
     {
-      "school_name": "山东大学威海分校",
-      "year": 2025,
-      "province": "湖北",
-      "category": "历史类",
-      "batch": "本科普通批",
-      "min_score": 605,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
       "school_name": "山东大学",
       "year": 2025,
       "province": "湖北",
@@ -7886,6 +7871,21 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
+      "min_score": 605,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "山东大学威海分校",
+      "year": 2025,
+      "province": "湖北",
+      "category": "历史类",
+      "batch": "本科普通批",
       "min_score": 601,
       "min_rank": null,
       "major_group": "02 不限",
@@ -7894,32 +7894,6 @@
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "山东大学",
-      "year": 2025,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 627,
-      "min_rank": null,
-      "major_group": "11 化学+生物",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东大学",
-      "year": 2025,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 626,
-      "min_rank": null,
-      "major_group": "09 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "山东大学",
@@ -7948,19 +7922,17 @@
       "fixes": []
     },
     {
-      "school_name": "山东大学威海分校",
+      "school_name": "山东大学",
       "year": 2025,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 618,
+      "min_score": 626,
       "min_rank": null,
-      "major_group": "04 化学",
+      "major_group": "09 化学",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "山东大学",
@@ -7972,6 +7944,32 @@
       "min_rank": null,
       "major_group": "10 化学",
       "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 627,
+      "min_rank": null,
+      "major_group": "11 化学+生物",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 603,
+      "min_rank": null,
+      "major_group": "12 化学",
+      "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
     },
@@ -7991,17 +7989,34 @@
       ]
     },
     {
-      "school_name": "山东大学",
+      "school_name": "山东大学威海分校",
       "year": 2025,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 603,
+      "min_score": 618,
       "min_rank": null,
-      "major_group": "12 化学",
+      "major_group": "04 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "山东大学威海分校",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "05 化学",
       "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "山东大学",
@@ -11476,34 +11491,6 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 647,
-      "min_rank": null,
-      "major_group": "10 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东大学威海分校",
-      "year": 2026,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 642,
-      "min_rank": null,
-      "major_group": "05 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "山东大学",
-      "year": 2026,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
       "min_score": 640,
       "min_rank": null,
       "major_group": "09 化学",
@@ -11519,9 +11506,35 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
+      "min_score": 647,
+      "min_rank": null,
+      "major_group": "10 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
       "min_score": 640,
       "min_rank": null,
       "major_group": "11 化学和生物",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 602,
+      "min_rank": null,
+      "major_group": "12 生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -11557,17 +11570,19 @@
       ]
     },
     {
-      "school_name": "山东大学",
+      "school_name": "山东大学威海分校",
       "year": 2026,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 602,
+      "min_score": 642,
       "min_rank": null,
-      "major_group": "12 生物",
+      "major_group": "05 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "山东大学",
@@ -12705,10 +12720,10 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 602,
+      "min_score": 590,
       "min_rank": null,
-      "major_group": "03 不限",
-      "note": "国家专项计划",
+      "major_group": "02 不限",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -12720,40 +12735,14 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 590,
+      "min_score": 602,
       "min_rank": null,
-      "major_group": "02 不限",
-      "note": "中外合作办学",
+      "major_group": "03 不限",
+      "note": "国家专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "山东大学",
-      "year": 2026,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 644,
-      "min_rank": null,
-      "major_group": "06 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东大学",
-      "year": 2026,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 641,
-      "min_rank": null,
-      "major_group": "08 化学+生物",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "山东大学",
@@ -12782,19 +12771,17 @@
       "fixes": []
     },
     {
-      "school_name": "山东大学威海分校",
+      "school_name": "山东大学",
       "year": 2026,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 636,
+      "min_score": 644,
       "min_rank": null,
-      "major_group": "05 化学",
+      "major_group": "06 化学",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "山东大学",
@@ -12806,6 +12793,45 @@
       "min_rank": null,
       "major_group": "07 化学",
       "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 641,
+      "min_rank": null,
+      "major_group": "08 化学+生物",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "09 化学",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 610,
+      "min_rank": null,
+      "major_group": "10 化学",
+      "note": "高校专项计划",
       "origin": "pdf",
       "fixes": []
     },
@@ -12830,10 +12856,10 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 621,
+      "min_score": 636,
       "min_rank": null,
-      "major_group": "07 化学",
-      "note": "国家专项计划",
+      "major_group": "05 化学",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -12855,30 +12881,19 @@
       ]
     },
     {
-      "school_name": "山东大学",
+      "school_name": "山东大学威海分校",
       "year": 2026,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 610,
+      "min_score": 621,
       "min_rank": null,
-      "major_group": "10 化学",
-      "note": "高校专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东大学",
-      "year": 2026,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 606,
-      "min_rank": null,
-      "major_group": "09 化学",
+      "major_group": "07 化学",
       "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "山东大学",

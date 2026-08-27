@@ -285,6 +285,19 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
+      "min_score": 528,
+      "min_rank": null,
+      "major_group": "02 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东航空学院",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
       "min_score": 542,
       "min_rank": null,
       "major_group": "03 化学",
@@ -301,19 +314,6 @@
       "min_score": 530,
       "min_rank": null,
       "major_group": "04 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东航空学院",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 528,
-      "min_rank": null,
-      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -558,9 +558,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 523,
+      "min_score": 498,
       "min_rank": null,
-      "major_group": "04 化学",
+      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -584,9 +584,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 498,
+      "min_score": 523,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "04 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1932,25 +1932,14 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 551,
+      "min_score": 542,
       "min_rank": null,
-      "major_group": "04 化学",
+      "major_group": "02 不限",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东航空学院",
-      "year": 2025,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 550,
-      "min_rank": null,
-      "major_group": "05 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "山东航空学院",
@@ -1971,14 +1960,25 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 542,
+      "min_score": 551,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "04 化学",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东航空学院",
+      "year": 2025,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 550,
+      "min_rank": null,
+      "major_group": "05 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "山东航空学院",
@@ -2250,6 +2250,19 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": 496,
+      "min_rank": null,
+      "major_group": "02 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东航空学院",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 529,
       "min_rank": null,
       "major_group": "03 化学",
@@ -2266,19 +2279,6 @@
       "min_score": 509,
       "min_rank": null,
       "major_group": "04 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "山东航空学院",
-      "year": 2025,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 496,
-      "min_rank": null,
-      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -3690,9 +3690,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 555,
+      "min_score": 539,
       "min_rank": null,
-      "major_group": "05 化学",
+      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -3731,9 +3731,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 539,
+      "min_score": 555,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "05 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []

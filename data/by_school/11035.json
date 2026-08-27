@@ -220,32 +220,6 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 533,
-      "min_rank": null,
-      "major_group": "05 化学",
-      "note": "中外合作办学",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "沈阳大学",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 529,
-      "min_rank": null,
-      "major_group": "06 生物",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "沈阳大学",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
       "min_score": 526,
       "min_rank": null,
       "major_group": "03 不限",
@@ -262,6 +236,32 @@
       "min_score": 520,
       "min_rank": null,
       "major_group": "04 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳大学",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 533,
+      "min_rank": null,
+      "major_group": "05 化学",
+      "note": "中外合作办学",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳大学",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 529,
+      "min_rank": null,
+      "major_group": "06 生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2204,12 +2204,14 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 530,
+      "min_score": 519,
       "min_rank": null,
-      "major_group": "05 化学",
+      "major_group": "03 不限",
       "note": "中外合作办学",
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "沈阳大学",
@@ -2230,14 +2232,12 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 519,
+      "min_score": 530,
       "min_rank": null,
-      "major_group": "03 不限",
+      "major_group": "05 化学",
       "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "沈阳大学",
@@ -4234,32 +4234,6 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 513,
-      "min_rank": null,
-      "major_group": "04 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "沈阳大学",
-      "year": 2026,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 510,
-      "min_rank": null,
-      "major_group": "06 地理",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "沈阳大学",
-      "year": 2026,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
       "min_score": 498,
       "min_rank": null,
       "major_group": "02 不限",
@@ -4286,10 +4260,36 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
+      "min_score": 513,
+      "min_rank": null,
+      "major_group": "04 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳大学",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
       "min_score": 456,
       "min_rank": null,
       "major_group": "05 化学",
       "note": "中外合作办学",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳大学",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 510,
+      "min_rank": null,
+      "major_group": "06 地理",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },

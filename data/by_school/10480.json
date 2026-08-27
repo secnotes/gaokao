@@ -3,7 +3,7 @@
   "school_name": "许昌学院",
   "school_province": "河南",
   "tags": [],
-  "count": 185,
+  "count": 187,
   "records": [
     {
       "school_name": "许昌学院",
@@ -89,19 +89,6 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 528,
-      "min_rank": null,
-      "major_group": "04 地理",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "许昌学院",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
       "min_score": 511,
       "min_rank": null,
       "major_group": "02 不限",
@@ -118,6 +105,19 @@
       "min_score": 505,
       "min_rank": null,
       "major_group": "03 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "许昌学院",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 528,
+      "min_rank": null,
+      "major_group": "04 地理",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -515,6 +515,19 @@
     {
       "school_name": "许昌学院",
       "year": 2024,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "02 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "许昌学院",
+      "year": 2024,
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
@@ -886,14 +899,12 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 524,
+      "min_score": 507,
       "min_rank": null,
-      "major_group": "04 地理",
+      "major_group": "02 不限",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "许昌学院",
@@ -914,12 +925,14 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 507,
+      "min_score": 524,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "04 地理",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "许昌学院",
@@ -1871,9 +1884,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 502,
+      "min_score": 499,
       "min_rank": null,
-      "major_group": "04 地理",
+      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1884,9 +1897,22 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 499,
+      "min_score": 192,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "03 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "许昌学院",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 502,
+      "min_rank": null,
+      "major_group": "04 地理",
       "note": null,
       "origin": "pdf",
       "fixes": []
