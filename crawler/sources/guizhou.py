@@ -214,8 +214,9 @@ class Crawler(BaseCrawler):
             mg = f"{mg_code} {major_name}".strip() or None          # 专业代码 + 专业名称 -> major_group
             zktype = g(r, "zktype").replace("\n", "").strip() or None  # 招考类型 -> note
             score = to_int(g(r, "score"))
-            if score is None:                     # 无出档, 跳过
-                continue
+            # 投档最低分为空 = 无出档考生(缺额, 未投出)。保留记录, min_score=null,
+            # 前端显示 "-"(同福建/广东/湖南/广西口径); rank 同样为空则 null。
+            # (贵州 PDF 空=真空字符串, 非水印污染, 无需去非数字字符)
             rank = to_int(g(r, "rank"))
 
             info = resolve_school(name)

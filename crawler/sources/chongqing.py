@@ -235,9 +235,12 @@ class Crawler(BaseCrawler):
             mg = str(r[2]).strip() if r[2] is not None else ""
             mg = re.sub(r"[^A-Za-z0-9]", "", mg)   # 去水印(市\n等), 只留字母数字专业代号
             major_name = _clean_note(str(r[3]).strip() if r[3] is not None else "")
-            score = to_int(r[4])
-            if score is None:                     # 无出档, 跳过
-                continue
+            # 分数列去水印污染: PDF 页眉"试/教育/重庆市考试院"等汉字渗入分数列
+            # (如 "试\n430"), to_int 失败丢行; 去非数字字符还原(同广东)。
+            # 去完仍空 = 真空缺额(无出档), 保留 min_score=null(同福建/广东/湖南口径)。
+            score = to_int(re.sub(r"\D", "", str(r[4]) if r[4] is not None else ""))
+            if score is not None and not (100 <= score <= 800):
+                continue   # 非法分数(解析残余)跳过; None 是缺额, 保留
 
             info, disp_name = _resolve_cq(name)
             if info["match_type"] == "none":

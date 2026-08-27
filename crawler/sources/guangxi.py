@@ -176,8 +176,9 @@ class Crawler(BaseCrawler):
             if not name or len(name) < 2:
                 continue
             score = to_int(g(r, "投档最低分"))
-            if score is None:                       # 无出档考生, 跳过
-                continue
+            # 投档最低分为空 = 无出档考生(缺额, 未投出)。保留记录, min_score=null,
+            # 前端显示 "-"(同福建/广东/湖南口径); 比查不到信息量大。
+            # (广西 HTML 表格结构化, 空=真空缺额, 非 OCR 漏识别)
             mg = g(r, "专业组")
             note = g(r, "备注") or None
 

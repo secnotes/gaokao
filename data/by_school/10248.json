@@ -7,7 +7,7 @@
     "211",
     "双一流"
   ],
-  "count": 417,
+  "count": 418,
   "records": [
     {
       "school_name": "上海交通大学",
@@ -953,9 +953,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 685,
-      "min_rank": 57,
-      "major_group": "518 电子信息类(IEEE试点班，含双学士学位项目)",
+      "min_score": 677,
+      "min_rank": 171,
+      "major_group": "516 工科试验班类(信息类)",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -969,6 +969,32 @@
       "min_score": 684,
       "min_rank": 66,
       "major_group": "517 人工智能(卓越人才试点班)",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 685,
+      "min_rank": 57,
+      "major_group": "518 电子信息类(IEEE试点班，含双学士学位项目)",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 680,
+      "min_rank": 117,
+      "major_group": "519 机械类(钱学森工程科学试点班，含双学士学位项目)",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1002,30 +1028,19 @@
       ]
     },
     {
-      "school_name": "上海交通大学",
+      "school_name": "上海交通大学医学院",
       "year": 2024,
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 680,
-      "min_rank": 117,
-      "major_group": "519 机械类(钱学森工程科学试点班，含双学士学位项目)",
+      "min_score": 665,
+      "min_rank": 490,
+      "major_group": "503 医学试验班(临床方向)",
       "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 677,
-      "min_rank": 171,
-      "major_group": "516 工科试验班类(信息类)",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "上海交通大学医学院",
@@ -1041,6 +1056,32 @@
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 660,
+      "min_rank": 737,
+      "major_group": "521 工业设计",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 661,
+      "min_rank": 688,
+      "major_group": "522 工科试验班类",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "上海交通大学",
@@ -1069,47 +1110,6 @@
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "上海交通大学医学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 665,
-      "min_rank": 490,
-      "major_group": "503 医学试验班(临床方向)",
-      "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 661,
-      "min_rank": 688,
-      "major_group": "522 工科试验班类",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 660,
-      "min_rank": 737,
-      "major_group": "521 工业设计",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "上海交通大学",
@@ -1303,10 +1303,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 696,
+      "min_score": 693,
       "min_rank": null,
-      "major_group": "502",
-      "note": "电子信息类(IEEE试点班，含双学士学位项目)",
+      "major_group": "501",
+      "note": "人工智能(卓越人才试点班)",
       "origin": "pdf",
       "fixes": []
     },
@@ -1316,27 +1316,12 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 693,
+      "min_score": 696,
       "min_rank": null,
-      "major_group": "501",
-      "note": "人工智能(卓越人才试点班)",
+      "major_group": "502",
+      "note": "电子信息类(IEEE试点班，含双学士学位项目)",
       "origin": "pdf",
       "fixes": []
-    },
-    {
-      "school_name": "上海交通大学医学院",
-      "year": 2024,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 691,
-      "min_rank": null,
-      "major_group": "503",
-      "note": "临床医学(八年制本博连读，口腔方向)",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "上海交通大学",
@@ -1370,12 +1355,40 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 698,
+      "min_rank": null,
+      "major_group": "548",
+      "note": "计算机科学与技术(John班，致远理科荣誉计划)",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2024,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 684,
       "min_rank": null,
       "major_group": "5GA",
       "note": "工科试验班类(信息类)",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "上海交通大学医学院",
+      "year": 2024,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 691,
+      "min_rank": null,
+      "major_group": "503",
+      "note": "临床医学(八年制本博连读，口腔方向)",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "上海交通大学",
@@ -2960,53 +2973,12 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 681,
-      "min_rank": 64,
-      "major_group": "519 电子信息类(计算机永强试验班)",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2025,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 680,
       "min_rank": 71,
       "major_group": "515 人工智能(拔尖英才试点班)",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2025,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 680,
-      "min_rank": 73,
-      "major_group": "518 电子信息类(IEEE试点班，含双学士学位项目)",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海交通大学医学院",
-      "year": 2025,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 676,
-      "min_rank": 114,
-      "major_group": "502 临床医学",
-      "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "上海交通大学",
@@ -3035,19 +3007,17 @@
       "fixes": []
     },
     {
-      "school_name": "上海交通大学医学院",
+      "school_name": "上海交通大学",
       "year": 2025,
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 670,
-      "min_rank": 231,
-      "major_group": "503 口腔医学(5+3一体化)",
+      "min_score": 680,
+      "min_rank": 73,
+      "major_group": "518 电子信息类(IEEE试点班，含双学士学位项目)",
       "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "上海交通大学",
@@ -3055,10 +3025,10 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 668,
-      "min_rank": 264,
-      "major_group": "522 工科试验班类(溥渊未来技术学院，健康方向)(国家专项计划)",
-      "note": "国家专项计划",
+      "min_score": 681,
+      "min_rank": 64,
+      "major_group": "519 电子信息类(计算机永强试验班)",
+      "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
     },
@@ -3087,6 +3057,49 @@
       "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2025,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 668,
+      "min_rank": 264,
+      "major_group": "522 工科试验班类(溥渊未来技术学院，健康方向)(国家专项计划)",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海交通大学医学院",
+      "year": 2025,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 676,
+      "min_rank": 114,
+      "major_group": "502 临床医学",
+      "note": "一般统考生",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "上海交通大学医学院",
+      "year": 2025,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 670,
+      "min_rank": 231,
+      "major_group": "503 口腔医学(5+3一体化)",
+      "note": "一般统考生",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "上海交通大学医学院",
@@ -3338,10 +3351,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 690,
+      "min_score": 686,
       "min_rank": null,
-      "major_group": "549",
-      "note": "电子信息类(计算机永强试验班)",
+      "major_group": "500",
+      "note": "人工智能(拔尖英才试点班)",
       "origin": "pdf",
       "fixes": []
     },
@@ -3358,62 +3371,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "上海交通大学医学院",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 687,
-      "min_rank": null,
-      "major_group": "501",
-      "note": "临床医学(八年制本博连读)",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 686,
-      "min_rank": null,
-      "major_group": "500",
-      "note": "人工智能(拔尖英才试点班)",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 686,
-      "min_rank": null,
-      "major_group": "550",
-      "note": "电子信息类(集成电路英才班)",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海交通大学医学院",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 683,
-      "min_rank": null,
-      "major_group": "503",
-      "note": "临床医学(八年制本博连读，口腔方向)",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
       ]
     },
     {
@@ -3450,12 +3407,68 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 690,
+      "min_rank": null,
+      "major_group": "549",
+      "note": "电子信息类(计算机永强试验班)",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 686,
+      "min_rank": null,
+      "major_group": "550",
+      "note": "电子信息类(集成电路英才班)",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 676,
       "min_rank": null,
       "major_group": "5GA",
       "note": "工科试验班类(信息类)",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "上海交通大学医学院",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 687,
+      "min_rank": null,
+      "major_group": "501",
+      "note": "临床医学(八年制本博连读)",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "上海交通大学医学院",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 683,
+      "min_rank": null,
+      "major_group": "503",
+      "note": "临床医学(八年制本博连读，口腔方向)",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "上海交通大学医学院",
@@ -4198,10 +4211,10 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 649,
+      "min_score": 646,
       "min_rank": null,
-      "major_group": "602",
-      "note": "高校专项计划",
+      "major_group": "507",
+      "note": "国家专项计划",
       "origin": "html",
       "fixes": []
     },
@@ -4211,10 +4224,10 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 646,
+      "min_score": 649,
       "min_rank": null,
-      "major_group": "507",
-      "note": "国家专项计划",
+      "major_group": "602",
+      "note": "高校专项计划",
       "origin": "html",
       "fixes": []
     },
@@ -5136,19 +5149,6 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 690,
-      "min_rank": 58,
-      "major_group": "517 电子信息类(计算机永强试验班)",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 687,
       "min_rank": 79,
       "major_group": "515 人工智能(拔尖英才试点班)",
@@ -5175,27 +5175,12 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 685,
-      "min_rank": 90,
-      "major_group": "519 机器人工程(智能系统拔尖班)",
+      "min_score": 690,
+      "min_rank": 58,
+      "major_group": "517 电子信息类(计算机永强试验班)",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
-    },
-    {
-      "school_name": "上海交通大学医学院",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 683,
-      "min_rank": 124,
-      "major_group": "503 临床医学(八年制本博连读)",
-      "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "上海交通大学",
@@ -5206,6 +5191,19 @@
       "min_score": 679,
       "min_rank": 198,
       "major_group": "518 工科试验班类(信息类)",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海交通大学",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 685,
+      "min_rank": 90,
+      "major_group": "519 机器人工程(智能系统拔尖班)",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -5242,6 +5240,36 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 639,
+      "min_rank": 2828,
+      "major_group": "502 儿科学(卓越班)",
+      "note": "一般统考生",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "上海交通大学医学院",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 683,
+      "min_rank": 124,
+      "major_group": "503 临床医学(八年制本博连读)",
+      "note": "一般统考生",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "上海交通大学医学院",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 657,
       "min_rank": 1094,
       "major_group": "504 临床医学(五年制)",
@@ -5261,21 +5289,6 @@
       "min_rank": 1811,
       "major_group": "505 临床医学(五年制)(国家专项计划)",
       "note": "国家专项计划",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "上海交通大学医学院",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 639,
-      "min_rank": 2828,
-      "major_group": "502 儿科学(卓越班)",
-      "note": "一般统考生",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -5540,10 +5553,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 692,
+      "min_score": 688,
       "min_rank": null,
-      "major_group": "507",
-      "note": "电子信息类(计算机永强试验班)",
+      "major_group": "501",
+      "note": "人工智能(拔尖英才试点班)",
       "origin": "pdf",
       "fixes": []
     },
@@ -5568,8 +5581,8 @@
       "batch": "本科批",
       "min_score": 688,
       "min_rank": null,
-      "major_group": "501",
-      "note": "人工智能(拔尖英才试点班)",
+      "major_group": "504",
+      "note": "电子信息类(IEEE试点班，含双学士学位项目)",
       "origin": "pdf",
       "fixes": []
     },
@@ -5579,10 +5592,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 688,
+      "min_score": 692,
       "min_rank": null,
-      "major_group": "504",
-      "note": "电子信息类(IEEE试点班，含双学士学位项目)",
+      "major_group": "507",
+      "note": "电子信息类(计算机永强试验班)",
       "origin": "pdf",
       "fixes": []
     },
@@ -5652,6 +5665,19 @@
       "fixes": []
     },
     {
+      "school_name": "上海交通大学",
+      "year": 2026,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 678,
+      "min_rank": null,
+      "major_group": "5GA",
+      "note": "工科试验班类(信息类)",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
       "school_name": "上海交通大学医学院",
       "year": 2026,
       "province": "重庆",
@@ -5665,19 +5691,6 @@
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "上海交通大学",
-      "year": 2026,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 678,
-      "min_rank": null,
-      "major_group": "5GA",
-      "note": "工科试验班类(信息类)",
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "上海交通大学医学院",
