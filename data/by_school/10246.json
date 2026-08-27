@@ -440,32 +440,6 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 665,
-      "min_rank": null,
-      "major_group": "06",
-      "note": "金融学(FinTech全英文课程班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "复旦大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 663,
-      "min_rank": null,
-      "major_group": "07",
-      "note": "法学(卓越法律人才基地)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "复旦大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 662,
       "min_rank": null,
       "major_group": "04",
@@ -492,6 +466,32 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 665,
+      "min_rank": null,
+      "major_group": "06",
+      "note": "金融学(FinTech全英文课程班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "复旦大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 663,
+      "min_rank": null,
+      "major_group": "07",
+      "note": "法学(卓越法律人才基地)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "复旦大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 660,
       "min_rank": null,
       "major_group": "08",
@@ -505,10 +505,49 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 675,
+      "min_rank": null,
+      "major_group": "11",
+      "note": "经济管理试验班",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "复旦大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 680,
       "min_rank": null,
       "major_group": "12",
       "note": "工科试验班(相辉学堂香农计划)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "复旦大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 678,
+      "min_rank": null,
+      "major_group": "13",
+      "note": "工科试验班(新工科微电子班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "复旦大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 675,
+      "min_rank": null,
+      "major_group": "14",
+      "note": "工科试验班(新工科电子信息班)",
       "origin": "xls",
       "fixes": []
     },
@@ -544,10 +583,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 678,
+      "min_score": 675,
       "min_rank": null,
-      "major_group": "13",
-      "note": "工科试验班(新工科微电子班)",
+      "major_group": "17",
+      "note": "经济学类(拔尖学生培养基地)",
       "origin": "xls",
       "fixes": []
     },
@@ -565,43 +604,19 @@
       "fixes": []
     },
     {
-      "school_name": "复旦大学",
+      "school_name": "复旦大学医学院",
       "year": 2024,
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 675,
+      "min_score": 650,
       "min_rank": null,
-      "major_group": "11",
-      "note": "经济管理试验班",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "复旦大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 675,
-      "min_rank": null,
-      "major_group": "14",
-      "note": "工科试验班(新工科电子信息班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "复旦大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 675,
-      "min_rank": null,
-      "major_group": "17",
-      "note": "经济学类(拔尖学生培养基地)",
-      "origin": "xls",
-      "fixes": []
+      "major_group": "01",
+      "note": "医学试验班(拔尖学生培养基地)",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "复旦大学医学院",
@@ -628,21 +643,6 @@
       "min_rank": null,
       "major_group": "03",
       "note": "临床医学(5年制，卓越医生计划)",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "复旦大学医学院",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 650,
-      "min_rank": null,
-      "major_group": "01",
-      "note": "医学试验班(拔尖学生培养基地)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -2562,10 +2562,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 669,
+      "min_score": 667,
       "min_rank": null,
-      "major_group": "05",
-      "note": "法学",
+      "major_group": "04",
+      "note": "经济学类",
       "origin": "xls",
       "fixes": []
     },
@@ -2575,10 +2575,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 667,
+      "min_score": 669,
       "min_rank": null,
-      "major_group": "04",
-      "note": "经济学类",
+      "major_group": "05",
+      "note": "法学",
       "origin": "xls",
       "fixes": []
     },
@@ -2592,19 +2592,6 @@
       "min_rank": null,
       "major_group": "10",
       "note": "工科试验班(相辉学堂香农计划)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "复旦大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 684,
-      "min_rank": null,
-      "major_group": "15",
-      "note": "理科试验班(相辉学堂相辉计划)",
       "origin": "xls",
       "fixes": []
     },
@@ -2653,12 +2640,53 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 680,
+      "min_rank": null,
+      "major_group": "14",
+      "note": "工科试验班(未来信息创新学院)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "复旦大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 684,
+      "min_rank": null,
+      "major_group": "15",
+      "note": "理科试验班(相辉学堂相辉计划)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "复旦大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 681,
       "min_rank": null,
       "major_group": "16",
       "note": "计算机科学与技术(拔尖人才试验班)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "复旦大学医学院",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 662,
+      "min_rank": null,
+      "major_group": "01",
+      "note": "基础医学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "复旦大学医学院",
@@ -2676,19 +2704,6 @@
       ]
     },
     {
-      "school_name": "复旦大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 680,
-      "min_rank": null,
-      "major_group": "14",
-      "note": "工科试验班(未来信息创新学院)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
       "school_name": "复旦大学医学院",
       "year": 2025,
       "province": "河北",
@@ -2698,21 +2713,6 @@
       "min_rank": null,
       "major_group": "03",
       "note": "临床医学(卓越临床医师班)",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "复旦大学医学院",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 670,
-      "min_rank": null,
-      "major_group": "06",
-      "note": "药学(拔尖班)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -2739,40 +2739,40 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 664,
-      "min_rank": null,
-      "major_group": "07",
-      "note": "药学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "复旦大学医学院",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 662,
-      "min_rank": null,
-      "major_group": "01",
-      "note": "基础医学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "复旦大学医学院",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 660,
       "min_rank": null,
       "major_group": "05",
       "note": "预防医学(拔尖班)",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "复旦大学医学院",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 670,
+      "min_rank": null,
+      "major_group": "06",
+      "note": "药学(拔尖班)",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "复旦大学医学院",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 664,
+      "min_rank": null,
+      "major_group": "07",
+      "note": "药学",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -4892,10 +4892,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 661,
+      "min_score": 660,
       "min_rank": null,
-      "major_group": "03",
-      "note": "法学",
+      "major_group": "02",
+      "note": "经济学类",
       "origin": "xls",
       "fixes": []
     },
@@ -4905,10 +4905,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 660,
+      "min_score": 661,
       "min_rank": null,
-      "major_group": "02",
-      "note": "经济学类",
+      "major_group": "03",
+      "note": "法学",
       "origin": "xls",
       "fixes": []
     },
@@ -4944,6 +4944,19 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 688,
+      "min_rank": null,
+      "major_group": "06",
+      "note": "工科试验班(计算与智能领军人才班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "复旦大学",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 689,
       "min_rank": null,
       "major_group": "07",
@@ -4957,10 +4970,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 688,
+      "min_score": 686,
       "min_rank": null,
-      "major_group": "06",
-      "note": "工科试验班(计算与智能领军人才班)",
+      "major_group": "08",
+      "note": "工科试验班(未来信息创新学院)",
       "origin": "xls",
       "fixes": []
     },
@@ -4996,10 +5009,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 686,
+      "min_score": 685,
       "min_rank": null,
-      "major_group": "08",
-      "note": "工科试验班(未来信息创新学院)",
+      "major_group": "11",
+      "note": "数据科学与大数据技术(数字孪生)",
       "origin": "xls",
       "fixes": []
     },
@@ -5017,19 +5030,6 @@
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "复旦大学",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 685,
-      "min_rank": null,
-      "major_group": "11",
-      "note": "数据科学与大数据技术(数字孪生)",
-      "origin": "xls",
-      "fixes": []
     },
     {
       "school_name": "复旦大学医学院",

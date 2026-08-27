@@ -212,8 +212,8 @@ class Crawler(BaseCrawler):
             major_name = str(r[3]).strip() if r[3] is not None else ""
             major_name = re.sub(r"\s+", "", major_name) or None
             score = to_int(r[4])
-            if score is None:                       # 无出档, 跳过
-                continue
+            # 投档最低分为空 = 无出档考生(缺额, 未投出)。保留记录, min_score=null,
+            # 前端显示 "-"(同福建/广东/湖南/广西/贵州/山西口径); 河北专科批缺额量大。
             note_in_cell = str(r[12]).strip() if len(r) > 12 and r[12] is not None else ""
             note = (major_name + (" " + note_in_cell if note_in_cell else "")) if major_name else (note_in_cell or None)
 

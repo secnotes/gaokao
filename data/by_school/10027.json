@@ -379,10 +379,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 654,
+      "min_score": 649,
       "min_rank": null,
-      "major_group": "06",
-      "note": "历史学类",
+      "major_group": "03",
+      "note": "社会科学试验班",
       "origin": "xls",
       "fixes": []
     },
@@ -407,8 +407,8 @@
       "batch": "本科批",
       "min_score": 649,
       "min_rank": null,
-      "major_group": "03",
-      "note": "社会科学试验班",
+      "major_group": "05",
+      "note": "教育学类",
       "origin": "xls",
       "fixes": []
     },
@@ -418,9 +418,48 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 649,
+      "min_score": 654,
       "min_rank": null,
-      "major_group": "05",
+      "major_group": "06",
+      "note": "历史学类",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 634,
+      "min_rank": null,
+      "major_group": "07",
+      "note": "社会科学试验班",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 635,
+      "min_rank": null,
+      "major_group": "08",
+      "note": "理科试验班",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 634,
+      "min_rank": null,
+      "major_group": "09",
       "note": "教育学类",
       "origin": "xls",
       "fixes": []
@@ -448,45 +487,6 @@
       "min_rank": null,
       "major_group": "11",
       "note": "物理学类",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 635,
-      "min_rank": null,
-      "major_group": "08",
-      "note": "理科试验班",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 634,
-      "min_rank": null,
-      "major_group": "07",
-      "note": "社会科学试验班",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 634,
-      "min_rank": null,
-      "major_group": "09",
-      "note": "教育学类",
       "origin": "xls",
       "fixes": []
     },
@@ -1790,21 +1790,6 @@
       "fixes": []
     },
     {
-      "school_name": "北京师范大学（珠海校区）",
-      "year": 2025,
-      "province": "山西",
-      "category": "历史类",
-      "batch": "普通本科批",
-      "min_score": 633,
-      "min_rank": null,
-      "major_group": "005",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
       "school_name": "北京师范大学",
       "year": 2025,
       "province": "山西",
@@ -1821,29 +1806,16 @@
       "school_name": "北京师范大学（珠海校区）",
       "year": 2025,
       "province": "山西",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "普通本科批",
-      "min_score": 636,
+      "min_score": 633,
       "min_rank": null,
-      "major_group": "304",
+      "major_group": "005",
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2025,
-      "province": "山西",
-      "category": "物理类",
-      "batch": "普通本科批",
-      "min_score": 632,
-      "min_rank": null,
-      "major_group": "302",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "北京师范大学",
@@ -1864,12 +1836,40 @@
       "province": "山西",
       "category": "物理类",
       "batch": "普通本科批",
+      "min_score": 632,
+      "min_rank": null,
+      "major_group": "302",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2025,
+      "province": "山西",
+      "category": "物理类",
+      "batch": "普通本科批",
       "min_score": 610,
       "min_rank": null,
       "major_group": "303",
       "note": "国家专项计划组",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "北京师范大学（珠海校区）",
+      "year": 2025,
+      "province": "山西",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 636,
+      "min_rank": null,
+      "major_group": "304",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "北京师范大学",
@@ -2080,6 +2080,19 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 650,
+      "min_rank": null,
+      "major_group": "05",
+      "note": "教育学类",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 651,
       "min_rank": null,
       "major_group": "06",
@@ -2091,11 +2104,37 @@
       "school_name": "北京师范大学",
       "year": 2025,
       "province": "河北",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 650,
+      "min_score": 644,
       "min_rank": null,
-      "major_group": "05",
+      "major_group": "07",
+      "note": "社会科学试验班",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 645,
+      "min_rank": null,
+      "major_group": "08",
+      "note": "理科试验班",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 641,
+      "min_rank": null,
+      "major_group": "09",
       "note": "教育学类",
       "origin": "xls",
       "fixes": []
@@ -2123,45 +2162,6 @@
       "min_rank": null,
       "major_group": "11",
       "note": "物理学类",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 645,
-      "min_rank": null,
-      "major_group": "08",
-      "note": "理科试验班",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 644,
-      "min_rank": null,
-      "major_group": "07",
-      "note": "社会科学试验班",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 641,
-      "min_rank": null,
-      "major_group": "09",
-      "note": "教育学类",
       "origin": "xls",
       "fixes": []
     },
@@ -3698,6 +3698,19 @@
       "fixes": []
     },
     {
+      "school_name": "北京师范大学",
+      "year": 2026,
+      "province": "山西",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "003",
+      "note": "国家专项计划组",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
       "school_name": "北京师范大学（珠海校区）",
       "year": 2026,
       "province": "山西",
@@ -3716,12 +3729,12 @@
       "school_name": "北京师范大学",
       "year": 2026,
       "province": "山西",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "普通本科批",
-      "min_score": 606,
+      "min_score": 627,
       "min_rank": null,
-      "major_group": "003",
-      "note": "国家专项计划组",
+      "major_group": "302",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -3739,21 +3752,6 @@
       "fixes": []
     },
     {
-      "school_name": "北京师范大学（珠海校区）",
-      "year": 2026,
-      "province": "山西",
-      "category": "物理类",
-      "batch": "普通本科批",
-      "min_score": 632,
-      "min_rank": null,
-      "major_group": "305",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
       "school_name": "北京师范大学",
       "year": 2026,
       "province": "山西",
@@ -3767,17 +3765,19 @@
       "fixes": []
     },
     {
-      "school_name": "北京师范大学",
+      "school_name": "北京师范大学（珠海校区）",
       "year": 2026,
       "province": "山西",
       "category": "物理类",
       "batch": "普通本科批",
-      "min_score": 627,
+      "min_score": 632,
       "min_rank": null,
-      "major_group": "302",
+      "major_group": "305",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "北京师范大学",
@@ -4014,10 +4014,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 647,
+      "min_score": 646,
       "min_rank": null,
-      "major_group": "06",
-      "note": "历史学类",
+      "major_group": "05",
+      "note": "教育学类",
       "origin": "xls",
       "fixes": []
     },
@@ -4027,10 +4027,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 646,
+      "min_score": 647,
       "min_rank": null,
-      "major_group": "05",
-      "note": "教育学类",
+      "major_group": "06",
+      "note": "历史学类",
       "origin": "xls",
       "fixes": []
     },
@@ -4048,6 +4048,45 @@
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 645,
+      "min_rank": null,
+      "major_group": "07",
+      "note": "社会科学试验班",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 647,
+      "min_rank": null,
+      "major_group": "08",
+      "note": "理科试验班",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "北京师范大学",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 646,
+      "min_rank": null,
+      "major_group": "09",
+      "note": "教育学类",
+      "origin": "xls",
+      "fixes": []
     },
     {
       "school_name": "北京师范大学",
@@ -4089,45 +4128,6 @@
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 647,
-      "min_rank": null,
-      "major_group": "08",
-      "note": "理科试验班",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 646,
-      "min_rank": null,
-      "major_group": "09",
-      "note": "教育学类",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "北京师范大学",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 645,
-      "min_rank": null,
-      "major_group": "07",
-      "note": "社会科学试验班",
-      "origin": "xls",
-      "fixes": []
     },
     {
       "school_name": "北京师范大学",

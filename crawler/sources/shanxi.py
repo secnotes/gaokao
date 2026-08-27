@@ -222,8 +222,12 @@ class Crawler(BaseCrawler):
             code_pdf, name, _cat, group_raw, score_s = cells[:5]
             score = to_int(score_s)            # "590.225113117" -> 590
             major_group, note = _split_group(group_raw)
-            # 先判定是不是一条有效记录: 必须有组号 + 有效分数(过滤页眉/脏行/空行)
-            if not major_group or score is None or not (100 <= score <= 800):
+            # 先判定是不是一条有效记录: 必须有组号(过滤页眉/脏行/空行)。
+            # 分数为空 = 无出档考生(缺额): 保留, min_score=null, 前端显示 "-"
+            # (同福建/广东/湖南/广西/贵州口径); 非法分数(解析残余)跳过。
+            if not major_group:
+                continue
+            if score is not None and not (100 <= score <= 800):
                 continue
 
             if re.fullmatch(r"\d{4,5}", code_pdf) and name and len(name) >= 2 and not name.isdigit():
