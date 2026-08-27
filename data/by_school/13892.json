@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 828,
+  "count": 848,
   "records": [
     {
       "school_name": "三亚学院",
@@ -141,6 +141,52 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 459,
+      "min_rank": 68437,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 474,
+      "min_rank": 56784,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 461,
+      "min_rank": 67296,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 478,
       "min_rank": 54254,
       "major_group": "204",
@@ -185,63 +231,15 @@
       "school_name": "三亚学院",
       "year": 2024,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 474,
-      "min_rank": 56784,
-      "major_group": "202",
+      "min_score": 467,
+      "min_rank": 208435,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "三亚学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 459,
-      "min_rank": 68437,
-      "major_group": "201",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "三亚学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 483,
-      "min_rank": null,
-      "major_group": "208",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "三亚学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 480,
-      "min_rank": null,
-      "major_group": "215",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -265,13 +263,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 474,
-      "min_rank": 194698,
-      "major_group": "209",
-      "note": null,
+      "min_score": 483,
+      "min_rank": 177824,
+      "major_group": "208",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -280,9 +279,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 467,
-      "min_rank": 208435,
-      "major_group": "206",
+      "min_score": 474,
+      "min_rank": 194698,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -302,6 +301,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 480,
+      "min_rank": 183212,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -2323,11 +2338,24 @@
       "school_name": "三亚学院",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 436,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "210",
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "205",
       "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
@@ -2351,6 +2379,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 424,
+      "min_rank": null,
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 425,
       "min_rank": null,
       "major_group": "109",
@@ -2364,9 +2405,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 424,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "108",
+      "major_group": "111",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2381,6 +2422,19 @@
       "min_rank": null,
       "major_group": "112",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 436,
+      "min_rank": null,
+      "major_group": "210",
+      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4380,25 +4434,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 56519,
-      "major_group": "218",
+      "min_score": 482,
+      "min_rank": 73393,
+      "major_group": "214",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "三亚学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 62926,
-      "major_group": "217",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4440,9 +4479,24 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 487,
-      "min_rank": 69205,
-      "major_group": "226",
+      "min_score": 494,
+      "min_rank": 62926,
+      "major_group": "217",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 502,
+      "min_rank": 56519,
+      "major_group": "218",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4468,11 +4522,11 @@
       "school_name": "三亚学院",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 457,
-      "min_rank": 241333,
-      "major_group": "222",
+      "min_score": 487,
+      "min_rank": 69205,
+      "major_group": "226",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4515,9 +4569,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 449,
-      "min_rank": 254798,
-      "major_group": "224",
+      "min_score": 441,
+      "min_rank": 268222,
+      "major_group": "221",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 457,
+      "min_rank": 241333,
+      "major_group": "222",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4545,10 +4614,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 441,
-      "min_rank": 268222,
-      "major_group": "221",
-      "note": "中外合作办学",
+      "min_score": 449,
+      "min_rank": 254798,
+      "major_group": "224",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6445,6 +6514,110 @@
     {
       "school_name": "三亚学院",
       "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "105",
+      "note": "要求英语,俄语语种",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "206",
+      "note": "中外合作办学或国际项目 外语成绩不低于90分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "111",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "112",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "210",
+      "note": "中外合作办学或国际项目 外语成绩不低于90分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2025,
       "province": "福建",
       "category": "历史类",
       "batch": "本科批",
@@ -8143,36 +8316,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 56362,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "三亚学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 477,
-      "min_rank": 75335,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "三亚学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 476,
       "min_rank": 76142,
       "major_group": "201",
@@ -8201,11 +8344,11 @@
       "school_name": "三亚学院",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 192264,
-      "major_group": "207",
+      "min_score": 498,
+      "min_rank": 56362,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8216,11 +8359,11 @@
       "school_name": "三亚学院",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 462,
-      "min_rank": 247332,
-      "major_group": "206",
+      "min_score": 477,
+      "min_rank": 75335,
+      "major_group": "213",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8248,9 +8391,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 448,
-      "min_rank": 269883,
-      "major_group": "214",
+      "min_score": 441,
+      "min_rank": 279667,
+      "major_group": "205",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 462,
+      "min_rank": 247332,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8263,14 +8422,28 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 441,
-      "min_rank": 279667,
-      "major_group": "205",
-      "note": "中外合作办学",
+      "min_score": 493,
+      "min_rank": 192264,
+      "major_group": "207",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 448,
+      "min_rank": 269883,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -9833,6 +10006,97 @@
       "major_group": "06 化学",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三亚学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     },
     {

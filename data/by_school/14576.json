@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 103,
+  "count": 105,
   "records": [
     {
       "school_name": "重庆护理职业学院",
@@ -106,21 +106,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 353,
-      "min_rank": 372909,
-      "major_group": "504",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "重庆护理职业学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 333,
       "min_rank": 390580,
       "major_group": "503",
@@ -129,6 +114,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "重庆护理职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 353,
+      "min_rank": 372909,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1152,6 +1152,36 @@
       "note": "康复辅助器具技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "重庆护理职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 369,
+      "min_rank": 192685,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆护理职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 286,
+      "min_rank": 413197,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "重庆护理职业学院",

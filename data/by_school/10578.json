@@ -3,8 +3,24 @@
   "school_name": "韩山师范学院",
   "school_province": "广东",
   "tags": [],
-  "count": 211,
+  "count": 215,
   "records": [
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 31289,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
     {
       "school_name": "韩山师范学院",
       "year": 2024,
@@ -29,6 +45,21 @@
       "min_score": 503,
       "min_rank": 37157,
       "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 40737,
+      "major_group": "223",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -132,24 +163,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 504,
-      "min_rank": 140539,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 142689,
-      "major_group": "209",
+      "min_score": 501,
+      "min_rank": 146574,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -177,70 +193,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 146574,
-      "major_group": "203",
+      "min_score": 504,
+      "min_rank": 140539,
+      "major_group": "205",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 145794,
-      "major_group": "213",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 149849,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 150485,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 153669,
-      "major_group": "214",
-      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -282,8 +238,83 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 150485,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 142689,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 149849,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 501,
+      "min_rank": 145794,
+      "major_group": "213",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 153669,
+      "major_group": "214",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 490,
-      "min_rank": null,
+      "min_rank": 165905,
       "major_group": "215",
       "note": "协同培养",
       "origin": "cleaned",
@@ -313,21 +344,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 468,
-      "min_rank": 205079,
-      "major_group": "505",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 437,
       "min_rank": 262000,
       "major_group": "502",
@@ -336,6 +352,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 468,
+      "min_rank": 205079,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -435,19 +466,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
       "major_group": "101",
@@ -464,6 +482,19 @@
       "min_score": 493,
       "min_rank": null,
       "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": null,
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -924,24 +955,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 528,
-      "min_rank": 37290,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 523,
-      "min_rank": 40931,
-      "major_group": "206",
+      "min_score": 520,
+      "min_rank": 42767,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -969,10 +985,25 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 522,
-      "min_rank": 41192,
-      "major_group": "210",
-      "note": "协同培养",
+      "min_score": 521,
+      "min_rank": 41877,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 523,
+      "min_rank": 40931,
+      "major_group": "206",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -987,6 +1018,21 @@
       "min_score": 521,
       "min_rank": 41819,
       "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 528,
+      "min_rank": 37290,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1014,10 +1060,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 520,
-      "min_rank": 42767,
-      "major_group": "203",
-      "note": null,
+      "min_score": 522,
+      "min_rank": 41192,
+      "major_group": "210",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1074,69 +1120,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 506,
-      "min_rank": 153713,
-      "major_group": "221",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 155996,
-      "major_group": "223",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 161937,
-      "major_group": "225",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 162910,
-      "major_group": "226",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 162036,
-      "major_group": "228",
+      "min_score": 497,
+      "min_rank": 171044,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1164,36 +1150,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 167031,
-      "major_group": "218",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 165677,
-      "major_group": "222",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 498,
       "min_rank": 167737,
       "major_group": "217",
@@ -1209,24 +1165,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 171044,
-      "major_group": "215",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 170393,
-      "major_group": "224",
+      "min_score": 499,
+      "min_rank": 167031,
+      "major_group": "218",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1269,10 +1210,115 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 153713,
+      "major_group": "221",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 165677,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 155996,
+      "major_group": "223",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 170393,
+      "major_group": "224",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 502,
+      "min_rank": 161937,
+      "major_group": "225",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 501,
+      "min_rank": 162910,
+      "major_group": "226",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 495,
       "min_rank": 174001,
       "major_group": "227",
       "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 501,
+      "min_rank": 162036,
+      "major_group": "228",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1450,9 +1496,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 515,
+      "min_score": 503,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1463,9 +1509,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 503,
+      "min_score": 515,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1892,6 +1938,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 41532,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 518,
       "min_rank": 39965,
       "major_group": "205",
@@ -1907,24 +1968,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 518,
-      "min_rank": 40376,
-      "major_group": "209",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 41532,
-      "major_group": "204",
+      "min_score": 514,
+      "min_rank": 43256,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1953,21 +1999,6 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 514,
-      "min_rank": 43256,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 514,
       "min_rank": 43301,
       "major_group": "208",
       "note": null,
@@ -1982,8 +2013,23 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 518,
+      "min_rank": 40376,
+      "major_group": "209",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 499,
-      "min_rank": null,
+      "min_rank": 55874,
       "major_group": "210",
       "note": "联合培养",
       "origin": "cleaned",
@@ -2027,6 +2073,111 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 511,
+      "min_rank": 161207,
+      "major_group": "261",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 182270,
+      "major_group": "262",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 169426,
+      "major_group": "263",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 187464,
+      "major_group": "264",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 187163,
+      "major_group": "265",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 181903,
+      "major_group": "266",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 186713,
+      "major_group": "267",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 512,
       "min_rank": 158132,
       "major_group": "268",
@@ -2042,9 +2193,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 511,
-      "min_rank": null,
-      "major_group": "261",
+      "min_score": 504,
+      "min_rank": 173689,
+      "major_group": "269",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2061,6 +2212,36 @@
       "min_rank": 161620,
       "major_group": "270",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 181632,
+      "major_group": "271",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 169552,
+      "major_group": "272",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2104,129 +2285,9 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 506,
-      "min_rank": 169426,
-      "major_group": "263",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 506,
-      "min_rank": 169552,
-      "major_group": "272",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 506,
       "min_rank": 169562,
       "major_group": "275",
       "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 504,
-      "min_rank": 173689,
-      "major_group": "269",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 182270,
-      "major_group": "262",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 181903,
-      "major_group": "266",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 181632,
-      "major_group": "271",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 186713,
-      "major_group": "267",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 496,
-      "min_rank": 187464,
-      "major_group": "264",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2242,21 +2303,6 @@
       "min_rank": 188047,
       "major_group": "276",
       "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 190891,
-      "major_group": "281",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2322,6 +2368,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 190891,
+      "major_group": "281",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -2655,19 +2716,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 503,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "韩山师范学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 502,
       "min_rank": null,
       "major_group": "102",
@@ -2679,11 +2727,11 @@
       "school_name": "韩山师范学院",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 496,
+      "min_score": 503,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2697,6 +2745,19 @@
       "min_score": 484,
       "min_rank": null,
       "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "韩山师范学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": null,
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []

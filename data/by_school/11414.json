@@ -207,22 +207,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 591,
-      "min_rank": 4293,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "中国石油大学（北京）",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 581,
       "min_rank": 6164,
       "major_group": "201",
@@ -237,15 +221,15 @@
       "school_name": "中国石油大学（北京）",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 600,
-      "min_rank": null,
-      "major_group": "204",
+      "min_score": 591,
+      "min_rank": 4293,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
+        "school_name:exact",
         "school_name:watermark_or_core"
       ]
     },
@@ -262,6 +246,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国石油大学（北京）",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 600,
+      "min_rank": 22175,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
         "school_name:watermark_or_core"
       ]
     },
@@ -1542,19 +1542,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 591,
-      "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中国石油大学（北京）",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 587,
       "min_rank": null,
       "major_group": "101",
@@ -1566,11 +1553,11 @@
       "school_name": "中国石油大学（北京）",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 598,
+      "min_score": 591,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1584,6 +1571,19 @@
       "min_score": 595,
       "min_rank": null,
       "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国石油大学（北京）",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 598,
+      "min_rank": null,
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6147,9 +6147,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 606,
+      "min_score": 602,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6160,9 +6160,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 602,
+      "min_score": 606,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9061,10 +9061,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 610,
-      "min_rank": 22434,
-      "major_group": "202",
-      "note": null,
+      "min_score": 588,
+      "min_rank": 42447,
+      "major_group": "201",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact",
@@ -9077,10 +9077,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 588,
-      "min_rank": 42447,
-      "major_group": "201",
-      "note": "中外合作办学",
+      "min_score": 610,
+      "min_rank": 22434,
+      "major_group": "202",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact",
@@ -10471,6 +10471,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 604,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国石油大学（北京）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 608,
       "min_rank": null,
       "major_group": "104",
@@ -10484,10 +10497,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 604,
+      "min_score": 580,
       "min_rank": null,
-      "major_group": "102",
-      "note": null,
+      "major_group": "203",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国石油大学（北京）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 570,
+      "min_rank": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -10505,17 +10531,19 @@
       "fixes": []
     },
     {
-      "school_name": "中国石油大学（北京）",
+      "school_name": "中国石油大学（北京）克拉玛依校区",
       "year": 2026,
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 580,
+      "min_score": 553,
       "min_rank": null,
-      "major_group": "203",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
+      "major_group": "103",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "中国石油大学（北京）克拉玛依校区",
@@ -10548,19 +10576,6 @@
       ]
     },
     {
-      "school_name": "中国石油大学（北京）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 570,
-      "min_rank": null,
-      "major_group": "205",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
       "school_name": "中国石油大学（北京）克拉玛依校区",
       "year": 2026,
       "province": "湖南",
@@ -10581,9 +10596,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 554,
+      "min_score": 551,
       "min_rank": null,
-      "major_group": "V08",
+      "major_group": "V07",
       "note": "高校专项",
       "origin": "cleaned",
       "fixes": [
@@ -10596,24 +10611,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 553,
+      "min_score": 554,
       "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "中国石油大学（北京）克拉玛依校区",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 551,
-      "min_rank": null,
-      "major_group": "V07",
+      "major_group": "V08",
       "note": "高校专项",
       "origin": "cleaned",
       "fixes": [

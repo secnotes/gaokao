@@ -3,7 +3,7 @@
   "school_name": "成都信息工程大学",
   "school_province": "四川",
   "tags": [],
-  "count": 734,
+  "count": 737,
   "records": [
     {
       "school_name": "成都信息工程大学",
@@ -158,6 +158,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 531,
+      "min_rank": 22111,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "成都信息工程大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 538,
       "min_rank": 19141,
       "major_group": "206",
@@ -171,15 +186,16 @@
       "school_name": "成都信息工程大学",
       "year": 2024,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 531,
-      "min_rank": 22111,
-      "major_group": "201",
+      "min_score": 559,
+      "min_rank": 59894,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -210,22 +226,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "成都信息工程大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 559,
-      "min_rank": null,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1196,9 +1196,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 560,
+      "min_score": 552,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1209,9 +1209,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 552,
+      "min_score": 560,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2821,21 +2821,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 557,
-      "min_rank": 20597,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "成都信息工程大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 550,
       "min_rank": 23881,
       "major_group": "206",
@@ -2865,11 +2850,11 @@
       "school_name": "成都信息工程大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 585,
-      "min_rank": 39191,
-      "major_group": "210",
+      "min_score": 557,
+      "min_rank": 20597,
+      "major_group": "212",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2885,6 +2870,21 @@
       "min_score": 564,
       "min_rank": 61919,
       "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "成都信息工程大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 585,
+      "min_rank": 39191,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4048,9 +4048,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 562,
+      "min_score": 534,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4061,9 +4061,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 534,
+      "min_score": 562,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6201,9 +6201,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 550,
-      "min_rank": 19740,
-      "major_group": "202",
+      "min_score": 540,
+      "min_rank": 25574,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6216,9 +6216,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 540,
-      "min_rank": 25574,
-      "major_group": "201",
+      "min_score": 550,
+      "min_rank": 19740,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6261,9 +6261,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 580,
-      "min_rank": 51079,
-      "major_group": "207",
+      "min_score": 578,
+      "min_rank": 53163,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6291,9 +6291,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 578,
-      "min_rank": 53163,
-      "major_group": "205",
+      "min_score": 580,
+      "min_rank": 51079,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6325,6 +6325,21 @@
       "min_rank": 68225,
       "major_group": "211",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "成都信息工程大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "212",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7694,6 +7709,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 531,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "成都信息工程大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 558,
       "min_rank": null,
       "major_group": "103",
@@ -7707,23 +7735,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 531,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "成都信息工程大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 603,
-      "min_rank": null,
-      "major_group": "107",
-      "note": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目 外语成绩不低于110分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7759,9 +7774,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 568,
+      "min_score": 603,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7776,6 +7791,32 @@
       "min_rank": null,
       "major_group": "108",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "成都信息工程大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 568,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "成都信息工程大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "210",
+      "note": "中外合作办学或国际项目 外语成绩不低于110分",
       "origin": "xlsx",
       "fixes": []
     },

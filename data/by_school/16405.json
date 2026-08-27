@@ -3,7 +3,7 @@
   "school_name": "温州肯恩大学",
   "school_province": "浙江",
   "tags": [],
-  "count": 306,
+  "count": 307,
   "records": [
     {
       "school_name": "温州肯恩大学",
@@ -102,14 +102,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 544,
-      "min_rank": 77753,
-      "major_group": "203",
+      "min_score": 543,
+      "min_rank": 80214,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -118,13 +117,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 80214,
-      "major_group": "202",
+      "min_score": 544,
+      "min_rank": 77753,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -679,9 +679,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 521,
+      "min_score": 511,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": "外语语种不限，英语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
@@ -692,9 +692,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 511,
+      "min_score": 521,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": "外语语种不限，英语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
@@ -1571,21 +1571,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 539,
-      "min_rank": 97041,
-      "major_group": "206",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "温州肯恩大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 537,
       "min_rank": 100086,
       "major_group": "205",
@@ -1594,6 +1579,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "温州肯恩大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 539,
+      "min_rank": 97041,
+      "major_group": "206",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -2180,9 +2180,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 481,
+      "min_score": 462,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": "外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
@@ -2193,9 +2193,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 462,
+      "min_score": 481,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": "外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
@@ -3009,9 +3009,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 550,
-      "min_rank": 93423,
-      "major_group": "203",
+      "min_score": 541,
+      "min_rank": 107861,
+      "major_group": "202",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -3024,9 +3024,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 107861,
-      "major_group": "202",
+      "min_score": 550,
+      "min_rank": 93423,
+      "major_group": "203",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -3518,11 +3518,11 @@
       "school_name": "温州肯恩大学",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 498,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "101",
       "note": "外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
@@ -3536,6 +3536,19 @@
       "min_score": 483,
       "min_rank": null,
       "major_group": "102",
+      "note": "外语成绩不低于105分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "温州肯恩大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": null,
+      "major_group": "103",
       "note": "外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []

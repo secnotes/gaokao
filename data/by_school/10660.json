@@ -3,7 +3,7 @@
   "school_name": "贵州医科大学",
   "school_province": "贵州",
   "tags": [],
-  "count": 603,
+  "count": 606,
   "records": [
     {
       "school_name": "贵州医科大学",
@@ -113,14 +113,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 125001,
-      "major_group": "206",
-      "note": null,
+      "min_score": 472,
+      "min_rank": 197873,
+      "major_group": "202",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -144,13 +143,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 472,
-      "min_rank": 197873,
-      "major_group": "202",
-      "note": "联合培养",
+      "min_score": 513,
+      "min_rank": 125001,
+      "major_group": "206",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -783,10 +783,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 503,
+      "min_score": 500,
       "min_rank": null,
-      "major_group": "207",
-      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于75分",
+      "major_group": "102",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -796,9 +796,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 500,
+      "min_score": 481,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -822,10 +822,36 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 481,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "103",
-      "note": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于90分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "206",
+      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于90分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": null,
+      "major_group": "207",
+      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于75分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -2387,10 +2413,55 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 558,
-      "min_rank": 70500,
-      "major_group": "209",
-      "note": null,
+      "min_score": 493,
+      "min_rank": 176895,
+      "major_group": "201",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 175362,
+      "major_group": "202",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 166082,
+      "major_group": "204",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 136062,
+      "major_group": "205",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2433,21 +2504,6 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 516,
-      "min_rank": 136062,
-      "major_group": "205",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 516,
       "min_rank": 135202,
       "major_group": "208",
       "note": null,
@@ -2462,40 +2518,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 166082,
-      "major_group": "204",
-      "note": "联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 175362,
-      "major_group": "202",
-      "note": "联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 176895,
-      "major_group": "201",
-      "note": "联合培养",
+      "min_score": 558,
+      "min_rank": 70500,
+      "major_group": "209",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3428,32 +3454,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 567,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 517,
-      "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 516,
       "min_rank": null,
       "major_group": "101",
@@ -3480,35 +3480,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 508,
+      "min_score": 567,
       "min_rank": null,
-      "major_group": "106",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 506,
-      "min_rank": null,
-      "major_group": "108",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 500,
-      "min_rank": null,
-      "major_group": "107",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3532,10 +3506,62 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 482,
+      "min_score": 517,
       "min_rank": null,
-      "major_group": "212",
-      "note": "中外合作办学或国际项目 英语成绩不低于75分",
+      "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 508,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": null,
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 432,
+      "min_rank": null,
+      "major_group": "209",
+      "note": "中外合作办学或国际项目 英语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3571,10 +3597,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 432,
+      "min_score": 482,
       "min_rank": null,
-      "major_group": "209",
-      "note": "中外合作办学或国际项目 英语成绩不低于90分",
+      "major_group": "212",
+      "note": "中外合作办学或国际项目 英语成绩不低于75分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -5307,69 +5333,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 546,
-      "min_rank": 98320,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 108142,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 539,
-      "min_rank": 111024,
-      "major_group": "211",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 522,
       "min_rank": 140304,
       "major_group": "201",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 515,
-      "min_rank": 152914,
-      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5397,10 +5363,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 157299,
-      "major_group": "209",
+      "min_score": 546,
+      "min_rank": 98320,
+      "major_group": "204",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 473,
+      "min_rank": 228287,
+      "major_group": "205",
+      "note": "中外高水平大学生交流计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5442,10 +5423,55 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 473,
-      "min_rank": 228287,
-      "major_group": "205",
-      "note": "中外高水平大学生交流计划",
+      "min_score": 515,
+      "min_rank": 152914,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 157299,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 541,
+      "min_rank": 108142,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 539,
+      "min_rank": 111024,
+      "major_group": "211",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6345,61 +6371,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 556,
+      "min_score": 478,
       "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 521,
-      "min_rank": null,
-      "major_group": "112",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 511,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 507,
-      "min_rank": null,
-      "major_group": "113",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "贵州医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 503,
-      "min_rank": null,
-      "major_group": "109",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6423,9 +6397,35 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 511,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 496,
       "min_rank": null,
       "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 556,
+      "min_rank": null,
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6449,6 +6449,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 503,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 492,
       "min_rank": null,
       "major_group": "110",
@@ -6462,10 +6475,36 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 478,
+      "min_score": 521,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "112",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 507,
+      "min_rank": null,
+      "major_group": "113",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 445,
+      "min_rank": null,
+      "major_group": "206",
+      "note": "中外合作办学或国际项目 外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -6488,9 +6527,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 445,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "206",
+      "major_group": "211",
       "note": "中外合作办学或国际项目 外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []

@@ -167,14 +167,17 @@ class Crawler(BaseCrawler):
                     yield title, href, date
 
     def _match_article(self, title: str, date: str) -> bool:
-        if "正式投档" not in title:
+        # 2025 及以前标题为「…正式投档」, 2026 专科改为「…投档情况」;
+        # 征集/提前/艺体等变体由 _EXCLUDE 过滤
+        if "正式投档" not in title and "投档情况" not in title:
             return False
         if any(k in title for k in _EXCLUDE):
             return False
         want = "本科" if "本科" in self.batch else "专科"
         if want not in title:
             return False
-        # 年份: 本科标题含年份; 专科标题不含年份("我省专科批次…正式投档"), 用发布日期年份
+        # 年份: 本科标题含年份; 专科标题可能不含年份("我省专科批次…正式投档"),
+        # 用发布日期年份兜底
         ys = str(self.year)
         return ys in title or date.startswith(ys)
 
@@ -277,9 +280,12 @@ class Crawler(BaseCrawler):
             code_pdf, full, group, _plan, _admitted, score_s, rank_s = cells[:7]
             if not re.fullmatch(r"\d{4,5}", code_pdf):
                 continue
-            score = to_int(score_s)
-            if score is None or not (100 <= score <= 800):
-                continue
+            # 分数列去水印污染: PDF 页眉"试/教育"等汉字会渗入分数列(如 "试\n464"),
+            # 去掉非数字字符还原(同 major_group 处理); 位次列同理
+            score = to_int(re.sub(r"\D", "", score_s))
+            rank = to_int(re.sub(r"\D", "", rank_s))
+            if score is not None and not (100 <= score <= 800):
+                continue   # 非法分数(解析残余)跳过; score=None 是缺额(分数列"-"), 保留
             core, kept, note_raw = _split_name_note(full)
             if not core or len(core) < 2:
                 continue
@@ -297,7 +303,7 @@ class Crawler(BaseCrawler):
                     school_province="",
                     year=self.year, province="广东", category=self.category,
                     batch=self.batch or "本科批",
-                    min_score=score, min_rank=to_int(rank_s),
+                    min_score=score, min_rank=rank,
                     tags=infer_tags(core), major_group=major_group, note=note,
                     origin="unrepaired", fixes=[],
                 ))
@@ -313,7 +319,7 @@ class Crawler(BaseCrawler):
                 school_province=info["province"],
                 year=self.year, province="广东", category=self.category,
                 batch=self.batch or "本科批",
-                min_score=score, min_rank=to_int(rank_s),
+                min_score=score, min_rank=rank,
                 tags=info["tags"], major_group=major_group, note=note,
                 origin=origin, fixes=fixes,
             ))

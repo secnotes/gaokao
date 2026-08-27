@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 8,
+  "count": 10,
   "records": [
     {
       "school_name": "哈尔滨商贸职业学院",
@@ -76,6 +76,36 @@
       "note": "大数据与会计",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 251,
+      "min_rank": 282863,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 254,
+      "min_rank": 424059,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "哈尔滨商贸职业学院",

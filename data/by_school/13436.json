@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 410,
+  "count": 411,
   "records": [
     {
       "school_name": "江西农业大学南昌商学院",
@@ -129,24 +129,25 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 44970,
-      "major_group": "203",
+      "min_score": 488,
+      "min_rank": 47042,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
       "school_name": "江西农业大学南昌商学院",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 153881,
-      "major_group": "207",
+      "min_score": 491,
+      "min_rank": 44970,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -174,6 +175,22 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 486,
+      "min_rank": 173054,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "江西农业大学南昌商学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 490,
       "min_rank": 166150,
       "major_group": "206",
@@ -189,14 +206,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 486,
-      "min_rank": null,
-      "major_group": "205",
+      "min_score": 497,
+      "min_rank": 153881,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -2034,21 +2050,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 521,
-      "min_rank": 42248,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "江西农业大学南昌商学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 515,
       "min_rank": 46652,
       "major_group": "211",
@@ -2072,6 +2073,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "江西农业大学南昌商学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 521,
+      "min_rank": 42248,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -2111,6 +2127,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 487,
+      "min_rank": 188915,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "江西农业大学南昌商学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 491,
       "min_rank": 180267,
       "major_group": "217",
@@ -2129,21 +2160,6 @@
       "min_score": 490,
       "min_rank": 182804,
       "major_group": "218",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "江西农业大学南昌商学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 487,
-      "min_rank": 188915,
-      "major_group": "216",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3993,9 +4009,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 193209,
-      "major_group": "208",
+      "min_score": 485,
+      "min_rank": 206706,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4023,9 +4039,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 485,
-      "min_rank": 206706,
-      "major_group": "205",
+      "min_score": 493,
+      "min_rank": 193209,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [

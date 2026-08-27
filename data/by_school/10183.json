@@ -7,7 +7,7 @@
     "211",
     "双一流"
   ],
-  "count": 1707,
+  "count": 1710,
   "records": [
     {
       "school_name": "吉林大学",
@@ -304,9 +304,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 626,
-      "min_rank": 765,
-      "major_group": "217",
+      "min_score": 597,
+      "min_rank": 3339,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -322,6 +322,21 @@
       "min_score": 603,
       "min_rank": 2599,
       "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 600,
+      "min_rank": 2989,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -350,21 +365,6 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 597,
-      "min_rank": 3339,
-      "major_group": "201",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 597,
       "min_rank": 3350,
       "major_group": "205",
       "note": null,
@@ -377,16 +377,15 @@
       "school_name": "吉林大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 623,
-      "min_rank": null,
-      "major_group": "213",
+      "min_score": 626,
+      "min_rank": 765,
+      "major_group": "217",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -410,14 +409,28 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 618,
-      "min_rank": 12157,
-      "major_group": "210",
+      "min_score": 603,
+      "min_rank": 19791,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 605,
+      "min_rank": 18795,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -427,12 +440,13 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 618,
-      "min_rank": 12002,
-      "major_group": "215",
+      "min_rank": 12157,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -471,39 +485,40 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 623,
+      "min_rank": 10077,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 618,
+      "min_rank": 12002,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 609,
       "min_rank": 16282,
       "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 605,
-      "min_rank": 18795,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 19791,
-      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2999,6 +3014,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 626,
       "min_rank": null,
       "major_group": "105",
@@ -3023,11 +3051,11 @@
       "school_name": "吉林大学",
       "year": 2024,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
       "min_score": 606,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3064,9 +3092,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 629,
+      "min_score": 620,
       "min_rank": null,
-      "major_group": "112",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3090,49 +3118,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 620,
+      "min_score": 629,
       "min_rank": null,
-      "major_group": "110",
+      "major_group": "112",
       "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 617,
-      "min_rank": null,
-      "major_group": "802",
-      "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 606,
-      "min_rank": null,
-      "major_group": "107",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 606,
-      "min_rank": null,
-      "major_group": "801",
-      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3159,6 +3148,32 @@
       "min_rank": null,
       "major_group": "314",
       "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "801",
+      "note": "少数民族预科班",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 617,
+      "min_rank": null,
+      "major_group": "802",
+      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7528,24 +7543,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 631,
-      "min_rank": 989,
-      "major_group": "228",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 612,
-      "min_rank": 3013,
-      "major_group": "218",
+      "min_score": 606,
+      "min_rank": 4012,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7588,6 +7588,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 612,
+      "min_rank": 3013,
+      "major_group": "218",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 610,
       "min_rank": 3281,
       "major_group": "219",
@@ -7603,85 +7618,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 606,
-      "min_rank": 4012,
-      "major_group": "215",
+      "min_score": 631,
+      "min_rank": 989,
+      "major_group": "228",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 623,
-      "min_rank": 12802,
-      "major_group": "224",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 621,
-      "min_rank": 13769,
-      "major_group": "226",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 621,
-      "min_rank": 13639,
-      "major_group": "230",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 619,
-      "min_rank": 14407,
-      "major_group": "229",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 616,
-      "min_rank": 16333,
-      "major_group": "225",
-      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7696,21 +7636,6 @@
       "min_score": 614,
       "min_rank": 17337,
       "major_group": "220",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 614,
-      "min_rank": 17342,
-      "major_group": "231",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7738,6 +7663,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 605,
+      "min_rank": 22912,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 609,
       "min_rank": 20387,
       "major_group": "223",
@@ -7753,9 +7693,114 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 605,
-      "min_rank": 22912,
-      "major_group": "222",
+      "min_score": 623,
+      "min_rank": 12802,
+      "major_group": "224",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 616,
+      "min_rank": 16333,
+      "major_group": "225",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 621,
+      "min_rank": 13769,
+      "major_group": "226",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 593,
+      "min_rank": 31904,
+      "major_group": "227",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 619,
+      "min_rank": 14407,
+      "major_group": "229",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 621,
+      "min_rank": 13639,
+      "major_group": "230",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 614,
+      "min_rank": 17342,
+      "major_group": "231",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 627,
+      "min_rank": 11060,
+      "major_group": "232",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -10573,6 +10618,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 604,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 629,
       "min_rank": null,
       "major_group": "105",
@@ -10597,24 +10655,11 @@
       "school_name": "吉林大学",
       "year": 2025,
       "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 604,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 633,
+      "min_score": 613,
       "min_rank": null,
-      "major_group": "108",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -10638,9 +10683,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 629,
+      "min_score": 633,
       "min_rank": null,
-      "major_group": "112",
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 615,
+      "min_rank": null,
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -10677,22 +10735,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 615,
+      "min_score": 629,
       "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 613,
-      "min_rank": null,
-      "major_group": "106",
+      "major_group": "112",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -10706,6 +10751,32 @@
       "min_score": 603,
       "min_rank": null,
       "major_group": "314",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 597,
+      "min_rank": null,
+      "major_group": "315",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 590,
+      "min_rank": null,
+      "major_group": "316",
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
@@ -10733,32 +10804,6 @@
       "min_rank": null,
       "major_group": "802",
       "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 597,
-      "min_rank": null,
-      "major_group": "315",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 590,
-      "min_rank": null,
-      "major_group": "316",
-      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -15377,84 +15422,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 622,
-      "min_rank": 895,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 608,
-      "min_rank": 2159,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 601,
-      "min_rank": 3049,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 600,
       "min_rank": 3354,
       "major_group": "201",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 600,
-      "min_rank": 3327,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 600,
-      "min_rank": 3335,
-      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -15495,11 +15465,11 @@
       "school_name": "吉林大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 628,
-      "min_rank": 11478,
-      "major_group": "223",
+      "min_score": 600,
+      "min_rank": 3327,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -15510,11 +15480,11 @@
       "school_name": "吉林大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 624,
-      "min_rank": 13522,
-      "major_group": "216",
+      "min_score": 601,
+      "min_rank": 3049,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -15525,26 +15495,11 @@
       "school_name": "吉林大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 624,
-      "min_rank": 13226,
-      "major_group": "224",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
       "min_score": 622,
-      "min_rank": 14432,
-      "major_group": "214",
+      "min_rank": 895,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -15555,11 +15510,11 @@
       "school_name": "吉林大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 622,
-      "min_rank": 14521,
-      "major_group": "217",
+      "min_score": 608,
+      "min_rank": 2159,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -15570,41 +15525,11 @@
       "school_name": "吉林大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 622,
-      "min_rank": 14233,
-      "major_group": "226",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 621,
-      "min_rank": 15278,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 620,
-      "min_rank": 15910,
-      "major_group": "225",
+      "min_score": 600,
+      "min_rank": 3335,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -15632,115 +15557,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 617,
-      "min_rank": 17140,
-      "major_group": "219",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 614,
-      "min_rank": 19389,
-      "major_group": "215",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 612,
-      "min_rank": 20926,
-      "major_group": "222",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 611,
       "min_rank": 21567,
       "major_group": "210",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 611,
-      "min_rank": 21217,
-      "major_group": "221",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 610,
-      "min_rank": 22495,
-      "major_group": "218",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 610,
-      "min_rank": 22337,
-      "major_group": "220",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 609,
-      "min_rank": 23027,
-      "major_group": "227",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -15771,6 +15591,231 @@
       "min_rank": 36007,
       "major_group": "212",
       "note": "高校专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 621,
+      "min_rank": 15278,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 622,
+      "min_rank": 14432,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 614,
+      "min_rank": 19389,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 624,
+      "min_rank": 13522,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 622,
+      "min_rank": 14521,
+      "major_group": "217",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 610,
+      "min_rank": 22495,
+      "major_group": "218",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 617,
+      "min_rank": 17140,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 610,
+      "min_rank": 22337,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 611,
+      "min_rank": 21217,
+      "major_group": "221",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 612,
+      "min_rank": 20926,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 628,
+      "min_rank": 11478,
+      "major_group": "223",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 624,
+      "min_rank": 13226,
+      "major_group": "224",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 620,
+      "min_rank": 15910,
+      "major_group": "225",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 622,
+      "min_rank": 14233,
+      "major_group": "226",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 609,
+      "min_rank": 23027,
+      "major_group": "227",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -18882,9 +18927,35 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 601,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 624,
       "min_rank": null,
       "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 608,
+      "min_rank": null,
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -18908,32 +18979,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 608,
-      "min_rank": null,
-      "major_group": "106",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 601,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 594,
       "min_rank": null,
       "major_group": "V18",
@@ -18947,22 +18992,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 639,
+      "min_score": 617,
       "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 632,
-      "min_rank": null,
-      "major_group": "114",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -18986,35 +19018,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 631,
+      "min_score": 639,
       "min_rank": null,
-      "major_group": "117",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 629,
-      "min_rank": null,
-      "major_group": "112",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 629,
-      "min_rank": null,
-      "major_group": "115",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -19038,6 +19044,32 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 624,
+      "min_rank": null,
+      "major_group": "111",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 629,
+      "min_rank": null,
+      "major_group": "112",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 626,
       "min_rank": null,
       "major_group": "113",
@@ -19051,9 +19083,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 624,
+      "min_score": 632,
       "min_rank": null,
-      "major_group": "111",
+      "major_group": "114",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 629,
+      "min_rank": null,
+      "major_group": "115",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -19077,9 +19122,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 617,
+      "min_score": 631,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "117",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -19103,10 +19148,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 611,
+      "min_score": 578,
       "min_rank": null,
-      "major_group": "724",
-      "note": "民族班",
+      "major_group": "322",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -19129,10 +19174,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 578,
+      "min_score": 611,
       "min_rank": null,
-      "major_group": "322",
-      "note": "国家专项",
+      "major_group": "724",
+      "note": "民族班",
       "origin": "xlsx",
       "fixes": []
     },

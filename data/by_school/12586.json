@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 223,
+  "count": 237,
   "records": [
     {
       "school_name": "上海思博职业技术学院",
@@ -316,6 +316,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 295,
+      "min_rank": 228380,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1158,27 +1174,27 @@
     {
       "school_name": "上海思博职业技术学院",
       "year": 2024,
-      "province": "福建",
+      "province": "湖南",
       "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 317,
+      "batch": "高职专科批",
+      "min_score": null,
       "min_rank": null,
-      "major_group": "007",
+      "major_group": "101",
       "note": null,
-      "origin": "ocr",
+      "origin": "xlsx",
       "fixes": []
     },
     {
       "school_name": "上海思博职业技术学院",
       "year": 2024,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 299,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
       "min_rank": null,
-      "major_group": "005",
+      "major_group": "102",
       "note": null,
-      "origin": "ocr",
+      "origin": "xlsx",
       "fixes": []
     },
     {
@@ -1213,9 +1229,126 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 299,
+      "min_rank": null,
+      "major_group": "005",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 317,
+      "min_rank": null,
+      "major_group": "007",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 310,
+      "min_rank": null,
+      "major_group": "008",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
       "min_score": 243,
       "min_rank": null,
       "major_group": "009",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 264,
+      "min_rank": null,
+      "major_group": "010",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 354,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 391,
+      "min_rank": null,
+      "major_group": "002",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1239,9 +1372,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 391,
+      "min_score": 361,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "004",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1291,32 +1424,6 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 361,
-      "min_rank": null,
-      "major_group": "004",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "上海思博职业技术学院",
-      "year": 2024,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 354,
-      "min_rank": null,
-      "major_group": "001",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "上海思博职业技术学院",
-      "year": 2024,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
       "min_score": 349,
       "min_rank": null,
       "major_group": "008",
@@ -1330,9 +1437,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 318,
+      "min_score": 310,
       "min_rank": null,
-      "major_group": "010",
+      "major_group": "009",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1343,9 +1450,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 310,
+      "min_score": 318,
       "min_rank": null,
-      "major_group": "009",
+      "major_group": "010",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1976,21 +2083,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 344,
-      "min_rank": 221250,
-      "major_group": "506",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "上海思博职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 333,
       "min_rank": 231749,
       "major_group": "505",
@@ -2004,11 +2096,11 @@
       "school_name": "上海思博职业技术学院",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "专科批",
-      "min_score": 316,
-      "min_rank": 397744,
-      "major_group": "508",
+      "min_score": 344,
+      "min_rank": 221250,
+      "major_group": "506",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2024,6 +2116,21 @@
       "min_score": 314,
       "min_rank": 399047,
       "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 316,
+      "min_rank": 397744,
+      "major_group": "508",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2585,6 +2692,67 @@
     {
       "school_name": "上海思博职业技术学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 332,
+      "min_rank": 229275,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 342,
+      "min_rank": 219271,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 250,
+      "min_rank": 425050,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 325,
+      "min_rank": 394177,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -2892,6 +3060,32 @@
       "major_group": "520",
       "note": "健身指导与管理",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 363,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "上海思博职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 383,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     },
     {

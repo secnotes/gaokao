@@ -1,11 +1,11 @@
 {
   "school_code": "13830",
-  "school_name": "广西外国语学院",
+  "school_name": "西外国语学院",
   "school_province": "广西",
   "tags": [
     "民办"
   ],
-  "count": 552,
+  "count": 561,
   "records": [
     {
       "school_name": "广西外国语学院",
@@ -60,8 +60,24 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 478,
-      "min_rank": null,
+      "min_rank": 53911,
       "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广西外国语学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 478,
+      "min_rank": 187554,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -82,22 +98,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广西外国语学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 478,
-      "min_rank": 187554,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -3637,6 +3637,19 @@
       "school_name": "广西外国语学院",
       "year": 2025,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广西外国语学院",
+      "year": 2025,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 420,
@@ -3696,9 +3709,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 392,
+      "min_score": 329,
       "min_rank": null,
-      "major_group": "022",
+      "major_group": "018",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3728,9 +3741,41 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 329,
+      "min_score": 288,
       "min_rank": null,
-      "major_group": "018",
+      "major_group": "020",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "西外国语学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 248,
+      "min_rank": null,
+      "major_group": "021",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "西外国语学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 392,
+      "min_rank": null,
+      "major_group": "022",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3757,25 +3802,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 288,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "020",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:core"
-      ]
-    },
-    {
-      "school_name": "西外国语学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 248,
-      "min_rank": null,
-      "major_group": "021",
+      "major_group": "024",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3819,22 +3848,6 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 391,
-      "min_rank": null,
-      "major_group": "042",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:core"
-      ]
-    },
-    {
-      "school_name": "西外国语学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
       "min_score": 384,
       "min_rank": null,
       "major_group": "036",
@@ -3867,9 +3880,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 357,
+      "min_score": 303,
       "min_rank": null,
-      "major_group": "041",
+      "major_group": "038",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3894,22 +3907,6 @@
       ]
     },
     {
-      "school_name": "西外国语学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 303,
-      "min_rank": null,
-      "major_group": "038",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:core"
-      ]
-    },
-    {
       "school_name": "广西外国语学院",
       "year": 2025,
       "province": "福建",
@@ -3921,6 +3918,38 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "西外国语学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 357,
+      "min_rank": null,
+      "major_group": "041",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "西外国语学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 391,
+      "min_rank": null,
+      "major_group": "042",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
     },
     {
       "school_name": "广西外国语学院",
@@ -5327,6 +5356,36 @@
       "school_name": "广西外国语学院",
       "year": 2026,
       "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 389,
+      "min_rank": 171051,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广西外国语学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 472,
+      "min_rank": 230559,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广西外国语学院",
+      "year": 2026,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 476,
@@ -5343,10 +5402,10 @@
       "year": 2026,
       "province": "广东",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 472,
-      "min_rank": 230559,
-      "major_group": "202",
+      "batch": "专科批",
+      "min_score": 305,
+      "min_rank": 404897,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6282,6 +6341,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广西外国语学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 409,
       "min_rank": null,
       "major_group": "107",
@@ -6317,6 +6389,67 @@
         "school_name:fuzzy",
         "school_name:core",
         "note"
+      ]
+    },
+    {
+      "school_name": "西外国语学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 360,
+      "min_rank": null,
+      "major_group": "010",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "广西外国语学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 380,
+      "min_rank": null,
+      "major_group": "011",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "西外国语学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 363,
+      "min_rank": null,
+      "major_group": "028",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "西外国语学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 360,
+      "min_rank": null,
+      "major_group": "029",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
       ]
     },
     {

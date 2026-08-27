@@ -3,7 +3,7 @@
   "school_name": "三峡电力职业学院",
   "school_province": "湖北",
   "tags": [],
-  "count": 147,
+  "count": 154,
   "records": [
     {
       "school_name": "三峡电力职业学院",
@@ -112,6 +112,22 @@
       "note": "机电一体化技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "三峡电力职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 392,
+      "min_rank": 131309,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "三峡电力职业学院",
@@ -1751,6 +1767,36 @@
     {
       "school_name": "三峡电力职业学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 443,
+      "min_rank": 111190,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "三峡电力职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 433,
+      "min_rank": 292699,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "三峡电力职业学院",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -1902,6 +1948,58 @@
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "三峡电力职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 427,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三峡电力职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 408,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "三峡电力职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 430,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "三峡电力职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 446,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     },
     {

@@ -1,9 +1,9 @@
 {
   "school_code": "12742",
-  "school_name": "东女子职业技术学院",
+  "school_name": "广东女子职业技术学院",
   "school_province": "广东",
   "tags": [],
-  "count": 77,
+  "count": 124,
   "records": [
     {
       "school_name": "广东女子职业技术学院",
@@ -11,9 +11,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 401,
-      "min_rank": 122579,
-      "major_group": "504",
+      "min_score": 377,
+      "min_rank": 147598,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -26,13 +26,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 391,
-      "min_rank": 132284,
-      "major_group": "506",
-      "note": "协同培养",
+      "min_score": 354,
+      "min_rank": 171172,
+      "major_group": "502",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -56,9 +57,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 377,
-      "min_rank": 147598,
-      "major_group": "501",
+      "min_score": 401,
+      "min_rank": 122579,
+      "major_group": "504",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -71,10 +72,26 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 373,
-      "min_rank": 151100,
-      "major_group": "522",
+      "min_score": 364,
+      "min_rank": 160524,
+      "major_group": "505",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 391,
+      "min_rank": 132284,
+      "major_group": "506",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -101,9 +118,54 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 364,
-      "min_rank": 160524,
-      "major_group": "505",
+      "min_score": 373,
+      "min_rank": 151100,
+      "major_group": "522",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 384,
+      "min_rank": 339904,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 356,
+      "min_rank": 369955,
+      "major_group": "510",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 375,
+      "min_rank": 349899,
+      "major_group": "511",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -117,10 +179,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 453,
-      "min_rank": 232926,
-      "major_group": "516",
-      "note": "协同培养",
+      "min_score": 371,
+      "min_rank": 354074,
+      "major_group": "512",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 374,
+      "min_rank": 350802,
+      "major_group": "513",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -163,56 +240,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 384,
-      "min_rank": 339904,
-      "major_group": "509",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 375,
-      "min_rank": 349899,
-      "major_group": "511",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 374,
-      "min_rank": 350802,
-      "major_group": "513",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 371,
-      "min_rank": 354074,
-      "major_group": "512",
-      "note": null,
+      "min_score": 453,
+      "min_rank": 232926,
+      "major_group": "516",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -228,21 +259,6 @@
       "min_rank": 355082,
       "major_group": "520",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 356,
-      "min_rank": 369955,
-      "major_group": "510",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -306,6 +322,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "高职专科批",
+      "min_score": 383,
+      "min_rank": null,
+      "major_group": "101",
+      "note": "只招女生",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
       "min_score": 399,
       "min_rank": null,
       "major_group": "103",
@@ -317,11 +346,11 @@
       "school_name": "广东女子职业技术学院",
       "year": 2024,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 383,
+      "min_score": 374,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": "只招女生",
       "origin": "xlsx",
       "fixes": []
@@ -353,19 +382,6 @@
       "fixes": []
     },
     {
-      "school_name": "广东女子职业技术学院",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 374,
-      "min_rank": null,
-      "major_group": "102",
-      "note": "只招女生",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
       "school_name": "东女子职业技术学院",
       "year": 2024,
       "province": "福建",
@@ -374,22 +390,6 @@
       "min_score": 346,
       "min_rank": null,
       "major_group": "001",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:core"
-      ]
-    },
-    {
-      "school_name": "东女子职业技术学院",
-      "year": 2024,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 330,
-      "min_rank": null,
-      "major_group": "003",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -417,11 +417,11 @@
       "school_name": "东女子职业技术学院",
       "year": 2024,
       "province": "福建",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 402,
+      "min_score": 330,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "003",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -451,9 +451,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 399,
+      "min_score": 402,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "002",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -478,6 +478,67 @@
       ]
     },
     {
+      "school_name": "东女子职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 399,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 425,
+      "min_rank": 132952,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 396,
+      "min_rank": 165688,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 435,
+      "min_rank": 122452,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
       "school_name": "广东女子职业技术学院",
       "year": 2025,
       "province": "广东",
@@ -486,6 +547,21 @@
       "min_score": 485,
       "min_rank": 71169,
       "major_group": "504",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 432,
+      "min_rank": 125177,
+      "major_group": "505",
       "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
@@ -528,54 +604,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 435,
-      "min_rank": 122452,
-      "major_group": "503",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 432,
-      "min_rank": 125177,
-      "major_group": "505",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 427,
       "min_rank": 131386,
       "major_group": "508",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 425,
-      "min_rank": 132952,
-      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -616,11 +647,26 @@
       "school_name": "广东女子职业技术学院",
       "year": 2025,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "专科批",
-      "min_score": 396,
-      "min_rank": 165688,
-      "major_group": "502",
+      "min_score": 370,
+      "min_rank": 356365,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 341,
+      "min_rank": 380407,
+      "major_group": "510",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -633,10 +679,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 450,
-      "min_rank": 253675,
-      "major_group": "515",
-      "note": "协同培养",
+      "min_score": 371,
+      "min_rank": 355742,
+      "major_group": "511",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -648,10 +694,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 425,
-      "min_rank": 291459,
-      "major_group": "517",
-      "note": "协同培养",
+      "min_score": 375,
+      "min_rank": 351274,
+      "major_group": "512",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -663,9 +709,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 422,
-      "min_rank": 296236,
-      "major_group": "516",
+      "min_score": 463,
+      "min_rank": 230747,
+      "major_group": "513",
       "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
@@ -693,10 +739,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 375,
-      "min_rank": 351274,
-      "major_group": "512",
-      "note": null,
+      "min_score": 450,
+      "min_rank": 253675,
+      "major_group": "515",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -708,10 +754,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 371,
-      "min_rank": 355742,
-      "major_group": "511",
-      "note": null,
+      "min_score": 422,
+      "min_rank": 296236,
+      "major_group": "516",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -723,10 +769,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 370,
-      "min_rank": 356365,
-      "major_group": "509",
-      "note": null,
+      "min_score": 425,
+      "min_rank": 291459,
+      "major_group": "517",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -742,21 +788,6 @@
       "min_rank": 356320,
       "major_group": "520",
       "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 341,
-      "min_rank": null,
-      "major_group": "510",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -952,19 +983,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 416,
-      "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东女子职业技术学院",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "高职专科批",
       "min_score": 395,
       "min_rank": null,
       "major_group": "101",
@@ -976,11 +994,24 @@
       "school_name": "广东女子职业技术学院",
       "year": 2025,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 416,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2025,
+      "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 396,
+      "min_score": 367,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1004,9 +1035,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 367,
+      "min_score": 396,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1030,9 +1061,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 368,
+      "min_score": 359,
       "min_rank": null,
-      "major_group": "003",
+      "major_group": "002",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1043,9 +1074,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 359,
+      "min_score": 368,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "003",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1100,6 +1131,661 @@
       "major_group": "003",
       "note": null,
       "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 426,
+      "min_rank": 129348,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 426,
+      "min_rank": 129493,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 426,
+      "min_rank": 129927,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 396,
+      "min_rank": 163285,
+      "major_group": "504",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 402,
+      "min_rank": 155995,
+      "major_group": "505",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 407,
+      "min_rank": 150901,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 372,
+      "min_rank": 189018,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 437,
+      "min_rank": 117759,
+      "major_group": "508",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 415,
+      "min_rank": 141510,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 423,
+      "min_rank": 133212,
+      "major_group": "510",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 482,
+      "min_rank": 71172,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 493,
+      "min_rank": 60495,
+      "major_group": "512",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 490,
+      "min_rank": 63420,
+      "major_group": "513",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 485,
+      "min_rank": 68083,
+      "major_group": "514",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 441,
+      "min_rank": 113544,
+      "major_group": "515",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 425,
+      "min_rank": 130351,
+      "major_group": "516",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 359,
+      "min_rank": 372093,
+      "major_group": "517",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 343,
+      "min_rank": 383111,
+      "major_group": "518",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 340,
+      "min_rank": 385080,
+      "major_group": "519",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 325,
+      "min_rank": 394150,
+      "major_group": "520",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 295,
+      "min_rank": 409556,
+      "major_group": "521",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 243,
+      "min_rank": 426439,
+      "major_group": "522",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 292,
+      "min_rank": 411028,
+      "major_group": "523",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 269,
+      "min_rank": 419612,
+      "major_group": "524",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 371,
+      "min_rank": 362452,
+      "major_group": "525",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 328,
+      "min_rank": 392426,
+      "major_group": "526",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 363,
+      "min_rank": 369167,
+      "major_group": "527",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 474,
+      "min_rank": 226576,
+      "major_group": "528",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 440,
+      "min_rank": 281942,
+      "major_group": "529",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 470,
+      "min_rank": 233563,
+      "major_group": "530",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 443,
+      "min_rank": 277715,
+      "major_group": "531",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 448,
+      "min_rank": 269953,
+      "major_group": "532",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 397,
+      "min_rank": 337226,
+      "major_group": "533",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 418,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 431,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 405,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 325,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 387,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 417,
+      "min_rank": null,
+      "major_group": "111",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 364,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 423,
+      "min_rank": null,
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 300,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 381,
+      "min_rank": null,
+      "major_group": "110",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东女子职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 383,
+      "min_rank": null,
+      "major_group": "112",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     }
   ]

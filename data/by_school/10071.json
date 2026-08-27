@@ -1562,14 +1562,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 170958,
-      "major_group": "204",
+      "min_score": 501,
+      "min_rank": 178377,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -1578,13 +1577,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 178377,
-      "major_group": "203",
+      "min_score": 505,
+      "min_rank": 170958,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {

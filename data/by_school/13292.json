@@ -1098,21 +1098,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 181817,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国计量大学现代科技学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 487,
       "min_rank": 187786,
       "major_group": "203",
@@ -1121,6 +1106,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国计量大学现代科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 181817,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -2758,19 +2758,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 434,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中国计量大学现代科技学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 430,
       "min_rank": null,
       "major_group": "101",
@@ -2787,6 +2774,19 @@
       "min_score": 429,
       "min_rank": null,
       "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国计量大学现代科技学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 434,
+      "min_rank": null,
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []

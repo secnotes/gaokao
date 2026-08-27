@@ -3,7 +3,7 @@
   "school_name": "广东水利电力职业技术学院",
   "school_province": "广东",
   "tags": [],
-  "count": 72,
+  "count": 99,
   "records": [
     {
       "school_name": "广东水利电力职业技术学院",
@@ -56,6 +56,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 375,
+      "min_rank": 148873,
+      "major_group": "510",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 398,
       "min_rank": 125646,
       "major_group": "512",
@@ -84,12 +99,12 @@
       "school_name": "广东水利电力职业技术学院",
       "year": 2024,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "专科批",
-      "min_score": 375,
-      "min_rank": 148873,
-      "major_group": "510",
-      "note": "中外合作办学",
+      "min_score": 415,
+      "min_rank": 296547,
+      "major_group": "501",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -101,10 +116,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 415,
-      "min_rank": 296547,
-      "major_group": "501",
-      "note": null,
+      "min_score": 359,
+      "min_rank": 367118,
+      "major_group": "502",
+      "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -146,22 +161,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 370,
-      "min_rank": null,
-      "major_group": "516",
-      "note": "校企联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 364,
       "min_rank": 361311,
       "major_group": "515",
@@ -177,13 +176,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 359,
-      "min_rank": 367118,
-      "major_group": "502",
-      "note": "学分互认",
+      "min_score": 370,
+      "min_rank": 355263,
+      "major_group": "516",
+      "note": "校企联合培养",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -447,36 +447,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 460,
-      "min_rank": 94853,
-      "major_group": "523",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 451,
-      "min_rank": 105320,
-      "major_group": "527",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 448,
       "min_rank": 107999,
       "major_group": "522",
@@ -492,10 +462,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 432,
-      "min_rank": 124867,
-      "major_group": "525",
-      "note": "学分互认",
+      "min_score": 460,
+      "min_rank": 94853,
+      "major_group": "523",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -522,6 +492,36 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 432,
+      "min_rank": 124867,
+      "major_group": "525",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 451,
+      "min_rank": 105320,
+      "major_group": "527",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 417,
       "min_rank": 142419,
       "major_group": "528",
@@ -537,40 +537,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 488,
-      "min_rank": 187477,
-      "major_group": "513",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 473,
-      "min_rank": 213352,
-      "major_group": "511",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 446,
-      "min_rank": 260494,
-      "major_group": "505",
+      "min_score": 425,
+      "min_rank": 291476,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -598,6 +567,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 401,
+      "min_rank": 323320,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 431,
       "min_rank": 283700,
       "major_group": "504",
@@ -613,9 +597,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 425,
-      "min_rank": 291476,
-      "major_group": "501",
+      "min_score": 446,
+      "min_rank": 260494,
+      "major_group": "505",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -628,54 +612,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 425,
-      "min_rank": 291891,
-      "major_group": "508",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 408,
-      "min_rank": 315109,
-      "major_group": "512",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 402,
-      "min_rank": 321629,
-      "major_group": "509",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 401,
-      "min_rank": 323320,
-      "major_group": "503",
+      "min_score": 379,
+      "min_rank": 347811,
+      "major_group": "506",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -703,40 +642,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 391,
-      "min_rank": 334437,
-      "major_group": "515",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 385,
-      "min_rank": 341034,
-      "major_group": "518",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东水利电力职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 379,
-      "min_rank": 347811,
-      "major_group": "506",
+      "min_score": 425,
+      "min_rank": 291891,
+      "major_group": "508",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -749,10 +657,55 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 377,
-      "min_rank": 349774,
-      "major_group": "517",
-      "note": "学分互认",
+      "min_score": 402,
+      "min_rank": 321629,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 473,
+      "min_rank": 213352,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 408,
+      "min_rank": 315109,
+      "major_group": "512",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 488,
+      "min_rank": 187477,
+      "major_group": "513",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -780,10 +733,57 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 391,
+      "min_rank": 334437,
+      "major_group": "515",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 365,
       "min_rank": 360945,
       "major_group": "516",
       "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 377,
+      "min_rank": 349774,
+      "major_group": "517",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 385,
+      "min_rank": 341034,
+      "major_group": "518",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1015,6 +1015,383 @@
     {
       "school_name": "广东水利电力职业技术学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 478,
+      "min_rank": 74324,
+      "major_group": "521",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 477,
+      "min_rank": 75938,
+      "major_group": "522",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 475,
+      "min_rank": 77036,
+      "major_group": "523",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 446,
+      "min_rank": 107565,
+      "major_group": "524",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 454,
+      "min_rank": 99102,
+      "major_group": "525",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 451,
+      "min_rank": 102582,
+      "major_group": "526",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 440,
+      "min_rank": 114189,
+      "major_group": "527",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 423,
+      "min_rank": 306417,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 453,
+      "min_rank": 261730,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 442,
+      "min_rank": 279065,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 430,
+      "min_rank": 295640,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 458,
+      "min_rank": 254164,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 403,
+      "min_rank": 331089,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 392,
+      "min_rank": 342197,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 398,
+      "min_rank": 336395,
+      "major_group": "508",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 403,
+      "min_rank": 330717,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 467,
+      "min_rank": 239059,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 497,
+      "min_rank": 185726,
+      "major_group": "512",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 416,
+      "min_rank": 314483,
+      "major_group": "513",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 480,
+      "min_rank": 216267,
+      "major_group": "514",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 334,
+      "min_rank": 389166,
+      "major_group": "515",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 386,
+      "min_rank": 348947,
+      "major_group": "516",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 384,
+      "min_rank": 350405,
+      "major_group": "517",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 361,
+      "min_rank": 370456,
+      "major_group": "518",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 368,
+      "min_rank": 365167,
+      "major_group": "519",
+      "note": "校企联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
       "province": "湖北",
       "category": "物理类",
       "batch": "高职高专普通批",
@@ -1023,6 +1400,32 @@
       "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 416,
+      "min_rank": null,
+      "major_group": "101",
+      "note": "只招收英语语种考生",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东水利电力职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 381,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     }
   ]

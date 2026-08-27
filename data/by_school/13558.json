@@ -1165,10 +1165,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 470,
+      "min_score": 469,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
+      "major_group": "101",
+      "note": "要求英语语种，外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1178,10 +1178,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 469,
+      "min_score": 470,
       "min_rank": null,
-      "major_group": "101",
-      "note": "要求英语语种，外语成绩不低于90分",
+      "major_group": "104",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -2333,6 +2333,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 484,
+      "min_rank": 193342,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 486,
       "min_rank": 190187,
       "major_group": "213",
@@ -2351,21 +2366,6 @@
       "min_score": 486,
       "min_rank": 190638,
       "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆理工学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 484,
-      "min_rank": 193342,
-      "major_group": "212",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5951,21 +5951,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 197294,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆理工学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 489,
       "min_rank": 199913,
       "major_group": "204",
@@ -5985,6 +5970,21 @@
       "min_score": 488,
       "min_rank": 201415,
       "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 197294,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [

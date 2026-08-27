@@ -5,7 +5,7 @@
   "tags": [
     "双一流"
   ],
-  "count": 512,
+  "count": 513,
   "records": [
     {
       "school_name": "广州中医药大学",
@@ -157,6 +157,22 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 559,
+      "min_rank": 59522,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广州中医药大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 564,
       "min_rank": 53284,
       "major_group": "203",
@@ -172,30 +188,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 559,
-      "min_rank": null,
-      "major_group": "202",
+      "min_score": 547,
+      "min_rank": 74220,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广州中医药大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 559,
-      "min_rank": 59606,
-      "major_group": "210",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -236,21 +235,6 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 547,
-      "min_rank": 74220,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州中医药大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 547,
       "min_rank": 74202,
       "major_group": "207",
       "note": null,
@@ -265,9 +249,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 542,
-      "min_rank": 80992,
-      "major_group": "212",
+      "min_score": 559,
+      "min_rank": 59606,
+      "major_group": "210",
+      "note": "地方专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广州中医药大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 540,
+      "min_rank": 83738,
+      "major_group": "211",
       "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
@@ -280,9 +280,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 540,
-      "min_rank": 83738,
-      "major_group": "211",
+      "min_score": 542,
+      "min_rank": 80992,
+      "major_group": "212",
       "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
@@ -997,6 +997,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 556,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州中医药大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 578,
       "min_rank": null,
       "major_group": "105",
@@ -1026,19 +1039,6 @@
       "min_score": 562,
       "min_rank": null,
       "major_group": "107",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广州中医药大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 556,
-      "min_rank": null,
-      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2351,10 +2351,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 584,
-      "min_rank": 9758,
-      "major_group": "218",
-      "note": "地方专项",
+      "min_score": 556,
+      "min_rank": 21146,
+      "major_group": "212",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2381,10 +2381,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 21146,
-      "major_group": "212",
-      "note": null,
+      "min_score": 584,
+      "min_rank": 9758,
+      "major_group": "218",
+      "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2471,36 +2471,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 565,
-      "min_rank": 61026,
-      "major_group": "215",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州中医药大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 560,
-      "min_rank": 66870,
-      "major_group": "214",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州中医药大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 552,
       "min_rank": 78713,
       "major_group": "205",
@@ -2531,6 +2501,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 550,
+      "min_rank": 80400,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州中医药大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 552,
       "min_rank": 78244,
       "major_group": "208",
@@ -2546,10 +2531,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 550,
-      "min_rank": 80400,
-      "major_group": "207",
-      "note": null,
+      "min_score": 560,
+      "min_rank": 66870,
+      "major_group": "214",
+      "note": "地方专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州中医药大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 565,
+      "min_rank": 61026,
+      "major_group": "215",
+      "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4903,21 +4903,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 578,
-      "min_rank": 8372,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州中医药大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 576,
       "min_rank": 8956,
       "major_group": "211",
@@ -4933,10 +4918,25 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 568,
-      "min_rank": null,
-      "major_group": "218",
-      "note": "地方专项",
+      "min_score": 578,
+      "min_rank": 8372,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州中医药大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 546,
+      "min_rank": 22142,
+      "major_group": "213",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4963,10 +4963,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 546,
-      "min_rank": 22142,
-      "major_group": "213",
-      "note": null,
+      "min_score": 568,
+      "min_rank": 11804,
+      "major_group": "218",
+      "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5009,9 +5009,9 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 568,
-      "min_rank": 66279,
-      "major_group": "215",
-      "note": "地方专项",
+      "min_rank": 66011,
+      "major_group": "202",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5026,21 +5026,6 @@
       "min_score": 564,
       "min_rank": 71548,
       "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州中医药大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 563,
-      "min_rank": 73505,
-      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5083,6 +5068,36 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 563,
+      "min_rank": 73505,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州中医药大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 553,
+      "min_rank": 88182,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州中医药大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 554,
       "min_rank": 86047,
       "major_group": "208",
@@ -5113,10 +5128,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 553,
-      "min_rank": 88182,
-      "major_group": "207",
-      "note": null,
+      "min_score": 568,
+      "min_rank": 66279,
+      "major_group": "215",
+      "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6069,9 +6084,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 565,
+      "min_score": 563,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6082,9 +6097,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 563,
+      "min_score": 565,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []

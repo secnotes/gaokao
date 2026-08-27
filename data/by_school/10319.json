@@ -6,7 +6,7 @@
     "211",
     "双一流"
   ],
-  "count": 616,
+  "count": 617,
   "records": [
     {
       "school_name": "南京师范大学",
@@ -194,6 +194,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南京师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 587,
+      "min_rank": 31341,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1270,9 +1286,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 603,
+      "min_score": 593,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1283,9 +1299,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 593,
+      "min_score": 603,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1309,19 +1325,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 592,
-      "min_rank": null,
-      "major_group": "108",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京师范大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 584,
       "min_rank": null,
       "major_group": "107",
@@ -1335,10 +1338,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 580,
+      "min_score": 592,
       "min_rank": null,
-      "major_group": "310",
-      "note": "国家专项",
+      "major_group": "108",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1351,6 +1354,19 @@
       "min_score": 578,
       "min_rank": null,
       "major_group": "309",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京师范大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 580,
+      "min_rank": null,
+      "major_group": "310",
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
@@ -2998,9 +3014,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 600,
-      "min_rank": 26714,
-      "major_group": "213",
+      "min_score": 589,
+      "min_rank": 35732,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3028,9 +3044,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 589,
-      "min_rank": 35732,
-      "major_group": "211",
+      "min_score": 600,
+      "min_rank": 26714,
+      "major_group": "213",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4321,6 +4337,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 588,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京师范大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 601,
       "min_rank": null,
       "major_group": "106",
@@ -4337,19 +4366,6 @@
       "min_score": 597,
       "min_rank": null,
       "major_group": "107",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京师范大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 588,
-      "min_rank": null,
-      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5910,10 +5926,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 27990,
-      "major_group": "203",
-      "note": null,
+      "min_score": 580,
+      "min_rank": 51540,
+      "major_group": "202",
+      "note": "高校专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5925,9 +5941,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 597,
-      "min_rank": 33539,
-      "major_group": "205",
+      "min_score": 603,
+      "min_rank": 27990,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5955,10 +5971,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 580,
-      "min_rank": 51540,
-      "major_group": "202",
-      "note": "高校专项计划",
+      "min_score": 597,
+      "min_rank": 33539,
+      "major_group": "205",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7228,6 +7244,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 551,
+      "min_rank": null,
+      "major_group": "310",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 582,
       "min_rank": null,
       "major_group": "311",
@@ -7245,19 +7274,6 @@
       "min_rank": null,
       "major_group": "V08",
       "note": "高校专项 只招收英语语种考生",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 551,
-      "min_rank": null,
-      "major_group": "310",
-      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },

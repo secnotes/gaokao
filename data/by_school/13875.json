@@ -3,7 +3,7 @@
   "school_name": "海南经贸职业大学",
   "school_province": "海南",
   "tags": [],
-  "count": 107,
+  "count": 113,
   "records": [
     {
       "school_name": "海南经贸职业技术学院",
@@ -119,14 +119,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 419,
-      "min_rank": 291382,
-      "major_group": "504",
+      "min_score": 391,
+      "min_rank": 330959,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -135,13 +134,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 391,
-      "min_rank": 330959,
-      "major_group": "503",
+      "min_score": 419,
+      "min_rank": 291382,
+      "major_group": "504",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -451,10 +451,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 395,
+      "min_score": 370,
       "min_rank": null,
-      "major_group": "202",
-      "note": "中外合作办学或国际项目",
+      "major_group": "101",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -464,10 +464,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 370,
+      "min_score": 395,
       "min_rank": null,
-      "major_group": "101",
-      "note": null,
+      "major_group": "202",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1279,6 +1279,67 @@
     {
       "school_name": "海南经贸职业大学",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 443,
+      "min_rank": 111199,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南经贸职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 422,
+      "min_rank": 134544,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南经贸职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 414,
+      "min_rank": 317915,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "海南经贸职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 334,
+      "min_rank": 389161,
+      "major_group": "504",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南经贸职业大学",
+      "year": 2026,
       "province": "海南",
       "category": "综合",
       "batch": "本科普通批",
@@ -1300,6 +1361,32 @@
       "major_group": "02 物理",
       "note": null,
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "海南经贸职业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 428,
+      "min_rank": null,
+      "major_group": "201",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南经贸职业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "202",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
       "fixes": []
     },
     {

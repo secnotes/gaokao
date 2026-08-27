@@ -7,7 +7,7 @@
     "211",
     "双一流"
   ],
-  "count": 793,
+  "count": 795,
   "records": [
     {
       "school_name": "中南大学",
@@ -195,13 +195,29 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 663,
-      "min_rank": 1177,
-      "major_group": "206",
+      "min_score": 620,
+      "min_rank": 11102,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 605,
+      "min_rank": 18678,
+      "major_group": "203",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -225,29 +241,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 620,
-      "min_rank": 11102,
-      "major_group": "202",
+      "min_score": 663,
+      "min_rank": 1177,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 605,
-      "min_rank": null,
-      "major_group": "203",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1231,19 +1231,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 666,
-      "min_rank": null,
-      "major_group": "110",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 624,
       "min_rank": null,
       "major_group": "107",
@@ -1270,9 +1257,48 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 666,
+      "min_rank": null,
+      "major_group": "110",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 601,
+      "min_rank": null,
+      "major_group": "208",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 620,
       "min_rank": null,
       "major_group": "311",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 600,
+      "min_rank": null,
+      "major_group": "312",
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
@@ -1300,32 +1326,6 @@
       "min_rank": null,
       "major_group": "802",
       "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 601,
-      "min_rank": null,
-      "major_group": "208",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 600,
-      "min_rank": null,
-      "major_group": "312",
-      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3438,36 +3438,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 662,
-      "min_rank": 1809,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 624,
-      "min_rank": 12346,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 617,
       "min_rank": 15675,
       "major_group": "203",
@@ -3502,6 +3472,36 @@
       "min_rank": 21367,
       "major_group": "206",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 624,
+      "min_rank": 12346,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 662,
+      "min_rank": 1809,
+      "major_group": "209",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4690,19 +4690,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 655,
-      "min_rank": null,
-      "major_group": "119",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 629,
       "min_rank": null,
       "major_group": "116",
@@ -4729,35 +4716,35 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 655,
+      "min_rank": null,
+      "major_group": "119",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 585,
+      "min_rank": null,
+      "major_group": "217",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 620,
       "min_rank": null,
       "major_group": "321",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 612,
-      "min_rank": null,
-      "major_group": "802",
-      "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 605,
-      "min_rank": null,
-      "major_group": "323",
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
@@ -4781,10 +4768,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 585,
+      "min_score": 605,
       "min_rank": null,
-      "major_group": "217",
-      "note": "中外合作办学或国际项目",
+      "major_group": "323",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 612,
+      "min_rank": null,
+      "major_group": "802",
+      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -6978,6 +6978,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "201",
+      "note": "高校专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 606,
       "min_rank": 2463,
       "major_group": "202",
@@ -6993,10 +7008,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 631,
-      "min_rank": 9934,
-      "major_group": "212",
-      "note": null,
+      "min_score": 613,
+      "min_rank": 20344,
+      "major_group": "204",
+      "note": "高校专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7011,37 +7026,6 @@
       "min_score": 623,
       "min_rank": 14101,
       "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 623,
-      "min_rank": 13960,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 618,
-      "min_rank": 16633,
-      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7070,6 +7054,67 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 606,
+      "min_rank": 24936,
+      "major_group": "207",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 618,
+      "min_rank": 16633,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 631,
+      "min_rank": 9934,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 623,
+      "min_rank": 13960,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 615,
       "min_rank": 18937,
       "major_group": "215",
@@ -7085,25 +7130,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 613,
-      "min_rank": 20344,
-      "major_group": "204",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "216",
       "note": "高校专项计划",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 606,
-      "min_rank": 24936,
-      "major_group": "207",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -8454,6 +8484,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 601,
+      "min_rank": null,
+      "major_group": "317",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 610,
       "min_rank": null,
       "major_group": "720",
@@ -8469,34 +8512,8 @@
       "batch": "本科批",
       "min_score": 601,
       "min_rank": null,
-      "major_group": "317",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 601,
-      "min_rank": null,
       "major_group": "V14",
       "note": "高校专项 投档成绩不低于554分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 653,
-      "min_rank": null,
-      "major_group": "113",
-      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -8558,36 +8575,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 630,
+      "min_score": 653,
       "min_rank": null,
-      "major_group": "721",
-      "note": "民族班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 612,
-      "min_rank": null,
-      "major_group": "211",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 610,
-      "min_rank": null,
-      "major_group": "319",
-      "note": "国家专项",
+      "major_group": "113",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -8623,10 +8614,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 601,
+      "min_score": 612,
       "min_rank": null,
-      "major_group": "V16",
-      "note": "高校专项 投档成绩不低于541分",
+      "major_group": "211",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -8649,9 +8640,48 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 610,
+      "min_rank": null,
+      "major_group": "319",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 630,
+      "min_rank": null,
+      "major_group": "721",
+      "note": "民族班",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 591,
       "min_rank": null,
       "major_group": "V15",
+      "note": "高校专项 投档成绩不低于541分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 601,
+      "min_rank": null,
+      "major_group": "V16",
       "note": "高校专项 投档成绩不低于541分",
       "origin": "xlsx",
       "fixes": []

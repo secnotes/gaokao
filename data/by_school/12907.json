@@ -3,7 +3,7 @@
   "school_name": "哈尔滨铁道职业技术学院",
   "school_province": "黑龙江",
   "tags": [],
-  "count": 239,
+  "count": 252,
   "records": [
     {
       "school_name": "哈尔滨铁道职业技术学院",
@@ -132,21 +132,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 399,
-      "min_rank": 124283,
-      "major_group": "502",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "哈尔滨铁道职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 393,
       "min_rank": 130895,
       "major_group": "501",
@@ -160,11 +145,11 @@
       "school_name": "哈尔滨铁道职业技术学院",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "专科批",
-      "min_score": 412,
-      "min_rank": 301554,
-      "major_group": "504",
+      "min_score": 399,
+      "min_rank": 124283,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -180,6 +165,21 @@
       "min_score": 411,
       "min_rank": 303215,
       "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 412,
+      "min_rank": 301554,
+      "major_group": "504",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -608,6 +608,19 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
+      "min_score": 364,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
       "min_score": 366,
       "min_rank": null,
       "major_group": "003",
@@ -621,9 +634,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 364,
+      "min_score": 355,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "004",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -632,11 +645,11 @@
       "school_name": "哈尔滨铁道职业技术学院",
       "year": 2024,
       "province": "福建",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 432,
+      "min_score": 360,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "005",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -660,9 +673,35 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
+      "min_score": 432,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
       "min_score": 426,
       "min_rank": null,
       "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 432,
+      "min_rank": null,
+      "major_group": "004",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1435,14 +1474,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 416,
-      "min_rank": 304914,
-      "major_group": "506",
+      "min_score": 403,
+      "min_rank": 321140,
+      "major_group": "505",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -1451,13 +1489,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 403,
-      "min_rank": 321140,
-      "major_group": "505",
+      "min_score": 416,
+      "min_rank": 304914,
+      "major_group": "506",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1895,19 +1934,6 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 421,
-      "min_rank": null,
-      "major_group": "003",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "哈尔滨铁道职业技术学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
       "min_score": 419,
       "min_rank": null,
       "major_group": "001",
@@ -1924,6 +1950,19 @@
       "min_score": 417,
       "min_rank": null,
       "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 421,
+      "min_rank": null,
+      "major_group": "003",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -2639,6 +2678,36 @@
     {
       "school_name": "哈尔滨铁道职业技术学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 412,
+      "min_rank": 145594,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 351,
+      "min_rank": 377855,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -2868,6 +2937,110 @@
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 358,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 377,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 388,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 357,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 394,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 415,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨铁道职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 408,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     },
     {

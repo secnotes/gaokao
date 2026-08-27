@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 457,
+  "count": 458,
   "records": [
     {
       "school_name": "桂林信息科技学院",
@@ -101,13 +101,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 479,
-      "min_rank": 185717,
-      "major_group": "205",
+      "min_score": 471,
+      "min_rank": 200587,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -116,14 +117,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 471,
-      "min_rank": null,
-      "major_group": "204",
+      "min_score": 479,
+      "min_rank": 185717,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -2264,9 +2264,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 477,
-      "min_rank": 206427,
-      "major_group": "212",
+      "min_score": 472,
+      "min_rank": 214791,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2279,9 +2279,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 472,
-      "min_rank": 214791,
-      "major_group": "211",
+      "min_score": 477,
+      "min_rank": 206427,
+      "major_group": "212",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3327,6 +3327,19 @@
       "school_name": "桂林信息科技学院",
       "year": 2025,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "桂林信息科技学院",
+      "year": 2025,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 424,
@@ -4308,9 +4321,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 474,
-      "min_rank": 226289,
-      "major_group": "203",
+      "min_score": 465,
+      "min_rank": 241951,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4323,9 +4336,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 465,
-      "min_rank": 241951,
-      "major_group": "202",
+      "min_score": 474,
+      "min_rank": 226289,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [

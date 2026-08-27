@@ -71,7 +71,7 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 486,
-      "min_rank": null,
+      "min_rank": 48126,
       "major_group": "201",
       "note": null,
       "origin": "cleaned",
@@ -1650,21 +1650,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 514,
-      "min_rank": 46835,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "南昌航空大学科技学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 512,
       "min_rank": 48469,
       "major_group": "212",
@@ -1678,11 +1663,11 @@
       "school_name": "南昌航空大学科技学院",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 181397,
-      "major_group": "216",
+      "min_score": 514,
+      "min_rank": 46835,
+      "major_group": "213",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1695,9 +1680,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 181330,
-      "major_group": "217",
+      "min_score": 488,
+      "min_rank": 186221,
+      "major_group": "214",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1726,9 +1711,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 488,
-      "min_rank": 186221,
-      "major_group": "214",
+      "min_score": 491,
+      "min_rank": 181397,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南昌航空大学科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 181330,
+      "major_group": "217",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3647,21 +3647,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 507,
-      "min_rank": 49167,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "南昌航空大学科技学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 506,
       "min_rank": 50056,
       "major_group": "202",
@@ -3675,16 +3660,15 @@
       "school_name": "南昌航空大学科技学院",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 492,
-      "min_rank": 194394,
-      "major_group": "207",
+      "min_score": 507,
+      "min_rank": 49167,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -3693,13 +3677,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 490,
-      "min_rank": 198296,
-      "major_group": "206",
+      "min_score": 484,
+      "min_rank": 208928,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -3723,9 +3708,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 484,
-      "min_rank": 208928,
-      "major_group": "204",
+      "min_score": 490,
+      "min_rank": 198296,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南昌航空大学科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 492,
+      "min_rank": 194394,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [

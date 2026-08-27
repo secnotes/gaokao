@@ -259,22 +259,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 594,
-      "min_rank": null,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 591,
       "min_rank": 4345,
       "major_group": "203",
@@ -288,12 +272,44 @@
       "school_name": "中国传媒大学",
       "year": 2024,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 594,
+      "min_rank": 3819,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2024,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 610,
-      "min_rank": 15867,
-      "major_group": "208",
+      "min_score": 595,
+      "min_rank": 25017,
+      "major_group": "204",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": 24675,
+      "major_group": "205",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -320,37 +336,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 596,
-      "min_rank": 24675,
-      "major_group": "205",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 595,
-      "min_rank": 25017,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 580,
       "min_rank": 37261,
       "major_group": "207",
@@ -359,6 +344,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 610,
+      "min_rank": 15867,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1355,19 +1355,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 587,
-      "min_rank": null,
-      "major_group": "306",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 584,
       "min_rank": null,
       "major_group": "205",
@@ -1379,12 +1366,12 @@
       "school_name": "中国传媒大学",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 609,
+      "min_score": 587,
       "min_rank": null,
-      "major_group": "110",
-      "note": null,
+      "major_group": "306",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1407,10 +1394,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 592,
+      "min_score": 609,
       "min_rank": null,
-      "major_group": "312",
-      "note": "国家专项",
+      "major_group": "110",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1437,6 +1424,19 @@
       "min_rank": null,
       "major_group": "211",
       "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 592,
+      "min_rank": null,
+      "major_group": "312",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3509,9 +3509,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 614,
-      "min_rank": 2666,
-      "major_group": "215",
+      "min_score": 610,
+      "min_rank": 3331,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3539,21 +3539,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 610,
-      "min_rank": 3331,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 603,
       "min_rank": 4555,
       "major_group": "210",
@@ -3568,41 +3553,11 @@
       "school_name": "中国传媒大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 615,
-      "min_rank": 16791,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 612,
-      "min_rank": 18595,
-      "major_group": "217",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 609,
-      "min_rank": 20328,
-      "major_group": "213",
+      "min_score": 614,
+      "min_rank": 2666,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3645,10 +3600,55 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 609,
+      "min_rank": 20328,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 586,
       "min_rank": 38197,
       "major_group": "214",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 615,
+      "min_rank": 16791,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 612,
+      "min_rank": 18595,
+      "major_group": "217",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4863,9 +4863,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 609,
+      "min_score": 606,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4876,9 +4876,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 606,
+      "min_score": 609,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4915,9 +4915,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 615,
+      "min_score": 605,
       "min_rank": null,
-      "major_group": "112",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4941,23 +4941,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 605,
+      "min_score": 615,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "112",
       "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 596,
-      "min_rank": null,
-      "major_group": "314",
-      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4984,6 +4971,19 @@
       "min_rank": null,
       "major_group": "211",
       "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": null,
+      "major_group": "314",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7178,6 +7178,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 602,
+      "min_rank": 2954,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 606,
       "min_rank": 2493,
       "major_group": "202",
@@ -7193,25 +7208,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 2822,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 602,
-      "min_rank": 2954,
-      "major_group": "201",
-      "note": null,
+      "min_score": 593,
+      "min_rank": 4600,
+      "major_group": "203",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7238,10 +7238,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 593,
-      "min_rank": 4600,
-      "major_group": "203",
-      "note": "中外合作办学",
+      "min_score": 603,
+      "min_rank": 2822,
+      "major_group": "210",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7256,66 +7256,6 @@
       "min_score": 622,
       "min_rank": 14549,
       "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 618,
-      "min_rank": 16661,
-      "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 613,
-      "min_rank": 20083,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 611,
-      "min_rank": 21266,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 604,
-      "min_rank": 26978,
-      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7347,6 +7287,66 @@
       "min_rank": 39619,
       "major_group": "207",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 604,
+      "min_rank": 26978,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 611,
+      "min_rank": 21266,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 613,
+      "min_rank": 20083,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 618,
+      "min_rank": 16661,
+      "major_group": "214",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -8753,10 +8753,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 600,
+      "min_score": 599,
       "min_rank": null,
-      "major_group": "V16",
-      "note": "高校专项",
+      "major_group": "107",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -8766,10 +8766,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 599,
+      "min_score": 568,
       "min_rank": null,
-      "major_group": "107",
-      "note": null,
+      "major_group": "208",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -8792,10 +8792,36 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 568,
+      "min_score": 600,
       "min_rank": null,
-      "major_group": "208",
-      "note": "中外合作办学或国际项目",
+      "major_group": "V16",
+      "note": "高校专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 612,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 605,
+      "min_rank": null,
+      "major_group": "110",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -8844,45 +8870,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 612,
-      "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 610,
-      "min_rank": null,
-      "major_group": "319",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 605,
-      "min_rank": null,
-      "major_group": "110",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "中国传媒大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 588,
       "min_rank": null,
       "major_group": "211",
@@ -8912,6 +8899,19 @@
       "min_score": 570,
       "min_rank": null,
       "major_group": "318",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "中国传媒大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 610,
+      "min_rank": null,
+      "major_group": "319",
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []

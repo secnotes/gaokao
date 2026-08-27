@@ -1022,32 +1022,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 583,
-      "min_rank": null,
-      "major_group": "204",
-      "note": "中外合作办学或国际项目 外语成绩不低于120分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "温州医科大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 565,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "温州医科大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 532,
       "min_rank": null,
       "major_group": "101",
@@ -1064,6 +1038,19 @@
       "min_score": 527,
       "min_rank": null,
       "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "温州医科大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 565,
+      "min_rank": null,
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1091,6 +1078,19 @@
       "min_rank": null,
       "major_group": "106",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "温州医科大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 583,
+      "min_rank": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目 外语成绩不低于120分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -2116,14 +2116,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 587,
-      "min_rank": 37832,
-      "major_group": "206",
-      "note": "中外合作办学",
+      "min_score": 543,
+      "min_rank": 91741,
+      "major_group": "204",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -2147,13 +2146,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 91741,
-      "major_group": "204",
-      "note": null,
+      "min_score": 587,
+      "min_rank": 37832,
+      "major_group": "206",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -3153,48 +3153,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 581,
-      "min_rank": null,
-      "major_group": "205",
-      "note": "中外合作办学或国际项目 外语成绩不低于120分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "温州医科大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 573,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "温州医科大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 549,
       "min_rank": null,
       "major_group": "101",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "温州医科大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 527,
-      "min_rank": null,
-      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3218,10 +3179,49 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 573,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "温州医科大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 527,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "温州医科大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 509,
       "min_rank": null,
       "major_group": "106",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "温州医科大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 581,
+      "min_rank": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目 外语成绩不低于120分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4271,6 +4271,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 543,
+      "min_rank": 103798,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "温州医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 584,
       "min_rank": 46085,
       "major_group": "202",
@@ -4290,21 +4305,6 @@
       "min_rank": 57852,
       "major_group": "203",
       "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "温州医科大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 103798,
-      "major_group": "201",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5265,9 +5265,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 550,
+      "min_score": 522,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5278,10 +5278,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 533,
+      "min_score": 550,
       "min_rank": null,
-      "major_group": "205",
-      "note": "中外合作办学或国际项目 外语成绩不低于120分",
+      "major_group": "103",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -5304,9 +5304,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 522,
+      "min_score": 514,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5317,10 +5317,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 514,
+      "min_score": 533,
       "min_rank": null,
-      "major_group": "106",
-      "note": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目 外语成绩不低于120分",
       "origin": "xlsx",
       "fixes": []
     },

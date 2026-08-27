@@ -3,7 +3,7 @@
   "school_name": "深圳职业技术大学",
   "school_province": "广东",
   "tags": [],
-  "count": 227,
+  "count": 269,
   "records": [
     {
       "school_name": "深圳职业技术大学",
@@ -124,13 +124,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 484,
-      "min_rank": 49843,
-      "major_group": "515",
+      "min_score": 477,
+      "min_rank": 54742,
+      "major_group": "513",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -154,9 +155,24 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 477,
-      "min_rank": 54742,
-      "major_group": "513",
+      "min_score": 484,
+      "min_rank": 49843,
+      "major_group": "515",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 476,
+      "min_rank": 55509,
+      "major_group": "516",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -185,6 +201,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 440,
+      "min_rank": 84934,
+      "major_group": "518",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 465,
       "min_rank": 63571,
       "major_group": "522",
@@ -201,10 +232,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 440,
-      "min_rank": 84934,
-      "major_group": "518",
-      "note": "中外合作办学",
+      "min_score": 424,
+      "min_rank": 99250,
+      "major_group": "523",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -234,21 +265,6 @@
       "min_score": 429,
       "min_rank": 95304,
       "major_group": "526",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 424,
-      "min_rank": 99250,
-      "major_group": "523",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -292,7 +308,7 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 564,
-      "min_rank": null,
+      "min_rank": 54061,
       "major_group": "202",
       "note": null,
       "origin": "cleaned",
@@ -354,13 +370,28 @@
       "category": "物理类",
       "batch": "专科批",
       "min_score": 485,
-      "min_rank": null,
+      "min_rank": 174421,
       "major_group": "532",
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 480,
+      "min_rank": 183858,
+      "major_group": "533",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -384,13 +415,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 481,
-      "min_rank": 181856,
-      "major_group": "536",
+      "min_score": 487,
+      "min_rank": 170085,
+      "major_group": "535",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -399,9 +431,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 480,
-      "min_rank": 183858,
-      "major_group": "533",
+      "min_score": 481,
+      "min_rank": 181856,
+      "major_group": "536",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -474,6 +506,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 433,
+      "min_rank": 268825,
+      "major_group": "543",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 442,
       "min_rank": 253384,
       "major_group": "544",
@@ -492,21 +539,6 @@
       "min_score": 436,
       "min_rank": 263452,
       "major_group": "546",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 433,
-      "min_rank": 268825,
-      "major_group": "543",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -716,45 +748,6 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 509,
-      "min_rank": null,
-      "major_group": "005",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2024,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 507,
-      "min_rank": null,
-      "major_group": "004",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2024,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 504,
-      "min_rank": null,
-      "major_group": "006",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2024,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
       "min_score": 502,
       "min_rank": null,
       "major_group": "001",
@@ -784,6 +777,45 @@
       "min_score": 494,
       "min_rank": null,
       "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 507,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 509,
+      "min_rank": null,
+      "major_group": "005",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 504,
+      "min_rank": null,
+      "major_group": "006",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1229,9 +1261,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 511,
-      "min_rank": 48984,
-      "major_group": "515",
+      "min_score": 510,
+      "min_rank": 50110,
+      "major_group": "512",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1244,9 +1276,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 510,
-      "min_rank": 50110,
-      "major_group": "512",
+      "min_score": 507,
+      "min_rank": 52086,
+      "major_group": "513",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1274,9 +1306,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 507,
-      "min_rank": 52086,
-      "major_group": "513",
+      "min_score": 511,
+      "min_rank": 48984,
+      "major_group": "515",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1365,14 +1397,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 470,
-      "min_rank": 85391,
-      "major_group": "525",
+      "min_score": 467,
+      "min_rank": 88204,
+      "major_group": "524",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -1381,13 +1412,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 467,
-      "min_rank": 88204,
-      "major_group": "524",
+      "min_score": 470,
+      "min_rank": 85391,
+      "major_group": "525",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1486,6 +1518,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 495,
+      "min_rank": 174460,
+      "major_group": "531",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 492,
       "min_rank": 180122,
       "major_group": "532",
@@ -1501,9 +1548,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 490,
-      "min_rank": 182780,
-      "major_group": "535",
+      "min_score": 485,
+      "min_rank": 192242,
+      "major_group": "533",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1531,9 +1578,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 485,
-      "min_rank": 192242,
-      "major_group": "533",
+      "min_score": 490,
+      "min_rank": 182780,
+      "major_group": "535",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1576,21 +1623,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 480,
-      "min_rank": 201172,
-      "major_group": "541",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 474,
       "min_rank": 211635,
       "major_group": "538",
@@ -1606,9 +1638,39 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 480,
+      "min_rank": 201172,
+      "major_group": "541",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 469,
       "min_rank": 221029,
       "major_group": "542",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 445,
+      "min_rank": 261583,
+      "major_group": "543",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1639,21 +1701,6 @@
       "min_score": 457,
       "min_rank": 240751,
       "major_group": "545",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 445,
-      "min_rank": 261583,
-      "major_group": "543",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1907,48 +1954,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 509,
-      "min_rank": null,
-      "major_group": "005",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 508,
-      "min_rank": null,
-      "major_group": "004",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
       "min_score": 491,
       "min_rank": null,
       "major_group": "001",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "深圳职业技术大学",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 485,
-      "min_rank": null,
-      "major_group": "006",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1975,6 +1983,45 @@
       "min_score": 478,
       "min_rank": null,
       "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 508,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 509,
+      "min_rank": null,
+      "major_group": "005",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 485,
+      "min_rank": null,
+      "major_group": "006",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -2498,6 +2545,216 @@
       "school_name": "深圳职业技术大学",
       "year": 2026,
       "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 502,
+      "min_rank": 53273,
+      "major_group": "512",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 503,
+      "min_rank": 52481,
+      "major_group": "513",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 502,
+      "min_rank": 52711,
+      "major_group": "514",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 507,
+      "min_rank": 48753,
+      "major_group": "515",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 500,
+      "min_rank": 54672,
+      "major_group": "516",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 499,
+      "min_rank": 55742,
+      "major_group": "517",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 473,
+      "min_rank": 79533,
+      "major_group": "518",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 465,
+      "min_rank": 87481,
+      "major_group": "522",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 475,
+      "min_rank": 77814,
+      "major_group": "523",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 467,
+      "min_rank": 85287,
+      "major_group": "524",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 489,
+      "min_rank": 64595,
+      "major_group": "525",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 467,
+      "min_rank": 85629,
+      "major_group": "526",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 461,
+      "min_rank": 91241,
+      "major_group": "527",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 442,
+      "min_rank": 111829,
+      "major_group": "528",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 596,
@@ -2519,6 +2776,246 @@
       "min_rank": 62567,
       "major_group": "203",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 497,
+      "min_rank": 185180,
+      "major_group": "531",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 493,
+      "min_rank": 193074,
+      "major_group": "532",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 486,
+      "min_rank": 205851,
+      "major_group": "533",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 489,
+      "min_rank": 199626,
+      "major_group": "534",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 489,
+      "min_rank": 200325,
+      "major_group": "535",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 483,
+      "min_rank": 211498,
+      "major_group": "536",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 482,
+      "min_rank": 212976,
+      "major_group": "537",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 460,
+      "min_rank": 250574,
+      "major_group": "538",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 486,
+      "min_rank": 206308,
+      "major_group": "541",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 476,
+      "min_rank": 222812,
+      "major_group": "542",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 456,
+      "min_rank": 256139,
+      "major_group": "543",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 464,
+      "min_rank": 243453,
+      "major_group": "544",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 463,
+      "min_rank": 245065,
+      "major_group": "545",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 449,
+      "min_rank": 267271,
+      "major_group": "546",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 442,
+      "min_rank": 279260,
+      "major_group": "547",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 436,
+      "min_rank": 288315,
+      "major_group": "548",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2684,6 +3181,19 @@
       "school_name": "深圳职业技术大学",
       "year": 2026,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 473,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 579,
@@ -2691,6 +3201,110 @@
       "major_group": "103",
       "note": null,
       "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 451,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 505,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 503,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 499,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 507,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 503,
+      "min_rank": null,
+      "major_group": "005",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 495,
+      "min_rank": null,
+      "major_group": "006",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "深圳职业技术大学",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 499,
+      "min_rank": null,
+      "major_group": "007",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     },
     {

@@ -3,7 +3,7 @@
   "school_name": "浙江师范大学",
   "school_province": "浙江",
   "tags": [],
-  "count": 746,
+  "count": 747,
   "records": [
     {
       "school_name": "浙江师范大学",
@@ -202,9 +202,24 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 573,
-      "min_rank": 7792,
-      "major_group": "204",
+      "min_score": 536,
+      "min_rank": 20091,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 518,
+      "min_rank": 28517,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -232,9 +247,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 536,
-      "min_rank": 20091,
-      "major_group": "201",
+      "min_score": 573,
+      "min_rank": 7792,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -260,12 +275,43 @@
       "school_name": "浙江师范大学",
       "year": 2024,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 518,
-      "min_rank": 28517,
-      "major_group": "202",
+      "min_score": 540,
+      "min_rank": 84144,
+      "major_group": "206",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 545,
+      "min_rank": 76946,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 526,
+      "min_rank": 104376,
+      "major_group": "208",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -293,28 +339,13 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 557,
-      "min_rank": null,
+      "min_rank": 61251,
       "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 62545,
-      "major_group": "212",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -338,40 +369,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 545,
-      "min_rank": null,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 540,
-      "min_rank": 84144,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 526,
-      "min_rank": 104376,
-      "major_group": "208",
+      "min_score": 556,
+      "min_rank": 62545,
+      "major_group": "212",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -1736,9 +1736,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 571,
+      "min_score": 556,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1749,10 +1749,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 562,
+      "min_score": 571,
       "min_rank": null,
-      "major_group": "309",
-      "note": "国家专项",
+      "major_group": "107",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1775,22 +1775,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 556,
-      "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 562,
       "min_rank": null,
-      "major_group": "313",
+      "major_group": "309",
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
@@ -1801,10 +1788,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 561,
+      "min_score": 481,
       "min_rank": null,
-      "major_group": "212",
-      "note": "中外合作办学或国际项目 外语成绩不低于90分",
+      "major_group": "110",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1827,10 +1814,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 481,
+      "min_score": 561,
       "min_rank": null,
-      "major_group": "110",
-      "note": null,
+      "major_group": "212",
+      "note": "中外合作办学或国际项目 外语成绩不低于90分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 562,
+      "min_rank": null,
+      "major_group": "313",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3477,9 +3477,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 582,
-      "min_rank": 10219,
-      "major_group": "217",
+      "min_score": 567,
+      "min_rank": 16089,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3507,9 +3507,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 555,
-      "min_rank": 21308,
-      "major_group": "225",
+      "min_score": 582,
+      "min_rank": 10219,
+      "major_group": "217",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3529,6 +3529,52 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 555,
+      "min_rank": 21308,
+      "major_group": "225",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 554,
+      "min_rank": 75593,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 536,
+      "min_rank": 101796,
+      "major_group": "220",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -3567,36 +3613,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 73129,
-      "major_group": "224",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 554,
-      "min_rank": 75593,
-      "major_group": "219",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 545,
       "min_rank": 89017,
       "major_group": "223",
@@ -3612,14 +3628,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 536,
-      "min_rank": 101796,
-      "major_group": "220",
+      "min_score": 556,
+      "min_rank": 73129,
+      "major_group": "224",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -5333,23 +5348,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 577,
+      "min_score": 563,
       "min_rank": null,
-      "major_group": "108",
-      "note": "外语成绩不低于110分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 572,
-      "min_rank": null,
-      "major_group": "314",
-      "note": "国家专项",
+      "major_group": "105",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -5385,6 +5387,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 577,
+      "min_rank": null,
+      "major_group": "108",
+      "note": "外语成绩不低于110分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 566,
       "min_rank": null,
       "major_group": "313",
@@ -5398,49 +5413,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 563,
+      "min_score": 572,
       "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 566,
-      "min_rank": null,
-      "major_group": "315",
+      "major_group": "314",
       "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 560,
-      "min_rank": null,
-      "major_group": "212",
-      "note": "中外合作办学或国际项目 外语成绩不低于90分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 554,
-      "min_rank": null,
-      "major_group": "110",
-      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -5463,10 +5439,49 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 554,
+      "min_rank": null,
+      "major_group": "110",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 523,
       "min_rank": null,
       "major_group": "111",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 560,
+      "min_rank": null,
+      "major_group": "212",
+      "note": "中外合作办学或国际项目 外语成绩不低于90分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 566,
+      "min_rank": null,
+      "major_group": "315",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7135,21 +7150,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 572,
-      "min_rank": 10408,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 563,
       "min_rank": 13826,
       "major_group": "201",
@@ -7181,6 +7181,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 572,
+      "min_rank": 10408,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 547,
       "min_rank": 21736,
       "major_group": "215",
@@ -7200,6 +7215,21 @@
       "min_rank": 61931,
       "major_group": "205",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 534,
+      "min_rank": 119007,
+      "major_group": "206",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7259,21 +7289,6 @@
       "min_score": 551,
       "min_rank": 90393,
       "major_group": "210",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 534,
-      "min_rank": 119007,
-      "major_group": "206",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -8839,36 +8854,23 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 574,
-      "min_rank": null,
-      "major_group": "106",
-      "note": "外语成绩不低于120分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 572,
-      "min_rank": null,
-      "major_group": "108",
-      "note": "外语成绩不低于110分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 560,
       "min_rank": null,
       "major_group": "105",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 574,
+      "min_rank": null,
+      "major_group": "106",
+      "note": "外语成绩不低于120分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -8891,10 +8893,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 555,
+      "min_score": 572,
       "min_rank": null,
-      "major_group": "313",
-      "note": "国家专项",
+      "major_group": "108",
+      "note": "外语成绩不低于110分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -8902,12 +8904,12 @@
       "school_name": "浙江师范大学",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 565,
+      "min_score": 555,
       "min_rank": null,
-      "major_group": "110",
-      "note": null,
+      "major_group": "313",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -8930,10 +8932,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 551,
+      "min_score": 565,
       "min_rank": null,
-      "major_group": "212",
-      "note": "中外合作办学或国际项目 外语成绩不低于90分",
+      "major_group": "110",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -8947,6 +8949,19 @@
       "min_rank": null,
       "major_group": "111",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 551,
+      "min_rank": null,
+      "major_group": "212",
+      "note": "中外合作办学或国际项目 外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
     },

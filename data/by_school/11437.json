@@ -3,7 +3,7 @@
   "school_name": "长春工程学院",
   "school_province": "吉林",
   "tags": [],
-  "count": 640,
+  "count": 641,
   "records": [
     {
       "school_name": "长春工程学院",
@@ -92,6 +92,22 @@
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "长春工程学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "204",
+      "note": "本科预科班",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1040,9 +1056,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 475,
+      "min_score": 468,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1053,9 +1069,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 468,
+      "min_score": 475,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4054,6 +4070,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 453,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长春工程学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 472,
       "min_rank": null,
       "major_group": "102",
@@ -4070,19 +4099,6 @@
       "min_score": 468,
       "min_rank": null,
       "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长春工程学院",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 453,
-      "min_rank": null,
-      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5929,10 +5945,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 164805,
-      "major_group": "204",
-      "note": null,
+      "min_score": 483,
+      "min_rank": 210085,
+      "major_group": "202",
+      "note": "本科预科班",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5959,9 +5975,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 191098,
-      "major_group": "205",
+      "min_score": 509,
+      "min_rank": 164805,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5974,10 +5990,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 483,
-      "min_rank": 210085,
-      "major_group": "202",
-      "note": "本科预科班",
+      "min_score": 494,
+      "min_rank": 191098,
+      "major_group": "205",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7016,32 +7032,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 479,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长春工程学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 459,
-      "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长春工程学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 451,
       "min_rank": null,
       "major_group": "102",
@@ -7068,10 +7058,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 439,
+      "min_score": 479,
       "min_rank": null,
-      "major_group": "207",
-      "note": "中外合作办学或国际项目",
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长春工程学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 459,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -7084,6 +7087,19 @@
       "min_score": 431,
       "min_rank": null,
       "major_group": "206",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长春工程学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 439,
+      "min_rank": null,
+      "major_group": "207",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []

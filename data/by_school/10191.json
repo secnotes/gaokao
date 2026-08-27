@@ -3,7 +3,7 @@
   "school_name": "吉林建筑大学",
   "school_province": "吉林",
   "tags": [],
-  "count": 594,
+  "count": 596,
   "records": [
     {
       "school_name": "吉林建筑大学",
@@ -97,10 +97,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 508,
-      "min_rank": 134481,
-      "major_group": "204",
-      "note": "中外合作办学",
+      "min_score": 500,
+      "min_rank": 147353,
+      "major_group": "201",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -127,9 +127,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 500,
-      "min_rank": 147353,
-      "major_group": "201",
+      "min_score": 497,
+      "min_rank": 153047,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -142,10 +142,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 153047,
-      "major_group": "203",
-      "note": null,
+      "min_score": 508,
+      "min_rank": 134481,
+      "major_group": "204",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1262,10 +1262,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 462,
+      "min_score": 451,
       "min_rank": null,
-      "major_group": "206",
-      "note": "中外合作办学或国际项目",
+      "major_group": "107",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1275,10 +1275,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 451,
+      "min_score": 462,
       "min_rank": null,
-      "major_group": "107",
-      "note": null,
+      "major_group": "206",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -2945,10 +2945,26 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 141782,
-      "major_group": "212",
-      "note": "中外合作办学",
+      "min_score": 491,
+      "min_rank": 180250,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "吉林建筑大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 175626,
+      "major_group": "210",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2975,29 +2991,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 175626,
-      "major_group": "210",
-      "note": null,
+      "min_score": 513,
+      "min_rank": 141782,
+      "major_group": "212",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "吉林建筑大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 180250,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -4242,19 +4242,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 456,
-      "min_rank": null,
-      "major_group": "108",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "吉林建筑大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 445,
       "min_rank": null,
       "major_group": "106",
@@ -4268,10 +4255,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 441,
+      "min_score": 456,
       "min_rank": null,
-      "major_group": "207",
-      "note": "中外合作办学或国际项目",
+      "major_group": "108",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -4284,6 +4271,19 @@
       "min_score": 439,
       "min_rank": null,
       "major_group": "205",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林建筑大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 441,
+      "min_rank": null,
+      "major_group": "207",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
@@ -5570,28 +5570,12 @@
       "school_name": "吉林建筑大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 183252,
-      "major_group": "204",
+      "min_score": 514,
+      "min_rank": 43233,
+      "major_group": "201",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "吉林建筑大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 184250,
-      "major_group": "205",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5622,6 +5606,37 @@
       "min_rank": 193596,
       "major_group": "203",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "吉林建筑大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 183252,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "吉林建筑大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 184250,
+      "major_group": "205",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6911,9 +6926,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 452,
+      "min_score": 444,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6924,10 +6939,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 450,
+      "min_score": 452,
       "min_rank": null,
-      "major_group": "208",
-      "note": "中外合作办学或国际项目",
+      "major_group": "106",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -6950,10 +6965,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 444,
+      "min_score": 436,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -6963,9 +6978,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 436,
+      "min_score": 450,
       "min_rank": null,
-      "major_group": "205",
+      "major_group": "208",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "吉林建筑大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "209",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []

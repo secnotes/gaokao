@@ -128,9 +128,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 580,
-      "min_rank": 37746,
-      "major_group": "205",
+      "min_score": 576,
+      "min_rank": 40786,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -143,9 +143,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 576,
-      "min_rank": 40786,
-      "major_group": "204",
+      "min_score": 580,
+      "min_rank": 37746,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1588,19 +1588,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 585,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京农业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 574,
       "min_rank": null,
       "major_group": "102",
@@ -1614,10 +1601,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 566,
+      "min_score": 585,
       "min_rank": null,
-      "major_group": "305",
-      "note": "国家专项",
+      "major_group": "103",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1630,6 +1617,19 @@
       "min_score": 564,
       "min_rank": null,
       "major_group": "304",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京农业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 566,
+      "min_rank": null,
+      "major_group": "305",
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
@@ -3751,14 +3751,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 583,
-      "min_rank": 41011,
-      "major_group": "212",
+      "min_score": 582,
+      "min_rank": 42351,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -3767,13 +3766,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 582,
-      "min_rank": 42351,
-      "major_group": "211",
+      "min_score": 583,
+      "min_rank": 41011,
+      "major_group": "212",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -5330,9 +5330,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 581,
+      "min_score": 579,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5343,9 +5343,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 579,
+      "min_score": 581,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7628,7 +7628,7 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 580,
-      "min_rank": null,
+      "min_rank": 7850,
       "major_group": "201",
       "note": null,
       "origin": "cleaned",
@@ -7657,13 +7657,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 590,
-      "min_rank": 40131,
-      "major_group": "205",
-      "note": "中外合作办学",
+      "min_score": 578,
+      "min_rank": 53621,
+      "major_group": "203",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -7687,14 +7688,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 578,
-      "min_rank": 53621,
-      "major_group": "203",
-      "note": null,
+      "min_score": 590,
+      "min_rank": 40131,
+      "major_group": "205",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -9328,19 +9328,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 588,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京农业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 582,
       "min_rank": null,
       "major_group": "102",
@@ -9354,10 +9341,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 578,
+      "min_score": 588,
       "min_rank": null,
-      "major_group": "308",
-      "note": "国家专项",
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京农业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 553,
+      "min_rank": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -9370,6 +9370,19 @@
       "min_score": 570,
       "min_rank": null,
       "major_group": "307",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京农业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 578,
+      "min_rank": null,
+      "major_group": "308",
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
@@ -9397,19 +9410,6 @@
       "min_rank": null,
       "major_group": "V05",
       "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京农业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 553,
-      "min_rank": null,
-      "major_group": "204",
-      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },

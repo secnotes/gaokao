@@ -3,7 +3,7 @@
   "school_name": "哈尔滨体育学院",
   "school_province": "黑龙江",
   "tags": [],
-  "count": 63,
+  "count": 64,
   "records": [
     {
       "school_name": "哈尔滨体育学院",
@@ -17,6 +17,22 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨体育学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 490,
+      "min_rank": 45247,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "哈尔滨体育学院",

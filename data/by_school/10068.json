@@ -169,21 +169,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 547,
-      "min_rank": 15839,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 530,
       "min_rank": 22612,
       "major_group": "201",
@@ -213,26 +198,11 @@
       "school_name": "天津外国语大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 567,
-      "min_rank": 50750,
-      "major_group": "211",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 546,
-      "min_rank": 76001,
-      "major_group": "212",
+      "min_score": 547,
+      "min_rank": 15839,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -263,6 +233,36 @@
       "min_score": 533,
       "min_rank": 94533,
       "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 567,
+      "min_rank": 50750,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 546,
+      "min_rank": 76001,
+      "major_group": "212",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1471,19 +1471,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 554,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 547,
       "min_rank": null,
       "major_group": "101",
@@ -1508,11 +1495,11 @@
       "school_name": "天津外国语大学",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 560,
+      "min_score": 554,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1540,6 +1527,19 @@
       "min_rank": null,
       "major_group": "105",
       "note": "要求英语语种",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 560,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -3752,22 +3752,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 566,
-      "min_rank": 16394,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 563,
       "min_rank": 17938,
       "major_group": "201",
@@ -3776,21 +3760,6 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 560,
-      "min_rank": 19374,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -3814,10 +3783,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 552,
-      "min_rank": 23070,
-      "major_group": "205",
-      "note": "中外合作办学",
+      "min_score": 560,
+      "min_rank": 19374,
+      "major_group": "203",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3827,12 +3796,28 @@
       "school_name": "天津外国语大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 569,
-      "min_rank": 56240,
-      "major_group": "210",
+      "min_score": 566,
+      "min_rank": 16394,
+      "major_group": "204",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 552,
+      "min_rank": 23070,
+      "major_group": "205",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3893,6 +3878,21 @@
       "min_rank": 96749,
       "major_group": "209",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 569,
+      "min_rank": 56240,
+      "major_group": "210",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5444,9 +5444,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 564,
+      "min_score": 559,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5457,9 +5457,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 559,
+      "min_score": 556,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5483,22 +5483,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 556,
+      "min_score": 564,
       "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 563,
-      "min_rank": null,
-      "major_group": "109",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5538,6 +5525,19 @@
       "min_score": 535,
       "min_rank": null,
       "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 563,
+      "min_rank": null,
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7996,9 +7996,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 565,
-      "min_rank": 12917,
-      "major_group": "204",
+      "min_score": 556,
+      "min_rank": 17275,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8027,14 +8027,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 17275,
-      "major_group": "201",
-      "note": null,
+      "min_score": 533,
+      "min_rank": 29619,
+      "major_group": "203",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -8043,13 +8042,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 551,
-      "min_rank": 19564,
-      "major_group": "210",
+      "min_score": 565,
+      "min_rank": 12917,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -8073,39 +8073,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 533,
-      "min_rank": 29619,
-      "major_group": "203",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 579,
-      "min_rank": 51961,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 83502,
-      "major_group": "212",
+      "min_score": 551,
+      "min_rank": 19564,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8121,21 +8091,6 @@
       "min_score": 555,
       "min_rank": 85406,
       "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 544,
-      "min_rank": null,
-      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8167,6 +8122,51 @@
       "min_rank": 125388,
       "major_group": "207",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 579,
+      "min_rank": 51961,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 544,
+      "min_rank": 102431,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 556,
+      "min_rank": 83502,
+      "major_group": "212",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -9677,9 +9677,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 558,
+      "min_score": 554,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9703,22 +9703,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 554,
+      "min_score": 558,
       "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "天津外国语大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 570,
-      "min_rank": null,
-      "major_group": "110",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9742,9 +9729,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 538,
+      "min_score": 529,
       "min_rank": null,
-      "major_group": "108",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9768,9 +9755,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 529,
+      "min_score": 538,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "天津外国语大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 570,
+      "min_rank": null,
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []

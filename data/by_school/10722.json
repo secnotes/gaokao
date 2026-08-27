@@ -26,9 +26,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 132951,
-      "major_group": "203",
+      "min_score": 502,
+      "min_rank": 143525,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -41,9 +41,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 143525,
-      "major_group": "202",
+      "min_score": 509,
+      "min_rank": 132951,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -446,6 +446,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 478,
+      "min_rank": null,
+      "major_group": "105",
+      "note": "要求英语语种",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "咸阳师范学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 494,
       "min_rank": null,
       "major_group": "107",
@@ -463,19 +476,6 @@
       "min_rank": null,
       "major_group": "108",
       "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "咸阳师范学院",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 478,
-      "min_rank": null,
-      "major_group": "105",
-      "note": "要求英语语种",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1002,21 +1002,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 514,
-      "min_rank": 139038,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "咸阳师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 495,
       "min_rank": 173769,
       "major_group": "207",
@@ -1025,6 +1010,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "咸阳师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 514,
+      "min_rank": 139038,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1487,9 +1487,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 492,
+      "min_score": 491,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1500,9 +1500,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 491,
+      "min_score": 492,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1977,21 +1977,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 512,
-      "min_rank": 158046,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "咸阳师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 501,
       "min_rank": 178666,
       "major_group": "202",
@@ -2010,6 +1995,21 @@
       "min_score": 499,
       "min_rank": 182384,
       "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "咸阳师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 512,
+      "min_rank": 158046,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [

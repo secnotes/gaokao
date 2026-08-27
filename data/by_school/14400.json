@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 19,
+  "count": 20,
   "records": [
     {
       "school_name": "齐齐哈尔理工职业学院",
@@ -203,6 +203,22 @@
       "note": "C 数字媒体技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "齐齐哈尔理工职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 245,
+      "min_rank": 426119,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "齐齐哈尔理工职业学院",

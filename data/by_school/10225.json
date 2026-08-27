@@ -6,7 +6,7 @@
     "211",
     "双一流"
   ],
-  "count": 972,
+  "count": 974,
   "records": [
     {
       "school_name": "东北林业大学",
@@ -142,13 +142,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 574,
-      "min_rank": 43552,
-      "major_group": "207",
-      "note": "中外合作办学",
+      "min_score": 562,
+      "min_rank": 56098,
+      "major_group": "202",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -172,14 +173,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 562,
-      "min_rank": 56098,
-      "major_group": "202",
-      "note": null,
+      "min_score": 554,
+      "min_rank": 65996,
+      "major_group": "205",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -204,9 +204,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 554,
-      "min_rank": 65996,
-      "major_group": "205",
+      "min_score": 574,
+      "min_rank": 43552,
+      "major_group": "207",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -1480,19 +1480,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 570,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北林业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 563,
       "min_rank": null,
       "major_group": "102",
@@ -1504,11 +1491,11 @@
       "school_name": "东北林业大学",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 559,
+      "min_score": 570,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1532,10 +1519,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 538,
+      "min_score": 559,
       "min_rank": null,
-      "major_group": "307",
-      "note": "国家专项",
+      "major_group": "105",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1549,6 +1536,19 @@
       "min_rank": null,
       "major_group": "206",
       "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北林业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 538,
+      "min_rank": null,
+      "major_group": "307",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4320,6 +4320,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 553,
+      "min_rank": 76825,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北林业大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 570,
       "min_rank": 55398,
       "major_group": "209",
@@ -4350,10 +4365,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 553,
-      "min_rank": 76825,
-      "major_group": "208",
-      "note": null,
+      "min_score": 556,
+      "min_rank": 73305,
+      "major_group": "212",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5757,6 +5772,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 570,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北林业大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 574,
       "min_rank": null,
       "major_group": "103",
@@ -5768,11 +5796,11 @@
       "school_name": "东北林业大学",
       "year": 2025,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 570,
+      "min_score": 543,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5809,10 +5837,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 543,
+      "min_score": 518,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
+      "major_group": "206",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -5826,19 +5854,6 @@
       "min_rank": null,
       "major_group": "308",
       "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北林业大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 518,
-      "min_rank": null,
-      "major_group": "206",
-      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -8886,39 +8901,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 583,
-      "min_rank": 47795,
-      "major_group": "208",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东北林业大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 580,
-      "min_rank": 51714,
-      "major_group": "209",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东北林业大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 577,
-      "min_rank": 55055,
-      "major_group": "204",
+      "min_score": 567,
+      "min_rank": 68460,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8946,6 +8931,36 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 577,
+      "min_rank": 55055,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北林业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 531,
+      "min_rank": 125410,
+      "major_group": "206",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北林业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 560,
       "min_rank": 77240,
       "major_group": "207",
@@ -8961,9 +8976,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 531,
-      "min_rank": 125410,
-      "major_group": "206",
+      "min_score": 583,
+      "min_rank": 47795,
+      "major_group": "208",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北林业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 580,
+      "min_rank": 51714,
+      "major_group": "209",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -10458,6 +10488,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 564,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北林业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 566,
       "min_rank": null,
       "major_group": "103",
@@ -10469,11 +10512,11 @@
       "school_name": "东北林业大学",
       "year": 2026,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 564,
+      "min_score": 562,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -10523,35 +10566,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 562,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北林业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 555,
-      "min_rank": null,
-      "major_group": "V11",
-      "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北林业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 550,
       "min_rank": null,
       "major_group": "207",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北林业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 532,
+      "min_rank": null,
+      "major_group": "208",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
@@ -10588,10 +10618,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 532,
+      "min_score": 555,
       "min_rank": null,
-      "major_group": "208",
-      "note": "中外合作办学或国际项目",
+      "major_group": "V11",
+      "note": "高校专项",
       "origin": "xlsx",
       "fixes": []
     },

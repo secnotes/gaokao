@@ -3,7 +3,7 @@
   "school_name": "九江学院",
   "school_province": "江西",
   "tags": [],
-  "count": 345,
+  "count": 347,
   "records": [
     {
       "school_name": "九江学院",
@@ -103,7 +103,7 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 495,
-      "min_rank": null,
+      "min_rank": 42038,
       "major_group": "201",
       "note": null,
       "origin": "cleaned",
@@ -118,9 +118,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 546,
-      "min_rank": 75861,
-      "major_group": "204",
+      "min_score": 499,
+      "min_rank": 150476,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -148,9 +148,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 150476,
-      "major_group": "202",
+      "min_score": 546,
+      "min_rank": 75861,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1674,9 +1674,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 547,
-      "min_rank": 84923,
-      "major_group": "208",
+      "min_score": 500,
+      "min_rank": 164211,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1689,9 +1689,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 500,
-      "min_rank": 164211,
-      "major_group": "206",
+      "min_score": 511,
+      "min_rank": 145486,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "九江学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": 84923,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2394,6 +2409,19 @@
       "min_rank": null,
       "major_group": "107",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "九江学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "208",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3301,13 +3329,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 515,
-      "min_rank": 152556,
-      "major_group": "204",
+      "min_score": 498,
+      "min_rank": 183311,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -3331,14 +3360,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 183311,
-      "major_group": "202",
+      "min_score": 515,
+      "min_rank": 152556,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {

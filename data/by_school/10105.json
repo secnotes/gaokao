@@ -3,7 +3,7 @@
   "school_name": "沧州师范学院",
   "school_province": "河北",
   "tags": [],
-  "count": 275,
+  "count": 276,
   "records": [
     {
       "school_name": "沧州师范学院",
@@ -33,6 +33,22 @@
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "沧州师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 42204,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "school_name": "贵州商学院",
   "school_province": "贵州",
   "tags": [],
-  "count": 277,
+  "count": 278,
   "records": [
     {
       "school_name": "贵州商学院",
@@ -88,28 +88,13 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 487,
-      "min_rank": null,
+      "min_rank": 47456,
       "major_group": "202",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "贵州商学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 142113,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -137,6 +122,21 @@
       "min_rank": 167988,
       "major_group": "204",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州商学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 142113,
+      "major_group": "205",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1256,21 +1256,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 508,
-      "min_rank": 150651,
-      "major_group": "211",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "贵州商学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 499,
       "min_rank": 166168,
       "major_group": "208",
@@ -1305,6 +1290,21 @@
       "min_rank": 191299,
       "major_group": "210",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "贵州商学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 508,
+      "min_rank": 150651,
+      "major_group": "211",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1612,9 +1612,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 473,
+      "min_score": 469,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1625,9 +1625,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 469,
+      "min_score": 473,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2823,6 +2823,19 @@
       "min_score": 409,
       "min_rank": null,
       "major_group": "201",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "贵州商学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "202",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []

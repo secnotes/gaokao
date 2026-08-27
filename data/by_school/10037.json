@@ -3,7 +3,7 @@
   "school_name": "北京物资学院",
   "school_province": "北京",
   "tags": [],
-  "count": 417,
+  "count": 418,
   "records": [
     {
       "school_name": "北京物资学院",
@@ -174,6 +174,22 @@
       "fixes": [
         "major_group",
         "note"
+      ]
+    },
+    {
+      "school_name": "北京物资学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 532,
+      "min_rank": 21577,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -2245,21 +2261,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 550,
-      "min_rank": 81321,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "北京物资学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 537,
       "min_rank": 100622,
       "major_group": "205",
@@ -2268,6 +2269,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "北京物资学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 550,
+      "min_rank": 81321,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -4188,10 +4204,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 555,
-      "min_rank": 85700,
-      "major_group": "204",
-      "note": null,
+      "min_score": 542,
+      "min_rank": 105600,
+      "major_group": "203",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4203,10 +4219,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 542,
-      "min_rank": 105600,
-      "major_group": "203",
-      "note": "中外合作办学",
+      "min_score": 555,
+      "min_rank": 85700,
+      "major_group": "204",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"

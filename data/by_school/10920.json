@@ -3,7 +3,7 @@
   "school_name": "湖北理工学院",
   "school_province": "湖北",
   "tags": [],
-  "count": 372,
+  "count": 373,
   "records": [
     {
       "school_name": "湖北理工学院",
@@ -87,6 +87,22 @@
       "min_score": 499,
       "min_rank": 39610,
       "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "湖北理工学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 515,
+      "min_rank": 121625,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1686,6 +1702,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 528,
+      "min_rank": 37207,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖北理工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 536,
       "min_rank": 32361,
       "major_group": "207",
@@ -1714,11 +1745,11 @@
       "school_name": "湖北理工学院",
       "year": 2025,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 528,
-      "min_rank": 37207,
-      "major_group": "206",
+      "min_score": 523,
+      "min_rank": 123523,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1734,21 +1765,6 @@
       "min_score": 526,
       "min_rank": 119097,
       "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖北理工学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 523,
-      "min_rank": 123523,
-      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3418,9 +3434,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 527,
-      "min_rank": 33588,
-      "major_group": "202",
+      "min_score": 523,
+      "min_rank": 36239,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3433,9 +3449,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 523,
-      "min_rank": 36239,
-      "major_group": "201",
+      "min_score": 527,
+      "min_rank": 33588,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [

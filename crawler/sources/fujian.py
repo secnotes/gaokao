@@ -255,6 +255,35 @@ class Crawler(BaseCrawler):
         return all_rows
 
     # ---------- 7. 行 -> Record ----------
+    _DECOR_RE = re.compile(r"普通类高职|（专科）批|专科批|科目组|科类|批次名称")
+
+    def _merge_side_rows(self, rows: list[list[str]]) -> list[list[str]]:
+        """2026 专科批: flat 平铺 OCR 会把分数/整条记录前缀拆进左侧装饰行
+        (批次"普通类高职（专科）批"/科类"物理科目组"的溢出行)。
+
+        两种形态(共 ~1500 行/科类):
+          a. ['普通类高职', '物理', '432']              -> 分数给下一数据行
+          b. ['普通类高职', '物理', '2729', '020', '402'] -> 代号+专业代号+分数,
+             下一行是 ['桂林理工大学', '工程造价']       -> 两行合成一条
+        处理: 装饰词剥掉, 剩余单元格挂起, 并入下一个非装饰行; 纯装饰行丢弃。
+        仅专科批调用(本科批列聚类无此问题)。"""
+        out: list[list[str]] = []
+        pending: list[str] = []
+        for r in rows:
+            cells = [c.strip() for c in r if c and c.strip()]
+            if not cells:
+                continue
+            if any(self._DECOR_RE.search(c) for c in cells):
+                pending.extend(c for c in cells if not self._DECOR_RE.search(c))
+                continue
+            if pending:
+                cells = cells + pending
+                pending = []
+            out.append(cells)
+        if pending:
+            out.append(pending)
+        return out
+
     def _code_name_map(self) -> dict:
         """福建院校代号(4-5位本省代号) -> 校名 映射(按年份, 从同年份 table.csv 汇总)。
 
@@ -334,8 +363,12 @@ class Crawler(BaseCrawler):
             score = score_candidates[0]
         else:
             score = None
-        if code is None or score is None:
+        # 缺额行: 含"无生源"/"线上"(生源不足未投出), 无分数。有代号即保留, score=None
+        shortfall = any(k in "".join(cells) for k in ("无生源", "线上"))
+        if code is None:
             return None  # 非数据行
+        if score is None and not shortfall:
+            return None  # 无代号无缺额标记 -> 非数据行
         # 选校名: 优先含"大学/学院/学校"(专科批专业名可能更长但不含这些词,
         # 如"汽车检测与维修技术"9字 vs"桂林航天工业学院"8字, max 会误选专业名)
         school_names = [n for n in names if re.search(r"大学|学院|学校|分校", n)]
@@ -347,6 +380,8 @@ class Crawler(BaseCrawler):
 
     def rows_to_records(self, rows: list[list[str]]) -> list[Record]:
         set_year(self.year)
+        if "专科" in (self.batch or ""):
+            rows = self._merge_side_rows(rows)   # 分数/记录前缀拆在装饰行 -> 并回
         data_rows = clean_rows(rows)  # 去表头/空行 + 统一列宽
 
         direct: list[Record] = []

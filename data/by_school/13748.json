@@ -3,7 +3,7 @@
   "school_name": "无锡城市职业技术学院",
   "school_province": "江苏",
   "tags": [],
-  "count": 130,
+  "count": 132,
   "records": [
     {
       "school_name": "无锡城市职业技术学院",
@@ -1415,6 +1415,37 @@
       "note": "建筑装饰工程技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "无锡城市职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 425,
+      "min_rank": 130954,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "无锡城市职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 384,
+      "min_rank": 350255,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "无锡城市职业技术学院",

@@ -3,7 +3,7 @@
   "school_name": "新疆和田学院",
   "school_province": "新疆",
   "tags": [],
-  "count": 782,
+  "count": 794,
   "records": [
     {
       "school_name": "新疆和田学院",
@@ -293,9 +293,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 490,
-      "min_rank": 45226,
-      "major_group": "202",
+      "min_score": 487,
+      "min_rank": 47260,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -308,9 +308,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 487,
-      "min_rank": 47260,
-      "major_group": "201",
+      "min_score": 490,
+      "min_rank": 45226,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -355,7 +355,7 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 495,
-      "min_rank": null,
+      "min_rank": 156873,
       "major_group": "203",
       "note": null,
       "origin": "cleaned",
@@ -385,14 +385,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 334,
-      "min_rank": 389292,
-      "major_group": "504",
+      "min_score": 333,
+      "min_rank": 390497,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -401,13 +400,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 333,
-      "min_rank": 390497,
-      "major_group": "503",
+      "min_score": 334,
+      "min_rank": 389292,
+      "major_group": "504",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1757,9 +1757,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 472,
+      "min_score": 468,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1770,9 +1770,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 468,
+      "min_score": 472,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1848,9 +1848,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 370,
+      "min_score": 310,
       "min_rank": null,
-      "major_group": "113",
+      "major_group": "108",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1864,45 +1864,6 @@
       "min_score": 364,
       "min_rank": null,
       "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "新疆和田学院",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 330,
-      "min_rank": null,
-      "major_group": "112",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "新疆和田学院",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 320,
-      "min_rank": null,
-      "major_group": "114",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "新疆和田学院",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 310,
-      "min_rank": null,
-      "major_group": "108",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1939,9 +1900,61 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 280,
+      "min_score": 330,
       "min_rank": null,
-      "major_group": "118",
+      "major_group": "112",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 370,
+      "min_rank": null,
+      "major_group": "113",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 320,
+      "min_rank": null,
+      "major_group": "114",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "115",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 247,
+      "min_rank": null,
+      "major_group": "116",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1965,9 +1978,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 247,
+      "min_score": 280,
       "min_rank": null,
-      "major_group": "116",
+      "major_group": "118",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "119",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2006,6 +2032,19 @@
       "school_name": "新疆和田学院",
       "year": 2024,
       "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2024,
+      "province": "福建",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 497,
@@ -2038,9 +2077,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 426,
+      "min_score": 390,
       "min_rank": null,
-      "major_group": "006",
+      "major_group": "005",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -2051,9 +2090,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 390,
+      "min_score": 426,
       "min_rank": null,
-      "major_group": "005",
+      "major_group": "006",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -4521,21 +4560,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 487,
-      "min_rank": 187876,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆和田学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 485,
       "min_rank": 191676,
       "major_group": "213",
@@ -4581,6 +4605,21 @@
       "year": 2025,
       "province": "广东",
       "category": "物理类",
+      "batch": "本科批",
+      "min_score": 487,
+      "min_rank": 187876,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
       "batch": "专科批",
       "min_score": 341,
       "min_rank": 380815,
@@ -4597,9 +4636,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 339,
-      "min_rank": 381896,
-      "major_group": "514",
+      "min_score": 335,
+      "min_rank": 385340,
+      "major_group": "513",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4612,9 +4651,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 335,
-      "min_rank": null,
-      "major_group": "513",
+      "min_score": 339,
+      "min_rank": 381896,
+      "major_group": "514",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5863,9 +5902,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 481,
+      "min_score": 480,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5876,9 +5915,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 480,
+      "min_score": 481,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5941,19 +5980,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 318,
-      "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "新疆和田学院",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "高职专科批",
       "min_score": 316,
       "min_rank": null,
       "major_group": "107",
@@ -5970,6 +5996,19 @@
       "min_score": 311,
       "min_rank": null,
       "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 318,
+      "min_rank": null,
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -8049,6 +8088,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 507,
+      "min_rank": 48815,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 508,
       "min_rank": 48030,
       "major_group": "203",
@@ -8064,10 +8118,10 @@
       "year": 2026,
       "province": "广东",
       "category": "历史类",
-      "batch": "本科批",
-      "min_score": 507,
-      "min_rank": 48815,
-      "major_group": "202",
+      "batch": "专科批",
+      "min_score": 418,
+      "min_rank": 137836,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8083,36 +8137,6 @@
       "min_score": 493,
       "min_rank": 193577,
       "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆和田学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 193978,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆和田学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 197387,
-      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8158,6 +8182,66 @@
       "min_score": 488,
       "min_rank": 202822,
       "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 193978,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 197387,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 360,
+      "min_rank": 370859,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 318,
+      "min_rank": 398272,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -9132,6 +9216,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 476,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 477,
       "min_rank": null,
       "major_group": "103",
@@ -9144,10 +9241,10 @@
       "year": 2026,
       "province": "湖南",
       "category": "历史类",
-      "batch": "本科批",
-      "min_score": 476,
+      "batch": "高职专科批",
+      "min_score": 379,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "108",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9174,6 +9271,32 @@
       "min_score": 442,
       "min_rank": null,
       "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9209,6 +9332,22 @@
       ]
     },
     {
+      "school_name": "新强和田学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 438,
+      "min_rank": null,
+      "major_group": "005",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
       "school_name": "新疆和田学院",
       "year": 2026,
       "province": "福建",
@@ -9237,6 +9376,32 @@
       "fixes": [
         "note"
       ]
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 387,
+      "min_rank": null,
+      "major_group": "018",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆和田学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 280,
+      "min_rank": null,
+      "major_group": "019",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_name": "新疆和田学院",

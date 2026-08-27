@@ -3,7 +3,7 @@
   "school_name": "湘中幼儿师范高等专科学校",
   "school_province": "湖南",
   "tags": [],
-  "count": 8,
+  "count": 10,
   "records": [
     {
       "school_name": "湘中幼儿师范高等专科学校",
@@ -117,6 +117,37 @@
       "note": null,
       "origin": "html",
       "fixes": []
+    },
+    {
+      "school_name": "湘中幼儿师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 393,
+      "min_rank": 166581,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "湘中幼儿师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 352,
+      "min_rank": 376882,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

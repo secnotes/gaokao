@@ -3,7 +3,7 @@
   "school_name": "西藏职业技术学院",
   "school_province": "西藏",
   "tags": [],
-  "count": 214,
+  "count": 225,
   "records": [
     {
       "school_name": "西藏职业技术学院",
@@ -257,6 +257,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 363,
+      "min_rank": 363304,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -751,6 +767,32 @@
       "major_group": "101",
       "note": null,
       "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 347,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     },
     {
@@ -1441,9 +1483,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 323,
-      "min_rank": 393420,
-      "major_group": "508",
+      "min_score": 301,
+      "min_rank": 406653,
+      "major_group": "507",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1456,9 +1498,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 301,
-      "min_rank": 406653,
-      "major_group": "507",
+      "min_score": 323,
+      "min_rank": 393420,
+      "major_group": "508",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2447,6 +2489,51 @@
     {
       "school_name": "西藏职业技术学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 382,
+      "min_rank": 178431,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 328,
+      "min_rank": 392724,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 319,
+      "min_rank": 397631,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -2572,6 +2659,71 @@
       "major_group": "04 思想政治",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 302,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 287,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 380,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "西藏职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 373,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     },
     {

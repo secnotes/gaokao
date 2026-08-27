@@ -6,7 +6,7 @@
     "211",
     "双一流"
   ],
-  "count": 545,
+  "count": 547,
   "records": [
     {
       "school_name": "陕西师范大学",
@@ -245,9 +245,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 587,
-      "min_rank": 4962,
-      "major_group": "204",
+      "min_score": 588,
+      "min_rank": 4757,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -288,11 +288,72 @@
       "school_name": "陕西师范大学",
       "year": 2024,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 587,
+      "min_rank": 4962,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2024,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 607,
-      "min_rank": null,
+      "min_rank": 17692,
       "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 581,
+      "min_rank": 36489,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 36079,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 590,
+      "min_rank": 29108,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -337,8 +398,8 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 590,
-      "min_rank": null,
-      "major_group": "208",
+      "min_rank": 28929,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -355,36 +416,6 @@
       "min_score": 587,
       "min_rank": 31671,
       "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 582,
-      "min_rank": 36079,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 581,
-      "min_rank": 36489,
-      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1086,19 +1117,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 591,
-      "min_rank": null,
-      "major_group": "801",
-      "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 583,
       "min_rank": null,
       "major_group": "324",
@@ -1110,25 +1128,12 @@
       "school_name": "陕西师范大学",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 586,
+      "min_score": 591,
       "min_rank": null,
-      "major_group": "802",
+      "major_group": "801",
       "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 571,
-      "min_rank": null,
-      "major_group": "329",
-      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1155,6 +1160,32 @@
       "min_rank": null,
       "major_group": "328",
       "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 571,
+      "min_rank": null,
+      "major_group": "329",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 586,
+      "min_rank": null,
+      "major_group": "802",
+      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -2262,9 +2293,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 599,
-      "min_rank": 5369,
-      "major_group": "216",
+      "min_score": 598,
+      "min_rank": 5541,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2277,9 +2308,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 598,
-      "min_rank": 5541,
-      "major_group": "215",
+      "min_score": 599,
+      "min_rank": 5369,
+      "major_group": "216",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2337,14 +2368,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 595,
-      "min_rank": 30756,
-      "major_group": "221",
+      "min_score": 588,
+      "min_rank": 36710,
+      "major_group": "219",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -2360,6 +2390,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": 30756,
+      "major_group": "221",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -2398,6 +2444,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 578,
+      "min_rank": 46096,
+      "major_group": "224",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 591,
       "min_rank": 33810,
       "major_group": "225",
@@ -2406,36 +2467,6 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 588,
-      "min_rank": 36710,
-      "major_group": "219",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 578,
-      "min_rank": 46096,
-      "major_group": "224",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -3619,19 +3650,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 608,
-      "min_rank": null,
-      "major_group": "729",
-      "note": "民族班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 590,
       "min_rank": null,
       "major_group": "324",
@@ -3656,25 +3674,12 @@
       "school_name": "陕西师范大学",
       "year": 2025,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 601,
+      "min_score": 608,
       "min_rank": null,
-      "major_group": "730",
+      "major_group": "729",
       "note": "民族班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 573,
-      "min_rank": null,
-      "major_group": "328",
-      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3701,6 +3706,32 @@
       "min_rank": null,
       "major_group": "327",
       "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 573,
+      "min_rank": null,
+      "major_group": "328",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 601,
+      "min_rank": null,
+      "major_group": "730",
+      "note": "民族班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -5288,40 +5319,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 588,
-      "min_rank": 5697,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 585,
       "min_rank": 6465,
       "major_group": "202",
       "note": "高校专项计划",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 584,
-      "min_rank": 6663,
-      "major_group": "204",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5348,10 +5349,115 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 584,
+      "min_rank": 6663,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 588,
+      "min_rank": 5697,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 573,
       "min_rank": 10152,
       "major_group": "222",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 599,
+      "min_rank": 31093,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 566,
+      "min_rank": 69114,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 592,
+      "min_rank": 37794,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 580,
+      "min_rank": 50665,
+      "major_group": "209",
+      "note": "高校专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 593,
+      "min_rank": 37138,
+      "major_group": "210",
+      "note": "高校专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5381,51 +5487,6 @@
       "min_score": 601,
       "min_rank": 29823,
       "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 599,
-      "min_rank": 31093,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 593,
-      "min_rank": 37138,
-      "major_group": "210",
-      "note": "高校专项计划",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 592,
-      "min_rank": 37794,
-      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5468,51 +5529,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 583,
-      "min_rank": null,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 580,
-      "min_rank": 50665,
-      "major_group": "209",
-      "note": "高校专项计划",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 579,
-      "min_rank": 51859,
-      "major_group": "223",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 568,
       "min_rank": 66490,
       "major_group": "215",
@@ -5528,9 +5544,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 566,
-      "min_rank": 69114,
-      "major_group": "207",
+      "min_score": 583,
+      "min_rank": 47569,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 579,
+      "min_rank": 51859,
+      "major_group": "223",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6600,32 +6631,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 593,
-      "min_rank": null,
-      "major_group": "V31",
-      "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 588,
-      "min_rank": null,
-      "major_group": "742",
-      "note": "民族班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 587,
       "min_rank": null,
       "major_group": "334",
@@ -6663,6 +6668,123 @@
       "school_name": "陕西师范大学",
       "year": 2026,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 588,
+      "min_rank": null,
+      "major_group": "742",
+      "note": "民族班",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 593,
+      "min_rank": null,
+      "major_group": "V31",
+      "note": "高校专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 564,
+      "min_rank": null,
+      "major_group": "228",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 573,
+      "min_rank": null,
+      "major_group": "229",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 552,
+      "min_rank": null,
+      "major_group": "337",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 585,
+      "min_rank": null,
+      "major_group": "338",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 587,
+      "min_rank": null,
+      "major_group": "339",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 574,
+      "min_rank": null,
+      "major_group": "340",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 598,
+      "min_rank": null,
+      "major_group": "341",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "陕西师范大学",
+      "year": 2026,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 605,
@@ -6691,101 +6813,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 598,
-      "min_rank": null,
-      "major_group": "341",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 587,
-      "min_rank": null,
-      "major_group": "339",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 585,
-      "min_rank": null,
-      "major_group": "338",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 574,
-      "min_rank": null,
-      "major_group": "340",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 573,
-      "min_rank": null,
-      "major_group": "229",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 564,
-      "min_rank": null,
-      "major_group": "228",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 563,
       "min_rank": null,
       "major_group": "V33",
       "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "陕西师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 552,
-      "min_rank": null,
-      "major_group": "337",
-      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },

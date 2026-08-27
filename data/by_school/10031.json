@@ -3,7 +3,7 @@
   "school_name": "北京第二外国语学院",
   "school_province": "北京",
   "tags": [],
-  "count": 444,
+  "count": 445,
   "records": [
     {
       "school_name": "北京第二外国语学院",
@@ -95,21 +95,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 575,
-      "min_rank": 7462,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "北京第二外国语学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 572,
       "min_rank": 8079,
       "major_group": "201",
@@ -138,10 +123,25 @@
       "school_name": "北京第二外国语学院",
       "year": 2024,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 575,
+      "min_rank": 7462,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京第二外国语学院",
+      "year": 2024,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 579,
-      "min_rank": null,
+      "min_rank": 37918,
       "major_group": "204",
       "note": null,
       "origin": "cleaned",
@@ -2042,6 +2042,22 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 574,
+      "min_rank": 13154,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "北京第二外国语学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 587,
       "min_rank": 8551,
       "major_group": "207",
@@ -2055,16 +2071,15 @@
       "school_name": "北京第二外国语学院",
       "year": 2025,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 574,
-      "min_rank": 13154,
-      "major_group": "206",
+      "min_score": 556,
+      "min_rank": 72839,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -4119,21 +4134,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 573,
-      "min_rank": 9982,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "北京第二外国语学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 565,
       "min_rank": 13123,
       "major_group": "202",
@@ -4142,6 +4142,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "北京第二外国语学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 573,
+      "min_rank": 9982,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -4165,21 +4180,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 578,
-      "min_rank": 53990,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "北京第二外国语学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 562,
       "min_rank": 75314,
       "major_group": "205",
@@ -4188,6 +4188,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "北京第二外国语学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 578,
+      "min_rank": 53990,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -4989,9 +5004,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 570,
+      "min_score": 556,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": "外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
@@ -5002,9 +5017,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 556,
+      "min_score": 570,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": "外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []

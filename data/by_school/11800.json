@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 183,
+  "count": 187,
   "records": [
     {
       "school_name": "汉口学院",
@@ -165,9 +165,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 478,
-      "min_rank": 54097,
-      "major_group": "202",
+      "min_score": 476,
+      "min_rank": 55809,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -180,9 +180,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 476,
-      "min_rank": 55809,
-      "major_group": "201",
+      "min_score": 478,
+      "min_rank": 54097,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1914,6 +1914,36 @@
       "school_name": "汉口学院",
       "year": 2026,
       "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 427,
+      "min_rank": 128558,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "汉口学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 470,
+      "min_rank": 232941,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "汉口学院",
+      "year": 2026,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 482,
@@ -1945,14 +1975,15 @@
       "year": 2026,
       "province": "广东",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 470,
-      "min_rank": 232941,
-      "major_group": "203",
+      "batch": "专科批",
+      "min_score": 233,
+      "min_rank": 428193,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -2328,6 +2359,32 @@
       "min_score": 466,
       "min_rank": null,
       "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "汉口学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 391,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "汉口学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []

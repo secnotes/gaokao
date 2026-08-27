@@ -157,14 +157,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 535,
-      "min_rank": 91339,
-      "major_group": "204",
+      "min_score": 526,
+      "min_rank": 104760,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -173,13 +172,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 526,
-      "min_rank": 104760,
-      "major_group": "203",
+      "min_score": 535,
+      "min_rank": 91339,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -4102,9 +4102,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 501,
+      "min_score": 487,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4115,9 +4115,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 487,
+      "min_score": 501,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5356,9 +5356,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 532,
-      "min_rank": 123751,
-      "major_group": "203",
+      "min_score": 523,
+      "min_rank": 138961,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5371,9 +5371,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 523,
-      "min_rank": 138961,
-      "major_group": "202",
+      "min_score": 532,
+      "min_rank": 123751,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [

@@ -7,7 +7,7 @@
     "211",
     "双一流"
   ],
-  "count": 853,
+  "count": 854,
   "records": [
     {
       "school_name": "武汉大学",
@@ -224,9 +224,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 645,
-      "min_rank": 3639,
-      "major_group": "204",
+      "min_score": 630,
+      "min_rank": 7509,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -239,24 +239,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 630,
-      "min_rank": 7509,
-      "major_group": "202",
+      "min_score": 642,
+      "min_rank": 4350,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
-      "school_name": "武汉大学（公共卫生类）",
+      "school_name": "武汉大学",
       "year": 2024,
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 623,
-      "min_rank": 10042,
-      "major_group": "208",
+      "min_score": 645,
+      "min_rank": 3639,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -273,6 +274,21 @@
       "min_rank": 20111,
       "major_group": "205",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学（公共卫生类）",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 623,
+      "min_rank": 10042,
+      "major_group": "208",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1623,6 +1639,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 643,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 649,
       "min_rank": null,
       "major_group": "108",
@@ -1639,19 +1668,6 @@
       "min_score": 646,
       "min_rank": null,
       "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 643,
-      "min_rank": null,
-      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3696,21 +3712,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 642,
-      "min_rank": 461,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 641,
       "min_rank": 502,
       "major_group": "211",
@@ -3724,11 +3725,11 @@
       "school_name": "武汉大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 657,
-      "min_rank": 2480,
-      "major_group": "220",
+      "min_score": 642,
+      "min_rank": 461,
+      "major_group": "212",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3741,9 +3742,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 648,
-      "min_rank": 4202,
-      "major_group": "222",
+      "min_score": 640,
+      "min_rank": 6254,
+      "major_group": "213",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3759,36 +3760,6 @@
       "min_score": 646,
       "min_rank": 4603,
       "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 645,
-      "min_rank": 4860,
-      "major_group": "221",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 643,
-      "min_rank": 5284,
-      "major_group": "217",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3817,9 +3788,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 640,
-      "min_rank": 6254,
-      "major_group": "213",
+      "min_score": 623,
+      "min_rank": 12629,
+      "major_group": "216",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3832,9 +3803,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 623,
-      "min_rank": 12629,
-      "major_group": "216",
+      "min_score": 643,
+      "min_rank": 5284,
+      "major_group": "217",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3870,6 +3841,51 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 657,
+      "min_rank": 2480,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 645,
+      "min_rank": 4860,
+      "major_group": "221",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 648,
+      "min_rank": 4202,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -5518,6 +5534,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 643,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 680,
       "min_rank": null,
       "major_group": "107",
@@ -5544,19 +5573,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 646,
-      "min_rank": null,
-      "major_group": "110",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 645,
       "min_rank": null,
       "major_group": "109",
@@ -5570,9 +5586,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 643,
+      "min_score": 646,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7615,45 +7631,15 @@
       ]
     },
     {
-      "school_name": "武汉大学（医学护理类）",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 644,
-      "min_rank": 5612,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
       "school_name": "武汉大学",
       "year": 2026,
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 640,
-      "min_rank": 6849,
-      "major_group": "210",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 639,
-      "min_rank": 7050,
-      "major_group": "205",
-      "note": null,
+      "min_score": 620,
+      "min_rank": 15534,
+      "major_group": "203",
+      "note": "高校专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7681,9 +7667,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 633,
-      "min_rank": 9138,
-      "major_group": "206",
+      "min_score": 639,
+      "min_rank": 7050,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7697,68 +7683,8 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 633,
-      "min_rank": 9292,
-      "major_group": "209",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 626,
-      "min_rank": 12465,
-      "major_group": "211",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 620,
-      "min_rank": 15534,
-      "major_group": "203",
-      "note": "高校专项计划",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 619,
-      "min_rank": 16108,
-      "major_group": "212",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "武汉大学（医学护理类）",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 619,
-      "min_rank": 16417,
-      "major_group": "214",
+      "min_rank": 9138,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7786,6 +7712,66 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 633,
+      "min_rank": 9292,
+      "major_group": "209",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 640,
+      "min_rank": 6849,
+      "major_group": "210",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 626,
+      "min_rank": 12465,
+      "major_group": "211",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 619,
+      "min_rank": 16108,
+      "major_group": "212",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 616,
       "min_rank": 18313,
       "major_group": "213",
@@ -7801,9 +7787,39 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 619,
+      "min_rank": 16417,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学（医学护理类）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 609,
       "min_rank": 22680,
       "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "武汉大学（医学护理类）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 644,
+      "min_rank": 5612,
+      "major_group": "216",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -9454,19 +9470,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 629,
-      "min_rank": null,
-      "major_group": "316",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 626,
       "min_rank": null,
       "major_group": "105",
@@ -9483,6 +9486,32 @@
       "min_score": 626,
       "min_rank": null,
       "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 629,
+      "min_rank": null,
+      "major_group": "316",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 642,
+      "min_rank": null,
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9519,9 +9548,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 642,
+      "min_score": 640,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9532,10 +9561,36 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 640,
+      "min_score": 622,
       "min_rank": null,
-      "major_group": "110",
-      "note": null,
+      "major_group": "211",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 609,
+      "min_rank": null,
+      "major_group": "212",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "武汉大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "213",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -9573,19 +9628,6 @@
       "batch": "本科批",
       "min_score": 622,
       "min_rank": null,
-      "major_group": "211",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 622,
-      "min_rank": null,
       "major_group": "V14",
       "note": "高校专项",
       "origin": "xlsx",
@@ -9601,32 +9643,6 @@
       "min_rank": null,
       "major_group": "V15",
       "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 609,
-      "min_rank": null,
-      "major_group": "212",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "武汉大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 606,
-      "min_rank": null,
-      "major_group": "213",
-      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },

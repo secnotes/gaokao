@@ -3,7 +3,7 @@
   "school_name": "长春师范高等专科学校",
   "school_province": "吉林",
   "tags": [],
-  "count": 2,
+  "count": 6,
   "records": [
     {
       "school_name": "长春师范高等专科学校",
@@ -30,6 +30,66 @@
       "note": null,
       "origin": "html",
       "fixes": []
+    },
+    {
+      "school_name": "长春师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 381,
+      "min_rank": 178929,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长春师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 294,
+      "min_rank": 259844,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长春师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 300,
+      "min_rank": 407409,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长春师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "504",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

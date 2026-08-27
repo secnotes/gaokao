@@ -6,7 +6,7 @@
     "211",
     "双一流"
   ],
-  "count": 902,
+  "count": 903,
   "records": [
     {
       "school_name": "合肥工业大学",
@@ -249,21 +249,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 582,
-      "min_rank": 5973,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 571,
       "min_rank": 8441,
       "major_group": "201",
@@ -277,16 +262,15 @@
       "school_name": "合肥工业大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 605,
-      "min_rank": 18816,
-      "major_group": "206",
+      "min_score": 582,
+      "min_rank": 5973,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -317,6 +301,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 605,
+      "min_rank": 18816,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1936,10 +1936,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 583,
+      "min_score": 575,
       "min_rank": null,
-      "major_group": "103",
-      "note": null,
+      "major_group": "102",
+      "note": "要求英语语种",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1949,10 +1949,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 575,
+      "min_score": 583,
       "min_rank": null,
-      "major_group": "102",
-      "note": "要求英语语种",
+      "major_group": "103",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1977,10 +1977,62 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 586,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 611,
       "min_rank": null,
       "major_group": "106",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 565,
+      "min_rank": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 576,
+      "min_rank": null,
+      "major_group": "307",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 580,
+      "min_rank": null,
+      "major_group": "801",
+      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -2000,43 +2052,19 @@
       ]
     },
     {
-      "school_name": "合肥工业大学",
+      "school_name": "合肥工业大学（宣城校区）",
       "year": 2024,
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 586,
+      "min_score": 564,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 580,
-      "min_rank": null,
-      "major_group": "801",
-      "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 576,
-      "min_rank": null,
-      "major_group": "307",
+      "major_group": "304",
       "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "合肥工业大学（宣城校区）",
@@ -2047,34 +2075,6 @@
       "min_score": 575,
       "min_rank": null,
       "major_group": "305",
-      "note": "国家专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 565,
-      "min_rank": null,
-      "major_group": "205",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学（宣城校区）",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 564,
-      "min_rank": null,
-      "major_group": "304",
       "note": "国家专项",
       "origin": "cleaned",
       "fixes": [
@@ -4617,21 +4617,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 592,
-      "min_rank": 7015,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 571,
       "min_rank": 14434,
       "major_group": "209",
@@ -4646,11 +4631,11 @@
       "school_name": "合肥工业大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 610,
-      "min_rank": 20032,
-      "major_group": "214",
+      "min_score": 592,
+      "min_rank": 7015,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4682,6 +4667,21 @@
       "min_rank": 54881,
       "major_group": "213",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 610,
+      "min_rank": 20032,
+      "major_group": "214",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6371,34 +6371,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 612,
-      "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学（宣城校区）",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 597,
-      "min_rank": null,
-      "major_group": "305",
-      "note": "国家专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 591,
       "min_rank": null,
       "major_group": "103",
@@ -6412,55 +6384,12 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 586,
+      "min_score": 612,
       "min_rank": null,
-      "major_group": "801",
-      "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 580,
-      "min_rank": null,
-      "major_group": "307",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学（宣城校区）",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 573,
-      "min_rank": null,
-      "major_group": "304",
-      "note": "国家专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "合肥工业大学（宣城校区）",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 563,
-      "min_rank": null,
-      "major_group": "102",
+      "major_group": "105",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "origin": "xlsx",
+      "fixes": []
     },
     {
       "school_name": "合肥工业大学",
@@ -6487,6 +6416,77 @@
       "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 580,
+      "min_rank": null,
+      "major_group": "307",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 586,
+      "min_rank": null,
+      "major_group": "801",
+      "note": "少数民族预科班",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学（宣城校区）",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 563,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "合肥工业大学（宣城校区）",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 573,
+      "min_rank": null,
+      "major_group": "304",
+      "note": "国家专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "合肥工业大学（宣城校区）",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 597,
+      "min_rank": null,
+      "major_group": "305",
+      "note": "国家专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "合肥工业大学（宣城校区）",
@@ -8778,21 +8778,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 581,
-      "min_rank": 7621,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 570,
       "min_rank": 11053,
       "major_group": "201",
@@ -8806,12 +8791,42 @@
       "school_name": "合肥工业大学",
       "year": 2026,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 581,
+      "min_rank": 7621,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2026,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 617,
-      "min_rank": 17346,
-      "major_group": "206",
+      "min_score": 605,
+      "min_rank": 26296,
+      "major_group": "203",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 569,
+      "min_rank": 65695,
+      "major_group": "204",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -8838,10 +8853,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 569,
-      "min_rank": 65695,
-      "major_group": "204",
-      "note": "中外合作办学",
+      "min_score": 617,
+      "min_rank": 17346,
+      "major_group": "206",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -10472,34 +10487,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 619,
-      "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学（宣城校区）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 607,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 603,
       "min_rank": null,
       "major_group": "103",
@@ -10513,27 +10500,12 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 595,
+      "min_score": 619,
       "min_rank": null,
-      "major_group": "801",
-      "note": "少数民族预科班",
+      "major_group": "105",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学（宣城校区）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 568,
-      "min_rank": null,
-      "major_group": "V05",
-      "note": "高校专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "合肥工业大学",
@@ -10567,6 +10539,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 595,
+      "min_rank": null,
+      "major_group": "801",
+      "note": "少数民族预科班",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 560,
       "min_rank": null,
       "major_group": "V06",
@@ -10580,10 +10565,40 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 607,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "合肥工业大学（宣城校区）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 541,
       "min_rank": null,
       "major_group": "306",
       "note": "国家专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "合肥工业大学（宣城校区）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 568,
+      "min_rank": null,
+      "major_group": "V05",
+      "note": "高校专项",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"

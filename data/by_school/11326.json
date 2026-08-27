@@ -3,7 +3,7 @@
   "school_name": "信阳农林学院",
   "school_province": "河南",
   "tags": [],
-  "count": 109,
+  "count": 112,
   "records": [
     {
       "school_name": "信阳农林学院",
@@ -68,8 +68,23 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 43578,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "信阳农林学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 494,
-      "min_rank": null,
+      "min_rank": 42954,
       "major_group": "202",
       "note": null,
       "origin": "cleaned",
@@ -83,10 +98,10 @@
       "year": 2024,
       "province": "广东",
       "category": "历史类",
-      "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 43578,
-      "major_group": "201",
+      "batch": "专科批",
+      "min_score": 340,
+      "min_rank": 186543,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -102,21 +117,6 @@
       "min_score": 344,
       "min_rank": 182099,
       "major_group": "502",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "信阳农林学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 340,
-      "min_rank": 186543,
-      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1161,6 +1161,22 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 510,
+      "min_rank": 46200,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "信阳农林学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 512,
       "min_rank": 44919,
       "major_group": "202",
@@ -1175,15 +1191,29 @@
       "year": 2026,
       "province": "广东",
       "category": "历史类",
-      "batch": "本科批",
-      "min_score": 510,
-      "min_rank": 46200,
-      "major_group": "201",
+      "batch": "专科批",
+      "min_score": 392,
+      "min_rank": 167433,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "信阳农林学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 391,
+      "min_rank": 168545,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1210,6 +1240,21 @@
       "min_score": 492,
       "min_rank": 194176,
       "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "信阳农林学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 340,
+      "min_rank": 385280,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [

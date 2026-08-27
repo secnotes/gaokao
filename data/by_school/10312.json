@@ -143,8 +143,24 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 562,
-      "min_rank": null,
+      "min_rank": 10751,
       "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "南京医科大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 575,
+      "min_rank": 42688,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -165,22 +181,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "南京医科大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 575,
-      "min_rank": null,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -579,9 +579,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 587,
+      "min_score": 568,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -592,9 +592,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 568,
+      "min_score": 587,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1178,9 +1178,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 593,
-      "min_rank": 32459,
-      "major_group": "206",
+      "min_score": 569,
+      "min_rank": 56845,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1193,9 +1193,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 569,
-      "min_rank": 56845,
-      "major_group": "205",
+      "min_score": 593,
+      "min_rank": 32459,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1645,9 +1645,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 606,
+      "min_score": 569,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1658,9 +1658,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 569,
+      "min_score": 606,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2450,6 +2450,22 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 563,
+      "min_rank": 73880,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "南京医科大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 620,
       "min_rank": 15747,
       "major_group": "203",
@@ -2480,21 +2496,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 596,
-      "min_rank": 34265,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "南京医科大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 583,
       "min_rank": 47688,
       "major_group": "205",
@@ -2511,14 +2512,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 563,
-      "min_rank": 73880,
-      "major_group": "202",
+      "min_score": 596,
+      "min_rank": 34265,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -3534,6 +3534,32 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 525,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 557,
+      "min_rank": null,
+      "major_group": "104",
+      "note": "只招收英语语种考生",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 627,
       "min_rank": null,
       "major_group": "105",
@@ -3550,19 +3576,6 @@
       "min_score": 615,
       "min_rank": null,
       "major_group": "106",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 603,
-      "min_rank": null,
-      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3599,48 +3612,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 603,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 600,
       "min_rank": null,
       "major_group": "110",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 597,
-      "min_rank": null,
-      "major_group": "112",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 593,
-      "min_rank": null,
-      "major_group": "115",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 585,
-      "min_rank": null,
-      "major_group": "113",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3664,6 +3651,32 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 597,
+      "min_rank": null,
+      "major_group": "112",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 585,
+      "min_rank": null,
+      "major_group": "113",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京医科大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 579,
       "min_rank": null,
       "major_group": "114",
@@ -3677,10 +3690,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 557,
+      "min_score": 593,
       "min_rank": null,
-      "major_group": "104",
-      "note": "只招收英语语种考生",
+      "major_group": "115",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -3693,19 +3706,6 @@
       "min_score": 556,
       "min_rank": null,
       "major_group": "116",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "南京医科大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 525,
-      "min_rank": null,
-      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []

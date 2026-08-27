@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 64,
+  "count": 66,
   "records": [
     {
       "school_name": "青岛电影学院",
@@ -24,6 +24,22 @@
       "school_name": "青岛电影学院",
       "year": 2024,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 429,
+      "min_rank": 94406,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "青岛电影学院",
+      "year": 2024,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 477,
@@ -33,6 +49,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "青岛电影学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 443,
+      "min_rank": 252060,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {

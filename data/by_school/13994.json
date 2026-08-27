@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 425,
+  "count": 428,
   "records": [
     {
       "school_name": "南京审计大学金审学院",
@@ -74,6 +74,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "南京审计大学金审学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 485,
+      "min_rank": 174362,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1794,9 +1810,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 483,
-      "min_rank": 195591,
-      "major_group": "210",
+      "min_score": 480,
+      "min_rank": 201450,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1809,9 +1825,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 480,
-      "min_rank": 201450,
-      "major_group": "208",
+      "min_score": 483,
+      "min_rank": 195591,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3751,10 +3767,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 480,
-      "min_rank": 215777,
-      "major_group": "205",
-      "note": null,
+      "min_score": 434,
+      "min_rank": 291035,
+      "major_group": "204",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3766,10 +3782,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 468,
-      "min_rank": 237148,
-      "major_group": "207",
-      "note": "中外合作办学",
+      "min_score": 480,
+      "min_rank": 215777,
+      "major_group": "205",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3796,9 +3812,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 434,
-      "min_rank": 291035,
-      "major_group": "204",
+      "min_score": 468,
+      "min_rank": 237148,
+      "major_group": "207",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -4638,6 +4654,32 @@
       "min_rank": null,
       "major_group": "105",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京审计大学金审学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "南京审计大学金审学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "206",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },

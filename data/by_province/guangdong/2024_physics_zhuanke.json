@@ -5,7 +5,7 @@
   "batch": "专科批",
   "level": "zhuanke",
   "level_name": "专科",
-  "count": 1030,
+  "count": 1051,
   "records": [
     {
       "school_code": "10624",
@@ -69,7 +69,7 @@
       "school_name": "广东轻工职业技术大学",
       "school_province": "广东",
       "min_score": 488,
-      "min_rank": null,
+      "min_rank": 169010,
       "major_group": "501",
       "tags": [],
       "note": "协同培养",
@@ -90,6 +90,21 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_code": "11113",
+      "school_name": "深圳职业技术大学",
+      "school_province": "广东",
+      "min_score": 487,
+      "min_rank": 170085,
+      "major_group": "535",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -139,7 +154,7 @@
       "school_name": "深圳职业技术大学",
       "school_province": "广东",
       "min_score": 485,
-      "min_rank": null,
+      "min_rank": 174421,
       "major_group": "532",
       "tags": [],
       "note": null,
@@ -266,7 +281,7 @@
       "school_name": "深圳信息职业技术学院",
       "school_province": "广东",
       "min_score": 481,
-      "min_rank": null,
+      "min_rank": 182211,
       "major_group": "528",
       "tags": [],
       "note": null,
@@ -450,7 +465,7 @@
       "school_name": "广东司法警官职业学院",
       "school_province": "广东",
       "min_score": 476,
-      "min_rank": null,
+      "min_rank": 191583,
       "major_group": "505",
       "tags": [],
       "note": "协同培养",
@@ -663,7 +678,7 @@
       "school_name": "汉江师范学院",
       "school_province": "湖北",
       "min_score": 470,
-      "min_rank": null,
+      "min_rank": 202692,
       "major_group": "503",
       "tags": [],
       "note": null,
@@ -857,11 +872,26 @@
       ]
     },
     {
+      "school_code": "12322",
+      "school_name": "广东农工商职业技术学院",
+      "school_province": "广东",
+      "min_score": 465,
+      "min_rank": 211648,
+      "major_group": "527",
+      "tags": [],
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "13709",
       "school_name": "广州工程技术职业学院",
       "school_province": "广东",
       "min_score": 465,
-      "min_rank": null,
+      "min_rank": 211095,
       "major_group": "511",
       "tags": [],
       "note": "协同培养",
@@ -1116,7 +1146,7 @@
       "school_name": "上海科学技术职业学院",
       "school_province": "上海",
       "min_score": 458,
-      "min_rank": null,
+      "min_rank": 224489,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -1187,7 +1217,7 @@
       "school_name": "广东松山职业技术学院",
       "school_province": "广东",
       "min_score": 457,
-      "min_rank": null,
+      "min_rank": 226360,
       "major_group": "526",
       "tags": [],
       "note": "协同培养",
@@ -1230,7 +1260,7 @@
       "school_name": "赣南卫生健康职业学院",
       "school_province": "江西",
       "min_score": 457,
-      "min_rank": null,
+      "min_rank": 225918,
       "major_group": "506",
       "tags": [],
       "note": null,
@@ -1330,7 +1360,7 @@
       "school_name": "邢台医学院",
       "school_province": "河北",
       "min_score": 456,
-      "min_rank": null,
+      "min_rank": 227110,
       "major_group": "503",
       "tags": [],
       "note": null,
@@ -1446,7 +1476,7 @@
       "school_name": "广州工程技术职业学院",
       "school_province": "广东",
       "min_score": 453,
-      "min_rank": null,
+      "min_rank": 233921,
       "major_group": "514",
       "tags": [],
       "note": "协同培养",
@@ -1601,7 +1631,7 @@
       "school_name": "安徽医学高等专科学校",
       "school_province": "安徽",
       "min_score": 450,
-      "min_rank": null,
+      "min_rank": 238215,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -2694,7 +2724,7 @@
       "school_name": "广东轻工职业技术大学",
       "school_province": "广东",
       "min_score": 431,
-      "min_rank": null,
+      "min_rank": 272337,
       "major_group": "504",
       "tags": [],
       "note": null,
@@ -3200,7 +3230,7 @@
       "school_name": "珠海城市职业技术学院",
       "school_province": "广东",
       "min_score": 428,
-      "min_rank": null,
+      "min_rank": 276156,
       "major_group": "526",
       "tags": [],
       "note": "协同培养",
@@ -3272,7 +3302,7 @@
       "school_name": "广东科贸职业学院",
       "school_province": "广东",
       "min_score": 427,
-      "min_rank": null,
+      "min_rank": 277876,
       "major_group": "504",
       "tags": [],
       "note": "协同培养",
@@ -3403,6 +3433,21 @@
       "major_group": "514",
       "tags": [],
       "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_code": "12572",
+      "school_name": "广东科学技术职业学院",
+      "school_province": "广东",
+      "min_score": 426,
+      "min_rank": 279132,
+      "major_group": "512",
+      "tags": [],
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -3598,7 +3643,7 @@
       "school_name": "惠州卫生职业技术学院",
       "school_province": "广东",
       "min_score": 425,
-      "min_rank": null,
+      "min_rank": 281243,
       "major_group": "508",
       "tags": [],
       "note": "协同培养",
@@ -3684,7 +3729,7 @@
       "school_name": "北京中医药大学东方学院",
       "school_province": "河北",
       "min_score": 424,
-      "min_rank": null,
+      "min_rank": 282834,
       "major_group": "503",
       "tags": [
         "民办"
@@ -4250,6 +4295,21 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_code": "12962",
+      "school_name": "广东省外语艺术职业学院",
+      "school_province": "广东",
+      "min_score": 419,
+      "min_rank": 291824,
+      "major_group": "532",
+      "tags": [],
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -4869,6 +4929,21 @@
       ]
     },
     {
+      "school_code": "10833",
+      "school_name": "广东轻工职业技术大学",
+      "school_province": "广东",
+      "min_score": 415,
+      "min_rank": 297877,
+      "major_group": "507",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "12040",
       "school_name": "广州民航职业技术学院",
       "school_province": "广东",
@@ -5002,7 +5077,7 @@
       "school_name": "广东工程职业技术学院",
       "school_province": "广东",
       "min_score": 413,
-      "min_rank": null,
+      "min_rank": 299967,
       "major_group": "508",
       "tags": [],
       "note": "协同培养",
@@ -5031,7 +5106,7 @@
       "school_name": "中山职业技术学院",
       "school_province": "广东",
       "min_score": 412,
-      "min_rank": null,
+      "min_rank": 301168,
       "major_group": "508",
       "tags": [],
       "note": null,
@@ -5134,6 +5209,21 @@
       "min_score": 412,
       "min_rank": 301927,
       "major_group": "503",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_code": "14358",
+      "school_name": "长沙卫生职业学院",
+      "school_province": "湖南",
+      "min_score": 412,
+      "min_rank": 302298,
+      "major_group": "504",
       "tags": [],
       "note": null,
       "origin": "cleaned",
@@ -5449,7 +5539,7 @@
       "school_name": "上海城建职业学院",
       "school_province": "上海",
       "min_score": 409,
-      "min_rank": null,
+      "min_rank": 306309,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -5691,7 +5781,7 @@
       "school_name": "厦门城市职业学院",
       "school_province": "福建",
       "min_score": 407,
-      "min_rank": null,
+      "min_rank": 309222,
       "major_group": "503",
       "tags": [],
       "note": null,
@@ -5798,6 +5888,21 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_code": "13711",
+      "school_name": "江门职业技术学院",
+      "school_province": "广东",
+      "min_score": 407,
+      "min_rank": 309485,
+      "major_group": "510",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -5932,7 +6037,7 @@
       "school_name": "广东邮电职业技术学院",
       "school_province": "广东",
       "min_score": 405,
-      "min_rank": null,
+      "min_rank": 311720,
       "major_group": "501",
       "tags": [],
       "note": null,
@@ -6045,7 +6150,7 @@
       "school_name": "广东建设职业技术学院",
       "school_province": "广东",
       "min_score": 404,
-      "min_rank": null,
+      "min_rank": 313796,
       "major_group": "501",
       "tags": [],
       "note": null,
@@ -6760,7 +6865,7 @@
       "school_name": "广东农工商职业技术学院",
       "school_province": "广东",
       "min_score": 397,
-      "min_rank": null,
+      "min_rank": 322946,
       "major_group": "521",
       "tags": [],
       "note": null,
@@ -6816,7 +6921,7 @@
       "school_name": "哈尔滨职业技术大学",
       "school_province": "黑龙江",
       "min_score": 396,
-      "min_rank": null,
+      "min_rank": 324862,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -6961,7 +7066,7 @@
       "school_name": "广东体育职业技术学院",
       "school_province": "广东",
       "min_score": 395,
-      "min_rank": null,
+      "min_rank": 325207,
       "major_group": "506",
       "tags": [],
       "note": null,
@@ -7071,6 +7176,23 @@
       ]
     },
     {
+      "school_code": "12713",
+      "school_name": "西安外事学院",
+      "school_province": "陕西",
+      "min_score": 395,
+      "min_rank": 325748,
+      "major_group": "503",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "13710",
       "school_name": "中山火炬职业技术学院",
       "school_province": "广东",
@@ -7169,11 +7291,26 @@
       ]
     },
     {
+      "school_code": "12953",
+      "school_name": "广东邮电职业技术学院",
+      "school_province": "广东",
+      "min_score": 393,
+      "min_rank": 328279,
+      "major_group": "504",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "13104",
       "school_name": "江苏食品药品职业技术学院",
       "school_province": "江苏",
       "min_score": 393,
-      "min_rank": null,
+      "min_rank": 328082,
       "major_group": "503",
       "tags": [],
       "note": null,
@@ -7260,7 +7397,7 @@
       "school_name": "惠州工程职业学院",
       "school_province": "广东",
       "min_score": 392,
-      "min_rank": null,
+      "min_rank": 329352,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -7317,7 +7454,7 @@
       "school_name": "重庆工商职业学院",
       "school_province": "重庆",
       "min_score": 392,
-      "min_rank": null,
+      "min_rank": 329320,
       "major_group": "505",
       "tags": [],
       "note": null,
@@ -7499,7 +7636,7 @@
       "school_name": "广东岭南职业技术学院",
       "school_province": "广东",
       "min_score": 389,
-      "min_rank": null,
+      "min_rank": 333422,
       "major_group": "509",
       "tags": [
         "民办"
@@ -7546,6 +7683,21 @@
       "min_score": 389,
       "min_rank": 333846,
       "major_group": "528",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_code": "14509",
+      "school_name": "广东生态工程职业学院",
+      "school_province": "广东",
+      "min_score": 388,
+      "min_rank": 334969,
+      "major_group": "510",
       "tags": [],
       "note": null,
       "origin": "cleaned",
@@ -7774,7 +7926,7 @@
       "school_name": "海南卫生健康职业学院",
       "school_province": "海南",
       "min_score": 387,
-      "min_rank": null,
+      "min_rank": 336079,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -7838,6 +7990,23 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_code": "12749",
+      "school_name": "广东岭南职业技术学院",
+      "school_province": "广东",
+      "min_score": 386,
+      "min_rank": 337320,
+      "major_group": "512",
+      "tags": [
+        "民办"
+      ],
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -8528,7 +8697,7 @@
       "school_name": "江苏农牧科技职业学院",
       "school_province": "江苏",
       "min_score": 381,
-      "min_rank": null,
+      "min_rank": 343198,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -8543,7 +8712,7 @@
       "school_name": "江西应用工程职业学院",
       "school_province": "江西",
       "min_score": 381,
-      "min_rank": null,
+      "min_rank": 343698,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -8586,7 +8755,7 @@
       "school_name": "阳江职业技术学院",
       "school_province": "广东",
       "min_score": 381,
-      "min_rank": null,
+      "min_rank": 343105,
       "major_group": "520",
       "tags": [],
       "note": null,
@@ -8713,7 +8882,7 @@
       "school_name": "广东农工商职业技术学院",
       "school_province": "广东",
       "min_score": 379,
-      "min_rank": null,
+      "min_rank": 345345,
       "major_group": "524",
       "tags": [],
       "note": "联合培养",
@@ -8800,7 +8969,7 @@
       "school_name": "黑龙江职业学院",
       "school_province": "黑龙江",
       "min_score": 379,
-      "min_rank": null,
+      "min_rank": 345456,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -8871,7 +9040,7 @@
       "school_name": "广东财贸职业学院",
       "school_province": "广东",
       "min_score": 378,
-      "min_rank": null,
+      "min_rank": 346998,
       "major_group": "507",
       "tags": [],
       "note": null,
@@ -8981,6 +9150,23 @@
       ]
     },
     {
+      "school_code": "12820",
+      "school_name": "重庆建筑科技职业学院",
+      "school_province": "重庆",
+      "min_score": 378,
+      "min_rank": 346945,
+      "major_group": "502",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "14816",
       "school_name": "长沙轨道交通职业学院",
       "school_province": "湖南",
@@ -9001,7 +9187,7 @@
       "school_name": "南通科技职业学院",
       "school_province": "江苏",
       "min_score": 377,
-      "min_rank": null,
+      "min_rank": 348178,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -9300,7 +9486,7 @@
       "school_name": "湖北轻工职业技术学院",
       "school_province": "湖北",
       "min_score": 375,
-      "min_rank": null,
+      "min_rank": 349414,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -9314,7 +9500,7 @@
       "school_name": "湘南幼儿师范高等专科学校",
       "school_province": "湖南",
       "min_score": 375,
-      "min_rank": null,
+      "min_rank": 349487,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -9585,7 +9771,7 @@
       "school_name": "云南经济管理学院",
       "school_province": "云南",
       "min_score": 372,
-      "min_rank": null,
+      "min_rank": 353703,
       "major_group": "504",
       "tags": [
         "民办"
@@ -9955,7 +10141,7 @@
       "school_name": "宿迁职业技术学院",
       "school_province": "江苏",
       "min_score": 370,
-      "min_rank": null,
+      "min_rank": 355510,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -9984,7 +10170,7 @@
       "school_name": "广东水利电力职业技术学院",
       "school_province": "广东",
       "min_score": 370,
-      "min_rank": null,
+      "min_rank": 355263,
       "major_group": "516",
       "tags": [],
       "note": "校企联合培养",
@@ -9999,7 +10185,7 @@
       "school_name": "广东生态工程职业学院",
       "school_province": "广东",
       "min_score": 370,
-      "min_rank": null,
+      "min_rank": 354896,
       "major_group": "507",
       "tags": [],
       "note": null,
@@ -10453,7 +10639,7 @@
       "school_name": "湖南三一工业职业技术学院",
       "school_province": "湖南",
       "min_score": 367,
-      "min_rank": null,
+      "min_rank": 358594,
       "major_group": "502",
       "tags": [
         "民办"
@@ -10583,6 +10769,23 @@
       ]
     },
     {
+      "school_code": "14732",
+      "school_name": "泸州医疗器械职业学院",
+      "school_province": "四川",
+      "min_score": 366,
+      "min_rank": 359626,
+      "major_group": "504",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "13014",
       "school_name": "青岛港湾职业技术学院",
       "school_province": "山东",
@@ -10659,7 +10862,7 @@
       "school_name": "广州城建职业学院",
       "school_province": "广东",
       "min_score": 365,
-      "min_rank": null,
+      "min_rank": 360374,
       "major_group": "503",
       "tags": [
         "民办"
@@ -10691,13 +10894,28 @@
       "school_name": "江西工业工程职业技术学院",
       "school_province": "江西",
       "min_score": 365,
-      "min_rank": null,
+      "min_rank": 360887,
       "major_group": "502",
       "tags": [],
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_code": "11999",
+      "school_name": "海南职业技术学院",
+      "school_province": "海南",
+      "min_score": 365,
+      "min_rank": 360253,
+      "major_group": "503",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -10734,7 +10952,7 @@
       "school_name": "长春健康职业学院",
       "school_province": "吉林",
       "min_score": 365,
-      "min_rank": null,
+      "min_rank": 361032,
       "major_group": "502",
       "tags": [
         "民办"
@@ -10743,6 +10961,21 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_code": "13915",
+      "school_name": "乌海职业技术学院",
+      "school_province": "内蒙古",
+      "min_score": 364,
+      "min_rank": 361542,
+      "major_group": "502",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -10821,7 +11054,7 @@
       "school_name": "福州英华职业学院",
       "school_province": "福建",
       "min_score": 364,
-      "min_rank": null,
+      "min_rank": 361921,
       "major_group": "503",
       "tags": [
         "民办"
@@ -10967,6 +11200,21 @@
       ]
     },
     {
+      "school_code": "14085",
+      "school_name": "西藏职业技术学院",
+      "school_province": "西藏",
+      "min_score": 363,
+      "min_rank": 363304,
+      "major_group": "504",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "14473",
       "school_name": "辽宁轻工职业学院",
       "school_province": "辽宁",
@@ -10985,7 +11233,7 @@
       "school_name": "黑龙江旅游职业技术学院",
       "school_province": "黑龙江",
       "min_score": 363,
-      "min_rank": null,
+      "min_rank": 363014,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -11146,6 +11394,21 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_code": "13138",
+      "school_name": "广西建设职业技术学院",
+      "school_province": "广西",
+      "min_score": 361,
+      "min_rank": 365282,
+      "major_group": "502",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -11409,7 +11672,7 @@
       "school_name": "荆州理工职业学院",
       "school_province": "湖北",
       "min_score": 360,
-      "min_rank": null,
+      "min_rank": 365438,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -11470,7 +11733,7 @@
       "school_name": "广东工商职业技术大学",
       "school_province": "广东",
       "min_score": 359,
-      "min_rank": null,
+      "min_rank": 367322,
       "major_group": "512",
       "tags": [
         "民办"
@@ -11820,7 +12083,7 @@
       "school_name": "怀化职业技术学院",
       "school_province": "湖南",
       "min_score": 356,
-      "min_rank": null,
+      "min_rank": 370270,
       "major_group": "502",
       "tags": [],
       "note": null,
@@ -11921,6 +12184,21 @@
       ]
     },
     {
+      "school_code": "14611",
+      "school_name": "广西安全工程职业技术学院",
+      "school_province": "广西",
+      "min_score": 355,
+      "min_rank": 370559,
+      "major_group": "503",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "14335",
       "school_name": "廊坊卫生职业学院",
       "school_province": "河北",
@@ -11986,7 +12264,7 @@
       "school_name": "绵阳飞行职业学院",
       "school_province": "四川",
       "min_score": 355,
-      "min_rank": null,
+      "min_rank": 371020,
       "major_group": "502",
       "tags": [
         "民办"
@@ -12537,7 +12815,7 @@
       "school_name": "广州华商职业学院",
       "school_province": "广东",
       "min_score": 348,
-      "min_rank": null,
+      "min_rank": 377751,
       "major_group": "506",
       "tags": [
         "民办"
@@ -12719,6 +12997,23 @@
       ]
     },
     {
+      "school_code": "14232",
+      "school_name": "泉州轻工职业学院",
+      "school_province": "福建",
+      "min_score": 345,
+      "min_rank": 379664,
+      "major_group": "502",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "13256",
       "school_name": "湖北师范大学文理学院",
       "school_province": "湖北",
@@ -12801,7 +13096,7 @@
       "school_name": "恩施职业技术学院",
       "school_province": "湖北",
       "min_score": 343,
-      "min_rank": null,
+      "min_rank": 381783,
       "major_group": "504",
       "tags": [],
       "note": null,
@@ -12825,6 +13120,23 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_code": "13979",
+      "school_name": "厦门兴才职业技术学院",
+      "school_province": "福建",
+      "min_score": 342,
+      "min_rank": 382292,
+      "major_group": "502",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -12865,7 +13177,7 @@
       "school_name": "合肥幼儿师范高等专科学校",
       "school_province": "安徽",
       "min_score": 341,
-      "min_rank": null,
+      "min_rank": 383636,
       "major_group": "503",
       "tags": [],
       "note": null,
@@ -13144,7 +13456,7 @@
       "school_name": "大庆医学高等专科学校（原肇庆医学高等专科学校）",
       "school_province": "黑龙江",
       "min_score": 338,
-      "min_rank": null,
+      "min_rank": 385699,
       "major_group": "503",
       "tags": [],
       "note": null,
@@ -13256,7 +13568,7 @@
       "school_name": "泉州海洋职业学院",
       "school_province": "福建",
       "min_score": 337,
-      "min_rank": null,
+      "min_rank": 387093,
       "major_group": "502",
       "tags": [
         "民办"
@@ -13922,6 +14234,23 @@
       ]
     },
     {
+      "school_code": "13737",
+      "school_name": "西安海棠职业学院",
+      "school_province": "陕西",
+      "min_score": 320,
+      "min_rank": 400831,
+      "major_group": "502",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
       "school_code": "12586",
       "school_name": "上海思博职业技术学院",
       "school_province": "上海",
@@ -14023,7 +14352,7 @@
       "school_name": "遂宁职业学院",
       "school_province": "四川",
       "min_score": 317,
-      "min_rank": null,
+      "min_rank": 402326,
       "major_group": "502",
       "tags": [
         "民办"
@@ -14195,7 +14524,7 @@
       "school_name": "广东亚视演艺职业学院",
       "school_province": "广东",
       "min_score": 310,
-      "min_rank": null,
+      "min_rank": 407397,
       "major_group": "502",
       "tags": [
         "民办"
@@ -14244,7 +14573,7 @@
       "school_name": "湖南外国语职业学院",
       "school_province": "湖南",
       "min_score": 307,
-      "min_rank": null,
+      "min_rank": 409434,
       "major_group": "502",
       "tags": [
         "民办"
@@ -14356,7 +14685,7 @@
       "school_name": "云南经贸外事职业学院",
       "school_province": "云南",
       "min_score": 302,
-      "min_rank": null,
+      "min_rank": 413011,
       "major_group": "502",
       "tags": [
         "民办"
@@ -14404,7 +14733,7 @@
       "school_name": "海南工商职业学院",
       "school_province": "海南",
       "min_score": 299,
-      "min_rank": null,
+      "min_rank": 414318,
       "major_group": "502",
       "tags": [
         "民办"

@@ -3,7 +3,7 @@
   "school_name": "兰州财经大学",
   "school_province": "甘肃",
   "tags": [],
-  "count": 566,
+  "count": 568,
   "records": [
     {
       "school_name": "兰州财经大学",
@@ -138,26 +138,25 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 44922,
-      "major_group": "205",
-      "note": "联合培养",
+      "min_score": 497,
+      "min_rank": 40989,
+      "major_group": "202",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
       "school_name": "兰州财经大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 515,
-      "min_rank": null,
-      "major_group": "204",
-      "note": null,
+      "min_score": 491,
+      "min_rank": 44922,
+      "major_group": "205",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -177,6 +176,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 515,
+      "min_rank": 122191,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1110,19 +1125,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 496,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "兰州财经大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 491,
       "min_rank": null,
       "major_group": "103",
@@ -1136,9 +1138,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
+      "min_score": 496,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1152,6 +1154,19 @@
       "min_score": 460,
       "min_rank": null,
       "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": null,
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2683,21 +2698,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 529,
-      "min_rank": 36594,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "兰州财经大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 523,
       "min_rank": 40616,
       "major_group": "206",
@@ -2706,6 +2706,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 529,
+      "min_rank": 36594,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -2744,10 +2759,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 517,
-      "min_rank": 134842,
-      "major_group": "210",
-      "note": null,
+      "min_score": 498,
+      "min_rank": 169105,
+      "major_group": "208",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2774,10 +2789,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 169105,
-      "major_group": "208",
-      "note": "联合培养",
+      "min_score": 517,
+      "min_rank": 134842,
+      "major_group": "210",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3892,35 +3907,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "兰州财经大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 484,
-      "min_rank": null,
-      "major_group": "106",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "兰州财经大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 471,
       "min_rank": null,
       "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": null,
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3935,6 +3937,19 @@
       "min_rank": null,
       "major_group": "105",
       "note": "要求英语语种",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 484,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -5329,9 +5344,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 519,
-      "min_rank": 39344,
-      "major_group": "203",
+      "min_score": 513,
+      "min_rank": 43736,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5359,25 +5374,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 43736,
-      "major_group": "201",
+      "min_score": 519,
+      "min_rank": 39344,
+      "major_group": "203",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "兰州财经大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 512,
-      "min_rank": 45091,
-      "major_group": "209",
-      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5402,26 +5402,11 @@
       "school_name": "兰州财经大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 151625,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "兰州财经大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 184087,
-      "major_group": "207",
+      "min_score": 512,
+      "min_rank": 45091,
+      "major_group": "209",
       "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
@@ -5449,9 +5434,39 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 151625,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 484,
-      "min_rank": null,
+      "min_rank": 208549,
       "major_group": "206",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 184087,
+      "major_group": "207",
       "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
@@ -6517,19 +6532,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 481,
-      "min_rank": null,
-      "major_group": "205",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "兰州财经大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 478,
       "min_rank": null,
       "major_group": "204",
@@ -6541,12 +6543,12 @@
       "school_name": "兰州财经大学",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 493,
+      "min_score": 481,
       "min_rank": null,
-      "major_group": "110",
-      "note": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -6559,6 +6561,32 @@
       "min_score": 491,
       "min_rank": null,
       "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 454,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "兰州财经大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "108",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6582,9 +6610,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 454,
+      "min_score": 493,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []

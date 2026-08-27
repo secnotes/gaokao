@@ -3,7 +3,7 @@
   "school_name": "常德职业技术学院",
   "school_province": "湖南",
   "tags": [],
-  "count": 157,
+  "count": 173,
   "records": [
     {
       "school_name": "常德职业技术学院",
@@ -65,14 +65,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 403,
-      "min_rank": 314515,
-      "major_group": "504",
+      "min_score": 360,
+      "min_rank": 365950,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -81,13 +80,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 360,
-      "min_rank": 365950,
-      "major_group": "503",
+      "min_score": 403,
+      "min_rank": 314515,
+      "major_group": "504",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -306,9 +306,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 415,
+      "min_score": 406,
       "min_rank": null,
-      "major_group": "003",
+      "major_group": "002",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -319,9 +319,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 406,
+      "min_score": 415,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "003",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -982,6 +982,21 @@
       "school_name": "常德职业技术学院",
       "year": 2025,
       "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 415,
+      "min_rank": 144347,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2025,
+      "province": "广东",
       "category": "物理类",
       "batch": "专科批",
       "min_score": 367,
@@ -1146,9 +1161,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 363,
+      "min_score": 352,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1159,9 +1174,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 352,
+      "min_score": 363,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1845,6 +1860,67 @@
     {
       "school_name": "常德职业技术学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 439,
+      "min_rank": 115598,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 398,
+      "min_rank": 160435,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 348,
+      "min_rank": 379787,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 365,
+      "min_rank": 367477,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
@@ -1918,6 +1994,149 @@
       "major_group": "506",
       "note": "无人机应用技术",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 375,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 378,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 307,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 350,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 316,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 402,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 412,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 405,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 400,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 390,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "常德职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 389,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     },
     {

@@ -3,7 +3,7 @@
   "school_name": "上海应用技术大学",
   "school_province": "上海",
   "tags": [],
-  "count": 490,
+  "count": 491,
   "records": [
     {
       "school_name": "上海应用技术大学",
@@ -199,14 +199,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 563,
-      "min_rank": 54837,
-      "major_group": "203",
+      "min_score": 559,
+      "min_rank": 59546,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -215,13 +214,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 559,
-      "min_rank": 59546,
-      "major_group": "201",
+      "min_score": 563,
+      "min_rank": 54837,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1025,9 +1025,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 530,
+      "min_score": 525,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1038,9 +1038,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 525,
+      "min_score": 530,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1064,9 +1064,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 551,
+      "min_score": 534,
       "min_rank": null,
-      "major_group": "110",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1090,6 +1090,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 531,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "上海应用技术大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 537,
       "min_rank": null,
       "major_group": "107",
@@ -1103,22 +1116,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 534,
+      "min_score": 551,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "上海应用技术大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 531,
-      "min_rank": null,
-      "major_group": "106",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2543,6 +2543,21 @@
     {
       "school_name": "上海应用技术大学",
       "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 566,
+      "min_rank": 59410,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海应用技术大学",
+      "year": 2025,
       "province": "广西",
       "category": "历史类",
       "batch": "本科普通批",
@@ -3379,9 +3394,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 561,
+      "min_score": 528,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3418,9 +3433,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 528,
+      "min_score": 561,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4685,9 +4700,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 582,
-      "min_rank": 48748,
-      "major_group": "203",
+      "min_score": 574,
+      "min_rank": 58814,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4700,9 +4715,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 574,
-      "min_rank": 58814,
-      "major_group": "201",
+      "min_score": 582,
+      "min_rank": 48748,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5469,19 +5484,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 568,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "上海应用技术大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 567,
       "min_rank": null,
       "major_group": "102",
@@ -5498,6 +5500,19 @@
       "min_score": 542,
       "min_rank": null,
       "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "上海应用技术大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 568,
+      "min_rank": null,
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []

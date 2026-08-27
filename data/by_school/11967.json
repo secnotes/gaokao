@@ -3,7 +3,7 @@
   "school_name": "焦作师范高等专科学校",
   "school_province": "河南",
   "tags": [],
-  "count": 4,
+  "count": 5,
   "records": [
     {
       "school_name": "焦作师范高等专科学校",
@@ -61,6 +61,21 @@
       "note": null,
       "origin": "html",
       "fixes": []
+    },
+    {
+      "school_name": "焦作师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 419,
+      "min_rank": 137512,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 485,
+  "count": 492,
   "records": [
     {
       "school_name": "北京中医药大学东方学院",
@@ -231,21 +231,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 492,
-      "min_rank": 162306,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "北京中医药大学东方学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 491,
       "min_rank": 163124,
       "major_group": "203",
@@ -260,15 +245,14 @@
       "year": 2024,
       "province": "广东",
       "category": "物理类",
-      "batch": "专科批",
-      "min_score": 424,
-      "min_rank": null,
-      "major_group": "503",
+      "batch": "本科批",
+      "min_score": 492,
+      "min_rank": 162306,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -284,6 +268,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 424,
+      "min_rank": 282834,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1098,19 +1098,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 477,
-      "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "北京中医药大学东方学院",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 469,
       "min_rank": null,
       "major_group": "101",
@@ -1122,11 +1109,11 @@
       "school_name": "北京中医药大学东方学院",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 479,
+      "min_score": 477,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1140,6 +1127,19 @@
       "min_score": 445,
       "min_rank": null,
       "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 479,
+      "min_rank": null,
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1173,6 +1173,19 @@
       "fixes": [
         "note"
       ]
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 387,
+      "min_rank": null,
+      "major_group": "007",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_name": "北京中医药大学东方学院",
@@ -2458,6 +2471,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 53043,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 536,
       "min_rank": 31929,
       "major_group": "209",
@@ -2487,10 +2515,10 @@
       "year": 2025,
       "province": "广东",
       "category": "历史类",
-      "batch": "本科批",
-      "min_score": 506,
-      "min_rank": 53043,
-      "major_group": "208",
+      "batch": "专科批",
+      "min_score": 444,
+      "min_rank": 112529,
+      "major_group": "504",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2501,11 +2529,11 @@
       "school_name": "北京中医药大学东方学院",
       "year": 2025,
       "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 444,
-      "min_rank": 112529,
-      "major_group": "504",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 174699,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2533,9 +2561,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 174699,
-      "major_group": "211",
+      "min_score": 487,
+      "min_rank": 188509,
+      "major_group": "213",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3463,9 +3491,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 483,
+      "min_score": 476,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3476,9 +3504,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 476,
+      "min_score": 483,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3502,9 +3530,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 458,
+      "min_score": 436,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3515,9 +3543,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 436,
+      "min_score": 458,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4843,6 +4871,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 60473,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 528,
       "min_rank": 33241,
       "major_group": "202",
@@ -4859,7 +4902,7 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 508,
-      "min_rank": null,
+      "min_rank": 48122,
       "major_group": "203",
       "note": null,
       "origin": "cleaned",
@@ -4872,10 +4915,25 @@
       "year": 2026,
       "province": "广东",
       "category": "历史类",
+      "batch": "专科批",
+      "min_score": 444,
+      "min_rank": 110315,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 60473,
-      "major_group": "201",
+      "min_score": 480,
+      "min_rank": 216587,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4932,14 +4990,30 @@
       "year": 2026,
       "province": "广东",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 480,
-      "min_rank": 216587,
-      "major_group": "204",
+      "batch": "专科批",
+      "min_score": 338,
+      "min_rank": 386722,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 387,
+      "min_rank": 347133,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -5754,9 +5828,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 449,
+      "min_score": 427,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5767,9 +5841,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 427,
+      "min_score": 449,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5803,6 +5877,19 @@
       "fixes": [
         "note"
       ]
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 436,
+      "min_rank": null,
+      "major_group": "008",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_name": "北京中医药大学东方学院",
@@ -5848,6 +5935,19 @@
       "fixes": [
         "note"
       ]
+    },
+    {
+      "school_name": "北京中医药大学东方学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 414,
+      "min_rank": null,
+      "major_group": "018",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_name": "北京中医药大学东方学院",

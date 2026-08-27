@@ -166,9 +166,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 535,
-      "min_rank": 90849,
-      "major_group": "205",
+      "min_score": 488,
+      "min_rank": 168335,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -181,9 +181,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 488,
-      "min_rank": 168335,
-      "major_group": "204",
+      "min_score": 535,
+      "min_rank": 90849,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -820,9 +820,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 479,
+      "min_score": 454,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -833,9 +833,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 454,
+      "min_score": 479,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1907,21 +1907,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 525,
-      "min_rank": 120588,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "天津医科大学临床医学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 506,
       "min_rank": 153805,
       "major_group": "206",
@@ -1940,6 +1925,21 @@
       "min_score": 481,
       "min_rank": 199820,
       "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津医科大学临床医学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 525,
+      "min_rank": 120588,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2648,22 +2648,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 480,
+      "min_score": 433,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "天津医科大学临床医学院",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 471,
-      "min_rank": null,
-      "major_group": "103",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2687,9 +2674,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 433,
+      "min_score": 471,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "天津医科大学临床医学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 480,
+      "min_rank": null,
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3635,14 +3635,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 175768,
-      "major_group": "204",
+      "min_score": 472,
+      "min_rank": 230221,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -3666,13 +3665,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 472,
-      "min_rank": 230221,
-      "major_group": "202",
+      "min_score": 503,
+      "min_rank": 175768,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -4255,9 +4255,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 479,
+      "min_score": 447,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4268,9 +4268,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 447,
+      "min_score": 435,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4294,9 +4294,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 435,
+      "min_score": 479,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []

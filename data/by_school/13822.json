@@ -3,7 +3,7 @@
   "school_name": "河北女子职业技术学院",
   "school_province": "河北",
   "tags": [],
-  "count": 81,
+  "count": 83,
   "records": [
     {
       "school_name": "河北女子职业技术学院",
@@ -1065,6 +1065,36 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "河北女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 392,
+      "min_rank": 167294,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河北女子职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 318,
+      "min_rank": 398338,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

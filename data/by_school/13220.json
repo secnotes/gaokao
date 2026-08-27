@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 442,
+  "count": 450,
   "records": [
     {
       "school_name": "沈阳城市学院",
@@ -71,13 +71,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 475,
-      "min_rank": 192627,
-      "major_group": "203",
+      "min_score": 458,
+      "min_rank": 224788,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -86,14 +87,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 458,
-      "min_rank": null,
-      "major_group": "202",
+      "min_score": 475,
+      "min_rank": 192627,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -763,11 +763,37 @@
       "school_name": "沈阳城市学院",
       "year": 2024,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳城市学院",
+      "year": 2024,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 427,
       "min_rank": null,
       "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳城市学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2252,9 +2278,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 458,
-      "min_rank": 240201,
-      "major_group": "206",
+      "min_score": 442,
+      "min_rank": 266388,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2267,9 +2293,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 442,
-      "min_rank": 266388,
-      "major_group": "205",
+      "min_score": 458,
+      "min_rank": 240201,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2958,6 +2984,45 @@
       "major_group": "003",
       "note": "电影制作",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳城市学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳城市学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳城市学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     },
     {
@@ -4274,9 +4339,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 456,
-      "min_rank": 256754,
-      "major_group": "203",
+      "min_score": 430,
+      "min_rank": 296985,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4289,9 +4354,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 430,
-      "min_rank": 296985,
-      "major_group": "202",
+      "min_score": 456,
+      "min_rank": 256754,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4805,6 +4870,45 @@
       "major_group": "004",
       "note": "智能医学工程",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳城市学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳城市学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "沈阳城市学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     },
     {

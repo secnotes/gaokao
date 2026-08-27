@@ -245,8 +245,8 @@ class Crawler(BaseCrawler):
             if not name or len(name) < 2:
                 continue
             score = to_int(g(r, "投档线"))
-            if score is None:                 # 投档线空 = 线上生源不足, 跳过
-                continue
+            # 投档线为空 = 线上生源不足(缺额, 未投出)。保留记录, min_score=None,
+            # 前端分数列直接显示 "-"(不加备注, 与有分记录视觉一致)。
             mg = g(r, "专业组编号")
             mg_name = g(r, "专业组名称")
             note_mg = (_PAREN.search(mg_name).group(1).strip()

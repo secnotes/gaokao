@@ -3,7 +3,7 @@
   "school_name": "扬州工业职业技术学院",
   "school_province": "江苏",
   "tags": [],
-  "count": 110,
+  "count": 112,
   "records": [
     {
       "school_name": "扬州工业职业技术学院",
@@ -165,6 +165,22 @@
       "note": "商务数据分析与应用",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "扬州工业职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 360,
+      "min_rank": 165308,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "扬州工业职业技术学院",
@@ -1107,6 +1123,21 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "扬州工业职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 396,
+      "min_rank": 337717,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "扬州工业职业技术学院",

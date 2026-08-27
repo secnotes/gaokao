@@ -3,7 +3,7 @@
   "school_name": "南通职业大学",
   "school_province": "江苏",
   "tags": [],
-  "count": 192,
+  "count": 193,
   "records": [
     {
       "school_name": "南通职业大学",
@@ -969,7 +969,7 @@
       "category": "物理类",
       "batch": "专科批",
       "min_score": 432,
-      "min_rank": null,
+      "min_rank": 281370,
       "major_group": "502",
       "note": null,
       "origin": "cleaned",
@@ -2124,6 +2124,22 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "南通职业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 431,
+      "min_rank": 294427,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "南通职业大学",

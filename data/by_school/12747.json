@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 155,
+  "count": 156,
   "records": [
     {
       "school_name": "郑州工业应用技术学院",
@@ -65,6 +65,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "郑州工业应用技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 485,
+      "min_rank": 175456,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -747,9 +763,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 488,
-      "min_rank": 186447,
-      "major_group": "206",
+      "min_score": 481,
+      "min_rank": 199103,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -762,9 +778,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 481,
-      "min_rank": 199103,
-      "major_group": "205",
+      "min_score": 488,
+      "min_rank": 186447,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [

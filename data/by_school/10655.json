@@ -127,14 +127,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 551,
-      "min_rank": 69216,
-      "major_group": "203",
+      "min_score": 519,
+      "min_rank": 116451,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -143,13 +142,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 519,
-      "min_rank": 116451,
-      "major_group": "202",
+      "min_score": 551,
+      "min_rank": 69216,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -496,9 +496,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 535,
+      "min_score": 524,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -509,9 +509,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 524,
+      "min_score": 535,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1105,9 +1105,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 575,
-      "min_rank": 49905,
-      "major_group": "208",
+      "min_score": 531,
+      "min_rank": 110913,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1120,9 +1120,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 531,
-      "min_rank": 110913,
-      "major_group": "207",
+      "min_score": 575,
+      "min_rank": 49905,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1529,9 +1529,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 556,
+      "min_score": 497,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1542,9 +1542,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 497,
+      "min_score": 556,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2147,9 +2147,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 569,
-      "min_rank": 65174,
-      "major_group": "203",
+      "min_score": 539,
+      "min_rank": 110766,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2162,9 +2162,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 539,
-      "min_rank": 110766,
-      "major_group": "202",
+      "min_score": 569,
+      "min_rank": 65174,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2502,9 +2502,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 564,
+      "min_score": 504,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2515,9 +2515,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 504,
+      "min_score": 564,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []

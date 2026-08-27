@@ -864,14 +864,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 482,
-      "min_rank": 197461,
-      "major_group": "204",
+      "min_score": 480,
+      "min_rank": 200492,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -880,13 +879,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 480,
-      "min_rank": 200492,
-      "major_group": "203",
+      "min_score": 482,
+      "min_rank": 197461,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1573,9 +1573,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 479,
-      "min_rank": 217059,
-      "major_group": "202",
+      "min_score": 467,
+      "min_rank": 238703,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1588,9 +1588,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 467,
-      "min_rank": 238703,
-      "major_group": "201",
+      "min_score": 479,
+      "min_rank": 217059,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [

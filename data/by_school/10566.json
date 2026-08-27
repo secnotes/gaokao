@@ -3,7 +3,7 @@
   "school_name": "广东海洋大学",
   "school_province": "广东",
   "tags": [],
-  "count": 662,
+  "count": 666,
   "records": [
     {
       "school_name": "广东海洋大学",
@@ -220,13 +220,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 31100,
-      "major_group": "230",
+      "min_score": 515,
+      "min_rank": 30038,
+      "major_group": "228",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -248,11 +249,11 @@
       "school_name": "广东海洋大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 82948,
-      "major_group": "221",
+      "min_score": 513,
+      "min_rank": 31100,
+      "major_group": "230",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -265,10 +266,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 535,
-      "min_rank": 91438,
-      "major_group": "217",
-      "note": "地方专项",
+      "min_score": 524,
+      "min_rank": 108463,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 136679,
+      "major_group": "203",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -295,6 +311,22 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 514,
+      "min_rank": 123358,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 534,
       "min_rank": 93143,
       "major_group": "207",
@@ -310,9 +342,55 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 533,
-      "min_rank": 94643,
-      "major_group": "222",
+      "min_score": 509,
+      "min_rank": 131573,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 507,
+      "min_rank": 136202,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 139369,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 508,
+      "min_rank": 133868,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -326,8 +404,54 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 525,
-      "min_rank": null,
+      "min_rank": 106726,
       "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 523,
+      "min_rank": 110208,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": 130851,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 529,
+      "min_rank": 99737,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -356,59 +480,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 524,
-      "min_rank": 108463,
-      "major_group": "202",
-      "note": null,
+      "min_score": 535,
+      "min_rank": 91438,
+      "major_group": "217",
+      "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 523,
-      "min_rank": 110208,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 518,
-      "min_rank": 116799,
-      "major_group": "225",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 514,
-      "min_rank": 123358,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -447,51 +525,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 511,
-      "min_rank": 128517,
-      "major_group": "224",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 510,
-      "min_rank": 130851,
-      "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 131573,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 509,
       "min_rank": 131845,
       "major_group": "220",
@@ -507,9 +540,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 508,
-      "min_rank": 133868,
-      "major_group": "211",
+      "min_score": 541,
+      "min_rank": 82948,
+      "major_group": "221",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -522,25 +555,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 507,
-      "min_rank": null,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 506,
-      "min_rank": 136679,
-      "major_group": "203",
+      "min_score": 533,
+      "min_rank": 94643,
+      "major_group": "222",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -553,10 +570,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 139369,
-      "major_group": "210",
+      "min_score": 511,
+      "min_rank": 128517,
+      "major_group": "224",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 518,
+      "min_rank": 116799,
+      "major_group": "225",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1387,9 +1419,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 548,
+      "min_score": 531,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1413,9 +1445,74 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 531,
+      "min_score": 548,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 530,
+      "min_rank": null,
+      "major_group": "110",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 524,
+      "min_rank": null,
+      "major_group": "111",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 526,
+      "min_rank": null,
+      "major_group": "112",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": null,
+      "major_group": "113",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 521,
+      "min_rank": null,
+      "major_group": "114",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1452,71 +1549,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 530,
-      "min_rank": null,
-      "major_group": "110",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 526,
-      "min_rank": null,
-      "major_group": "112",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 524,
-      "min_rank": null,
-      "major_group": "111",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 521,
-      "min_rank": null,
-      "major_group": "114",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 514,
-      "min_rank": null,
-      "major_group": "120",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 512,
       "min_rank": null,
       "major_group": "118",
@@ -1543,9 +1575,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 509,
+      "min_score": 514,
       "min_rank": null,
-      "major_group": "113",
+      "major_group": "120",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3123,54 +3155,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 547,
-      "min_rank": 25798,
-      "major_group": "232",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 546,
-      "min_rank": 26009,
-      "major_group": "233",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 542,
       "min_rank": 28710,
       "major_group": "228",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 28978,
-      "major_group": "231",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3212,11 +3199,56 @@
       "school_name": "广东海洋大学",
       "year": 2025,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 541,
+      "min_rank": 28978,
+      "major_group": "231",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": 25798,
+      "major_group": "232",
+      "note": "地方专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 546,
+      "min_rank": 26009,
+      "major_group": "233",
+      "note": "地方专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 548,
-      "min_rank": 83881,
-      "major_group": "209",
+      "min_score": 516,
+      "min_rank": 136386,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3229,9 +3261,114 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 547,
-      "min_rank": 85706,
-      "major_group": "224",
+      "min_score": 507,
+      "min_rank": 151480,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 140465,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 523,
+      "min_rank": 124513,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 508,
+      "min_rank": 151140,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 512,
+      "min_rank": 142753,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 528,
+      "min_rank": 115975,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 519,
+      "min_rank": 130543,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 548,
+      "min_rank": 83881,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3259,10 +3396,130 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 522,
+      "min_rank": 124972,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 539,
       "min_rank": 97805,
       "major_group": "212",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 141283,
+      "major_group": "213",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 532,
+      "min_rank": 109444,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 524,
+      "min_rank": 122395,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 533,
+      "min_rank": 106455,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 148910,
+      "major_group": "217",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 524,
+      "min_rank": 122266,
+      "major_group": "218",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 136488,
+      "major_group": "219",
+      "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3304,6 +3561,51 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 518,
+      "min_rank": 132131,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 135999,
+      "major_group": "223",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": 85706,
+      "major_group": "224",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 537,
       "min_rank": 100174,
       "major_group": "225",
@@ -3334,249 +3636,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 533,
-      "min_rank": 106455,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 532,
-      "min_rank": 109444,
-      "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 528,
-      "min_rank": 115975,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 524,
-      "min_rank": 122395,
-      "major_group": "215",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 524,
-      "min_rank": 122266,
-      "major_group": "218",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 523,
-      "min_rank": 124513,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 522,
-      "min_rank": 124972,
-      "major_group": "211",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 519,
-      "min_rank": 130543,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 518,
-      "min_rank": 132131,
-      "major_group": "222",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 136386,
-      "major_group": "201",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 136488,
-      "major_group": "219",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 135999,
-      "major_group": "223",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 515,
       "min_rank": 138593,
       "major_group": "227",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 140465,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 512,
-      "min_rank": 142753,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 508,
-      "min_rank": 151140,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 507,
-      "min_rank": 151480,
-      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4329,6 +4391,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 538,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 557,
       "min_rank": null,
       "major_group": "108",
@@ -4340,11 +4415,24 @@
       "school_name": "广东海洋大学",
       "year": 2025,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 538,
+      "min_score": 521,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": null,
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4381,9 +4469,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 521,
+      "min_score": 506,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "113",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4397,19 +4485,6 @@
       "min_score": 521,
       "min_rank": null,
       "major_group": "114",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 516,
-      "min_rank": null,
-      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4436,19 +4511,6 @@
       "min_score": 513,
       "min_rank": null,
       "major_group": "117",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 506,
-      "min_rank": null,
-      "major_group": "113",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6225,66 +6287,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 23811,
-      "major_group": "235",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 23837,
-      "major_group": "237",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 24906,
-      "major_group": "241",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 540,
-      "min_rank": 25429,
-      "major_group": "239",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 535,
       "min_rank": 28635,
       "major_group": "234",
@@ -6300,9 +6302,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 530,
-      "min_rank": 31808,
-      "major_group": "240",
+      "min_score": 543,
+      "min_rank": 23811,
+      "major_group": "235",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6330,6 +6332,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 543,
+      "min_rank": 23837,
+      "major_group": "237",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 528,
       "min_rank": 33502,
       "major_group": "238",
@@ -6343,147 +6360,11 @@
       "school_name": "广东海洋大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 550,
-      "min_rank": 92009,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 548,
-      "min_rank": 96576,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 547,
-      "min_rank": 97432,
-      "major_group": "228",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 545,
-      "min_rank": 100955,
-      "major_group": "231",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 544,
-      "min_rank": 102386,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 544,
-      "min_rank": 102943,
-      "major_group": "224",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 542,
-      "min_rank": 105193,
-      "major_group": "230",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 107135,
-      "major_group": "223",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
       "min_score": 540,
-      "min_rank": 108404,
-      "major_group": "229",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 539,
-      "min_rank": 111019,
-      "major_group": "225",
+      "min_rank": 25429,
+      "major_group": "239",
       "note": "地方专项",
       "origin": "cleaned",
       "fixes": [
@@ -6494,11 +6375,26 @@
       "school_name": "广东海洋大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 534,
-      "min_rank": 120089,
-      "major_group": "233",
+      "min_score": 530,
+      "min_rank": 31808,
+      "major_group": "240",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 541,
+      "min_rank": 24906,
+      "major_group": "241",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6511,9 +6407,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 533,
-      "min_rank": 120916,
-      "major_group": "204",
+      "min_score": 522,
+      "min_rank": 140098,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6526,9 +6422,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 533,
-      "min_rank": 121908,
-      "major_group": "207",
+      "min_score": 517,
+      "min_rank": 149109,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6557,9 +6453,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 529,
-      "min_rank": 128169,
-      "major_group": "211",
+      "min_score": 533,
+      "min_rank": 120916,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6572,129 +6468,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 529,
-      "min_rank": 128243,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 526,
-      "min_rank": 134477,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 526,
-      "min_rank": 133362,
-      "major_group": "220",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 522,
-      "min_rank": 140098,
-      "major_group": "201",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 521,
-      "min_rank": 143084,
-      "major_group": "222",
-      "note": "地方专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 517,
-      "min_rank": 149109,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 152050,
-      "major_group": "217",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 152401,
-      "major_group": "221",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 152195,
-      "major_group": "227",
+      "min_score": 506,
+      "min_rank": 169918,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6723,9 +6499,145 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 157563,
-      "major_group": "218",
+      "min_score": 533,
+      "min_rank": 121908,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 526,
+      "min_rank": 134477,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 550,
+      "min_rank": 92009,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 544,
+      "min_rank": 102386,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 529,
+      "min_rank": 128169,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 548,
+      "min_rank": 96576,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 184654,
+      "major_group": "214",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 174147,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 529,
+      "min_rank": 128243,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 152050,
+      "major_group": "217",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6739,8 +6651,8 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 513,
-      "min_rank": 157234,
-      "major_group": "226",
+      "min_rank": 157563,
+      "major_group": "218",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6768,9 +6680,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 506,
-      "min_rank": 169918,
-      "major_group": "205",
+      "min_score": 526,
+      "min_rank": 133362,
+      "major_group": "220",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6783,9 +6695,159 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 174147,
-      "major_group": "215",
+      "min_score": 516,
+      "min_rank": 152401,
+      "major_group": "221",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 521,
+      "min_rank": 143084,
+      "major_group": "222",
+      "note": "地方专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 541,
+      "min_rank": 107135,
+      "major_group": "223",
+      "note": "地方专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 544,
+      "min_rank": 102943,
+      "major_group": "224",
+      "note": "地方专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 539,
+      "min_rank": 111019,
+      "major_group": "225",
+      "note": "地方专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 157234,
+      "major_group": "226",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 152195,
+      "major_group": "227",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": 97432,
+      "major_group": "228",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 540,
+      "min_rank": 108404,
+      "major_group": "229",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 542,
+      "min_rank": 105193,
+      "major_group": "230",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 545,
+      "min_rank": 100955,
+      "major_group": "231",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6813,10 +6875,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 184654,
-      "major_group": "214",
-      "note": "中外合作办学",
+      "min_score": 534,
+      "min_rank": 120089,
+      "major_group": "233",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7781,9 +7843,35 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 560,
+      "min_score": 525,
       "min_rank": null,
-      "major_group": "112",
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 521,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": null,
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7797,6 +7885,19 @@
       "min_score": 537,
       "min_rank": null,
       "major_group": "111",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东海洋大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 560,
+      "min_rank": null,
+      "major_group": "112",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7833,48 +7934,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 525,
-      "min_rank": null,
-      "major_group": "108",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 521,
-      "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 521,
       "min_rank": null,
       "major_group": "116",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "广东海洋大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 517,
-      "min_rank": null,
-      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []

@@ -24,22 +24,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": null,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "湖南人文科技学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 495,
       "min_rank": 41977,
       "major_group": "201",
@@ -68,15 +52,16 @@
       "school_name": "湖南人文科技学院",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 526,
-      "min_rank": 104706,
-      "major_group": "207",
+      "min_score": 499,
+      "min_rank": 39486,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -104,6 +89,21 @@
       "min_rank": 160625,
       "major_group": "205",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖南人文科技学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 526,
+      "min_rank": 104706,
+      "major_group": "207",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -427,9 +427,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 487,
+      "min_score": 480,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -440,9 +440,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 480,
+      "min_score": 487,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -466,9 +466,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 479,
+      "min_score": 471,
       "min_rank": null,
-      "major_group": "116",
+      "major_group": "111",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -479,9 +479,22 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 471,
+      "min_score": 451,
       "min_rank": null,
-      "major_group": "111",
+      "major_group": "113",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "湖南人文科技学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 479,
+      "min_rank": null,
+      "major_group": "116",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -496,19 +509,6 @@
       "min_rank": null,
       "major_group": "212",
       "note": "中外合作办学或国际项目 外语成绩不低于95分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "湖南人文科技学院",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 451,
-      "min_rank": null,
-      "major_group": "113",
-      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1210,21 +1210,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 525,
-      "min_rank": 39673,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖南人文科技学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 520,
       "min_rank": 42844,
       "major_group": "208",
@@ -1253,26 +1238,11 @@
       "school_name": "湖南人文科技学院",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 517,
-      "min_rank": 134953,
-      "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖南人文科技学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 161236,
-      "major_group": "213",
+      "min_score": 525,
+      "min_rank": 39673,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1308,6 +1278,36 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "湖南人文科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 502,
+      "min_rank": 161236,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖南人文科技学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": 134953,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1682,9 +1682,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 493,
+      "min_score": 490,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "108",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1695,9 +1695,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 490,
+      "min_score": 493,
       "min_rank": null,
-      "major_group": "108",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1712,19 +1712,6 @@
       "min_rank": null,
       "major_group": "207",
       "note": "中外合作办学或国际项目 外语成绩不低于85分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "湖南人文科技学院",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 466,
-      "min_rank": null,
-      "major_group": "116",
-      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1750,6 +1737,19 @@
       "min_score": 447,
       "min_rank": null,
       "major_group": "115",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "湖南人文科技学院",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 466,
+      "min_rank": null,
+      "major_group": "116",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2530,10 +2530,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 41386,
-      "major_group": "203",
-      "note": null,
+      "min_score": 502,
+      "min_rank": 52853,
+      "major_group": "201",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2560,9 +2560,24 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 52853,
-      "major_group": "201",
+      "min_score": 516,
+      "min_rank": 41386,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖南人文科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 486,
+      "min_rank": 206271,
+      "major_group": "204",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -2575,9 +2590,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 104350,
-      "major_group": "207",
+      "min_score": 502,
+      "min_rank": 176186,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2605,25 +2620,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 176186,
-      "major_group": "205",
+      "min_score": 543,
+      "min_rank": 104350,
+      "major_group": "207",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖南人文科技学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 486,
-      "min_rank": 206271,
-      "major_group": "204",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3014,9 +3014,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 490,
+      "min_score": 483,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3027,9 +3027,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 483,
+      "min_score": 490,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3053,9 +3053,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 457,
+      "min_score": 455,
       "min_rank": null,
-      "major_group": "117",
+      "major_group": "112",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3079,9 +3079,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 455,
+      "min_score": 457,
       "min_rank": null,
-      "major_group": "112",
+      "major_group": "117",
       "note": null,
       "origin": "xlsx",
       "fixes": []

@@ -3,7 +3,7 @@
   "school_name": "淮北师范大学",
   "school_province": "安徽",
   "tags": [],
-  "count": 533,
+  "count": 535,
   "records": [
     {
       "school_name": "淮北师范大学",
@@ -175,14 +175,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 526,
-      "min_rank": 24479,
-      "major_group": "203",
+      "min_score": 512,
+      "min_rank": 32015,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -191,13 +190,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 512,
-      "min_rank": 32015,
-      "major_group": "202",
+      "min_score": 526,
+      "min_rank": 24479,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -213,6 +213,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 523,
+      "min_rank": 109865,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1235,6 +1251,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 519,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 537,
       "min_rank": null,
       "major_group": "107",
@@ -1259,11 +1288,11 @@
       "school_name": "淮北师范大学",
       "year": 2024,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 519,
+      "min_score": 501,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1277,19 +1306,6 @@
       "min_score": 517,
       "min_rank": null,
       "major_group": "110",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "淮北师范大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": null,
-      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2569,21 +2585,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 553,
-      "min_rank": 22753,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "淮北师范大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 539,
       "min_rank": 30050,
       "major_group": "207",
@@ -2597,11 +2598,11 @@
       "school_name": "淮北师范大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 533,
-      "min_rank": 107668,
-      "major_group": "210",
+      "min_score": 553,
+      "min_rank": 22753,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2617,6 +2618,21 @@
       "min_score": 509,
       "min_rank": 148526,
       "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 533,
+      "min_rank": 107668,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3744,6 +3760,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 519,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 546,
       "min_rank": null,
       "major_group": "108",
@@ -3768,11 +3797,11 @@
       "school_name": "淮北师范大学",
       "year": 2025,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 519,
+      "min_score": 491,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3796,9 +3825,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "110",
+      "major_group": "112",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5136,21 +5165,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 23690,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "淮北师范大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 525,
       "min_rank": 35282,
       "major_group": "202",
@@ -5164,11 +5178,11 @@
       "school_name": "淮北师范大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 536,
-      "min_rank": 116009,
-      "major_group": "205",
+      "min_score": 543,
+      "min_rank": 23690,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5184,6 +5198,21 @@
       "min_score": 500,
       "min_rank": 180945,
       "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 536,
+      "min_rank": 116009,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6236,6 +6265,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 501,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "淮北师范大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 541,
       "min_rank": null,
       "major_group": "108",
@@ -6252,19 +6294,6 @@
       "min_score": 518,
       "min_rank": null,
       "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "淮北师范大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": null,
-      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []

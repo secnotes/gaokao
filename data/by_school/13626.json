@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 22,
+  "count": 23,
   "records": [
     {
       "school_name": "昆明理工大学津桥学院",
@@ -14,7 +14,7 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 470,
-      "min_rank": null,
+      "min_rank": 60309,
       "major_group": "202",
       "note": null,
       "origin": "cleaned",
@@ -127,9 +127,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 477,
-      "min_rank": 205481,
-      "major_group": "212",
+      "min_score": 470,
+      "min_rank": 218603,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -142,13 +142,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 470,
-      "min_rank": 218603,
-      "major_group": "209",
+      "min_score": 463,
+      "min_rank": 230409,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -172,14 +173,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 463,
-      "min_rank": 230409,
-      "major_group": "210",
+      "min_score": 477,
+      "min_rank": 205481,
+      "major_group": "212",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -257,6 +257,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 468,
+      "min_rank": 236001,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "昆明理工大学津桥学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 484,
       "min_rank": 209194,
       "major_group": "204",
@@ -272,9 +287,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 473,
-      "min_rank": 228564,
-      "major_group": "206",
+      "min_score": 460,
+      "min_rank": 249244,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -287,9 +302,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 460,
-      "min_rank": 249244,
-      "major_group": "205",
+      "min_score": 473,
+      "min_rank": 228564,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [

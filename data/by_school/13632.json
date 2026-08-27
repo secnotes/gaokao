@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 71,
+  "count": 72,
   "records": [
     {
       "school_name": "上海视觉艺术学院",
@@ -736,9 +736,39 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 489,
+      "min_rank": 64446,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海视觉艺术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 497,
       "min_rank": 57296,
       "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上海视觉艺术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 467,
+      "min_rank": 238722,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -759,21 +789,6 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "上海视觉艺术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 467,
-      "min_rank": 238722,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {

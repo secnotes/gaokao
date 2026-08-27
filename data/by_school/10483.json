@@ -3,7 +3,7 @@
   "school_name": "商丘师范学院",
   "school_province": "河南",
   "tags": [],
-  "count": 544,
+  "count": 545,
   "records": [
     {
       "school_name": "商丘师范学院",
@@ -153,13 +153,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 149886,
-      "major_group": "204",
+      "min_score": 495,
+      "min_rank": 156393,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -183,14 +184,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 156393,
-      "major_group": "202",
+      "min_score": 499,
+      "min_rank": 149886,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -200,7 +200,7 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 492,
-      "min_rank": null,
+      "min_rank": 162199,
       "major_group": "205",
       "note": null,
       "origin": "cleaned",
@@ -1346,9 +1346,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 510,
+      "min_score": 478,
       "min_rank": null,
-      "major_group": "108",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1359,9 +1359,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 478,
+      "min_score": 510,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "108",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2725,9 +2725,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 174233,
-      "major_group": "207",
+      "min_score": 494,
+      "min_rank": 176100,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2740,9 +2740,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 176100,
-      "major_group": "206",
+      "min_score": 495,
+      "min_rank": 174233,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4164,9 +4164,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 508,
+      "min_score": 487,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4177,9 +4177,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 487,
+      "min_score": 508,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5478,6 +5478,36 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 185366,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "商丘师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 189144,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "商丘师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 507,
       "min_rank": 168371,
       "major_group": "204",
@@ -5511,21 +5541,6 @@
       "min_score": 501,
       "min_rank": 178707,
       "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "商丘师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 185366,
-      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6695,9 +6710,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 482,
+      "min_score": 453,
       "min_rank": null,
-      "major_group": "112",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6734,9 +6749,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 453,
+      "min_score": 482,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "112",
       "note": null,
       "origin": "xlsx",
       "fixes": []

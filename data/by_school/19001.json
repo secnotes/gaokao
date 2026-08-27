@@ -31,7 +31,7 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 672,
-      "min_rank": null,
+      "min_rank": 558,
       "major_group": "202",
       "note": null,
       "origin": "cleaned",
@@ -251,19 +251,18 @@
       ]
     },
     {
-      "school_name": "北京大学",
+      "school_name": "北京大学医学部",
       "year": 2026,
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 681,
-      "min_rank": 339,
-      "major_group": "204",
+      "min_score": 667,
+      "min_rank": 1164,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:branch"
       ]
     },
     {
@@ -282,18 +281,19 @@
       ]
     },
     {
-      "school_name": "北京大学医学部",
+      "school_name": "北京大学",
       "year": 2026,
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 667,
-      "min_rank": 1164,
-      "major_group": "202",
+      "min_score": 681,
+      "min_rank": 339,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:branch"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "school_name": "安阳工学院",
   "school_province": "河南",
   "tags": [],
-  "count": 251,
+  "count": 252,
   "records": [
     {
       "school_name": "安阳工学院",
@@ -652,10 +652,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 477,
+      "min_score": 474,
       "min_rank": null,
-      "major_group": "105",
-      "note": "要求英语语种，外语成绩不低于90分",
+      "major_group": "104",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -665,10 +665,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 474,
+      "min_score": 477,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
+      "major_group": "105",
+      "note": "要求英语语种，外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1351,6 +1351,21 @@
       "min_rank": 173898,
       "major_group": "205",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "安阳工学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 482,
+      "min_rank": 197838,
+      "major_group": "206",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2545,22 +2560,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 171147,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "安阳工学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 503,
       "min_rank": 174556,
       "major_group": "202",
@@ -2583,6 +2582,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "安阳工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 171147,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -3035,10 +3050,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 483,
+      "min_score": 480,
       "min_rank": null,
-      "major_group": "104",
-      "note": "只招收英语语种考生",
+      "major_group": "103",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -3048,10 +3063,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 480,
+      "min_score": 483,
       "min_rank": null,
-      "major_group": "103",
-      "note": null,
+      "major_group": "104",
+      "note": "只招收英语语种考生",
       "origin": "xlsx",
       "fixes": []
     },

@@ -6,7 +6,7 @@
     "211",
     "双一流"
   ],
-  "count": 901,
+  "count": 904,
   "records": [
     {
       "school_name": "暨南大学",
@@ -212,6 +212,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 5912,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 596,
       "min_rank": 3525,
       "major_group": "202",
@@ -220,37 +235,6 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 593,
-      "min_rank": 3984,
-      "major_group": "218",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 587,
-      "min_rank": 5012,
-      "major_group": "217",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -273,11 +257,11 @@
       "school_name": "暨南大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 595,
-      "min_rank": 25555,
-      "major_group": "220",
+      "min_score": 587,
+      "min_rank": 5012,
+      "major_group": "217",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -288,30 +272,16 @@
       "school_name": "暨南大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 594,
-      "min_rank": 25767,
-      "major_group": "207",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
       "min_score": 593,
-      "min_rank": 26901,
-      "major_group": "206",
+      "min_rank": 3984,
+      "major_group": "218",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -320,24 +290,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 591,
-      "min_rank": 28194,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 590,
-      "min_rank": 28916,
-      "major_group": "222",
+      "min_score": 584,
+      "min_rank": 34254,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -365,9 +320,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 584,
-      "min_rank": 34254,
-      "major_group": "203",
+      "min_score": 583,
+      "min_rank": 34753,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -380,9 +335,69 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 583,
-      "min_rank": 34753,
-      "major_group": "205",
+      "min_score": 593,
+      "min_rank": 26901,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 594,
+      "min_rank": 25767,
+      "major_group": "207",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 591,
+      "min_rank": 28194,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": 25555,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 590,
+      "min_rank": 28916,
+      "major_group": "222",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1617,9 +1632,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 623,
+      "min_score": 601,
       "min_rank": null,
-      "major_group": "114",
+      "major_group": "111",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1643,36 +1658,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 601,
+      "min_score": 623,
       "min_rank": null,
-      "major_group": "111",
+      "major_group": "114",
       "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 597,
-      "min_rank": null,
-      "major_group": "317",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 596,
-      "min_rank": null,
-      "major_group": "316",
-      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1699,6 +1688,32 @@
       "min_rank": null,
       "major_group": "215",
       "note": "中外合作办学或国际项目 外语成绩不低于120分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": null,
+      "major_group": "316",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 597,
+      "min_rank": null,
+      "major_group": "317",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4103,9 +4118,40 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 613,
-      "min_rank": 2810,
-      "major_group": "209",
+      "min_score": 609,
+      "min_rank": 3362,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学（艺术类）",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 598,
+      "min_rank": 5524,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 603,
+      "min_rank": 4574,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4118,9 +4164,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 609,
-      "min_rank": 3362,
-      "major_group": "201",
+      "min_score": 603,
+      "min_rank": 4615,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4193,116 +4239,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 4574,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 4615,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学（艺术类）",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 598,
-      "min_rank": 5524,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 613,
-      "min_rank": 17976,
-      "major_group": "222",
+      "min_rank": 2810,
+      "major_group": "209",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 24510,
-      "major_group": "218",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 602,
-      "min_rank": 25334,
-      "major_group": "217",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 599,
-      "min_rank": 27600,
-      "major_group": "219",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 599,
-      "min_rank": 27488,
-      "major_group": "224",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4329,40 +4269,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 592,
+      "min_rank": 33210,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 595,
       "min_rank": 30837,
       "major_group": "212",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 595,
-      "min_rank": 30480,
-      "major_group": "221",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 594,
-      "min_rank": 31347,
-      "major_group": "223",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4419,10 +4344,130 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 592,
-      "min_rank": 33210,
-      "major_group": "211",
+      "min_score": 591,
+      "min_rank": 34231,
+      "major_group": "216",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 602,
+      "min_rank": 25334,
+      "major_group": "217",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 603,
+      "min_rank": 24510,
+      "major_group": "218",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 599,
+      "min_rank": 27600,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": 30809,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": 30480,
+      "major_group": "221",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 613,
+      "min_rank": 17976,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 594,
+      "min_rank": 31347,
+      "major_group": "223",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 599,
+      "min_rank": 27488,
+      "major_group": "224",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5957,22 +6002,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 622,
+      "min_score": 605,
       "min_rank": null,
-      "major_group": "115",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 617,
-      "min_rank": null,
-      "major_group": "114",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5996,9 +6028,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 605,
+      "min_score": 617,
       "min_rank": null,
-      "major_group": "110",
+      "major_group": "114",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6009,23 +6041,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 600,
+      "min_score": 622,
       "min_rank": null,
-      "major_group": "318",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 595,
-      "min_rank": null,
-      "major_group": "317",
-      "note": "国家专项",
+      "major_group": "115",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -6052,6 +6071,32 @@
       "min_rank": null,
       "major_group": "213",
       "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": null,
+      "major_group": "317",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 600,
+      "min_rank": null,
+      "major_group": "318",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -8451,69 +8496,24 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 2825,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 600,
-      "min_rank": 3281,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 599,
-      "min_rank": 3435,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 595,
-      "min_rank": 4175,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 594,
       "min_rank": 4292,
       "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 592,
+      "min_rank": 4831,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8541,6 +8541,51 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 600,
+      "min_rank": 3281,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": 4175,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 599,
+      "min_rank": 3435,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 594,
       "min_rank": 4317,
       "major_group": "208",
@@ -8556,9 +8601,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 592,
-      "min_rank": 4831,
-      "major_group": "203",
+      "min_score": 603,
+      "min_rank": 2825,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8571,9 +8616,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 616,
-      "min_rank": 18395,
-      "major_group": "220",
+      "min_score": 602,
+      "min_rank": 28466,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8586,9 +8631,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 614,
-      "min_rank": 19486,
-      "major_group": "219",
+      "min_score": 602,
+      "min_rank": 28988,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8646,51 +8691,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 27893,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 602,
-      "min_rank": 28466,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 602,
-      "min_rank": 28988,
-      "major_group": "211",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 602,
       "min_rank": 28760,
       "major_group": "215",
@@ -8699,6 +8699,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 603,
+      "min_rank": 27893,
+      "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -8738,6 +8753,36 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 614,
+      "min_rank": 19486,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 616,
+      "min_rank": 18395,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 598,
       "min_rank": 31940,
       "major_group": "221",
@@ -8754,10 +8799,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 595,
-      "min_rank": 34944,
-      "major_group": "223",
-      "note": "中外合作办学",
+      "min_score": 594,
+      "min_rank": 35940,
+      "major_group": "222",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -8769,10 +8814,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 594,
-      "min_rank": 35940,
-      "major_group": "222",
-      "note": null,
+      "min_score": 595,
+      "min_rank": 34944,
+      "major_group": "223",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -10233,6 +10278,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 602,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 604,
       "min_rank": null,
       "major_group": "108",
@@ -10246,9 +10304,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 602,
+      "min_score": 595,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -10283,11 +10341,37 @@
       "school_name": "暨南大学",
       "year": 2026,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 595,
+      "min_score": 607,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "111",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 616,
+      "min_rank": null,
+      "major_group": "113",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 622,
+      "min_rank": null,
+      "major_group": "114",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -10324,62 +10408,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 622,
+      "min_score": 580,
       "min_rank": null,
-      "major_group": "114",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 616,
-      "min_rank": null,
-      "major_group": "113",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 607,
-      "min_rank": null,
-      "major_group": "111",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 607,
-      "min_rank": null,
-      "major_group": "320",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "暨南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 596,
-      "min_rank": null,
-      "major_group": "319",
-      "note": "国家专项",
+      "major_group": "212",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -10402,10 +10434,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 580,
+      "min_score": 596,
       "min_rank": null,
-      "major_group": "212",
-      "note": "中外合作办学或国际项目",
+      "major_group": "319",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "暨南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 607,
+      "min_rank": null,
+      "major_group": "320",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
     },

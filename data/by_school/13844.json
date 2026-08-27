@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 174,
+  "count": 175,
   "records": [
     {
       "school_name": "东莞城市学院",
@@ -59,9 +59,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 466,
-      "min_rank": 210455,
-      "major_group": "207",
+      "min_score": 458,
+      "min_rank": 224150,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -74,9 +74,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 458,
-      "min_rank": 224150,
-      "major_group": "205",
+      "min_score": 466,
+      "min_rank": 210455,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -547,6 +547,19 @@
       "school_name": "东莞城市学院",
       "year": 2024,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2024,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 443,
@@ -562,9 +575,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 441,
+      "min_score": 437,
       "min_rank": null,
-      "major_group": "108",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -575,9 +588,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 437,
+      "min_score": 441,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "108",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -839,40 +852,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 468,
-      "min_rank": 87477,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东莞城市学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 467,
       "min_rank": 88401,
       "major_group": "202",
       "note": "联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东莞城市学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 467,
-      "min_rank": 87628,
-      "major_group": "205",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -897,11 +880,11 @@
       "school_name": "东莞城市学院",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 456,
-      "min_rank": 243743,
-      "major_group": "214",
+      "min_score": 468,
+      "min_rank": 87477,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -912,41 +895,11 @@
       "school_name": "东莞城市学院",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 445,
-      "min_rank": 261092,
-      "major_group": "217",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东莞城市学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 445,
-      "min_rank": 261312,
-      "major_group": "218",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东莞城市学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 440,
-      "min_rank": 269938,
-      "major_group": "215",
+      "min_score": 467,
+      "min_rank": 87628,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -989,9 +942,69 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 456,
+      "min_rank": 243743,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 440,
+      "min_rank": 269938,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 436,
       "min_rank": 276512,
       "major_group": "216",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 445,
+      "min_rank": 261092,
+      "major_group": "217",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 445,
+      "min_rank": 261312,
+      "major_group": "218",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1478,9 +1491,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 435,
+      "min_score": 424,
       "min_rank": null,
-      "major_group": "110",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1491,9 +1504,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 424,
+      "min_score": 435,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1744,6 +1757,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 453,
+      "min_rank": 99846,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 462,
       "min_rank": 91119,
       "major_group": "204",
@@ -1787,11 +1815,11 @@
       "school_name": "东莞城市学院",
       "year": 2026,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 453,
-      "min_rank": 99846,
-      "major_group": "203",
+      "min_score": 449,
+      "min_rank": 267382,
+      "major_group": "214",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1804,9 +1832,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 449,
-      "min_rank": 267382,
-      "major_group": "214",
+      "min_score": 434,
+      "min_rank": 291318,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "东莞城市学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 427,
+      "min_rank": 300309,
+      "major_group": "216",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1853,37 +1897,6 @@
       "min_score": 441,
       "min_rank": 280824,
       "major_group": "221",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东莞城市学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 434,
-      "min_rank": 291318,
-      "major_group": "215",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "东莞城市学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 427,
-      "min_rank": 300309,
-      "major_group": "216",
       "note": null,
       "origin": "cleaned",
       "fixes": [

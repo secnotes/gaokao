@@ -3,7 +3,7 @@
   "school_name": "兰州资源环境职业技术大学",
   "school_province": "甘肃",
   "tags": [],
-  "count": 172,
+  "count": 174,
   "records": [
     {
       "school_name": "兰州资源环境职业技术大学",
@@ -803,14 +803,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 496,
-      "min_rank": 171432,
-      "major_group": "204",
+      "min_score": 493,
+      "min_rank": 177118,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -819,13 +818,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 177118,
-      "major_group": "203",
+      "min_score": 496,
+      "min_rank": 171432,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1657,6 +1657,36 @@
       "school_name": "兰州资源环境职业技术大学",
       "year": 2026,
       "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 397,
+      "min_rank": 161339,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "兰州资源环境职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 189293,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "兰州资源环境职业技术大学",
+      "year": 2026,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 499,
@@ -1673,10 +1703,10 @@
       "year": 2026,
       "province": "广东",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 189293,
-      "major_group": "201",
+      "batch": "专科批",
+      "min_score": 280,
+      "min_rank": 415788,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [

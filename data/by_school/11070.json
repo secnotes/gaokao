@@ -3,7 +3,7 @@
   "school_name": "洛阳理工学院",
   "school_province": "河南",
   "tags": [],
-  "count": 403,
+  "count": 404,
   "records": [
     {
       "school_name": "洛阳理工学院",
@@ -110,6 +110,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 157197,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "洛阳理工学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 504,
       "min_rank": 141111,
       "major_group": "203",
@@ -125,13 +140,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 157197,
-      "major_group": "202",
-      "note": null,
+      "min_score": 486,
+      "min_rank": 171879,
+      "major_group": "204",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1872,9 +1888,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 147823,
-      "major_group": "207",
+      "min_score": 495,
+      "min_rank": 174346,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1887,9 +1903,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 174346,
-      "major_group": "206",
+      "min_score": 509,
+      "min_rank": 147823,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3817,6 +3833,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 189308,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "洛阳理工学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 513,
       "min_rank": 157865,
       "major_group": "203",
@@ -3836,21 +3867,6 @@
       "min_rank": 183284,
       "major_group": "204",
       "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "洛阳理工学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 189308,
-      "major_group": "202",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"

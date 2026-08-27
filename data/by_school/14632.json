@@ -3,7 +3,7 @@
   "school_name": "承德应用技术职业学院",
   "school_province": "河北",
   "tags": [],
-  "count": 110,
+  "count": 112,
   "records": [
     {
       "school_name": "承德应用技术职业学院",
@@ -1442,6 +1442,36 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "承德应用技术职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 401,
+      "min_rank": 157113,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "承德应用技术职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 341,
+      "min_rank": 384743,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

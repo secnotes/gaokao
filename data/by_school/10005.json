@@ -124,36 +124,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 617,
-      "min_rank": 12677,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "北京工业大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 613,
-      "min_rank": 14430,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "北京工业大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 610,
       "min_rank": 16132,
       "major_group": "201",
@@ -177,6 +147,36 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "北京工业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 617,
+      "min_rank": 12677,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京工业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 613,
+      "min_rank": 14430,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -2778,10 +2778,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 617,
-      "min_rank": null,
-      "major_group": "203",
-      "note": null,
+      "min_score": 604,
+      "min_rank": 26654,
+      "major_group": "201",
+      "note": "高校专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "北京工业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 581,
+      "min_rank": 50333,
+      "major_group": "202",
+      "note": "高校专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2794,8 +2809,8 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 617,
-      "min_rank": 17239,
-      "major_group": "205",
+      "min_rank": 17159,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2823,25 +2838,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 604,
-      "min_rank": 26654,
-      "major_group": "201",
-      "note": "高校专项计划",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "北京工业大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 581,
-      "min_rank": 50333,
-      "major_group": "202",
-      "note": "高校专项计划",
+      "min_score": 617,
+      "min_rank": 17239,
+      "major_group": "205",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"

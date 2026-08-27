@@ -1,6 +1,6 @@
 {
   "school_code": "11319",
-  "school_name": "南昌工程学院",
+  "school_name": "江西水利电力大学",
   "school_province": "江西",
   "tags": [],
   "count": 535,
@@ -173,7 +173,7 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 507,
-      "min_rank": null,
+      "min_rank": 34739,
       "major_group": "201",
       "note": null,
       "origin": "cleaned",
@@ -203,21 +203,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 521,
-      "min_rank": 113310,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "南昌工程学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 511,
       "min_rank": 129072,
       "major_group": "203",
@@ -226,6 +211,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "南昌工程学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 521,
+      "min_rank": 113310,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -3660,9 +3660,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 525,
+      "min_score": 518,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3673,9 +3673,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 518,
+      "min_score": 525,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5031,14 +5031,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 196180,
-      "major_group": "204",
-      "note": null,
+      "min_score": 484,
+      "min_rank": 209583,
+      "major_group": "203",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -5047,13 +5046,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 484,
-      "min_rank": 209583,
-      "major_group": "203",
-      "note": "中外合作办学",
+      "min_score": 491,
+      "min_rank": 196180,
+      "major_group": "204",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -6117,9 +6117,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 532,
+      "min_score": 526,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6130,9 +6130,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 526,
+      "min_score": 532,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []

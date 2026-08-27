@@ -3,7 +3,7 @@
   "school_name": "海南比勒费尔德应用科学大学",
   "school_province": "海南",
   "tags": [],
-  "count": 149,
+  "count": 158,
   "records": [
     {
       "school_name": "海南比勒费尔德应用科学大学",
@@ -52,14 +52,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 462,
-      "min_rank": null,
-      "major_group": "202",
+      "min_score": 446,
+      "min_rank": 246726,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -68,13 +67,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 446,
-      "min_rank": 246726,
-      "major_group": "201",
+      "min_score": 462,
+      "min_rank": 217282,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -205,6 +205,32 @@
       "major_group": "02 化学",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": "外语语种不限，英语成绩不低于105分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": "外语语种不限，英语成绩不低于105分",
+      "origin": "xlsx",
       "fixes": []
     },
     {
@@ -511,6 +537,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 469,
+      "min_rank": 221220,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 481,
       "min_rank": 198832,
       "major_group": "205",
@@ -526,9 +567,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 469,
-      "min_rank": 221220,
-      "major_group": "204",
+      "min_score": 485,
+      "min_rank": 191622,
+      "major_group": "206",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -877,6 +918,45 @@
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     },
     {
@@ -1356,6 +1436,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 436,
+      "min_rank": 287684,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 470,
       "min_rank": 232954,
       "major_group": "203",
@@ -1374,21 +1469,6 @@
       "min_score": 454,
       "min_rank": 259866,
       "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南比勒费尔德应用科学大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 436,
-      "min_rank": 287684,
-      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1744,6 +1824,45 @@
       "major_group": "02 化学",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南比勒费尔德应用科学大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     },
     {

@@ -93,21 +93,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 439,
-      "min_rank": 85916,
-      "major_group": "503",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖南铁路科技职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 429,
       "min_rank": 95013,
       "major_group": "501",
@@ -121,11 +106,11 @@
       "school_name": "湖南铁路科技职业技术学院",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "专科批",
-      "min_score": 440,
-      "min_rank": 255776,
-      "major_group": "506",
+      "min_score": 439,
+      "min_rank": 85916,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -146,6 +131,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "湖南铁路科技职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 440,
+      "min_rank": 255776,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -466,19 +466,6 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 445,
-      "min_rank": null,
-      "major_group": "002",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "湖南铁路科技职业技术学院",
-      "year": 2024,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
       "min_score": 425,
       "min_rank": null,
       "major_group": "001",
@@ -505,9 +492,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 397,
+      "min_score": 394,
       "min_rank": null,
-      "major_group": "005",
+      "major_group": "004",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -516,9 +503,9 @@
       "school_name": "湖南铁路科技职业技术学院",
       "year": 2024,
       "province": "福建",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 447,
+      "min_score": 397,
       "min_rank": null,
       "major_group": "005",
       "note": null,
@@ -533,12 +520,10 @@
       "batch": "高职（专科）批",
       "min_score": 446,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "001",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_name": "湖南铁路科技职业技术学院",
@@ -575,6 +560,19 @@
       "min_score": 439,
       "min_rank": null,
       "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "湖南铁路科技职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 447,
+      "min_rank": null,
+      "major_group": "005",
       "note": null,
       "origin": "ocr",
       "fixes": []

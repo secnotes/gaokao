@@ -5,7 +5,7 @@
   "batch": "高职（专科）批",
   "level": "zhuanke",
   "level_name": "专科",
-  "count": 2044,
+  "count": 2400,
   "records": [
     {
       "school_code": "14009",
@@ -44,15 +44,15 @@
       "fixes": []
     },
     {
-      "school_code": "14009",
-      "school_name": "重庆医药高等专科学校",
-      "school_province": "重庆",
+      "school_code": "atio_0b073b0b",
+      "school_name": "重庆医药高等专科学校ATIO",
+      "school_province": "",
       "min_score": 485,
       "min_rank": null,
       "major_group": "004",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -61,13 +61,11 @@
       "school_province": "福建",
       "min_score": 478,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "008",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "14358",
@@ -82,16 +80,19 @@
       "fixes": []
     },
     {
-      "school_code": "14868",
-      "school_name": "林业技术",
-      "school_province": "",
+      "school_code": "12625",
+      "school_name": "福建林业职业技术学院（国有林场）",
+      "school_province": "福建",
       "min_score": 465,
       "min_rank": null,
       "major_group": "002",
       "tags": [],
       "note": null,
-      "origin": "unrepaired",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "13397",
@@ -142,16 +143,34 @@
       "fixes": []
     },
     {
-      "school_code": "14868",
-      "school_name": "林业技术",
-      "school_province": "",
+      "school_code": "12633",
+      "school_name": "福建卫生职业技术学院（定向专）",
+      "school_province": "福建",
+      "min_score": 456,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_code": "12625",
+      "school_name": "福建林业职业技术学院（国有林场）",
+      "school_province": "福建",
       "min_score": 455,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "unrepaired",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "10827",
@@ -178,16 +197,19 @@
       "fixes": []
     },
     {
-      "school_code": "s_dcef5132",
-      "school_name": "小学教育",
-      "school_province": "",
+      "school_code": "14490",
+      "school_name": "闽江师范高等专科学校（高本贯）",
+      "school_province": "福建",
       "min_score": 446,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "unrepaired",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "13106",
@@ -202,15 +224,15 @@
       "fixes": []
     },
     {
-      "school_code": "13942",
-      "school_name": "湖南铁路科技职业技术学院",
-      "school_province": "湖南",
+      "school_code": "tio_a1918779",
+      "school_name": "湖南铁路科技职业技术学院TIO",
+      "school_province": "",
       "min_score": 445,
       "min_rank": null,
       "major_group": "002",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -226,6 +248,21 @@
       "fixes": []
     },
     {
+      "school_code": "12633",
+      "school_name": "福建卫生职业技术学院（定向专）",
+      "school_province": "福建",
+      "min_score": 443,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
+    },
+    {
       "school_code": "10827",
       "school_name": "长沙民政职业技术学院",
       "school_province": "湖南",
@@ -236,6 +273,33 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_code": "12977",
+      "school_name": "武汉铁路职业技术学院",
+      "school_province": "湖北",
+      "min_score": 440,
+      "min_rank": null,
+      "major_group": "016",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12633",
+      "school_name": "福建卫生职业技术学院（定向专）",
+      "school_province": "福建",
+      "min_score": 439,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "14009",
@@ -286,15 +350,15 @@
       "fixes": []
     },
     {
-      "school_code": "13106",
-      "school_name": "南京铁道职业技术学院",
-      "school_province": "江苏",
+      "school_code": "atio_d7c76b55",
+      "school_name": "南京铁道职业技术学院ATIO",
+      "school_province": "",
       "min_score": 435,
       "min_rank": null,
       "major_group": "004",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -394,6 +458,18 @@
       "fixes": []
     },
     {
+      "school_code": "12336",
+      "school_name": "贵州电子信息职业技术学院",
+      "school_province": "贵州",
+      "min_score": 432,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12977",
       "school_name": "6武汉铁路职业技术学院",
       "school_province": "湖北",
@@ -433,18 +509,6 @@
       "fixes": []
     },
     {
-      "school_code": "s_38360caa",
-      "school_name": "小学教育（综合文科教育）",
-      "school_province": "",
-      "min_score": 430,
-      "min_rank": null,
-      "major_group": "001",
-      "tags": [],
-      "note": null,
-      "origin": "unrepaired",
-      "fixes": []
-    },
-    {
       "school_code": "12951",
       "school_name": "湖北中医药高等专科学校",
       "school_province": "湖北",
@@ -455,6 +519,21 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_code": "13972",
+      "school_name": "福建幼儿师范高等专科学校（高本）",
+      "school_province": "福建",
+      "min_score": 430,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "11823",
@@ -469,15 +548,15 @@
       "fixes": []
     },
     {
-      "school_code": "12912",
-      "school_name": "上海农林职业技术学院",
-      "school_province": "上海",
+      "school_code": "atio_91a5d2f1",
+      "school_name": "上海农林职业技术学院ATIO",
+      "school_province": "",
       "min_score": 429,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -503,6 +582,21 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_code": "14331",
+      "school_name": "泉州幼儿师范高等专科学校（高本）",
+      "school_province": "福建",
+      "min_score": 429,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "12051",
@@ -637,6 +731,30 @@
       "fixes": []
     },
     {
+      "school_code": "12977",
+      "school_name": "武汉铁路职业技术学院",
+      "school_province": "湖北",
+      "min_score": 426,
+      "min_rank": null,
+      "major_group": "014",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14097",
+      "school_name": "益阳医学高等专科学校",
+      "school_province": "湖南",
+      "min_score": 426,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12688",
       "school_name": "苏州卫生职业技术学院",
       "school_province": "江苏",
@@ -746,15 +864,18 @@
     },
     {
       "school_code": "12633",
-      "school_name": "福建卫生职业技术学院",
+      "school_name": "福建卫生职业技术学院（定向专）",
       "school_province": "福建",
       "min_score": 425,
       "min_rank": null,
       "major_group": "006",
       "tags": [],
       "note": null,
-      "origin": "ocr",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "10518",
@@ -858,13 +979,11 @@
       "school_province": "福建",
       "min_score": 423,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "022",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "13397",
@@ -917,6 +1036,30 @@
       "fixes": []
     },
     {
+      "school_code": "11314",
+      "school_name": "漳州职业技术学院",
+      "school_province": "福建",
+      "min_score": 422,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11314",
+      "school_name": "漳州职业技术学院",
+      "school_province": "福建",
+      "min_score": 422,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12626",
       "school_name": "福建信息职业技术学院",
       "school_province": "福建",
@@ -959,6 +1102,18 @@
       "min_score": 420,
       "min_rank": null,
       "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12977",
+      "school_name": "武汉铁路职业技术学院",
+      "school_province": "湖北",
+      "min_score": 420,
+      "min_rank": null,
+      "major_group": "009",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -1047,6 +1202,21 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_code": "12633",
+      "school_name": "福建卫生职业技术学院（定向专）",
+      "school_province": "福建",
+      "min_score": 419,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "10866",
@@ -1225,6 +1395,18 @@
       "school_province": "福建",
       "min_score": 417,
       "min_rank": null,
+      "major_group": "009",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12633",
+      "school_name": "福建卫生职业技术学院",
+      "school_province": "福建",
+      "min_score": 417,
+      "min_rank": null,
       "major_group": "010",
       "tags": [],
       "note": null,
@@ -1274,6 +1456,18 @@
       "min_score": 416,
       "min_rank": null,
       "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11314",
+      "school_name": "漳州职业技术学院",
+      "school_province": "福建",
+      "min_score": 416,
+      "min_rank": null,
+      "major_group": "010",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -1352,16 +1546,31 @@
       "fixes": []
     },
     {
+      "school_code": "12626",
+      "school_name": "福建信息职业技术学院",
+      "school_province": "福建",
+      "min_score": 415,
+      "min_rank": null,
+      "major_group": "024",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12633",
-      "school_name": "福建卫生职业技术学院",
+      "school_name": "福建卫生职业技术学院（定向专）",
       "school_province": "福建",
       "min_score": 415,
       "min_rank": null,
       "major_group": "003",
       "tags": [],
       "note": null,
-      "origin": "ocr",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "10866",
@@ -1532,15 +1741,15 @@
       "fixes": []
     },
     {
-      "school_code": "13941",
-      "school_name": "湖南高速铁路职业技术学院",
-      "school_province": "湖南",
+      "school_code": "tio_4d84230f",
+      "school_name": "湖南高速铁路职业技术学院TIO",
+      "school_province": "",
       "min_score": 413,
       "min_rank": null,
       "major_group": "005",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -1984,18 +2193,6 @@
       "fixes": []
     },
     {
-      "school_code": "s_805d75ef",
-      "school_name": "林业信息技术应用",
-      "school_province": "",
-      "min_score": 409,
-      "min_rank": null,
-      "major_group": "001",
-      "tags": [],
-      "note": null,
-      "origin": "unrepaired",
-      "fixes": []
-    },
-    {
       "school_code": "14196",
       "school_name": "枣庄职业学院",
       "school_province": "山东",
@@ -2049,13 +2246,11 @@
       "school_province": "湖北",
       "min_score": 409,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "12806",
@@ -2063,13 +2258,11 @@
       "school_province": "江苏",
       "min_score": 409,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "13772",
@@ -2145,6 +2338,21 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_code": "12625",
+      "school_name": "福建林业职业技术学院（乡镇林业）",
+      "school_province": "福建",
+      "min_score": 409,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "10866",
@@ -2299,6 +2507,18 @@
       "min_score": 408,
       "min_rank": null,
       "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14490",
+      "school_name": "闽江师范高等专科学校",
+      "school_province": "福建",
+      "min_score": 408,
+      "min_rank": null,
+      "major_group": "007",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -2577,6 +2797,18 @@
       "school_province": "浙江",
       "min_score": 405,
       "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12789",
+      "school_name": "浙江工商职业技术学院",
+      "school_province": "浙江",
+      "min_score": 405,
+      "min_rank": null,
       "major_group": "002",
       "tags": [],
       "note": null,
@@ -2590,6 +2822,18 @@
       "min_score": 405,
       "min_rank": null,
       "major_group": "008",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12626",
+      "school_name": "福建信息职业技术学院",
+      "school_province": "福建",
+      "min_score": 405,
+      "min_rank": null,
+      "major_group": "025",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -2740,6 +2984,30 @@
       "fixes": []
     },
     {
+      "school_code": "12626",
+      "school_name": "福建信息职业技术学院",
+      "school_province": "福建",
+      "min_score": 404,
+      "min_rank": null,
+      "major_group": "023",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12628",
+      "school_name": "福建电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 404,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "10866",
       "school_name": "福建船政交通职业学院",
       "school_province": "福建",
@@ -2831,13 +3099,11 @@
       "school_province": "浙江",
       "min_score": 403,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "005",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "12302",
@@ -2929,6 +3195,18 @@
       "school_province": "福建",
       "min_score": 403,
       "min_rank": null,
+      "major_group": "022",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12626",
+      "school_name": "福建信息职业技术学院",
+      "school_province": "福建",
+      "min_score": 403,
+      "min_rank": null,
       "major_group": "027",
       "tags": [],
       "note": null,
@@ -2965,6 +3243,30 @@
       "school_province": "福建",
       "min_score": 403,
       "min_rank": null,
+      "major_group": "008",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14490",
+      "school_name": "闽江师范高等专科学校",
+      "school_province": "福建",
+      "min_score": 403,
+      "min_rank": null,
+      "major_group": "011",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14490",
+      "school_name": "闽江师范高等专科学校",
+      "school_province": "福建",
+      "min_score": 403,
+      "min_rank": null,
       "major_group": "012",
       "tags": [],
       "note": null,
@@ -2990,6 +3292,18 @@
       "min_score": 403,
       "min_rank": null,
       "major_group": "007",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13863",
+      "school_name": "天津铁道职业技术学院",
+      "school_province": "天津",
+      "min_score": 402,
+      "min_rank": null,
+      "major_group": "001",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -3035,6 +3349,18 @@
       "school_code": "10834",
       "school_name": "武汉职业技术学院",
       "school_province": "湖北",
+      "min_score": 402,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11314",
+      "school_name": "漳州职业技术学院",
+      "school_province": "福建",
       "min_score": 402,
       "min_rank": null,
       "major_group": "002",
@@ -3228,6 +3554,18 @@
       "fixes": []
     },
     {
+      "school_code": "13397",
+      "school_name": "石家庄邮电职业技术学院",
+      "school_province": "河北",
+      "min_score": 401,
+      "min_rank": null,
+      "major_group": "011",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12633",
       "school_name": "福建卫生职业技术学院",
       "school_province": "福建",
@@ -3300,15 +3638,15 @@
       "fixes": []
     },
     {
-      "school_code": "12862",
-      "school_name": "浙江建设职业技术学院",
-      "school_province": "浙江",
+      "school_code": "atio_48c02cd7",
+      "school_name": "浙江建设职业技术学院ATIO",
+      "school_province": "",
       "min_score": 400,
       "min_rank": null,
       "major_group": "006",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -3390,6 +3728,18 @@
       "min_score": 400,
       "min_rank": null,
       "major_group": "005",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12628",
+      "school_name": "福建电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 400,
+      "min_rank": null,
+      "major_group": "007",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -3603,15 +3953,15 @@
       "fixes": []
     },
     {
-      "school_code": "12634",
-      "school_name": "泉州医学高等专科学校",
-      "school_province": "福建",
+      "school_code": "atio_e7e0d2af",
+      "school_name": "泉州医学高等专科学校ATIO",
+      "school_province": "",
       "min_score": 398,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -3723,15 +4073,15 @@
       "fixes": []
     },
     {
-      "school_code": "10833",
-      "school_name": "广东轻工职业技术大学",
-      "school_province": "广东",
+      "school_code": "atio_02c6709c",
+      "school_name": "广东轻工职业技术大学ATIO",
+      "school_province": "",
       "min_score": 397,
       "min_rank": null,
       "major_group": "005",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -3798,12 +4148,36 @@
       "fixes": []
     },
     {
+      "school_code": "11502",
+      "school_name": "福州职业技术学院",
+      "school_province": "福建",
+      "min_score": 397,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12626",
       "school_name": "福建信息职业技术学院",
       "school_province": "福建",
       "min_score": 397,
       "min_rank": null,
       "major_group": "028",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12627",
+      "school_name": "福建水利电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 397,
+      "min_rank": null,
+      "major_group": "019",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -3879,18 +4253,6 @@
       "tags": [],
       "note": null,
       "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_code": "s_7888d5ad",
-      "school_name": "机电一体化技术",
-      "school_province": "",
-      "min_score": 396,
-      "min_rank": null,
-      "major_group": "001",
-      "tags": [],
-      "note": null,
-      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -4050,16 +4412,31 @@
       "fixes": []
     },
     {
-      "school_code": "10866",
-      "school_name": "福建船政交通职业学院",
-      "school_province": "福建",
+      "school_code": "atio_b14d56c5",
+      "school_name": "福建船政交通职业学院ATIO",
+      "school_province": "",
       "min_score": 396,
       "min_rank": null,
       "major_group": "036",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
+    },
+    {
+      "school_code": "10866",
+      "school_name": "福建船政交通职业学院（闽台合）",
+      "school_province": "福建",
+      "min_score": 396,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "14656",
@@ -4112,6 +4489,18 @@
     {
       "school_code": "13264",
       "school_name": "武汉交通职业学院",
+      "school_province": "湖北",
+      "min_score": 395,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12978",
+      "school_name": "武汉软件工程职业学院",
       "school_province": "湖北",
       "min_score": 395,
       "min_rank": null,
@@ -4304,6 +4693,18 @@
       "fixes": []
     },
     {
+      "school_code": "13942",
+      "school_name": "湖南铁路科技职业技术学院",
+      "school_province": "湖南",
+      "min_score": 394,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14117",
       "school_name": "漳州卫生职业学院",
       "school_province": "福建",
@@ -4334,6 +4735,18 @@
       "min_score": 394,
       "min_rank": null,
       "major_group": "014",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12625",
+      "school_name": "福建林业职业技术学院",
+      "school_province": "福建",
+      "min_score": 394,
+      "min_rank": null,
+      "major_group": "022",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -4584,15 +4997,27 @@
       "fixes": []
     },
     {
-      "school_code": "12641",
-      "school_name": "四川航天职业技术学院",
-      "school_province": "四川",
+      "school_code": "14052",
+      "school_name": "吉林铁道职业技术学院",
+      "school_province": "吉林",
+      "min_score": 392,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "atio_76dce38c",
+      "school_name": "四川航天职业技术学院ATIO",
+      "school_province": "",
       "min_score": 392,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -4656,15 +5081,15 @@
       "fixes": []
     },
     {
-      "school_code": "14052",
-      "school_name": "吉林铁道职业技术学院",
-      "school_province": "吉林",
+      "school_code": "atio_c537a97a",
+      "school_name": "吉林铁道职业技术学院ATIO",
+      "school_province": "",
       "min_score": 391,
       "min_rank": null,
       "major_group": "004",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -4928,6 +5353,18 @@
       "min_score": 390,
       "min_rank": null,
       "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12626",
+      "school_name": "福建信息职业技术学院",
+      "school_province": "福建",
+      "min_score": 390,
+      "min_rank": null,
+      "major_group": "005",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -5384,15 +5821,15 @@
       "fixes": []
     },
     {
-      "school_code": "12626",
-      "school_name": "福建信息职业技术学院",
-      "school_province": "福建",
+      "school_code": "atio_ae3f2c13",
+      "school_name": "福建信息职业技术学院ATIO",
+      "school_province": "",
       "min_score": 388,
       "min_rank": null,
       "major_group": "019",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -5444,6 +5881,20 @@
       "fixes": []
     },
     {
+      "school_code": "13899",
+      "school_name": "北京中医药大学东方学院",
+      "school_province": "河北",
+      "min_score": 387,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13012",
       "school_name": "山东信息职业技术学院",
       "school_province": "山东",
@@ -5462,6 +5913,18 @@
       "min_score": 387,
       "min_rank": null,
       "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11785",
+      "school_name": "江西职业技术大学",
+      "school_province": "江西",
+      "min_score": 387,
+      "min_rank": null,
+      "major_group": "002",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -5647,7 +6110,7 @@
       "school_province": "福建",
       "min_score": 386,
       "min_rank": null,
-      "major_group": "015",
+      "major_group": "021",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -5659,10 +6122,22 @@
       "school_province": "福建",
       "min_score": 386,
       "min_rank": null,
-      "major_group": "021",
+      "major_group": "025",
       "tags": [],
       "note": null,
       "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "atio_2a046ff8",
+      "school_name": "福建林业职业技术学院ATIO",
+      "school_province": "",
+      "min_score": 386,
+      "min_rank": null,
+      "major_group": "015",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -5684,6 +6159,18 @@
       "min_score": 386,
       "min_rank": null,
       "major_group": "009",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12628",
+      "school_name": "福建电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 386,
+      "min_rank": null,
+      "major_group": "004",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -5782,6 +6269,18 @@
       "min_score": 385,
       "min_rank": null,
       "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14193",
+      "school_name": "山东传媒职业学院",
+      "school_province": "山东",
+      "min_score": 385,
+      "min_rank": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -5898,6 +6397,18 @@
       "fixes": []
     },
     {
+      "school_code": "12627",
+      "school_name": "福建水利电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 385,
+      "min_rank": null,
+      "major_group": "027",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12628",
       "school_name": "福建电力职业技术学院",
       "school_province": "福建",
@@ -5940,6 +6451,18 @@
       "min_score": 385,
       "min_rank": null,
       "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14490",
+      "school_name": "闽江师范高等专科学校",
+      "school_province": "福建",
+      "min_score": 385,
+      "min_rank": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -6167,6 +6690,32 @@
       "fixes": []
     },
     {
+      "school_code": "10846",
+      "school_name": "江西科技学院",
+      "school_province": "江西",
+      "min_score": 383,
+      "min_rank": null,
+      "major_group": "017",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14117",
+      "school_name": "漳州卫生职业学院",
+      "school_province": "福建",
+      "min_score": 383,
+      "min_rank": null,
+      "major_group": "010",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12633",
       "school_name": "福建卫生职业技术学院",
       "school_province": "福建",
@@ -6263,6 +6812,18 @@
       "fixes": []
     },
     {
+      "school_code": "11671",
+      "school_name": "桂林师范高等专科学校",
+      "school_province": "广西",
+      "min_score": 382,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12362",
       "school_name": "武汉生物工程学院",
       "school_province": "湖北",
@@ -6290,7 +6851,7 @@
     },
     {
       "school_code": "13772",
-      "school_name": "渭洲湾职业技术学院",
+      "school_name": "淄洲湾职业技术学院CATIO",
       "school_province": "福建",
       "min_score": 382,
       "min_rank": null,
@@ -6427,6 +6988,18 @@
       "fixes": []
     },
     {
+      "school_code": "13973",
+      "school_name": "厦门城市职业学院",
+      "school_province": "福建",
+      "min_score": 381,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12629",
       "school_name": "厦门海洋职业技术学院",
       "school_province": "福建",
@@ -6535,6 +7108,18 @@
       "fixes": []
     },
     {
+      "school_code": "12942",
+      "school_name": "江西应用技术职业学院",
+      "school_province": "江西",
+      "min_score": 381,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13770",
       "school_name": "泉州经贸职业技术学院",
       "school_province": "福建",
@@ -6595,6 +7180,18 @@
       "fixes": []
     },
     {
+      "school_code": "13976",
+      "school_name": "三明医学科技职业学院",
+      "school_province": "福建",
+      "min_score": 380,
+      "min_rank": null,
+      "major_group": "038",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13973",
       "school_name": "厦门城市职业学院",
       "school_province": "福建",
@@ -6619,15 +7216,15 @@
       "fixes": []
     },
     {
-      "school_code": "13102",
-      "school_name": "常州工程职业技术学院",
-      "school_province": "江苏",
+      "school_code": "atio_b29480e6",
+      "school_name": "常州工程职业技术学院ATIO",
+      "school_province": "",
       "min_score": 380,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -6837,6 +7434,18 @@
       "fixes": []
     },
     {
+      "school_code": "11502",
+      "school_name": "福州职业技术学院",
+      "school_province": "福建",
+      "min_score": 379,
+      "min_rank": null,
+      "major_group": "010",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12626",
       "school_name": "福建信息职业技术学院",
       "school_province": "福建",
@@ -6885,6 +7494,30 @@
       "fixes": []
     },
     {
+      "school_code": "12625",
+      "school_name": "福建林业职业技术学院",
+      "school_province": "福建",
+      "min_score": 379,
+      "min_rank": null,
+      "major_group": "017",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12625",
+      "school_name": "福建林业职业技术学院",
+      "school_province": "福建",
+      "min_score": 379,
+      "min_rank": null,
+      "major_group": "023",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "10866",
       "school_name": "福建船政交通职业学院",
       "school_province": "福建",
@@ -6914,6 +7547,18 @@
       "school_code": "13967",
       "school_name": "重庆工商职业学院",
       "school_province": "重庆",
+      "min_score": 379,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11051",
+      "school_name": "镇江市高等专科学校",
+      "school_province": "江苏",
       "min_score": 379,
       "min_rank": null,
       "major_group": "002",
@@ -6959,15 +7604,15 @@
       "fixes": []
     },
     {
-      "school_code": "12499",
-      "school_name": "上海电子信息职业技术学院",
-      "school_province": "上海",
+      "school_code": "tio_939dc21e",
+      "school_name": "上海电子信息职业技术学院TIO",
+      "school_province": "",
       "min_score": 378,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -7274,6 +7919,18 @@
       "fixes": []
     },
     {
+      "school_code": "13711",
+      "school_name": "江门职业技术学院",
+      "school_province": "广东",
+      "min_score": 377,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "11314",
       "school_name": "漳州职业技术学院",
       "school_province": "福建",
@@ -7304,6 +7961,18 @@
       "min_score": 377,
       "min_rank": null,
       "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12633",
+      "school_name": "福建卫生职业技术学院",
+      "school_province": "福建",
+      "min_score": 377,
+      "min_rank": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -7430,6 +8099,21 @@
       "fixes": []
     },
     {
+      "school_code": "13813",
+      "school_name": "四川司法整官职业学院",
+      "school_province": "四川",
+      "min_score": 376,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
       "school_code": "12984",
       "school_name": "武汉警官职业学院",
       "school_province": "湖北",
@@ -7496,6 +8180,30 @@
       "min_score": 376,
       "min_rank": null,
       "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14490",
+      "school_name": "闽江师范高等专科学校",
+      "school_province": "福建",
+      "min_score": 376,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11317",
+      "school_name": "黎明职业大学",
+      "school_province": "福建",
+      "min_score": 376,
+      "min_rank": null,
+      "major_group": "006",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -7634,6 +8342,18 @@
       "fixes": []
     },
     {
+      "school_code": "12633",
+      "school_name": "福建卫生职业技术学院",
+      "school_province": "福建",
+      "min_score": 375,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "10866",
       "school_name": "福建船政交通职业学院",
       "school_province": "福建",
@@ -7747,6 +8467,18 @@
       "school_province": "福建",
       "min_score": 374,
       "min_rank": null,
+      "major_group": "020",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11314",
+      "school_name": "漳州职业技术学院",
+      "school_province": "福建",
+      "min_score": 374,
+      "min_rank": null,
       "major_group": "025",
       "tags": [],
       "note": null,
@@ -7790,12 +8522,24 @@
       "fixes": []
     },
     {
-      "school_code": "12627",
-      "school_name": "福建水利电力职业技术学院",
-      "school_province": "福建",
+      "school_code": "tio_48f8470e",
+      "school_name": "福建水利电力职业技术学院TIO",
+      "school_province": "",
       "min_score": 374,
       "min_rank": null,
       "major_group": "015",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_code": "13969",
+      "school_name": "福建生物工程职业技术学院",
+      "school_province": "福建",
+      "min_score": 374,
+      "min_rank": null,
+      "major_group": "007",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -7832,6 +8576,18 @@
       "min_score": 374,
       "min_rank": null,
       "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11050",
+      "school_name": "连云港职业技术学院",
+      "school_province": "江苏",
+      "min_score": 374,
+      "min_rank": null,
+      "major_group": "001",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -7996,15 +8752,15 @@
       "fixes": []
     },
     {
-      "school_code": "14592",
-      "school_name": "广州卫生职业技术学院",
-      "school_province": "广东",
+      "school_code": "atio_cfc98b8e",
+      "school_name": "广州卫生职业技术学院ATIO",
+      "school_province": "",
       "min_score": 372,
       "min_rank": null,
       "major_group": "007",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -8044,15 +8800,15 @@
       "fixes": []
     },
     {
-      "school_code": "16203",
-      "school_name": "河北科技工程职业技术大学",
-      "school_province": "河北",
+      "school_code": "tio_f818cc0b",
+      "school_name": "河北科技工程职业技术大学TIO",
+      "school_province": "",
       "min_score": 372,
       "min_rank": null,
       "major_group": "005",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -8142,6 +8898,18 @@
       "fixes": []
     },
     {
+      "school_code": "12942",
+      "school_name": "江西应用技术职业学院",
+      "school_province": "江西",
+      "min_score": 371,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "10846",
       "school_name": "江西科技学院",
       "school_province": "江西",
@@ -8173,6 +8941,18 @@
       "school_province": "福建",
       "min_score": 371,
       "min_rank": null,
+      "major_group": "016",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13770",
+      "school_name": "泉州经贸职业技术学院",
+      "school_province": "福建",
+      "min_score": 371,
+      "min_rank": null,
       "major_group": "017",
       "tags": [],
       "note": null,
@@ -8192,6 +8972,21 @@
       "fixes": []
     },
     {
+      "school_code": "13772",
+      "school_name": "渭洲湾职业技术学院",
+      "school_province": "福建",
+      "min_score": 371,
+      "min_rank": null,
+      "major_group": "012",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
       "school_code": "12633",
       "school_name": "福建卫生职业技术学院",
       "school_province": "福建",
@@ -8204,12 +8999,36 @@
       "fixes": []
     },
     {
+      "school_code": "12625",
+      "school_name": "福建林业职业技术学院",
+      "school_province": "福建",
+      "min_score": 371,
+      "min_rank": null,
+      "major_group": "016",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12627",
       "school_name": "福建水利电力职业技术学院",
       "school_province": "福建",
       "min_score": 371,
       "min_rank": null,
       "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12627",
+      "school_name": "福建水利电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 371,
+      "min_rank": null,
+      "major_group": "026",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -8380,6 +9199,18 @@
       "min_score": 370,
       "min_rank": null,
       "major_group": "016",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11502",
+      "school_name": "福州职业技术学院",
+      "school_province": "福建",
+      "min_score": 370,
+      "min_rank": null,
+      "major_group": "011",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -8568,6 +9399,18 @@
       "fixes": []
     },
     {
+      "school_code": "12627",
+      "school_name": "福建水利电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 369,
+      "min_rank": null,
+      "major_group": "017",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "10866",
       "school_name": "福建船政交通职业学院",
       "school_province": "福建",
@@ -8600,6 +9443,18 @@
       "min_score": 369,
       "min_rank": null,
       "major_group": "025",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11315",
+      "school_name": "闽西职业技术学院",
+      "school_province": "福建",
+      "min_score": 369,
+      "min_rank": null,
+      "major_group": "007",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -8722,6 +9577,18 @@
       "min_score": 368,
       "min_rank": null,
       "major_group": "008",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12626",
+      "school_name": "福建信息职业技术学院",
+      "school_province": "福建",
+      "min_score": 368,
+      "min_rank": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -9048,6 +9915,18 @@
       "fixes": []
     },
     {
+      "school_code": "11785",
+      "school_name": "江西职业技术大学",
+      "school_province": "江西",
+      "min_score": 366,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14724",
       "school_name": "海南卫生健康职业学院",
       "school_province": "海南",
@@ -9066,6 +9945,18 @@
       "min_score": 366,
       "min_rank": null,
       "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12051",
+      "school_name": "湖北职业技术学院",
+      "school_province": "湖北",
+      "min_score": 366,
+      "min_rank": null,
+      "major_group": "006",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -9180,6 +10071,18 @@
       "fixes": []
     },
     {
+      "school_code": "14180",
+      "school_name": "南京旅游职业学院",
+      "school_province": "江苏",
+      "min_score": 365,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12929",
       "school_name": "江西司法整官职业学院",
       "school_province": "江西",
@@ -9207,15 +10110,15 @@
       "fixes": []
     },
     {
-      "school_code": "12633",
-      "school_name": "福建卫生职业技术学院",
-      "school_province": "福建",
+      "school_code": "atio_aa900729",
+      "school_name": "福建卫生职业技术学院ATIO",
+      "school_province": "",
       "min_score": 365,
       "min_rank": null,
       "major_group": "022",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -9331,15 +10234,15 @@
       "fixes": []
     },
     {
-      "school_code": "13770",
-      "school_name": "泉州经贸职业技术学院",
-      "school_province": "福建",
+      "school_code": "atio_10657ec2",
+      "school_name": "泉州经贸职业技术学院ATIO",
+      "school_province": "",
       "min_score": 364,
       "min_rank": null,
       "major_group": "006",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -9408,13 +10311,11 @@
       "school_province": "福建",
       "min_score": 364,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "13969",
@@ -9458,13 +10359,11 @@
       "school_province": "江西",
       "min_score": 363,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "10861",
@@ -9594,22 +10493,22 @@
       "school_province": "福建",
       "min_score": 362,
       "min_rank": null,
-      "major_group": "007",
+      "major_group": "039",
       "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
     },
     {
-      "school_code": "13976",
-      "school_name": "三明医学科技职业学院",
-      "school_province": "福建",
+      "school_code": "atio_094d121b",
+      "school_name": "三明医学科技职业学院ATIO",
+      "school_province": "",
       "min_score": 362,
       "min_rank": null,
-      "major_group": "039",
+      "major_group": "007",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -9649,6 +10548,20 @@
       "fixes": []
     },
     {
+      "school_code": "13421",
+      "school_name": "南昌工学院",
+      "school_province": "江西",
+      "min_score": 362,
+      "min_rank": null,
+      "major_group": "016",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13768",
       "school_name": "厦门华天涉外职业技术学院",
       "school_province": "福建",
@@ -9669,6 +10582,18 @@
       "min_score": 362,
       "min_rank": null,
       "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11796",
+      "school_name": "武汉城市职业学院",
+      "school_province": "湖北",
+      "min_score": 362,
+      "min_rank": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -9752,15 +10677,15 @@
       "fixes": []
     },
     {
-      "school_code": "14490",
-      "school_name": "闽江师范高等专科学校",
-      "school_province": "福建",
+      "school_code": "atio_6b5901bd",
+      "school_name": "闽江师范高等专科学校ATIO",
+      "school_province": "",
       "min_score": 362,
       "min_rank": null,
       "major_group": "024",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -9770,6 +10695,18 @@
       "min_score": 361,
       "min_rank": null,
       "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13012",
+      "school_name": "山东信息职业技术学院",
+      "school_province": "山东",
+      "min_score": 361,
+      "min_rank": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -9934,15 +10871,27 @@
       "fixes": []
     },
     {
-      "school_code": "14311",
-      "school_name": "广东环境保护工程职业学院",
-      "school_province": "广东",
+      "school_code": "12907",
+      "school_name": "哈尔滨铁道职业技术学院",
+      "school_province": "黑龙江",
+      "min_score": 360,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "tio_a74c959f",
+      "school_name": "广东环境保护工程职业学院TIO",
+      "school_province": "",
       "min_score": 360,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -10142,6 +11091,18 @@
       "fixes": []
     },
     {
+      "school_code": "14504",
+      "school_name": "吉安职业技术学院",
+      "school_province": "江西",
+      "min_score": 359,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13039",
       "school_name": "常德职业技术学院",
       "school_province": "湖南",
@@ -10298,15 +11259,15 @@
       "fixes": []
     },
     {
-      "school_code": "13969",
-      "school_name": "福建生物工程职业技术学院",
-      "school_province": "福建",
+      "school_code": "tio_035f5f49",
+      "school_name": "福建生物工程职业技术学院TIO",
+      "school_province": "",
       "min_score": 359,
       "min_rank": null,
       "major_group": "005",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -10418,15 +11379,15 @@
       "fixes": []
     },
     {
-      "school_code": "12806",
-      "school_name": "江苏农牧科技职业学院",
-      "school_province": "江苏",
+      "school_code": "atio_aa208e57",
+      "school_name": "江苏农牧科技职业学院ATIO",
+      "school_province": "",
       "min_score": 358,
       "min_rank": null,
       "major_group": "004",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -10439,6 +11400,18 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12627",
+      "school_name": "福建水利电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 358,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -10576,6 +11549,18 @@
       "fixes": []
     },
     {
+      "school_code": "12630",
+      "school_name": "福建农业职业技术学院",
+      "school_province": "福建",
+      "min_score": 357,
+      "min_rank": null,
+      "major_group": "016",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14357",
       "school_name": "襄阳汽车职业技术学院",
       "school_province": "湖北",
@@ -10665,6 +11650,18 @@
       "fixes": []
     },
     {
+      "school_code": "13975",
+      "school_name": "泉州工艺美术职业学院",
+      "school_province": "福建",
+      "min_score": 356,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14331",
       "school_name": "泉州幼儿师范高等专科学校",
       "school_province": "福建",
@@ -10721,6 +11718,18 @@
       "min_score": 356,
       "min_rank": null,
       "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12626",
+      "school_name": "福建信息职业技术学院",
+      "school_province": "福建",
+      "min_score": 356,
+      "min_rank": null,
+      "major_group": "006",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -10786,6 +11795,18 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12907",
+      "school_name": "哈尔滨铁道职业技术学院",
+      "school_province": "黑龙江",
+      "min_score": 355,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -10863,6 +11884,18 @@
       "fixes": []
     },
     {
+      "school_code": "13937",
+      "school_name": "湖南汽车工程职业大学",
+      "school_province": "湖南",
+      "min_score": 355,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12633",
       "school_name": "福建卫生职业技术学院",
       "school_province": "福建",
@@ -10882,6 +11915,20 @@
       "min_rank": null,
       "major_group": "002",
       "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12915",
+      "school_name": "上海中侨职业技术大学",
+      "school_province": "上海",
+      "min_score": 354,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [
+        "民办"
+      ],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -11134,13 +12181,11 @@
       "school_province": "湖北",
       "min_score": 353,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "023",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "13872",
@@ -11319,6 +12364,18 @@
       "fixes": []
     },
     {
+      "school_code": "12943",
+      "school_name": "江西现代职业技术学院",
+      "school_province": "江西",
+      "min_score": 352,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13772",
       "school_name": "渭洲湾职业技术学院",
       "school_province": "福建",
@@ -11355,6 +12412,18 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12630",
+      "school_name": "福建农业职业技术学院",
+      "school_province": "福建",
+      "min_score": 352,
+      "min_rank": null,
+      "major_group": "014",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -11408,6 +12477,18 @@
       "fixes": []
     },
     {
+      "school_code": "13758",
+      "school_name": "云南林业职业技术学院",
+      "school_province": "云南",
+      "min_score": 351,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14180",
       "school_name": "南京旅游职业学院",
       "school_province": "江苏",
@@ -11426,6 +12507,18 @@
       "min_score": 351,
       "min_rank": null,
       "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12929",
+      "school_name": "江西司法警官职业学院",
+      "school_province": "江西",
+      "min_score": 351,
+      "min_rank": null,
+      "major_group": "003",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -11532,27 +12625,27 @@
       "fixes": []
     },
     {
-      "school_code": "14082",
-      "school_name": "山东司法警官职业学院",
-      "school_province": "山东",
+      "school_code": "atio_f144d007",
+      "school_name": "山东司法警官职业学院ATIO",
+      "school_province": "",
       "min_score": 350,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
-      "school_code": "12052",
-      "school_name": "武汉船舶职业技术学院",
-      "school_province": "湖北",
+      "school_code": "atio_3db5e5f1",
+      "school_name": "武汉船舶职业技术学院ATIO",
+      "school_province": "",
       "min_score": 350,
       "min_rank": null,
       "major_group": "002",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -11562,6 +12655,18 @@
       "min_score": 350,
       "min_rank": null,
       "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12929",
+      "school_name": "江西司法警官职业学院",
+      "school_province": "江西",
+      "min_score": 350,
+      "min_rank": null,
+      "major_group": "002",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -11609,13 +12714,11 @@
       "school_province": "福建",
       "min_score": 350,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "011",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "11100",
@@ -11713,15 +12816,15 @@
       "fixes": []
     },
     {
-      "school_code": "13976",
-      "school_name": "三明医学科技职业学院",
-      "school_province": "福建",
+      "school_code": "atio_094d121b",
+      "school_name": "三明医学科技职业学院ATIO",
+      "school_province": "",
       "min_score": 349,
       "min_rank": null,
       "major_group": "032",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -11748,18 +12851,6 @@
       "tags": [],
       "note": null,
       "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_code": "s_c827d8db",
-      "school_name": "历史",
-      "school_province": "",
-      "min_score": 349,
-      "min_rank": null,
-      "major_group": null,
-      "tags": [],
-      "note": null,
-      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -11813,6 +12904,32 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_code": "12630",
+      "school_name": "福建农业职业技术学院",
+      "school_province": "福建",
+      "min_score": 349,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14733",
+      "school_name": "贵州机电职业技术学院",
+      "school_province": "贵州",
+      "min_score": 349,
+      "min_rank": null,
+      "major_group": null,
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "major_group:missing"
+      ]
     },
     {
       "school_code": "14465",
@@ -11872,6 +12989,18 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13390",
+      "school_name": "枣庄科技职业学院",
+      "school_province": "山东",
+      "min_score": 348,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -11980,6 +13109,20 @@
       "min_rank": null,
       "major_group": "001",
       "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12915",
+      "school_name": "上海中侨职业技术大学",
+      "school_province": "上海",
+      "min_score": 347,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -12111,6 +13254,18 @@
       "min_score": 347,
       "min_rank": null,
       "major_group": "037",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12633",
+      "school_name": "福建卫生职业技术学院",
+      "school_province": "福建",
+      "min_score": 347,
+      "min_rank": null,
+      "major_group": "004",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -12373,6 +13528,18 @@
       "fixes": []
     },
     {
+      "school_code": "13972",
+      "school_name": "福建幼儿师范高等专科学校",
+      "school_province": "福建",
+      "min_score": 346,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12627",
       "school_name": "福建水利电力职业技术学院",
       "school_province": "福建",
@@ -12415,6 +13582,20 @@
       "min_score": 345,
       "min_rank": null,
       "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14059",
+      "school_name": "厦门软件职业技术学院",
+      "school_province": "福建",
+      "min_score": 345,
+      "min_rank": null,
+      "major_group": "008",
       "tags": [
         "民办"
       ],
@@ -12666,6 +13847,18 @@
       "fixes": []
     },
     {
+      "school_code": "atio_7669e661",
+      "school_name": "江西农业工程职业学院ATIO",
+      "school_province": "",
+      "min_score": 344,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
       "school_code": "12772",
       "school_name": "河源职业技术学院",
       "school_province": "广东",
@@ -12712,6 +13905,18 @@
       "min_score": 344,
       "min_rank": null,
       "major_group": "024",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13772",
+      "school_name": "湄洲湾职业技术学院",
+      "school_province": "福建",
+      "min_score": 344,
+      "min_rank": null,
+      "major_group": "011",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -12767,6 +13972,18 @@
         "school_name:fuzzy",
         "school_name:core"
       ]
+    },
+    {
+      "school_code": "13764",
+      "school_name": "闽北职业技术学院",
+      "school_province": "福建",
+      "min_score": 344,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "13764",
@@ -12999,15 +14216,15 @@
       "fixes": []
     },
     {
-      "school_code": "13800",
-      "school_name": "湖北国土资源职业学院",
-      "school_province": "湖北",
+      "school_code": "atio_6a219131",
+      "school_name": "湖北国土资源职业学院ATIO",
+      "school_province": "",
       "min_score": 342,
       "min_rank": null,
       "major_group": "002",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -13052,6 +14269,18 @@
       "school_code": "14010",
       "school_name": "四川中医药高等专科学校",
       "school_province": "四川",
+      "min_score": 341,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14193",
+      "school_name": "山东传媒职业学院",
+      "school_province": "山东",
       "min_score": 341,
       "min_rank": null,
       "major_group": "002",
@@ -13143,6 +14372,18 @@
       "min_score": 341,
       "min_rank": null,
       "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "10865",
+      "school_name": "湖南信息职业技术学院",
+      "school_province": "湖南",
+      "min_score": 341,
+      "min_rank": null,
+      "major_group": "001",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -13270,6 +14511,18 @@
       "school_province": "福建",
       "min_score": 340,
       "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13977",
+      "school_name": "宁德职业技术学院",
+      "school_province": "福建",
+      "min_score": 340,
+      "min_rank": null,
       "major_group": "007",
       "tags": [],
       "note": null,
@@ -13360,6 +14613,32 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13769",
+      "school_name": "福州科技职业技术学院",
+      "school_province": "福建",
+      "min_score": 340,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12630",
+      "school_name": "福建农业职业技术学院",
+      "school_province": "福建",
+      "min_score": 340,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -13647,6 +14926,20 @@
       "fixes": []
     },
     {
+      "school_code": "13250",
+      "school_name": "湖北恩施学院",
+      "school_province": "湖北",
+      "min_score": 338,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12982",
       "school_name": "湖北水利水电职业技术学院",
       "school_province": "湖北",
@@ -13764,6 +15057,18 @@
       "fixes": []
     },
     {
+      "school_code": "13977",
+      "school_name": "宁德职业技术学院",
+      "school_province": "福建",
+      "min_score": 337,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14243",
       "school_name": "安阳职业技术学院",
       "school_province": "河南",
@@ -13824,15 +15129,15 @@
       "fixes": []
     },
     {
-      "school_code": "13422",
-      "school_name": "江西外语外贸职业学院",
-      "school_province": "江西",
+      "school_code": "atio_7ff7f4dd",
+      "school_name": "江西外语外贸职业学院ATIO",
+      "school_province": "",
       "min_score": 337,
       "min_rank": null,
       "major_group": "004",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -13919,6 +15224,18 @@
       ],
       "note": null,
       "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "tio_48f8470e",
+      "school_name": "福建水利电力职业技术学院TIO",
+      "school_province": "",
+      "min_score": 337,
+      "min_rank": null,
+      "major_group": "040",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -14029,12 +15346,36 @@
       "fixes": []
     },
     {
+      "school_code": "10888",
+      "school_name": "江西医学高等专科学校",
+      "school_province": "江西",
+      "min_score": 336,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13711",
       "school_name": "江门职业技术学院",
       "school_province": "广东",
       "min_score": 336,
       "min_rank": null,
       "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12634",
+      "school_name": "泉州医学高等专科学校",
+      "school_province": "福建",
+      "min_score": 336,
+      "min_rank": null,
+      "major_group": "002",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -14177,17 +15518,15 @@
       "fixes": []
     },
     {
-      "school_code": "13928",
-      "school_name": "广州华立科技职业学院",
-      "school_province": "广东",
+      "school_code": "atio_dd538a3e",
+      "school_name": "广州华立科技职业学院ATIO",
+      "school_province": "",
       "min_score": 335,
       "min_rank": null,
       "major_group": "005",
-      "tags": [
-        "民办"
-      ],
+      "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -14303,27 +15642,37 @@
       "fixes": []
     },
     {
-      "school_code": "12934",
-      "school_name": "江西环境工程职业学院",
-      "school_province": "江西",
+      "school_code": "atio_e2c4af13",
+      "school_name": "江西环境工程职业学院ATIO",
+      "school_province": "",
       "min_score": 334,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
-      "school_code": "12711",
-      "school_name": "泉州纺织服装职业学院",
-      "school_province": "福建",
+      "school_code": "atio_08fb4d63",
+      "school_name": "泉州纺织服装职业学院ATIO",
+      "school_province": "",
       "min_score": 334,
       "min_rank": null,
       "major_group": "018",
-      "tags": [
-        "民办"
-      ],
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_code": "13575",
+      "school_name": "海南软件职业技术学院",
+      "school_province": "海南",
+      "min_score": 334,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -14335,6 +15684,20 @@
       "min_score": 334,
       "min_rank": null,
       "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12708",
+      "school_name": "福州英华职业学院",
+      "school_province": "福建",
+      "min_score": 334,
+      "min_rank": null,
+      "major_group": "007",
       "tags": [
         "民办"
       ],
@@ -14608,6 +15971,18 @@
       "school_province": "江苏",
       "min_score": 332,
       "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12805",
+      "school_name": "江苏电子信息职业学院",
+      "school_province": "江苏",
+      "min_score": 332,
+      "min_rank": null,
       "major_group": "003",
       "tags": [],
       "note": null,
@@ -14699,6 +16074,21 @@
       "fixes": []
     },
     {
+      "school_code": "13772",
+      "school_name": "渭洲湾职业技术学院",
+      "school_province": "福建",
+      "min_score": 332,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
       "school_code": "13978",
       "school_name": "福州软件职业技术学院",
       "school_province": "福建",
@@ -14719,6 +16109,18 @@
       "min_score": 332,
       "min_rank": null,
       "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12627",
+      "school_name": "福建水利电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 332,
+      "min_rank": null,
+      "major_group": "042",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -14956,6 +16358,18 @@
       "fixes": []
     },
     {
+      "school_code": "14504",
+      "school_name": "吉安职业技术学院",
+      "school_province": "江西",
+      "min_score": 330,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14604",
       "school_name": "江苏旅游职业学院",
       "school_province": "江苏",
@@ -15132,6 +16546,20 @@
       "min_score": 329,
       "min_rank": null,
       "major_group": "026",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14005",
+      "school_name": "四川华新现代职业学院",
+      "school_province": "四川",
+      "min_score": 329,
+      "min_rank": null,
+      "major_group": "001",
       "tags": [
         "民办"
       ],
@@ -15356,6 +16784,18 @@
       "fixes": []
     },
     {
+      "school_code": "10839",
+      "school_name": "江西工业职业技术学院",
+      "school_province": "江西",
+      "min_score": 328,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14657",
       "school_name": "江西整源茶业职业学院",
       "school_province": "江西",
@@ -15563,15 +17003,15 @@
       "fixes": []
     },
     {
-      "school_code": "12630",
-      "school_name": "福建农业职业技术学院",
-      "school_province": "福建",
+      "school_code": "atio_91b383d0",
+      "school_name": "福建农业职业技术学院ATIO",
+      "school_province": "",
       "min_score": 327,
       "min_rank": null,
       "major_group": "002",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -15685,6 +17125,18 @@
       "min_score": 326,
       "min_rank": null,
       "major_group": "029",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14490",
+      "school_name": "闽江师范高等专科学校",
+      "school_province": "福建",
+      "min_score": 326,
+      "min_rank": null,
+      "major_group": "006",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -16062,6 +17514,20 @@
       "fixes": []
     },
     {
+      "school_code": "14232",
+      "school_name": "泉州轻工职业学院",
+      "school_province": "福建",
+      "min_score": 323,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "11999",
       "school_name": "海南职业技术学院",
       "school_province": "海南",
@@ -16346,6 +17812,20 @@
       "fixes": []
     },
     {
+      "school_code": "14115",
+      "school_name": "漳州理工职业学院",
+      "school_province": "福建",
+      "min_score": 321,
+      "min_rank": null,
+      "major_group": "020",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12063",
       "school_name": "盘锦职业技术学院",
       "school_province": "辽宁",
@@ -16400,6 +17880,18 @@
       "fixes": []
     },
     {
+      "school_code": "12627",
+      "school_name": "福建水利电力职业技术学院",
+      "school_province": "福建",
+      "min_score": 321,
+      "min_rank": null,
+      "major_group": "043",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "11335",
       "school_name": "鄂州职业大学",
       "school_province": "湖北",
@@ -16407,6 +17899,20 @@
       "min_rank": null,
       "major_group": "005",
       "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12800",
+      "school_name": "上海工商外国语职业学院",
+      "school_province": "上海",
+      "min_score": 320,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -16473,6 +17979,21 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_code": "14657",
+      "school_name": "江西警源茶业职业学院",
+      "school_province": "江西",
+      "min_score": 320,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "14637",
@@ -16548,15 +18069,13 @@
       "school_province": "福建",
       "min_score": 320,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "016",
       "tags": [
         "民办"
       ],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "12708",
@@ -16959,6 +18478,20 @@
       "fixes": []
     },
     {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": 317,
+      "min_rank": null,
+      "major_group": "031",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13770",
       "school_name": "泉州经贸职业技术学院",
       "school_province": "福建",
@@ -17236,6 +18769,20 @@
       "fixes": []
     },
     {
+      "school_code": "13978",
+      "school_name": "福州软件职业技术学院",
+      "school_province": "福建",
+      "min_score": 315,
+      "min_rank": null,
+      "major_group": "028",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12800",
       "school_name": "上海工商外国语职业学院",
       "school_province": "上海",
@@ -17264,15 +18811,17 @@
       "fixes": []
     },
     {
-      "school_code": "s_108f9dab",
-      "school_name": "学前教育",
-      "school_province": "",
+      "school_code": "14515",
+      "school_name": "四川西南航空职业学院",
+      "school_province": "四川",
       "min_score": 314,
       "min_rank": null,
       "major_group": "001",
-      "tags": [],
+      "tags": [
+        "民办"
+      ],
       "note": null,
-      "origin": "unrepaired",
+      "origin": "ocr",
       "fixes": []
     },
     {
@@ -17288,6 +18837,21 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_code": "14331",
+      "school_name": "泉州幼儿师范高等专科学校（面向）",
+      "school_province": "福建",
+      "min_score": 314,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:core"
+      ]
     },
     {
       "school_code": "12878",
@@ -17698,6 +19262,21 @@
       "fixes": []
     },
     {
+      "school_code": "14723",
+      "school_name": "西物流职业技术学院",
+      "school_province": "广西",
+      "min_score": 311,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
       "school_code": "11335",
       "school_name": "鄂州职业大学",
       "school_province": "湖北",
@@ -17730,6 +19309,20 @@
       "min_score": 310,
       "min_rank": null,
       "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12586",
+      "school_name": "上海思博职业技术学院",
+      "school_province": "上海",
+      "min_score": 310,
+      "min_rank": null,
+      "major_group": "008",
       "tags": [
         "民办"
       ],
@@ -17870,6 +19463,20 @@
       "fixes": []
     },
     {
+      "school_code": "13420",
+      "school_name": "南昌职业大学",
+      "school_province": "江西",
+      "min_score": 309,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14059",
       "school_name": "厦门软件职业技术学院",
       "school_province": "福建",
@@ -17903,7 +19510,7 @@
       "school_province": "福建",
       "min_score": 309,
       "min_rank": null,
-      "major_group": "021",
+      "major_group": "028",
       "tags": [
         "民办"
       ],
@@ -17912,17 +19519,15 @@
       "fixes": []
     },
     {
-      "school_code": "14059",
-      "school_name": "厦门软件职业技术学院",
-      "school_province": "福建",
+      "school_code": "atio_cc994641",
+      "school_name": "厦门软件职业技术学院ATIO",
+      "school_province": "",
       "min_score": 309,
       "min_rank": null,
-      "major_group": "028",
-      "tags": [
-        "民办"
-      ],
+      "major_group": "021",
+      "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -17935,6 +19540,18 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13977",
+      "school_name": "宁德职业技术学院",
+      "school_province": "福建",
+      "min_score": 309,
+      "min_rank": null,
+      "major_group": "011",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -18374,6 +19991,20 @@
       "fixes": []
     },
     {
+      "school_code": "14503",
+      "school_name": "泉州工程职业技术学院",
+      "school_province": "福建",
+      "min_score": 306,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13258",
       "school_name": "湖北工程学院新技术学院",
       "school_province": "湖北",
@@ -18504,20 +20135,16 @@
       "fixes": []
     },
     {
-      "school_code": "14257",
-      "school_name": "厦门安防科技职业学院",
-      "school_province": "福建",
+      "school_code": "atio_aff2cfb2",
+      "school_name": "厦门安防科技职业学院ATIO",
+      "school_province": "",
       "min_score": 304,
       "min_rank": null,
       "major_group": null,
-      "tags": [
-        "民办"
-      ],
+      "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "unrepaired",
+      "fixes": []
     },
     {
       "school_code": "14220",
@@ -18708,6 +20335,32 @@
       "fixes": []
     },
     {
+      "school_code": "14409",
+      "school_name": "四川卫生康复职业学院",
+      "school_province": "四川",
+      "min_score": 302,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14515",
+      "school_name": "四川西南航空职业学院",
+      "school_province": "四川",
+      "min_score": 302,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13929",
       "school_name": "广州城市职业学院",
       "school_province": "广东",
@@ -18880,6 +20533,20 @@
       "min_score": 301,
       "min_rank": null,
       "major_group": "015",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14232",
+      "school_name": "泉州轻工职业学院",
+      "school_province": "福建",
+      "min_score": 301,
+      "min_rank": null,
+      "major_group": "006",
       "tags": [
         "民办"
       ],
@@ -19085,6 +20752,18 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14504",
+      "school_name": "吉安职业技术学院",
+      "school_province": "江西",
+      "min_score": 299,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -19428,6 +21107,20 @@
       "fixes": []
     },
     {
+      "school_code": "12938",
+      "school_name": "江西应用科技学院",
+      "school_province": "江西",
+      "min_score": 297,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14231",
       "school_name": "泉州海洋职业学院",
       "school_province": "福建",
@@ -19757,6 +21450,18 @@
       "fixes": []
     },
     {
+      "school_code": "14220",
+      "school_name": "广西幼儿师范高等专科学校",
+      "school_province": "广西",
+      "min_score": 294,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14232",
       "school_name": "泉州轻工职业学院",
       "school_province": "福建",
@@ -19794,6 +21499,18 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13970",
+      "school_name": "福建艺术职业学院",
+      "school_province": "福建",
+      "min_score": 294,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -20101,6 +21818,20 @@
       "fixes": []
     },
     {
+      "school_code": "14837",
+      "school_name": "江西樟树中医药职业学院",
+      "school_province": "江西",
+      "min_score": 291,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12927",
       "school_name": "泉州华光职业学院",
       "school_province": "福建",
@@ -20147,6 +21878,20 @@
       "min_score": 291,
       "min_rank": null,
       "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11499",
+      "school_name": "福建华南女子职业学院",
+      "school_province": "福建",
+      "min_score": 291,
+      "min_rank": null,
+      "major_group": "006",
       "tags": [
         "民办"
       ],
@@ -20521,6 +22266,20 @@
       "fixes": []
     },
     {
+      "school_code": "13258",
+      "school_name": "湖北工程学院新技术学院",
+      "school_province": "湖北",
+      "min_score": 288,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13765",
       "school_name": "福州黎明职业技术学院",
       "school_province": "福建",
@@ -20624,13 +22383,11 @@
       "school_province": "湖北",
       "min_score": 287,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "002",
       "tags": [],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "14640",
@@ -20661,17 +22418,15 @@
       "fixes": []
     },
     {
-      "school_code": "12820",
-      "school_name": "重庆建筑科技职业学院",
-      "school_province": "重庆",
+      "school_code": "atio_c366e4d5",
+      "school_name": "重庆建筑科技职业学院ATIO",
+      "school_province": "",
       "min_score": 287,
       "min_rank": null,
       "major_group": "001",
-      "tags": [
-        "民办"
-      ],
+      "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -20800,6 +22555,20 @@
       "min_rank": null,
       "major_group": "005",
       "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12308",
+      "school_name": "海口经济学院",
+      "school_province": "海南",
+      "min_score": 286,
+      "min_rank": null,
+      "major_group": "014",
+      "tags": [
+        "民办"
+      ],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -21051,15 +22820,15 @@
       "fixes": []
     },
     {
-      "school_code": "14494",
-      "school_name": "宜春幼儿师范高等专科学校",
-      "school_province": "江西",
+      "school_code": "tio_e3e93744",
+      "school_name": "宜春幼儿师范高等专科学校TIO",
+      "school_province": "",
       "min_score": 283,
       "min_rank": null,
       "major_group": "003",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -21119,6 +22888,20 @@
       "min_score": 282,
       "min_rank": null,
       "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14116",
+      "school_name": "武夷山职业学院",
+      "school_province": "福建",
+      "min_score": 282,
+      "min_rank": null,
+      "major_group": "005",
       "tags": [
         "民办"
       ],
@@ -21236,6 +23019,20 @@
       "school_code": "14411",
       "school_name": "四川汽车职业技术学院",
       "school_province": "四川",
+      "min_score": 281,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13927",
+      "school_name": "广州华南商贸职业学院",
+      "school_province": "广东",
       "min_score": 281,
       "min_rank": null,
       "major_group": "003",
@@ -21552,6 +23349,20 @@
       "school_province": "福建",
       "min_score": 278,
       "min_rank": null,
+      "major_group": "035",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12927",
+      "school_name": "泉州华光职业学院",
+      "school_province": "福建",
+      "min_score": 278,
+      "min_rank": null,
       "major_group": "042",
       "tags": [
         "民办"
@@ -21575,15 +23386,15 @@
       "fixes": []
     },
     {
-      "school_code": "12739",
-      "school_name": "湖南环境生物职业技术学院",
-      "school_province": "湖南",
+      "school_code": "tio_d351388b",
+      "school_name": "湖南环境生物职业技术学院TIO",
+      "school_province": "",
       "min_score": 278,
       "min_rank": null,
       "major_group": "001",
       "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -21821,6 +23632,20 @@
       "fixes": []
     },
     {
+      "school_code": "14115",
+      "school_name": "漳州理工职业学院",
+      "school_province": "福建",
+      "min_score": 276,
+      "min_rank": null,
+      "major_group": "011",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13976",
       "school_name": "三明医学科技职业学院",
       "school_province": "福建",
@@ -21830,6 +23655,18 @@
       "tags": [],
       "note": null,
       "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "tio_d5f20a88",
+      "school_name": "广西幼儿师范高等专科学校TIO",
+      "school_province": "",
+      "min_score": 275,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -21873,21 +23710,6 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
-    },
-    {
-      "school_code": "14220",
-      "school_name": "西幼儿师范高等专科学校",
-      "school_province": "广西",
-      "min_score": 275,
-      "min_rank": null,
-      "major_group": "005",
-      "tags": [],
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:core"
-      ]
     },
     {
       "school_code": "14111",
@@ -22220,6 +24042,20 @@
       "fixes": []
     },
     {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": 270,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13801",
       "school_name": "湖北生态工程职业技术学院",
       "school_province": "湖北",
@@ -22358,6 +24194,18 @@
       "fixes": []
     },
     {
+      "school_code": "12626",
+      "school_name": "福建信息职业技术学院",
+      "school_province": "福建",
+      "min_score": 268,
+      "min_rank": null,
+      "major_group": "038",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14030",
       "school_name": "西安信息职业大学",
       "school_province": "陕西",
@@ -22436,15 +24284,13 @@
       "school_province": "福建",
       "min_score": 267,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "025",
       "tags": [
         "民办"
       ],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "12626",
@@ -22669,6 +24515,20 @@
       "fixes": []
     },
     {
+      "school_code": "12586",
+      "school_name": "上海思博职业技术学院",
+      "school_province": "上海",
+      "min_score": 264,
+      "min_rank": null,
+      "major_group": "010",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14111",
       "school_name": "厦门南洋职业学院",
       "school_province": "福建",
@@ -22838,15 +24698,13 @@
       "school_province": "四川",
       "min_score": 263,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "002",
       "tags": [
         "民办"
       ],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "14115",
@@ -23056,6 +24914,20 @@
       "fixes": []
     },
     {
+      "school_code": "12927",
+      "school_name": "泉州华光职业学院",
+      "school_province": "福建",
+      "min_score": 260,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14232",
       "school_name": "泉州轻工职业学院",
       "school_province": "福建",
@@ -23238,6 +25110,20 @@
       "fixes": []
     },
     {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": 257,
+      "min_rank": null,
+      "major_group": "028",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14579",
       "school_name": "贵州应用技术职业学院",
       "school_province": "贵州",
@@ -23390,12 +25276,40 @@
       "fixes": []
     },
     {
+      "school_code": "14232",
+      "school_name": "泉州轻工职业学院",
+      "school_province": "福建",
+      "min_score": 255,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13978",
       "school_name": "福州软件职业技术学院",
       "school_province": "福建",
       "min_score": 255,
       "min_rank": null,
       "major_group": "009",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13765",
+      "school_name": "福州黎明职业技术学院",
+      "school_province": "福建",
+      "min_score": 255,
+      "min_rank": null,
+      "major_group": "022",
       "tags": [
         "民办"
       ],
@@ -23432,6 +25346,20 @@
       "fixes": []
     },
     {
+      "school_code": "12927",
+      "school_name": "泉州华光职业学院",
+      "school_province": "福建",
+      "min_score": 254,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12711",
       "school_name": "泉州纺织服装职业学院",
       "school_province": "福建",
@@ -23452,6 +25380,20 @@
       "min_score": 254,
       "min_rank": null,
       "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14113",
+      "school_name": "漳州科技职业学院",
+      "school_province": "福建",
+      "min_score": 254,
+      "min_rank": null,
+      "major_group": "039",
       "tags": [
         "民办"
       ],
@@ -24047,6 +25989,20 @@
       "fixes": []
     },
     {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": 247,
+      "min_rank": null,
+      "major_group": "030",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14579",
       "school_name": "贵州应用技术职业学院",
       "school_province": "贵州",
@@ -24121,6 +26077,20 @@
       "min_score": 246,
       "min_rank": null,
       "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12708",
+      "school_name": "福州英华职业学院",
+      "school_province": "福建",
+      "min_score": 246,
+      "min_rank": null,
+      "major_group": "020",
       "tags": [
         "民办"
       ],
@@ -24549,26 +26519,29 @@
       "fixes": []
     },
     {
+      "school_code": "13765",
+      "school_name": "福州察明职业技术学院ATIO",
+      "school_province": "福建",
+      "min_score": 239,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
       "school_code": "13978",
       "school_name": "福州软件职业技术学院",
       "school_province": "福建",
       "min_score": 239,
       "min_rank": null,
       "major_group": "019",
-      "tags": [
-        "民办"
-      ],
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_code": "13765",
-      "school_name": "福州黎明职业技术学院",
-      "school_province": "福建",
-      "min_score": 239,
-      "min_rank": null,
-      "major_group": "003",
       "tags": [
         "民办"
       ],
@@ -24736,15 +26709,13 @@
       "school_province": "福建",
       "min_score": 237,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "002",
       "tags": [
         "民办"
       ],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "14113",
@@ -24795,6 +26766,20 @@
       "min_score": 237,
       "min_rank": null,
       "major_group": "037",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11499",
+      "school_name": "福建华南女子职业学院",
+      "school_province": "福建",
+      "min_score": 237,
+      "min_rank": null,
+      "major_group": "017",
       "tags": [
         "民办"
       ],
@@ -24887,6 +26872,18 @@
       "fixes": []
     },
     {
+      "school_code": "tio_dee62b4a",
+      "school_name": "厦门华天涉外职业技术学院TIO",
+      "school_province": "",
+      "min_score": 235,
+      "min_rank": null,
+      "major_group": "012",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
       "school_code": "13928",
       "school_name": "广州华立科技职业学院",
       "school_province": "广东",
@@ -24912,6 +26909,18 @@
       ],
       "note": null,
       "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "atio_162dfe1b",
+      "school_name": "泉州工程职业技术学院ATIO",
+      "school_province": "",
+      "min_score": 235,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -25161,17 +27170,15 @@
       "fixes": []
     },
     {
-      "school_code": "14112",
-      "school_name": "厦门东海职业技术学院",
-      "school_province": "福建",
+      "school_code": "atio_c18dc869",
+      "school_name": "厦门东海职业技术学院ATIO",
+      "school_province": "",
       "min_score": 231,
       "min_rank": null,
       "major_group": "011",
-      "tags": [
-        "民办"
-      ],
+      "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -25250,6 +27257,20 @@
       "school_province": "福建",
       "min_score": 231,
       "min_rank": null,
+      "major_group": "006",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13978",
+      "school_name": "福州软件职业技术学院",
+      "school_province": "福建",
+      "min_score": 231,
+      "min_rank": null,
       "major_group": "007",
       "tags": [
         "民办"
@@ -25265,6 +27286,20 @@
       "min_score": 231,
       "min_rank": null,
       "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13768",
+      "school_name": "厦门华天涉外职业技术学院",
+      "school_province": "福建",
+      "min_score": 230,
+      "min_rank": null,
+      "major_group": "024",
       "tags": [
         "民办"
       ],
@@ -25400,6 +27435,20 @@
       "school_province": "福建",
       "min_score": 229,
       "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14503",
+      "school_name": "泉州工程职业技术学院",
+      "school_province": "福建",
+      "min_score": 229,
+      "min_rank": null,
       "major_group": "012",
       "tags": [
         "民办"
@@ -25477,6 +27526,20 @@
       "fixes": []
     },
     {
+      "school_code": "13768",
+      "school_name": "厦门华天涉外职业技术学院",
+      "school_province": "福建",
+      "min_score": 228,
+      "min_rank": null,
+      "major_group": "013",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "12927",
       "school_name": "泉州华光职业学院",
       "school_province": "福建",
@@ -25505,6 +27568,20 @@
       "fixes": []
     },
     {
+      "school_code": "13765",
+      "school_name": "福州黎明职业技术学院",
+      "school_province": "福建",
+      "min_score": 228,
+      "min_rank": null,
+      "major_group": "015",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "11499",
       "school_name": "福建华南女子职业学院",
       "school_province": "福建",
@@ -25519,17 +27596,15 @@
       "fixes": []
     },
     {
-      "school_code": "13979",
-      "school_name": "厦门兴才职业技术学院",
-      "school_province": "福建",
+      "school_code": "atio_227bd045",
+      "school_name": "厦门兴才职业技术学院ATIO",
+      "school_province": "",
       "min_score": 227,
       "min_rank": null,
       "major_group": "016",
-      "tags": [
-        "民办"
-      ],
+      "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -25701,17 +27776,15 @@
       "fixes": []
     },
     {
-      "school_code": "11499",
-      "school_name": "福建华南女子职业学院",
-      "school_province": "福建",
+      "school_code": "atio_d174e447",
+      "school_name": "福建华南女子职业学院ATIO",
+      "school_province": "",
       "min_score": 225,
       "min_rank": null,
       "major_group": "010",
-      "tags": [
-        "民办"
-      ],
+      "tags": [],
       "note": null,
-      "origin": "ocr",
+      "origin": "unrepaired",
       "fixes": []
     },
     {
@@ -25734,15 +27807,13 @@
       "school_province": "福建",
       "min_score": 224,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "007",
       "tags": [
         "民办"
       ],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "12711",
@@ -25885,12 +27956,38 @@
       "fixes": []
     },
     {
+      "school_code": "14113",
+      "school_name": "漳州科技职业学院",
+      "school_province": "福建",
+      "min_score": 223,
+      "min_rank": null,
+      "major_group": "034",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "16411",
       "school_name": "福州墨尔本理工职业学院",
       "school_province": "福建",
       "min_score": 223,
       "min_rank": null,
       "major_group": "012",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13972",
+      "school_name": "福建幼儿师范高等专科学校",
+      "school_province": "福建",
+      "min_score": 223,
+      "min_rank": null,
+      "major_group": "001",
       "tags": [],
       "note": null,
       "origin": "ocr",
@@ -25948,6 +28045,18 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "16411",
+      "school_name": "福州墨尔本理工职业学院",
+      "school_province": "福建",
+      "min_score": 222,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -26021,6 +28130,20 @@
       "fixes": []
     },
     {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": 221,
+      "min_rank": null,
+      "major_group": "022",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "14232",
       "school_name": "泉州轻工职业学院",
       "school_province": "福建",
@@ -26068,15 +28191,13 @@
       "school_province": "福建",
       "min_score": 220,
       "min_rank": null,
-      "major_group": null,
+      "major_group": "010",
       "tags": [
         "民办"
       ],
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "major_group:missing"
-      ]
+      "origin": "ocr",
+      "fixes": []
     },
     {
       "school_code": "13768",
@@ -26135,6 +28256,20 @@
       "fixes": []
     },
     {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": 220,
+      "min_rank": null,
+      "major_group": "035",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_code": "13978",
       "school_name": "福州软件职业技术学院",
       "school_province": "福建",
@@ -26158,6 +28293,2523 @@
       "tags": [
         "民办"
       ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14236",
+      "school_name": "三亚理工职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13931",
+      "school_name": "三亚航空旅游职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13931",
+      "school_name": "三亚航空旅游职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13976",
+      "school_name": "三明医学科技职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "012",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13976",
+      "school_name": "三明医学科技职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "013",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12915",
+      "school_name": "上海中侨职业技术大学",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "014",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12915",
+      "school_name": "上海中侨职业技术大学",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "015",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11733",
+      "school_name": "上海出版印刷高等专科学校",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12586",
+      "school_name": "上海思博职业技术学院",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12586",
+      "school_name": "上海思博职业技术学院",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12586",
+      "school_name": "上海思博职业技术学院",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "atio_492d8a17",
+      "school_name": "上海济光职业技术学院ATIO",
+      "school_province": "",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_code": "12913",
+      "school_name": "上海邦德职业技术学院",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12583",
+      "school_name": "上海震旦职业学院",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12583",
+      "school_name": "上海震旦职业学院",
+      "school_province": "上海",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "00312",
+      "school_name": "上饶幼儿师范高等专科学校",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "00312",
+      "school_name": "上饶幼儿师范高等专科学校",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "00312",
+      "school_name": "上饶幼儿师范高等专科学校",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14675",
+      "school_name": "云南理工职业学院",
+      "school_province": "云南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14675",
+      "school_name": "云南理工职业学院",
+      "school_province": "云南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14675",
+      "school_name": "云南理工职业学院",
+      "school_province": "云南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14675",
+      "school_name": "云南理工职业学院",
+      "school_province": "云南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14675",
+      "school_name": "云南理工职业学院",
+      "school_province": "云南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14675",
+      "school_name": "云南理工职业学院",
+      "school_province": "云南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "010",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14212",
+      "school_name": "云南经贸外事职业学院",
+      "school_province": "云南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14180",
+      "school_name": "南京旅游职业学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14671",
+      "school_name": "南充科技职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14671",
+      "school_name": "南充科技职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14671",
+      "school_name": "南充科技职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13440",
+      "school_name": "南昌应用技术师范学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13768",
+      "school_name": "厦门华天涉外职业技术学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "011",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13767",
+      "school_name": "厦门演艺职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13767",
+      "school_name": "厦门演艺职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13767",
+      "school_name": "厦门演艺职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13767",
+      "school_name": "厦门演艺职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "010",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13767",
+      "school_name": "厦门演艺职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "012",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13767",
+      "school_name": "厦门演艺职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "013",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14748",
+      "school_name": "和君职业学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14748",
+      "school_name": "和君职业学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14748",
+      "school_name": "和君职业学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13265",
+      "school_name": "咸宁职业技术学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13265",
+      "school_name": "咸宁职业技术学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13265",
+      "school_name": "咸宁职业技术学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13265",
+      "school_name": "咸宁职业技术学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14677",
+      "school_name": "喀什职业技术学院",
+      "school_province": "新疆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14677",
+      "school_name": "喀什职业技术学院",
+      "school_province": "新疆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14175",
+      "school_name": "四川城市职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14175",
+      "school_name": "四川城市职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14411",
+      "school_name": "四川汽车职业技术学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14176",
+      "school_name": "四川现代职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14176",
+      "school_name": "四川现代职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14070",
+      "school_name": "四川科技职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14070",
+      "school_name": "四川科技职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14515",
+      "school_name": "四川西南航空职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14323",
+      "school_name": "四川长江职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14323",
+      "school_name": "四川长江职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "atio_a810e6d9",
+      "school_name": "天府新区信息职业学院ATIO",
+      "school_province": "",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_code": "14645",
+      "school_name": "天府新区航空旅游职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14645",
+      "school_name": "天府新区航空旅游职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14836",
+      "school_name": "宁职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_code": "13110",
+      "school_name": "宿迁职业技术学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13110",
+      "school_name": "宿迁职业技术学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13012",
+      "school_name": "山东信息职业技术学院",
+      "school_province": "山东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13356",
+      "school_name": "山东工程职业技术大学",
+      "school_province": "山东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12961",
+      "school_name": "广东亚视演艺职业学院",
+      "school_province": "广东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12749",
+      "school_name": "广东岭南职业技术学院",
+      "school_province": "广东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12364",
+      "school_name": "广西工业职业技术学院",
+      "school_province": "广西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14312",
+      "school_name": "广西科技职业学院",
+      "school_province": "广西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14731",
+      "school_name": "德阳农业科技职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14528",
+      "school_name": "扬州中瑞酒店职业学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13262",
+      "school_name": "文华学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "012",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "10765",
+      "school_name": "新疆和田学院",
+      "school_province": "新疆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14822",
+      "school_name": "桂林信息工程职业学院",
+      "school_province": "广西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "10035",
+      "school_name": "桂林生命与健康职业技术学院",
+      "school_province": "广西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "10035",
+      "school_name": "桂林生命与健康职业技术学院",
+      "school_province": "广西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14171",
+      "school_name": "梧州职业学院",
+      "school_province": "广西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14116",
+      "school_name": "武夷山职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14116",
+      "school_name": "武夷山职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "011",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14116",
+      "school_name": "武夷山职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "012",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14116",
+      "school_name": "武夷山职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "013",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14116",
+      "school_name": "武夷山职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "015",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14116",
+      "school_name": "武夷山职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "018",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12309",
+      "school_name": "武昌首义学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "014",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13264",
+      "school_name": "武汉交通职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13264",
+      "school_name": "武汉交通职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12989",
+      "school_name": "武汉信息传播职业技术学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12765",
+      "school_name": "汕尾职业技术学院",
+      "school_province": "广东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13422",
+      "school_name": "江西外语外贸职业学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13423",
+      "school_name": "江西工业贸易职业技术学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14321",
+      "school_name": "江西工商职业技术学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14321",
+      "school_name": "江西工商职业技术学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14321",
+      "school_name": "江西工商职业技术学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14321",
+      "school_name": "江西工商职业技术学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "atio_35fb1db2",
+      "school_name": "江西工商职业技术学院ATIO",
+      "school_province": "",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_code": "14837",
+      "school_name": "江西樟树中医药职业学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14168",
+      "school_name": "江西泰豪动漫职业学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12934",
+      "school_name": "江西环境工程职业学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13871",
+      "school_name": "江西航空职业技术学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13871",
+      "school_name": "江西航空职业技术学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13871",
+      "school_name": "江西航空职业技术学院",
+      "school_province": "江西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13711",
+      "school_name": "江门职业技术学院",
+      "school_province": "广东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12418",
+      "school_name": "河北能源职业技术学院",
+      "school_province": "河北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12927",
+      "school_name": "泉州华光职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "041",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "032",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12711",
+      "school_name": "泉州纺织服装职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "037",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13624",
+      "school_name": "泰山科技学院",
+      "school_province": "山东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13624",
+      "school_name": "泰山科技学院",
+      "school_province": "山东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13624",
+      "school_name": "泰山科技学院",
+      "school_province": "山东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "011",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14724",
+      "school_name": "海南卫生健康职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14724",
+      "school_name": "海南卫生健康职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13577",
+      "school_name": "海南外国语职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13876",
+      "school_name": "海南工商职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13876",
+      "school_name": "海南工商职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13876",
+      "school_name": "海南工商职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13876",
+      "school_name": "海南工商职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13876",
+      "school_name": "海南工商职业学院",
+      "school_province": "海南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12983",
+      "school_name": "湖北城市建设职业技术学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13256",
+      "school_name": "湖北师范大学文理学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "009",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12985",
+      "school_name": "湖北生物科技职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12397",
+      "school_name": "湖南交通职业技术学院",
+      "school_province": "湖南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12300",
+      "school_name": "湖南大众传媒职业技术学院",
+      "school_province": "湖南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12425",
+      "school_name": "湖南工程职业技术学院",
+      "school_province": "湖南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12425",
+      "school_name": "湖南工程职业技术学院",
+      "school_province": "湖南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14113",
+      "school_name": "漳州科技职业学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "014",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12919",
+      "school_name": "炎黄职业技术学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12919",
+      "school_name": "炎黄职业技术学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12919",
+      "school_name": "炎黄职业技术学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12919",
+      "school_name": "炎黄职业技术学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12919",
+      "school_name": "炎黄职业技术学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12576",
+      "school_name": "珠海艺术职业学院",
+      "school_province": "广东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14640",
+      "school_name": "眉山药科职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13978",
+      "school_name": "福州软件职业技术学院",
+      "school_province": "福建",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "033",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14730",
+      "school_name": "绵阳飞行职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14730",
+      "school_name": "绵阳飞行职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14730",
+      "school_name": "绵阳飞行职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14730",
+      "school_name": "绵阳飞行职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14730",
+      "school_name": "绵阳飞行职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14730",
+      "school_name": "绵阳飞行职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14730",
+      "school_name": "绵阳飞行职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14730",
+      "school_name": "绵阳飞行职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13962",
+      "school_name": "苏州百年职业学院",
+      "school_province": "江苏",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14571",
+      "school_name": "荆门职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13737",
+      "school_name": "西安海棠职业学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13737",
+      "school_name": "西安海棠职业学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13737",
+      "school_name": "西安海棠职业学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13737",
+      "school_name": "西安海棠职业学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "010",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13737",
+      "school_name": "西安海棠职业学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "011",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13737",
+      "school_name": "西安海棠职业学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "012",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14579",
+      "school_name": "贵州应用技术职业学院",
+      "school_province": "贵州",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14579",
+      "school_name": "贵州应用技术职业学院",
+      "school_province": "贵州",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14579",
+      "school_name": "贵州应用技术职业学院",
+      "school_province": "贵州",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14674",
+      "school_name": "资阳环境科技职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14836",
+      "school_name": "遂宁职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14836",
+      "school_name": "遂宁职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14836",
+      "school_name": "遂宁职业学院",
+      "school_province": "四川",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12824",
+      "school_name": "遵义职业技术学院",
+      "school_province": "贵州",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12824",
+      "school_name": "遵义职业技术学院",
+      "school_province": "贵州",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12820",
+      "school_name": "重庆建筑科技职业学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12820",
+      "school_name": "重庆建筑科技职业学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12820",
+      "school_name": "重庆建筑科技职业学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12820",
+      "school_name": "重庆建筑科技职业学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "008",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12754",
+      "school_name": "重庆海联职业技术学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12754",
+      "school_name": "重庆海联职业技术学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12754",
+      "school_name": "重庆海联职业技术学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14491",
+      "school_name": "重庆科技职业学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14491",
+      "school_name": "重庆科技职业学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14491",
+      "school_name": "重庆科技职业学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14491",
+      "school_name": "重庆科技职业学院",
+      "school_province": "重庆",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "005",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14603",
+      "school_name": "长春健康职业学院",
+      "school_province": "吉林",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14603",
+      "school_name": "长春健康职业学院",
+      "school_province": "吉林",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "11440",
+      "school_name": "长春金融高等专科学校",
+      "school_province": "吉林",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "14555",
+      "school_name": "长江艺术工程职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "10827",
+      "school_name": "长沙民政职业技术学院",
+      "school_province": "湖南",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12830",
+      "school_name": "陕西交通职业技术学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12830",
+      "school_name": "陕西交通职业技术学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12830",
+      "school_name": "陕西交通职业技术学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "atio_d3e39dda",
+      "school_name": "陕西交通职业技术学院ATIO",
+      "school_province": "",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [],
+      "note": null,
+      "origin": "unrepaired",
+      "fixes": []
+    },
+    {
+      "school_code": "12831",
+      "school_name": "陕西职业技术学院",
+      "school_province": "陕西",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13014",
+      "school_name": "青岛港湾职业技术学院",
+      "school_province": "山东",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13799",
+      "school_name": "黄冈科技职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13799",
+      "school_name": "黄冈科技职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "002",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13799",
+      "school_name": "黄冈科技职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13799",
+      "school_name": "黄冈科技职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "004",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13799",
+      "school_name": "黄冈科技职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "006",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "13799",
+      "school_name": "黄冈科技职业学院",
+      "school_province": "湖北",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "007",
+      "tags": [
+        "民办"
+      ],
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_code": "12724",
+      "school_name": "黑龙江林业职业技术学院",
+      "school_province": "黑龙江",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "003",
+      "tags": [],
       "note": null,
       "origin": "ocr",
       "fixes": []

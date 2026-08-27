@@ -3,7 +3,7 @@
   "school_name": "河南水利与环境职业学院",
   "school_province": "河南",
   "tags": [],
-  "count": 48,
+  "count": 50,
   "records": [
     {
       "school_name": "河南水利与环境职业学院",
@@ -590,6 +590,37 @@
       "note": "智能环保装备技术",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "河南水利与环境职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 395,
+      "min_rank": 164058,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河南水利与环境职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 352,
+      "min_rank": 376965,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "河南水利与环境职业学院",

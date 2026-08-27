@@ -3,8 +3,24 @@
   "school_name": "上饶幼儿师范高等专科学校",
   "school_province": "江西",
   "tags": [],
-  "count": 10,
+  "count": 14,
   "records": [
+    {
+      "school_name": "上饶幼儿师范高等专科学校",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 349,
+      "min_rank": 177489,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
     {
       "school_name": "上饶幼儿师范高等专科学校",
       "year": 2024,
@@ -78,9 +94,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 399,
-      "min_rank": 162401,
-      "major_group": "510",
+      "min_score": 396,
+      "min_rank": 165958,
+      "major_group": "509",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -93,9 +109,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 396,
-      "min_rank": 165958,
-      "major_group": "509",
+      "min_score": 399,
+      "min_rank": 162401,
+      "major_group": "510",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -140,6 +156,51 @@
       "note": null,
       "origin": "html",
       "fixes": []
+    },
+    {
+      "school_name": "上饶幼儿师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 393,
+      "min_rank": 166071,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上饶幼儿师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 390,
+      "min_rank": 169966,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "上饶幼儿师范高等专科学校",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 321,
+      "min_rank": 396560,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     }
   ]
 }

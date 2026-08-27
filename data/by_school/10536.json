@@ -138,22 +138,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 545,
-      "min_rank": null,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 530,
       "min_rank": 22585,
       "major_group": "201",
@@ -167,15 +151,32 @@
       "school_name": "长沙理工大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 582,
-      "min_rank": 35628,
-      "major_group": "211",
-      "note": "中外合作办学",
+      "min_score": 545,
+      "min_rank": 16410,
+      "major_group": "202",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 544,
+      "min_rank": 78350,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -187,21 +188,6 @@
       "min_score": 551,
       "min_rank": 68886,
       "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 551,
-      "min_rank": 69882,
-      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -245,14 +231,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 544,
-      "min_rank": 78350,
-      "major_group": "203",
+      "min_score": 551,
+      "min_rank": 69882,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -264,6 +249,21 @@
       "min_score": 538,
       "min_rank": 86395,
       "major_group": "209",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 35628,
+      "major_group": "211",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -2239,19 +2239,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 562,
-      "min_rank": null,
-      "major_group": "405",
-      "note": "地方专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 559,
       "min_rank": null,
       "major_group": "102",
@@ -2276,11 +2263,24 @@
       "school_name": "长沙理工大学",
       "year": 2024,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 562,
+      "min_rank": null,
+      "major_group": "405",
+      "note": "地方专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2024,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 597,
+      "min_score": 547,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2291,10 +2291,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 575,
+      "min_score": 597,
       "min_rank": null,
-      "major_group": "211",
-      "note": "中外合作办学或国际项目",
+      "major_group": "107",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -2330,10 +2330,36 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 547,
+      "min_score": 543,
       "min_rank": null,
-      "major_group": "106",
-      "note": null,
+      "major_group": "210",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 575,
+      "min_rank": null,
+      "major_group": "211",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": null,
+      "major_group": "212",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -2386,32 +2412,6 @@
       "min_rank": null,
       "major_group": "416",
       "note": "地方专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 543,
-      "min_rank": null,
-      "major_group": "210",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 510,
-      "min_rank": null,
-      "major_group": "212",
-      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -5303,6 +5303,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 558,
+      "min_rank": 20222,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 559,
       "min_rank": 19477,
       "major_group": "213",
@@ -5331,81 +5346,6 @@
       "school_name": "长沙理工大学",
       "year": 2025,
       "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 558,
-      "min_rank": 20222,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 592,
-      "min_rank": 33423,
-      "major_group": "222",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 580,
-      "min_rank": 44074,
-      "major_group": "224",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 570,
-      "min_rank": 54927,
-      "major_group": "223",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 557,
-      "min_rank": 71930,
-      "major_group": "220",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 556,
@@ -5423,9 +5363,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 553,
-      "min_rank": 76488,
-      "major_group": "219",
+      "min_score": 550,
+      "min_rank": 81145,
+      "major_group": "216",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5469,9 +5409,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 550,
-      "min_rank": 81145,
-      "major_group": "216",
+      "min_score": 553,
+      "min_rank": 76488,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 557,
+      "min_rank": 71930,
+      "major_group": "220",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5492,6 +5447,51 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 592,
+      "min_rank": 33423,
+      "major_group": "222",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 570,
+      "min_rank": 54927,
+      "major_group": "223",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 580,
+      "min_rank": 44074,
+      "major_group": "224",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -7376,6 +7376,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 560,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 570,
       "min_rank": null,
       "major_group": "310",
@@ -7400,11 +7413,11 @@
       "school_name": "长沙理工大学",
       "year": 2025,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 560,
+      "min_score": 542,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7428,62 +7441,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 582,
-      "min_rank": null,
-      "major_group": "207",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 561,
       "min_rank": null,
       "major_group": "105",
       "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 549,
-      "min_rank": null,
-      "major_group": "208",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 548,
-      "min_rank": null,
-      "major_group": "312",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 546,
-      "min_rank": null,
-      "major_group": "415",
-      "note": "地方专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7506,10 +7467,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 542,
+      "min_score": 582,
       "min_rank": null,
-      "major_group": "103",
-      "note": null,
+      "major_group": "207",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7519,10 +7480,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 537,
+      "min_score": 549,
       "min_rank": null,
-      "major_group": "414",
-      "note": "地方专项",
+      "major_group": "208",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 493,
+      "min_rank": null,
+      "major_group": "209",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7545,10 +7519,36 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 493,
+      "min_score": 548,
       "min_rank": null,
-      "major_group": "209",
-      "note": "中外合作办学或国际项目",
+      "major_group": "312",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 537,
+      "min_rank": null,
+      "major_group": "414",
+      "note": "地方专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 546,
+      "min_rank": null,
+      "major_group": "415",
+      "note": "地方专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -9883,21 +9883,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 551,
-      "min_rank": 19272,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 550,
       "min_rank": 20186,
       "major_group": "201",
@@ -9917,6 +9902,141 @@
       "min_rank": 20177,
       "major_group": "202",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 551,
+      "min_rank": 19272,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 558,
+      "min_rank": 81202,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 549,
+      "min_rank": 94622,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 554,
+      "min_rank": 86551,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 487,
+      "min_rank": 203125,
+      "major_group": "207",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 559,
+      "min_rank": 78898,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 557,
+      "min_rank": 82088,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 563,
+      "min_rank": 73196,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 536,
+      "min_rank": 115342,
+      "major_group": "211",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -9958,129 +10078,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 563,
-      "min_rank": 73196,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 562,
       "min_rank": 75185,
       "major_group": "215",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 559,
-      "min_rank": 78898,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 558,
-      "min_rank": 81202,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 557,
-      "min_rank": 82088,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 554,
-      "min_rank": 86551,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 549,
-      "min_rank": 94622,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 536,
-      "min_rank": 115342,
-      "major_group": "211",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 487,
-      "min_rank": 203125,
-      "major_group": "207",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -12082,10 +12082,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 569,
+      "min_score": 555,
       "min_rank": null,
-      "major_group": "415",
-      "note": "地方专项",
+      "major_group": "102",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -12108,9 +12108,22 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 555,
+      "min_score": 569,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "415",
+      "note": "地方专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": null,
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -12134,36 +12147,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 590,
-      "min_rank": null,
-      "major_group": "208",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 571,
       "min_rank": null,
       "major_group": "106",
       "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 557,
-      "min_rank": null,
-      "major_group": "209",
-      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -12186,10 +12173,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 547,
+      "min_score": 434,
       "min_rank": null,
-      "major_group": "103",
-      "note": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -12199,10 +12186,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 547,
+      "min_score": 590,
       "min_rank": null,
-      "major_group": "314",
-      "note": "国家专项",
+      "major_group": "208",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -12212,48 +12199,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 547,
+      "min_score": 557,
       "min_rank": null,
-      "major_group": "417",
-      "note": "地方专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 543,
-      "min_rank": null,
-      "major_group": "416",
-      "note": "地方专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 542,
-      "min_rank": null,
-      "major_group": "313",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "长沙理工大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 521,
-      "min_rank": null,
-      "major_group": "211",
+      "major_group": "209",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
@@ -12277,10 +12225,62 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 434,
+      "min_score": 521,
       "min_rank": null,
-      "major_group": "204",
+      "major_group": "211",
       "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 542,
+      "min_rank": null,
+      "major_group": "313",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": null,
+      "major_group": "314",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 543,
+      "min_rank": null,
+      "major_group": "416",
+      "note": "地方专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "长沙理工大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": null,
+      "major_group": "417",
+      "note": "地方专项",
       "origin": "xlsx",
       "fixes": []
     },

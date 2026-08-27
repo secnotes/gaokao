@@ -3,7 +3,7 @@
   "school_name": "山东农业大学",
   "school_province": "山东",
   "tags": [],
-  "count": 629,
+  "count": 630,
   "records": [
     {
       "school_name": "山东农业大学",
@@ -1200,9 +1200,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 533,
+      "min_score": 517,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1213,9 +1213,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 517,
+      "min_score": 533,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2941,14 +2941,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 522,
-      "min_rank": 125907,
-      "major_group": "206",
-      "note": "中外合作办学",
+      "min_score": 489,
+      "min_rank": 183881,
+      "major_group": "205",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -2957,13 +2956,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 489,
-      "min_rank": 183881,
-      "major_group": "205",
-      "note": null,
+      "min_score": 522,
+      "min_rank": 125907,
+      "major_group": "206",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -4096,9 +4096,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 526,
+      "min_score": 475,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4109,9 +4109,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 475,
+      "min_score": 526,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5961,6 +5961,21 @@
       "school_name": "山东农业大学",
       "year": 2026,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 535,
+      "min_rank": 28654,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "山东农业大学",
+      "year": 2026,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 519,
@@ -7398,9 +7413,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 497,
+      "min_score": 495,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7411,9 +7426,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 495,
+      "min_score": 497,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []

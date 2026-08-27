@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 422,
+  "count": 423,
   "records": [
     {
       "school_name": "电子科技大学成都学院",
@@ -70,6 +70,21 @@
       "min_score": 487,
       "min_rank": 47883,
       "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "电子科技大学成都学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 483,
+      "min_rank": 50369,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3940,6 +3955,22 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 468,
+      "min_rank": 236924,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "电子科技大学成都学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 492,
       "min_rank": 194803,
       "major_group": "204",
@@ -3962,22 +3993,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "电子科技大学成都学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 468,
-      "min_rank": 236924,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -4662,10 +4677,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 451,
+      "min_score": 433,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
+      "major_group": "103",
+      "note": "只招收英语语种考生",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4675,10 +4690,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 433,
+      "min_score": 451,
       "min_rank": null,
-      "major_group": "103",
-      "note": "只招收英语语种考生",
+      "major_group": "104",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },

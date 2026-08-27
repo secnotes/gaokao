@@ -266,9 +266,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 624,
-      "min_rank": 9454,
-      "major_group": "205",
+      "min_score": 603,
+      "min_rank": 20204,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -281,9 +281,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 617,
-      "min_rank": 12246,
-      "major_group": "207",
+      "min_score": 603,
+      "min_rank": 20061,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -326,8 +326,23 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 624,
+      "min_rank": 9454,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 609,
-      "min_rank": null,
+      "min_rank": 16599,
       "major_group": "206",
       "note": null,
       "origin": "cleaned",
@@ -342,9 +357,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 20204,
-      "major_group": "201",
+      "min_score": 617,
+      "min_rank": 12246,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -357,10 +372,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 20061,
-      "major_group": "202",
-      "note": null,
+      "min_score": 592,
+      "min_rank": 27591,
+      "major_group": "208",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -380,21 +395,6 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 592,
-      "min_rank": 27591,
-      "major_group": "208",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -1685,45 +1685,6 @@
       "fixes": []
     },
     {
-      "school_name": "东北大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 602,
-      "min_rank": null,
-      "major_group": "107",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 596,
-      "min_rank": null,
-      "major_group": "508",
-      "note": "定向",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 594,
-      "min_rank": null,
-      "major_group": "106",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
       "school_name": "东北大学秦皇岛分校",
       "year": 2024,
       "province": "湖南",
@@ -1757,11 +1718,11 @@
       "school_name": "东北大学",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 619,
+      "min_score": 594,
       "min_rank": null,
-      "major_group": "110",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1770,14 +1731,42 @@
       "school_name": "东北大学",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 610,
+      "min_score": 602,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": null,
+      "major_group": "508",
+      "note": "定向",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学秦皇岛分校",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 597,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "东北大学秦皇岛分校",
@@ -1793,6 +1782,73 @@
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "东北大学秦皇岛分校",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 610,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 619,
+      "min_rank": null,
+      "major_group": "110",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": null,
+      "major_group": "211",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 595,
+      "min_rank": null,
+      "major_group": "313",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
     },
     {
       "school_name": "东北大学",
@@ -1817,62 +1873,6 @@
       "min_rank": null,
       "major_group": "801",
       "note": "少数民族预科班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学秦皇岛分校",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 597,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 595,
-      "min_rank": null,
-      "major_group": "313",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学秦皇岛分校",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 595,
-      "min_rank": null,
-      "major_group": "205",
-      "note": "中外合作办学或国际项目",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 582,
-      "min_rank": null,
-      "major_group": "211",
-      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4502,69 +4502,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 631,
-      "min_rank": 9361,
-      "major_group": "215",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 624,
-      "min_rank": 12305,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 616,
-      "min_rank": 16407,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 616,
-      "min_rank": 16060,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 614,
-      "min_rank": 17181,
-      "major_group": "211",
+      "min_score": 606,
+      "min_rank": 22070,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4592,10 +4532,55 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 606,
-      "min_rank": 22070,
-      "major_group": "208",
+      "min_score": 616,
+      "min_rank": 16407,
+      "major_group": "210",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 614,
+      "min_rank": 17181,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 616,
+      "min_rank": 16060,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 602,
+      "min_rank": 24886,
+      "major_group": "213",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4622,10 +4607,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 602,
-      "min_rank": 24886,
-      "major_group": "213",
-      "note": "中外合作办学",
+      "min_score": 631,
+      "min_rank": 9361,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 624,
+      "min_rank": 12305,
+      "major_group": "216",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6237,32 +6237,6 @@
       ]
     },
     {
-      "school_name": "东北大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 602,
-      "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 596,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
       "school_name": "东北大学秦皇岛分校",
       "year": 2025,
       "province": "湖南",
@@ -6296,53 +6270,12 @@
       "school_name": "东北大学",
       "year": 2025,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 622,
-      "min_rank": null,
-      "major_group": "107",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 613,
-      "min_rank": null,
-      "major_group": "106",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学秦皇岛分校",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 612,
+      "min_score": 596,
       "min_rank": null,
       "major_group": "104",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 611,
-      "min_rank": null,
-      "major_group": "801",
-      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -6350,12 +6283,12 @@
       "school_name": "东北大学",
       "year": 2025,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 608,
+      "min_score": 602,
       "min_rank": null,
-      "major_group": "509",
-      "note": "定向",
+      "major_group": "105",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -6375,17 +6308,19 @@
       ]
     },
     {
-      "school_name": "东北大学",
+      "school_name": "东北大学秦皇岛分校",
       "year": 2025,
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 600,
+      "min_score": 612,
       "min_rank": null,
-      "major_group": "310",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
+      "major_group": "104",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "东北大学秦皇岛分校",
@@ -6408,10 +6343,75 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 613,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 622,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 586,
       "min_rank": null,
       "major_group": "208",
       "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 600,
+      "min_rank": null,
+      "major_group": "310",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 608,
+      "min_rank": null,
+      "major_group": "509",
+      "note": "定向",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 611,
+      "min_rank": null,
+      "major_group": "801",
+      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -9020,10 +9020,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 619,
-      "min_rank": 16329,
-      "major_group": "204",
-      "note": null,
+      "min_score": 603,
+      "min_rank": 28014,
+      "major_group": "201",
+      "note": "高校专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -9035,24 +9035,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 619,
-      "min_rank": 16410,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 615,
-      "min_rank": 18491,
-      "major_group": "205",
+      "min_score": 607,
+      "min_rank": 24821,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -9080,9 +9065,39 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 607,
-      "min_rank": 24821,
-      "major_group": "202",
+      "min_score": 619,
+      "min_rank": 16329,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 615,
+      "min_rank": 18491,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 619,
+      "min_rank": 16410,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -9114,21 +9129,6 @@
       "min_rank": 27009,
       "major_group": "208",
       "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 28014,
-      "major_group": "201",
-      "note": "高校专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -10691,32 +10691,6 @@
       ]
     },
     {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 598,
-      "min_rank": null,
-      "major_group": "107",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 594,
-      "min_rank": null,
-      "major_group": "106",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
       "school_name": "东北大学秦皇岛分校",
       "year": 2026,
       "province": "湖南",
@@ -10750,52 +10724,11 @@
       "school_name": "东北大学",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 626,
+      "min_score": 594,
       "min_rank": null,
-      "major_group": "716",
-      "note": "民族班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 625,
-      "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学秦皇岛分校",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 620,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 619,
-      "min_rank": null,
-      "major_group": "108",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -10804,38 +10737,12 @@
       "school_name": "东北大学",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 611,
+      "min_score": 598,
       "min_rank": null,
-      "major_group": "512",
-      "note": "定向",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 610,
-      "min_rank": null,
-      "major_group": "V14",
-      "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 606,
-      "min_rank": null,
-      "major_group": "V13",
-      "note": "高校专项",
+      "major_group": "107",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -10855,43 +10762,19 @@
       ]
     },
     {
-      "school_name": "东北大学",
+      "school_name": "东北大学秦皇岛分校",
       "year": 2026,
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 602,
+      "min_score": 620,
       "min_rank": null,
-      "major_group": "315",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 596,
-      "min_rank": null,
-      "major_group": "210",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "东北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 594,
-      "min_rank": null,
-      "major_group": "211",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
+      "major_group": "104",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "东北大学秦皇岛分校",
@@ -10922,6 +10805,123 @@
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 619,
+      "min_rank": null,
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 625,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": null,
+      "major_group": "210",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 594,
+      "min_rank": null,
+      "major_group": "211",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 602,
+      "min_rank": null,
+      "major_group": "315",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 611,
+      "min_rank": null,
+      "major_group": "512",
+      "note": "定向",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 626,
+      "min_rank": null,
+      "major_group": "716",
+      "note": "民族班",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "V13",
+      "note": "高校专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 610,
+      "min_rank": null,
+      "major_group": "V14",
+      "note": "高校专项",
+      "origin": "xlsx",
+      "fixes": []
     },
     {
       "school_name": "东北大学",

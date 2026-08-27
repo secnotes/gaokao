@@ -436,9 +436,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 511,
+      "min_score": 501,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -449,9 +449,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 501,
+      "min_score": 511,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1232,14 +1232,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 539,
-      "min_rank": 97807,
-      "major_group": "210",
+      "min_score": 533,
+      "min_rank": 106850,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -1248,13 +1247,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 533,
-      "min_rank": 106850,
-      "major_group": "209",
+      "min_score": 539,
+      "min_rank": 97807,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1748,9 +1748,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 504,
+      "min_score": 494,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "105",
       "note": "只招女生",
       "origin": "xlsx",
       "fixes": []
@@ -1761,9 +1761,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 494,
+      "min_score": 504,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "106",
       "note": "只招女生",
       "origin": "xlsx",
       "fixes": []
@@ -2554,23 +2554,8 @@
       "category": "历史类",
       "batch": "本科批",
       "min_score": 529,
-      "min_rank": null,
+      "min_rank": 32771,
       "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "中华女子学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 539,
-      "min_rank": 110820,
-      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2586,6 +2571,21 @@
       "min_score": 537,
       "min_rank": 114931,
       "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "中华女子学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 539,
+      "min_rank": 110820,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3066,9 +3066,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 522,
+      "min_score": 505,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3079,9 +3079,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 505,
+      "min_score": 522,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []

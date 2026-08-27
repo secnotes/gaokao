@@ -3,7 +3,7 @@
   "school_name": "浙江科技大学",
   "school_province": "浙江",
   "tags": [],
-  "count": 440,
+  "count": 442,
   "records": [
     {
       "school_name": "浙江科技大学",
@@ -101,14 +101,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 79921,
-      "major_group": "203",
-      "note": "联合培养",
+      "min_score": 538,
+      "min_rank": 85938,
+      "major_group": "202",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -117,13 +116,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 538,
-      "min_rank": 85938,
-      "major_group": "202",
-      "note": null,
+      "min_score": 543,
+      "min_rank": 79921,
+      "major_group": "203",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -964,6 +964,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 506,
+      "min_rank": null,
+      "major_group": "102",
+      "note": "外语成绩不低于110分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江科技大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 514,
       "min_rank": null,
       "major_group": "108",
@@ -977,23 +990,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 506,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "102",
-      "note": "外语成绩不低于110分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江科技大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 528,
-      "min_rank": null,
-      "major_group": "106",
-      "note": null,
+      "major_group": "203",
+      "note": "中外合作办学或国际项目 外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1029,10 +1029,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 501,
+      "min_score": 528,
       "min_rank": null,
-      "major_group": "801",
-      "note": "少数民族预科班",
+      "major_group": "106",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -1046,6 +1046,19 @@
       "min_rank": null,
       "major_group": "207",
       "note": "中外合作办学或国际项目 外语成绩不低于100分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江科技大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 501,
+      "min_rank": null,
+      "major_group": "801",
+      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1740,14 +1753,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 548,
-      "min_rank": 83914,
-      "major_group": "205",
+      "min_score": 545,
+      "min_rank": 87682,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -1756,13 +1768,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 545,
-      "min_rank": 87682,
-      "major_group": "204",
+      "min_score": 548,
+      "min_rank": 83914,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -3011,19 +3024,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 535,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江科技大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 530,
       "min_rank": null,
       "major_group": "102",
@@ -3035,25 +3035,12 @@
       "school_name": "浙江科技大学",
       "year": 2025,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 543,
+      "min_score": 535,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "103",
       "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "浙江科技大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 533,
-      "min_rank": null,
-      "major_group": "206",
-      "note": "中外合作办学或国际项目 外语成绩不低于100分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3066,6 +3053,19 @@
       "min_score": 531,
       "min_rank": null,
       "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江科技大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 543,
+      "min_rank": null,
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3089,10 +3089,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 515,
+      "min_score": 533,
       "min_rank": null,
-      "major_group": "801",
-      "note": "少数民族预科班",
+      "major_group": "206",
+      "note": "中外合作办学或国际项目 外语成绩不低于100分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -3106,6 +3106,19 @@
       "min_rank": null,
       "major_group": "207",
       "note": "中外合作办学或国际项目 外语成绩不低于100分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江科技大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 515,
+      "min_rank": null,
+      "major_group": "801",
+      "note": "少数民族预科班",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4008,21 +4021,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 83078,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "浙江科技大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 554,
       "min_rank": 85956,
       "major_group": "202",
@@ -4031,6 +4029,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "浙江科技大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 556,
+      "min_rank": 83078,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -5237,10 +5250,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 553,
+      "min_score": 545,
       "min_rank": null,
-      "major_group": "106",
-      "note": "外语成绩不低于105分",
+      "major_group": "104",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -5263,10 +5276,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 545,
+      "min_score": 553,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
+      "major_group": "106",
+      "note": "外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -5279,6 +5292,19 @@
       "min_score": 533,
       "min_rank": null,
       "major_group": "207",
+      "note": "中外合作办学或国际项目 外语成绩不低于100分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "浙江科技大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "208",
       "note": "中外合作办学或国际项目 外语成绩不低于100分",
       "origin": "xlsx",
       "fixes": []

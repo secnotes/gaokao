@@ -168,6 +168,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 154227,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "齐齐哈尔大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 498,
       "min_rank": 151583,
       "major_group": "205",
@@ -184,28 +199,13 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 497,
-      "min_rank": null,
+      "min_rank": 153601,
       "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "齐齐哈尔大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 496,
-      "min_rank": 154227,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -3332,21 +3332,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 518,
-      "min_rank": 132178,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "齐齐哈尔大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 493,
       "min_rank": 176629,
       "major_group": "207",
@@ -3370,6 +3355,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "齐齐哈尔大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 518,
+      "min_rank": 132178,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -6129,9 +6129,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 511,
-      "min_rank": 45391,
-      "major_group": "202",
+      "min_score": 507,
+      "min_rank": 48486,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6144,9 +6144,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 507,
-      "min_rank": 48486,
-      "major_group": "201",
+      "min_score": 511,
+      "min_rank": 45391,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6174,39 +6174,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 519,
-      "min_rank": 146504,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "齐齐哈尔大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 512,
-      "min_rank": 159472,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "齐齐哈尔大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 184272,
-      "major_group": "211",
+      "min_score": 487,
+      "min_rank": 204030,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6234,9 +6204,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 487,
-      "min_rank": 204030,
-      "major_group": "204",
+      "min_score": 519,
+      "min_rank": 146504,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6249,10 +6219,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 486,
-      "min_rank": 206078,
-      "major_group": "213",
-      "note": null,
+      "min_score": 464,
+      "min_rank": 242740,
+      "major_group": "208",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6279,10 +6249,40 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 464,
-      "min_rank": 242740,
-      "major_group": "208",
-      "note": "中外合作办学",
+      "min_score": 498,
+      "min_rank": 184272,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "齐齐哈尔大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 512,
+      "min_rank": 159472,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "齐齐哈尔大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 486,
+      "min_rank": 206078,
+      "major_group": "213",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7282,9 +7282,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 473,
+      "min_score": 450,
       "min_rank": null,
-      "major_group": "110",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7295,9 +7295,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 450,
+      "min_score": 473,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []

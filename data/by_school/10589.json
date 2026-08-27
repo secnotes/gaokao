@@ -6,7 +6,7 @@
     "211",
     "双一流"
   ],
-  "count": 1421,
+  "count": 1424,
   "records": [
     {
       "school_name": "海南大学",
@@ -236,13 +236,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 573,
-      "min_rank": 7896,
-      "major_group": "202",
+      "min_score": 572,
+      "min_rank": 8216,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -251,9 +252,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 570,
-      "min_rank": 8620,
-      "major_group": "206",
+      "min_score": 573,
+      "min_rank": 7896,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -281,6 +282,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 517,
+      "min_rank": 29219,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 516,
       "min_rank": 29762,
       "major_group": "205",
@@ -294,72 +310,11 @@
       "school_name": "海南大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 596,
-      "min_rank": null,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 594,
-      "min_rank": 26058,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 577,
-      "min_rank": 40614,
-      "major_group": "209",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 571,
-      "min_rank": 46335,
-      "major_group": "214",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
       "min_score": 570,
-      "min_rank": 47219,
-      "major_group": "211",
+      "min_rank": 8620,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -387,6 +342,36 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 540,
+      "min_rank": 84284,
+      "major_group": "208",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 577,
+      "min_rank": 40614,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 567,
       "min_rank": 50804,
       "major_group": "210",
@@ -402,9 +387,55 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 540,
-      "min_rank": 84284,
-      "major_group": "208",
+      "min_score": 570,
+      "min_rank": 47219,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 594,
+      "min_rank": 26058,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": 24752,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 571,
+      "min_rank": 46335,
+      "major_group": "214",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -2627,6 +2658,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 567,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 578,
       "min_rank": null,
       "major_group": "111",
@@ -2653,10 +2697,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 567,
+      "min_score": 518,
       "min_rank": null,
-      "major_group": "107",
-      "note": null,
+      "major_group": "210",
+      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -2677,63 +2721,11 @@
       "school_name": "海南大学",
       "year": 2024,
       "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 518,
-      "min_rank": null,
-      "major_group": "210",
-      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于105分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 592,
-      "min_rank": null,
-      "major_group": "119",
-      "note": "要求英语语种",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2024,
-      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 578,
       "min_rank": null,
       "major_group": "115",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 569,
-      "min_rank": null,
-      "major_group": "121",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 566,
-      "min_rank": null,
-      "major_group": "118",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2757,10 +2749,36 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 560,
+      "min_score": 566,
       "min_rank": null,
-      "major_group": "220",
-      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于105分",
+      "major_group": "118",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 592,
+      "min_rank": null,
+      "major_group": "119",
+      "note": "要求英语语种",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 569,
+      "min_rank": null,
+      "major_group": "121",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -2773,6 +2791,19 @@
       "min_score": 551,
       "min_rank": null,
       "major_group": "217",
+      "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于105分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 560,
+      "min_rank": null,
+      "major_group": "220",
       "note": "中外合作办学或国际项目 要求英语语种，外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
@@ -6409,6 +6440,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 589,
+      "min_rank": 8032,
+      "major_group": "217",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 591,
       "min_rank": 7400,
       "major_group": "218",
@@ -6439,39 +6485,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 590,
-      "min_rank": 7798,
-      "major_group": "222",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 589,
-      "min_rank": 8032,
-      "major_group": "217",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 560,
-      "min_rank": 18922,
-      "major_group": "231",
+      "min_score": 553,
+      "min_rank": 22387,
+      "major_group": "220",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -6499,24 +6515,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 553,
-      "min_rank": 22387,
-      "major_group": "220",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 601,
-      "min_rank": 25922,
-      "major_group": "227",
+      "min_score": 590,
+      "min_rank": 7798,
+      "major_group": "222",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6527,41 +6528,11 @@
       "school_name": "海南大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 598,
-      "min_rank": 28078,
-      "major_group": "230",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 580,
-      "min_rank": 44055,
-      "major_group": "226",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 576,
-      "min_rank": 47979,
-      "major_group": "229",
+      "min_score": 560,
+      "min_rank": 18922,
+      "major_group": "231",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -6589,10 +6560,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 571,
-      "min_rank": 54495,
-      "major_group": "228",
-      "note": null,
+      "min_score": 544,
+      "min_rank": 90155,
+      "major_group": "224",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6619,9 +6590,54 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 552,
-      "min_rank": 78675,
-      "major_group": "232",
+      "min_score": 580,
+      "min_rank": 44055,
+      "major_group": "226",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 601,
+      "min_rank": 25922,
+      "major_group": "227",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 571,
+      "min_rank": 54495,
+      "major_group": "228",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 576,
+      "min_rank": 47979,
+      "major_group": "229",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -6634,9 +6650,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 544,
-      "min_rank": 90155,
-      "major_group": "224",
+      "min_score": 598,
+      "min_rank": 28078,
+      "major_group": "230",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 552,
+      "min_rank": 78675,
+      "major_group": "232",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -9240,35 +9271,22 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 587,
-      "min_rank": null,
-      "major_group": "110",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 583,
-      "min_rank": null,
-      "major_group": "113",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 577,
       "min_rank": null,
       "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 587,
+      "min_rank": null,
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9292,10 +9310,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 538,
+      "min_score": 583,
       "min_rank": null,
-      "major_group": "214",
-      "note": "中外合作办学或国际项目 外语成绩不低于105分",
+      "major_group": "113",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -9316,12 +9334,12 @@
       "school_name": "海南大学",
       "year": 2025,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 598,
+      "min_score": 538,
       "min_rank": null,
-      "major_group": "120",
-      "note": null,
+      "major_group": "214",
+      "note": "中外合作办学或国际项目 外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -9334,19 +9352,6 @@
       "min_score": 578,
       "min_rank": null,
       "major_group": "116",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 575,
-      "min_rank": null,
-      "major_group": "119",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -9370,10 +9375,49 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 575,
+      "min_rank": null,
+      "major_group": "119",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 598,
+      "min_rank": null,
+      "major_group": "120",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 570,
       "min_rank": null,
       "major_group": "122",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 462,
+      "min_rank": null,
+      "major_group": "218",
+      "note": "中外合作办学或国际项目 外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -9399,19 +9443,6 @@
       "min_score": 537,
       "min_rank": null,
       "major_group": "223",
-      "note": "中外合作办学或国际项目 外语成绩不低于105分",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 462,
-      "min_rank": null,
-      "major_group": "218",
       "note": "中外合作办学或国际项目 外语成绩不低于105分",
       "origin": "xlsx",
       "fixes": []
@@ -13006,36 +13037,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 594,
-      "min_rank": 4343,
-      "major_group": "219",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 583,
-      "min_rank": 7012,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 581,
       "min_rank": 7388,
       "major_group": "201",
@@ -13066,10 +13067,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 553,
-      "min_rank": 18681,
-      "major_group": "205",
-      "note": "中外合作办学",
+      "min_score": 583,
+      "min_rank": 7012,
+      "major_group": "203",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -13094,11 +13095,26 @@
       "school_name": "海南大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 605,
-      "min_rank": 26059,
-      "major_group": "210",
+      "min_score": 553,
+      "min_rank": 18681,
+      "major_group": "205",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 594,
+      "min_rank": 4343,
+      "major_group": "219",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -13126,39 +13142,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 584,
-      "min_rank": 46526,
-      "major_group": "212",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 583,
       "min_rank": 47610,
       "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 582,
-      "min_rank": 49303,
-      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -13186,9 +13172,54 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 83298,
-      "major_group": "218",
+      "min_score": 587,
+      "min_rank": 43229,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 605,
+      "min_rank": 26059,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": 49303,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 584,
+      "min_rank": 46526,
+      "major_group": "212",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -13204,6 +13235,21 @@
       "min_score": 555,
       "min_rank": 84926,
       "major_group": "217",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 556,
+      "min_rank": 83298,
+      "major_group": "218",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -15634,35 +15680,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 582,
-      "min_rank": null,
-      "major_group": "115",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 579,
       "min_rank": null,
       "major_group": "111",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 579,
-      "min_rank": null,
-      "major_group": "114",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -15686,10 +15706,23 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 550,
+      "min_score": 579,
       "min_rank": null,
-      "major_group": "216",
-      "note": "中外合作办学或国际项目",
+      "major_group": "114",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 582,
+      "min_rank": null,
+      "major_group": "115",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -15710,11 +15743,37 @@
       "school_name": "海南大学",
       "year": 2026,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 550,
+      "min_rank": null,
+      "major_group": "216",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2026,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 605,
+      "min_score": 577,
       "min_rank": null,
-      "major_group": "122",
+      "major_group": "118",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "海南大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 588,
+      "min_rank": null,
+      "major_group": "119",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -15738,9 +15797,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 588,
+      "min_score": 605,
       "min_rank": null,
-      "major_group": "119",
+      "major_group": "122",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -15777,10 +15836,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 577,
+      "min_score": 541,
       "min_rank": null,
-      "major_group": "118",
-      "note": null,
+      "major_group": "220",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -15806,19 +15865,6 @@
       "min_score": 556,
       "min_rank": null,
       "major_group": "224",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "海南大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 541,
-      "min_rank": null,
-      "major_group": "220",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []

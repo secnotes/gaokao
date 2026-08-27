@@ -225,6 +225,68 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 540,
+      "min_rank": 84001,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 551,
+      "min_rank": 69892,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 567,
+      "min_rank": 49972,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 543,
+      "min_rank": 79896,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 579,
       "min_rank": 38197,
       "major_group": "209",
@@ -255,55 +317,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 567,
-      "min_rank": 49972,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 551,
-      "min_rank": 69892,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 544,
       "min_rank": 78298,
       "major_group": "211",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 543,
-      "min_rank": 79896,
-      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -324,22 +340,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 540,
-      "min_rank": 84001,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1591,19 +1591,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 572,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 567,
       "min_rank": null,
       "major_group": "101",
@@ -1628,11 +1615,24 @@
       "school_name": "内蒙古大学",
       "year": 2024,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 572,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2024,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 566,
+      "min_score": 543,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1656,9 +1656,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 543,
+      "min_score": 566,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4293,39 +4293,24 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 586,
-      "min_rank": 9049,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 570,
-      "min_rank": 14603,
-      "major_group": "216",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 568,
       "min_rank": 15361,
       "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 586,
+      "min_rank": 9049,
+      "major_group": "213",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4366,57 +4351,11 @@
       "school_name": "内蒙古大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 576,
-      "min_rank": 48619,
-      "major_group": "222",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 552,
-      "min_rank": 77761,
-      "major_group": "218",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 552,
-      "min_rank": 78109,
-      "major_group": "221",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 549,
-      "min_rank": 82675,
-      "major_group": "220",
+      "min_score": 570,
+      "min_rank": 14603,
+      "major_group": "216",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4444,6 +4383,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 552,
+      "min_rank": 77761,
+      "major_group": "218",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 538,
       "min_rank": 98424,
       "major_group": "219",
@@ -4451,6 +4405,52 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 549,
+      "min_rank": 82675,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 552,
+      "min_rank": 78109,
+      "major_group": "221",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 576,
+      "min_rank": 48619,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -6064,19 +6064,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 570,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 567,
       "min_rank": null,
       "major_group": "101",
@@ -6088,24 +6075,11 @@
       "school_name": "内蒙古大学",
       "year": 2025,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 583,
+      "min_score": 570,
       "min_rank": null,
-      "major_group": "110",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 567,
-      "min_rank": null,
-      "major_group": "109",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6158,6 +6132,32 @@
       "min_score": 533,
       "min_rank": null,
       "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 567,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 583,
+      "min_rank": null,
+      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -8734,6 +8734,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 546,
+      "min_rank": 22342,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 573,
       "min_rank": 10157,
       "major_group": "202",
@@ -8779,21 +8794,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 555,
-      "min_rank": 17372,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 548,
       "min_rank": 20852,
       "major_group": "205",
@@ -8809,9 +8809,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 546,
-      "min_rank": 22342,
-      "major_group": "201",
+      "min_score": 555,
+      "min_rank": 17372,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8824,9 +8824,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 579,
-      "min_rank": 52333,
-      "major_group": "211",
+      "min_score": 552,
+      "min_rank": 89646,
+      "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 550,
+      "min_rank": 93396,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8855,21 +8870,6 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 552,
-      "min_rank": 89646,
-      "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 552,
       "min_rank": 89512,
       "major_group": "210",
       "note": null,
@@ -8884,9 +8884,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 550,
-      "min_rank": 93396,
-      "major_group": "208",
+      "min_score": 579,
+      "min_rank": 52333,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -10641,10 +10641,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 565,
+      "min_score": 562,
       "min_rank": null,
-      "major_group": "106",
-      "note": null,
+      "major_group": "103",
+      "note": "只招收英语语种考生，外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -10654,10 +10654,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 562,
+      "min_score": 550,
       "min_rank": null,
-      "major_group": "103",
-      "note": "只招收英语语种考生，外语成绩不低于90分",
+      "major_group": "104",
+      "note": "只招收英语、俄语语种考生",
       "origin": "xlsx",
       "fixes": []
     },
@@ -10680,10 +10680,88 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 550,
+      "min_score": 565,
       "min_rank": null,
-      "major_group": "104",
-      "note": "只招收英语、俄语语种考生",
+      "major_group": "106",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 556,
+      "min_rank": null,
+      "major_group": "107",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 552,
+      "min_rank": null,
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 554,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 552,
+      "min_rank": null,
+      "major_group": "110",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 562,
+      "min_rank": null,
+      "major_group": "111",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 553,
+      "min_rank": null,
+      "major_group": "112",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -10709,84 +10787,6 @@
       "min_score": 564,
       "min_rank": null,
       "major_group": "114",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 562,
-      "min_rank": null,
-      "major_group": "111",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 556,
-      "min_rank": null,
-      "major_group": "107",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 554,
-      "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 553,
-      "min_rank": null,
-      "major_group": "112",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 552,
-      "min_rank": null,
-      "major_group": "108",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "内蒙古大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 552,
-      "min_rank": null,
-      "major_group": "110",
       "note": null,
       "origin": "xlsx",
       "fixes": []

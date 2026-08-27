@@ -3,7 +3,7 @@
   "school_name": "广州航海学院",
   "school_province": "广东",
   "tags": [],
-  "count": 48,
+  "count": 50,
   "records": [
     {
       "school_name": "广州航海学院",
@@ -71,14 +71,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 510,
-      "min_rank": 129863,
-      "major_group": "204",
-      "note": "联合培养",
+      "min_score": 505,
+      "min_rank": 138428,
+      "major_group": "201",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -87,13 +86,29 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 138428,
-      "major_group": "201",
-      "note": null,
+      "min_score": 490,
+      "min_rank": 164672,
+      "major_group": "203",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州航海学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": 129863,
+      "major_group": "204",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -132,23 +147,8 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 490,
-      "min_rank": 164672,
-      "major_group": "203",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州航海学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 485,
-      "min_rank": null,
+      "min_rank": 173995,
       "major_group": "207",
       "note": "中外合作办学",
       "origin": "cleaned",
@@ -221,9 +221,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 532,
-      "min_rank": 34449,
-      "major_group": "213",
+      "min_score": 516,
+      "min_rank": 45432,
+      "major_group": "212",
       "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
@@ -236,9 +236,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 45432,
-      "major_group": "212",
+      "min_score": 532,
+      "min_rank": 34449,
+      "major_group": "213",
       "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
@@ -296,10 +296,40 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 174104,
+      "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州航海学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 513,
       "min_rank": 140457,
       "major_group": "205",
       "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州航海学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": 180884,
+      "major_group": "206",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -326,10 +356,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 180884,
-      "major_group": "206",
-      "note": "中外合作办学",
+      "min_score": 514,
+      "min_rank": 139344,
+      "major_group": "208",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -492,21 +522,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 522,
-      "min_rank": 37135,
-      "major_group": "213",
-      "note": "联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州航海学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 508,
       "min_rank": 48311,
       "major_group": "212",
@@ -520,12 +535,12 @@
       "school_name": "广州航海学院",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 526,
-      "min_rank": 134465,
-      "major_group": "202",
-      "note": null,
+      "min_score": 522,
+      "min_rank": 37135,
+      "major_group": "213",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -553,6 +568,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 526,
+      "min_rank": 134465,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州航海学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 518,
       "min_rank": 147659,
       "major_group": "203",
@@ -568,10 +598,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 512,
-      "min_rank": 158735,
-      "major_group": "207",
-      "note": "联合培养",
+      "min_score": 485,
+      "min_rank": 207016,
+      "major_group": "204",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -614,10 +644,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 485,
-      "min_rank": 207016,
-      "major_group": "204",
-      "note": "中外合作办学",
+      "min_score": 512,
+      "min_rank": 158735,
+      "major_group": "207",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",

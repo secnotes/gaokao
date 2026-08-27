@@ -3,7 +3,7 @@
   "school_name": "甘肃财贸职业学院",
   "school_province": "甘肃",
   "tags": [],
-  "count": 34,
+  "count": 38,
   "records": [
     {
       "school_name": "甘肃财贸职业学院",
@@ -435,6 +435,67 @@
       "note": "T 电子商务(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "甘肃财贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 377,
+      "min_rank": 184095,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "甘肃财贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 404,
+      "min_rank": 154010,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "甘肃财贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 311,
+      "min_rank": 401914,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "甘肃财贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "504",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "甘肃财贸职业学院",

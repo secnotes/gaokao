@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 107,
+  "count": 109,
   "records": [
     {
       "school_name": "四川电影电视学院",
@@ -714,14 +714,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 181383,
-      "major_group": "215",
+      "min_score": 481,
+      "min_rank": 200017,
+      "major_group": "214",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -730,13 +729,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 481,
-      "min_rank": 200017,
-      "major_group": "214",
+      "min_score": 491,
+      "min_rank": 181383,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1326,6 +1326,36 @@
       "school_name": "四川电影电视学院",
       "year": 2026,
       "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 433,
+      "min_rank": 122267,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川电影电视学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 477,
+      "min_rank": 221310,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "四川电影电视学院",
+      "year": 2026,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 495,
@@ -1342,10 +1372,10 @@
       "year": 2026,
       "province": "广东",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 477,
-      "min_rank": 221310,
-      "major_group": "202",
+      "batch": "专科批",
+      "min_score": 364,
+      "min_rank": 368419,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [

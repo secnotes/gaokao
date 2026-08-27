@@ -142,13 +142,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 571,
-      "min_rank": 46601,
-      "major_group": "203",
+      "min_score": 562,
+      "min_rank": 55335,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -157,14 +158,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 562,
-      "min_rank": null,
-      "major_group": "202",
+      "min_score": 571,
+      "min_rank": 46601,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -3396,21 +3396,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 571,
-      "min_rank": 54370,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "延边大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 567,
       "min_rank": 58797,
       "major_group": "206",
@@ -3429,6 +3414,21 @@
       "min_score": 559,
       "min_rank": 69273,
       "major_group": "207",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "延边大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 571,
+      "min_rank": 54370,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6583,51 +6583,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 555,
-      "min_rank": 17447,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "延边大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 554,
-      "min_rank": 17742,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "延边大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 548,
-      "min_rank": 21287,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "延边大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 547,
       "min_rank": 21471,
       "major_group": "201",
@@ -6656,11 +6611,41 @@
       "school_name": "延边大学",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 581,
-      "min_rank": 49514,
-      "major_group": "211",
+      "min_score": 555,
+      "min_rank": 17447,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "延边大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 548,
+      "min_rank": 21287,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "延边大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 554,
+      "min_rank": 17742,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6673,39 +6658,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 569,
-      "min_rank": 64990,
-      "major_group": "208",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "延边大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 565,
-      "min_rank": 69927,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "延边大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 563,
-      "min_rank": 72951,
-      "major_group": "209",
+      "min_score": 542,
+      "min_rank": 106322,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -6733,9 +6688,54 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 542,
-      "min_rank": 106322,
-      "major_group": "206",
+      "min_score": 569,
+      "min_rank": 64990,
+      "major_group": "208",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "延边大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 563,
+      "min_rank": 72951,
+      "major_group": "209",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "延边大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 565,
+      "min_rank": 69927,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "延边大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 581,
+      "min_rank": 49514,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7848,9 +7848,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 567,
+      "min_score": 546,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -7874,9 +7874,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 546,
+      "min_score": 567,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []

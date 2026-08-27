@@ -228,14 +228,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 550,
-      "min_rank": null,
-      "major_group": "207",
-      "note": "中外合作办学",
+      "min_score": 539,
+      "min_rank": 84941,
+      "major_group": "205",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -259,13 +258,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 539,
-      "min_rank": 84941,
-      "major_group": "205",
-      "note": null,
+      "min_score": 550,
+      "min_rank": 71088,
+      "major_group": "207",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1093,19 +1093,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 567,
-      "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "湖北大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 558,
       "min_rank": null,
       "major_group": "103",
@@ -1130,24 +1117,11 @@
       "school_name": "湖北大学",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 570,
+      "min_score": 567,
       "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "湖北大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 568,
-      "min_rank": null,
-      "major_group": "114",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1171,9 +1145,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 554,
+      "min_score": 551,
       "min_rank": null,
-      "major_group": "113",
+      "major_group": "107",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1197,9 +1171,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 551,
+      "min_score": 570,
       "min_rank": null,
-      "major_group": "107",
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1213,6 +1187,32 @@
       "min_score": 547,
       "min_rank": null,
       "major_group": "112",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "湖北大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 554,
+      "min_rank": null,
+      "major_group": "113",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "湖北大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 568,
+      "min_rank": null,
+      "major_group": "114",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2891,6 +2891,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 542,
+      "min_rank": 28672,
+      "major_group": "213",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖北大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 566,
       "min_rank": 16483,
       "major_group": "218",
@@ -2919,12 +2934,27 @@
       "school_name": "湖北大学",
       "year": 2025,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 542,
-      "min_rank": 28672,
-      "major_group": "213",
-      "note": "中外合作办学",
+      "min_score": 557,
+      "min_rank": 71107,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖北大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 551,
+      "min_rank": 79318,
+      "major_group": "212",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2952,9 +2982,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 557,
-      "min_rank": 71107,
-      "major_group": "211",
+      "min_score": 545,
+      "min_rank": 87788,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2983,39 +3013,9 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 551,
-      "min_rank": 79318,
-      "major_group": "212",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖北大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 551,
       "min_rank": 79068,
       "major_group": "217",
       "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖北大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 545,
-      "min_rank": 87788,
-      "major_group": "215",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3945,19 +3945,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 573,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "湖北大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 566,
       "min_rank": null,
       "major_group": "103",
@@ -3969,11 +3956,11 @@
       "school_name": "湖北大学",
       "year": 2025,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 564,
+      "min_score": 573,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3987,6 +3974,19 @@
       "min_score": 549,
       "min_rank": null,
       "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "湖北大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 564,
+      "min_rank": null,
+      "major_group": "106",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5571,10 +5571,40 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 571,
-      "min_rank": 62447,
-      "major_group": "212",
+      "min_score": 545,
+      "min_rank": 100241,
+      "major_group": "204",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖北大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 565,
+      "min_rank": 70153,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湖北大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 541,
+      "min_rank": 108119,
+      "major_group": "206",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5616,9 +5646,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 565,
-      "min_rank": 70153,
-      "major_group": "205",
+      "min_score": 571,
+      "min_rank": 62447,
+      "major_group": "212",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5635,36 +5665,6 @@
       "min_rank": 87862,
       "major_group": "213",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖北大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 545,
-      "min_rank": 100241,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湖北大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 108119,
-      "major_group": "206",
-      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -6640,6 +6640,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 559,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "湖北大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 568,
       "min_rank": null,
       "major_group": "104",
@@ -6651,11 +6664,11 @@
       "school_name": "湖北大学",
       "year": 2026,
       "province": "湖南",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 559,
+      "min_score": 553,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -6682,19 +6695,6 @@
       "min_score": 563,
       "min_rank": null,
       "major_group": "108",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "湖北大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 553,
-      "min_rank": null,
-      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []

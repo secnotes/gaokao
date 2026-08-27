@@ -56,14 +56,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 42018,
-      "major_group": "202",
+      "min_score": 492,
+      "min_rank": 44239,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -72,13 +71,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 492,
-      "min_rank": 44239,
-      "major_group": "201",
+      "min_score": 495,
+      "min_rank": 42018,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {

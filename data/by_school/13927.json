@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 53,
+  "count": 72,
   "records": [
     {
       "school_name": "广州华南商贸职业学院",
@@ -153,11 +153,11 @@
       "school_name": "广州华南商贸职业学院",
       "year": 2024,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 236,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -165,14 +165,14 @@
     {
       "school_name": "广州华南商贸职业学院",
       "year": 2024,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 284,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 236,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "103",
       "note": null,
-      "origin": "ocr",
+      "origin": "xlsx",
       "fixes": []
     },
     {
@@ -208,11 +208,37 @@
       "school_name": "广州华南商贸职业学院",
       "year": 2024,
       "province": "福建",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 394,
+      "min_score": 281,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 284,
       "min_rank": null,
       "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 384,
+      "min_rank": null,
+      "major_group": "001",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -239,6 +265,19 @@
       "min_score": 373,
       "min_rank": null,
       "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 394,
+      "min_rank": null,
+      "major_group": "004",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -348,10 +387,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 220,
-      "min_rank": 435124,
-      "major_group": "504",
-      "note": "学分互认",
+      "min_score": 200,
+      "min_rank": 437300,
+      "major_group": "503",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -363,10 +402,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 200,
-      "min_rank": 437300,
-      "major_group": "503",
-      "note": null,
+      "min_score": 220,
+      "min_rank": 435124,
+      "major_group": "504",
+      "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -534,6 +573,22 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
+      "min_score": 307,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "州华南商贸职业学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
       "min_score": 327,
       "min_rank": null,
       "major_group": "002",
@@ -561,22 +616,6 @@
       "school_name": "州华南商贸职业学院",
       "year": 2025,
       "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 307,
-      "min_rank": null,
-      "major_group": "001",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:core"
-      ]
-    },
-    {
-      "school_name": "州华南商贸职业学院",
-      "year": 2025,
-      "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
       "min_score": 395,
@@ -595,9 +634,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 375,
+      "min_score": 372,
       "min_rank": null,
-      "major_group": "003",
+      "major_group": "002",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -608,9 +647,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 372,
+      "min_score": 375,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "003",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -685,6 +724,126 @@
     {
       "school_name": "广州华南商贸职业学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 305,
+      "min_rank": 252054,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 264,
+      "min_rank": 277635,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 251,
+      "min_rank": 282810,
+      "major_group": "503",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 393,
+      "min_rank": 166481,
+      "major_group": "504",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 201,
+      "min_rank": 431316,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 212,
+      "min_rank": 430587,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 248,
+      "min_rank": 425482,
+      "major_group": "507",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 341,
+      "min_rank": 384643,
+      "major_group": "508",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
@@ -732,6 +891,113 @@
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 273,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 332,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "州华南商贸职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 328,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 342,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 375,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 322,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州华南商贸职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 373,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     }
   ]

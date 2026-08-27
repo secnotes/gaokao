@@ -1,9 +1,9 @@
 {
   "school_code": "10861",
-  "school_name": "广东交通职业技术学院",
+  "school_name": "东交通职业技术学院",
   "school_province": "广东",
   "tags": [],
-  "count": 94,
+  "count": 131,
   "records": [
     {
       "school_name": "广东交通职业技术学院",
@@ -33,6 +33,22 @@
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 434,
+      "min_rank": 90020,
+      "major_group": "511",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -86,10 +102,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 486,
-      "min_rank": 173089,
-      "major_group": "504",
-      "note": "协同培养",
+      "min_score": 411,
+      "min_rank": 303326,
+      "major_group": "501",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -101,10 +117,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 476,
-      "min_rank": 191279,
-      "major_group": "505",
-      "note": "协同培养",
+      "min_score": 400,
+      "min_rank": 319535,
+      "major_group": "502",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -131,10 +147,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 411,
-      "min_rank": 303326,
-      "major_group": "501",
-      "note": null,
+      "min_score": 486,
+      "min_rank": 173089,
+      "major_group": "504",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -146,10 +162,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 400,
-      "min_rank": 319535,
-      "major_group": "502",
-      "note": null,
+      "min_score": 476,
+      "min_rank": 191279,
+      "major_group": "505",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -376,6 +392,19 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
+      "min_score": 431,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
       "min_score": 435,
       "min_rank": null,
       "major_group": "003",
@@ -389,9 +418,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 431,
+      "min_score": 443,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "004",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -605,21 +634,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 509,
-      "min_rank": 50846,
-      "major_group": "504",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东交通职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 486,
       "min_rank": 70295,
       "major_group": "501",
@@ -639,6 +653,37 @@
       "min_rank": 99783,
       "major_group": "502",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 417,
+      "min_rank": 141681,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 509,
+      "min_rank": 50846,
+      "major_group": "504",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -680,71 +725,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 417,
-      "min_rank": 141681,
-      "major_group": "503",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广东交通职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 409,
       "min_rank": 150767,
       "major_group": "518",
       "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东交通职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 488,
-      "min_rank": 186798,
-      "major_group": "512",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东交通职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 488,
-      "min_rank": 187413,
-      "major_group": "513",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东交通职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 487,
-      "min_rank": 189080,
-      "major_group": "511",
-      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -786,10 +770,55 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 394,
-      "min_rank": 331276,
-      "major_group": "516",
-      "note": "联合培养",
+      "min_score": 361,
+      "min_rank": 364401,
+      "major_group": "510",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 487,
+      "min_rank": 189080,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 488,
+      "min_rank": 186798,
+      "major_group": "512",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 488,
+      "min_rank": 187413,
+      "major_group": "513",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -802,7 +831,7 @@
       "category": "物理类",
       "batch": "专科批",
       "min_score": 387,
-      "min_rank": null,
+      "min_rank": 338759,
       "major_group": "514",
       "note": "联合培养",
       "origin": "cleaned",
@@ -831,10 +860,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 361,
-      "min_rank": 364401,
-      "major_group": "510",
-      "note": null,
+      "min_score": 394,
+      "min_rank": 331276,
+      "major_group": "516",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 327,
+      "min_rank": 390604,
+      "major_group": "517",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1057,9 +1101,35 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
+      "min_score": 431,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
       "min_score": 434,
       "min_rank": null,
       "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 427,
+      "min_rank": null,
+      "major_group": "003",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1079,32 +1149,6 @@
         "school_name:fuzzy",
         "school_name:core"
       ]
-    },
-    {
-      "school_name": "广东交通职业技术学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 431,
-      "min_rank": null,
-      "major_group": "001",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "广东交通职业技术学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 427,
-      "min_rank": null,
-      "major_group": "003",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
     },
     {
       "school_name": "东交通职业技术学院",
@@ -1298,6 +1342,367 @@
     {
       "school_name": "广东交通职业技术学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 476,
+      "min_rank": 76287,
+      "major_group": "521",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 457,
+      "min_rank": 95493,
+      "major_group": "522",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 419,
+      "min_rank": 137544,
+      "major_group": "523",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 478,
+      "min_rank": 75138,
+      "major_group": "524",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 448,
+      "min_rank": 104977,
+      "major_group": "525",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 429,
+      "min_rank": 126242,
+      "major_group": "526",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 433,
+      "min_rank": 122319,
+      "major_group": "527",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 411,
+      "min_rank": 146205,
+      "major_group": "528",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 417,
+      "min_rank": 313523,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 405,
+      "min_rank": 328040,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 372,
+      "min_rank": 361268,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 423,
+      "min_rank": 305821,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 381,
+      "min_rank": 352922,
+      "major_group": "505",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 342,
+      "min_rank": 384188,
+      "major_group": "506",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 411,
+      "min_rank": 321636,
+      "major_group": "507",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 436,
+      "min_rank": 288146,
+      "major_group": "508",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 447,
+      "min_rank": 271527,
+      "major_group": "509",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 391,
+      "min_rank": 343356,
+      "major_group": "510",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 486,
+      "min_rank": 204771,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 380,
+      "min_rank": 353740,
+      "major_group": "512",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 372,
+      "min_rank": 361820,
+      "major_group": "513",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 384,
+      "min_rank": 350418,
+      "major_group": "514",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 347,
+      "min_rank": 380661,
+      "major_group": "515",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 339,
+      "min_rank": 385910,
+      "major_group": "516",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
       "province": "湖北",
       "category": "物理类",
       "batch": "高职高专普通批",
@@ -1307,6 +1712,160 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 443,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东交通职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 408,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东交通职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 450,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "东交通职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 441,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "东交通职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 434,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "东交通职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 437,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "东交通职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 434,
+      "min_rank": null,
+      "major_group": "005",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "东交通职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 436,
+      "min_rank": null,
+      "major_group": "006",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "东交通职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 439,
+      "min_rank": null,
+      "major_group": "007",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "东交通职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 435,
+      "min_rank": null,
+      "major_group": "008",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
     }
   ]
 }

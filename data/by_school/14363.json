@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 58,
+  "count": 68,
   "records": [
     {
       "school_name": "广东创新科技职业学院",
@@ -26,14 +26,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 375,
-      "min_rank": null,
-      "major_group": "511",
-      "note": "协同培养",
+      "min_score": 286,
+      "min_rank": 235178,
+      "major_group": "504",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -43,7 +42,7 @@
       "category": "历史类",
       "batch": "专科批",
       "min_score": 356,
-      "min_rank": null,
+      "min_rank": 169694,
       "major_group": "505",
       "note": "协同培养",
       "origin": "cleaned",
@@ -88,9 +87,25 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 286,
-      "min_rank": 235178,
-      "major_group": "504",
+      "min_score": 375,
+      "min_rank": 149795,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 301,
+      "min_rank": 413417,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -107,21 +122,6 @@
       "min_rank": 385244,
       "major_group": "503",
       "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东创新科技职业学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 301,
-      "min_rank": 413417,
-      "major_group": "501",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -270,6 +270,19 @@
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     },
     {
@@ -669,6 +682,19 @@
       "school_name": "广东创新科技职业学院",
       "year": 2025,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2025,
+      "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
       "min_score": 258,
@@ -772,6 +798,96 @@
     {
       "school_name": "广东创新科技职业学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 258,
+      "min_rank": 280141,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 296,
+      "min_rank": 259066,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 296,
+      "min_rank": 258555,
+      "major_group": "506",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 201,
+      "min_rank": 431290,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 213,
+      "min_rank": 430518,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 259,
+      "min_rank": 422654,
+      "major_group": "503",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2026,
       "province": "湖北",
       "category": "历史类",
       "batch": "高职高专普通批",
@@ -793,6 +909,32 @@
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 247,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广东创新科技职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 293,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     }
   ]

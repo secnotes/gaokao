@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 488,
+  "count": 490,
   "records": [
     {
       "school_name": "重庆移通学院",
@@ -1096,9 +1096,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 426,
+      "min_score": 424,
       "min_rank": null,
-      "major_group": "206",
+      "major_group": "205",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
@@ -1109,9 +1109,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 424,
+      "min_score": 426,
       "min_rank": null,
-      "major_group": "205",
+      "major_group": "206",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
@@ -2389,14 +2389,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 176135,
-      "major_group": "206",
+      "min_score": 491,
+      "min_rank": 181886,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -2405,13 +2404,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 181886,
-      "major_group": "205",
+      "min_score": 494,
+      "min_rank": 176135,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -5359,19 +5359,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 473,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "重庆移通学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 470,
       "min_rank": null,
       "major_group": "102",
@@ -5383,24 +5370,11 @@
       "school_name": "重庆移通学院",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 446,
+      "min_score": 473,
       "min_rank": null,
-      "major_group": "109",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "重庆移通学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 442,
-      "min_rank": null,
-      "major_group": "105",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -5424,10 +5398,62 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 442,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆移通学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 440,
       "min_rank": null,
       "major_group": "106",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆移通学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 446,
+      "min_rank": null,
+      "major_group": "109",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆移通学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "207",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆移通学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "208",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },

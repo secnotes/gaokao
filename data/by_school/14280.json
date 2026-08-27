@@ -3,7 +3,7 @@
   "school_name": "廊坊燕京职业技术学院",
   "school_province": "河北",
   "tags": [],
-  "count": 82,
+  "count": 84,
   "records": [
     {
       "school_name": "廊坊燕京职业技术学院",
@@ -1084,6 +1084,37 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "廊坊燕京职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 382,
+      "min_rank": 178278,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "廊坊燕京职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 303,
+      "min_rank": 405925,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     }
   ]
 }

@@ -3,7 +3,7 @@
   "school_name": "东华理工大学",
   "school_province": "江西",
   "tags": [],
-  "count": 428,
+  "count": 429,
   "records": [
     {
       "school_name": "东华理工大学",
@@ -112,21 +112,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 512,
-      "min_rank": 31497,
-      "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "东华理工大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 501,
       "min_rank": 38132,
       "major_group": "201",
@@ -140,11 +125,11 @@
       "school_name": "东华理工大学",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 528,
-      "min_rank": 102556,
-      "major_group": "204",
+      "min_score": 512,
+      "min_rank": 31497,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -161,6 +146,21 @@
       "min_rank": 230476,
       "major_group": "203",
       "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "东华理工大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 528,
+      "min_rank": 102556,
+      "major_group": "204",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4038,10 +4038,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 493,
-      "min_rank": null,
-      "major_group": "204",
-      "note": "中外合作办学",
+      "min_score": 485,
+      "min_rank": 207676,
+      "major_group": "203",
+      "note": "国际班",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -4053,10 +4053,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 485,
-      "min_rank": 207676,
-      "major_group": "203",
-      "note": "国际班",
+      "min_score": 493,
+      "min_rank": 193385,
+      "major_group": "204",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -5010,6 +5010,19 @@
       "min_rank": null,
       "major_group": "103",
       "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "东华理工大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },

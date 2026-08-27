@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 288,
+  "count": 296,
   "records": [
     {
       "school_name": "重庆艺术工程职业学院",
@@ -896,22 +896,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 397,
+      "min_score": 382,
       "min_rank": null,
-      "major_group": "004",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "重庆艺术工程职业学院",
-      "year": 2024,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 393,
-      "min_rank": null,
-      "major_group": "003",
+      "major_group": "001",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -935,9 +922,22 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 382,
+      "min_score": 393,
       "min_rank": null,
-      "major_group": "001",
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 397,
+      "min_rank": null,
+      "major_group": "004",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -2420,9 +2420,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 395,
+      "min_score": 348,
       "min_rank": null,
-      "major_group": "003",
+      "major_group": "001",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -2446,9 +2446,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 348,
+      "min_score": 395,
       "min_rank": null,
-      "major_group": "001",
+      "major_group": "003",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -3136,6 +3136,67 @@
     {
       "school_name": "重庆艺术工程职业学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 351,
+      "min_rank": 210618,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 316,
+      "min_rank": 242863,
+      "major_group": "502",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "504",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2026,
       "province": "江苏",
       "category": "历史类",
       "batch": "专科批次",
@@ -3235,6 +3296,58 @@
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "重庆艺术工程职业学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     },
     {

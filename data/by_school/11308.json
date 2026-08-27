@@ -3,7 +3,7 @@
   "school_name": "淮南联合大学",
   "school_province": "安徽",
   "tags": [],
-  "count": 152,
+  "count": 155,
   "records": [
     {
       "school_name": "淮南联合大学",
@@ -112,6 +112,22 @@
       "note": "药学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "淮南联合大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 397,
+      "min_rank": 126455,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "淮南联合大学",
@@ -1714,6 +1730,36 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "淮南联合大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 428,
+      "min_rank": 127846,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "淮南联合大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 404,
+      "min_rank": 329182,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "淮南联合大学",

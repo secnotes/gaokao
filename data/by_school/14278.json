@@ -3,7 +3,7 @@
   "school_name": "广东第二师范学院",
   "school_province": "广东",
   "tags": [],
-  "count": 90,
+  "count": 92,
   "records": [
     {
       "school_name": "广东第二师范学院",
@@ -40,14 +40,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 537,
-      "min_rank": 19757,
-      "major_group": "214",
+      "min_score": 511,
+      "min_rank": 32302,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -71,23 +70,8 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 511,
-      "min_rank": 32302,
-      "major_group": "211",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 508,
-      "min_rank": null,
+      "min_rank": 33932,
       "major_group": "213",
       "note": null,
       "origin": "cleaned",
@@ -101,10 +85,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 497,
-      "min_rank": null,
-      "major_group": "228",
-      "note": "学分互认",
+      "min_score": 537,
+      "min_rank": 19757,
+      "major_group": "214",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -132,13 +116,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 43572,
-      "major_group": "230",
+      "min_score": 497,
+      "min_rank": 40936,
+      "major_group": "228",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -160,11 +145,56 @@
       "school_name": "广东第二师范学院",
       "year": 2024,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 43572,
+      "major_group": "230",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2024,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 542,
-      "min_rank": 81233,
-      "major_group": "209",
+      "min_score": 509,
+      "min_rank": 132916,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 126293,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 139032,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -208,36 +238,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 520,
-      "min_rank": 114229,
-      "major_group": "225",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 126293,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 513,
       "min_rank": 124921,
       "major_group": "208",
@@ -253,24 +253,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 132916,
-      "major_group": "201",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 139032,
-      "major_group": "204",
+      "min_score": 542,
+      "min_rank": 81233,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -284,7 +269,7 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 503,
-      "min_rank": null,
+      "min_rank": 141928,
       "major_group": "210",
       "note": null,
       "origin": "cleaned",
@@ -314,9 +299,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 500,
-      "min_rank": 146926,
-      "major_group": "227",
+      "min_score": 520,
+      "min_rank": 114229,
+      "major_group": "225",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -330,13 +315,28 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 499,
-      "min_rank": null,
+      "min_rank": 148970,
       "major_group": "226",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 146926,
+      "major_group": "227",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -430,14 +430,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 21028,
-      "major_group": "214",
+      "min_score": 549,
+      "min_rank": 24624,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -461,9 +460,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 549,
-      "min_rank": 24624,
-      "major_group": "211",
+      "min_score": 541,
+      "min_rank": 28995,
+      "major_group": "213",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -476,13 +475,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 28995,
-      "major_group": "213",
+      "min_score": 556,
+      "min_rank": 21028,
+      "major_group": "214",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -521,9 +521,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 519,
-      "min_rank": 43540,
-      "major_group": "233",
+      "min_score": 518,
+      "min_rank": 44510,
+      "major_group": "232",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -536,9 +536,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 518,
-      "min_rank": 44510,
-      "major_group": "232",
+      "min_score": 519,
+      "min_rank": 43540,
+      "major_group": "233",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -581,9 +581,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 536,
-      "min_rank": 101899,
-      "major_group": "207",
+      "min_score": 518,
+      "min_rank": 132810,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -611,6 +611,51 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 522,
+      "min_rank": 125871,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 515,
+      "min_rank": 137924,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 545,
+      "min_rank": 88803,
+      "major_group": "205",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 534,
       "min_rank": 104847,
       "major_group": "206",
@@ -626,9 +671,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 522,
-      "min_rank": 125871,
-      "major_group": "203",
+      "min_score": 536,
+      "min_rank": 101899,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -656,9 +701,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 518,
-      "min_rank": 132810,
-      "major_group": "201",
+      "min_score": 541,
+      "min_rank": 94154,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -686,36 +731,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 518,
-      "min_rank": 133226,
-      "major_group": "226",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 515,
-      "min_rank": 137924,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 515,
       "min_rank": 137587,
       "major_group": "215",
@@ -731,9 +746,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 156379,
-      "major_group": "228",
+      "min_score": 518,
+      "min_rank": 133226,
+      "major_group": "226",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -749,6 +764,21 @@
       "min_score": 503,
       "min_rank": 158533,
       "major_group": "227",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 156379,
+      "major_group": "228",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -891,9 +921,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 547,
-      "min_rank": 21478,
-      "major_group": "214",
+      "min_score": 539,
+      "min_rank": 26387,
+      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -921,21 +951,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 539,
-      "min_rank": 26387,
-      "major_group": "211",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 537,
       "min_rank": 27256,
       "major_group": "213",
@@ -944,6 +959,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 547,
+      "min_rank": 21478,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -983,9 +1013,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 44401,
-      "major_group": "233",
+      "min_score": 510,
+      "min_rank": 46586,
+      "major_group": "232",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -998,9 +1028,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 510,
-      "min_rank": 46586,
-      "major_group": "232",
+      "min_score": 513,
+      "min_rank": 44401,
+      "major_group": "233",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -1028,24 +1058,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 548,
-      "min_rank": 96487,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 542,
-      "min_rank": 106174,
-      "major_group": "209",
+      "min_score": 519,
+      "min_rank": 146335,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1061,6 +1076,51 @@
       "min_score": 539,
       "min_rank": 111255,
       "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 525,
+      "min_rank": 135679,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 515,
+      "min_rank": 154288,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 548,
+      "min_rank": 96487,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1103,21 +1163,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 525,
-      "min_rank": 135679,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 521,
       "min_rank": 143081,
       "major_group": "208",
@@ -1133,9 +1178,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 519,
-      "min_rank": 146335,
-      "major_group": "201",
+      "min_score": 542,
+      "min_rank": 106174,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1178,39 +1223,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 515,
-      "min_rank": 154288,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 508,
       "min_rank": 166215,
       "major_group": "226",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东第二师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 184770,
-      "major_group": "228",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -1238,9 +1253,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 488,
-      "min_rank": 202745,
-      "major_group": "236",
+      "min_score": 498,
+      "min_rank": 184770,
+      "major_group": "228",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -1268,9 +1283,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 481,
-      "min_rank": 213926,
-      "major_group": "237",
+      "min_score": 480,
+      "min_rank": 215988,
+      "major_group": "230",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
@@ -1283,9 +1298,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 480,
-      "min_rank": 215988,
-      "major_group": "230",
+      "min_score": 488,
+      "min_rank": 202745,
+      "major_group": "236",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东第二师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 481,
+      "min_rank": 213926,
+      "major_group": "237",
       "note": "学分互认",
       "origin": "cleaned",
       "fixes": [

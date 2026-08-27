@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 56,
+  "count": 74,
   "records": [
     {
       "school_name": "广州康大职业技术学院",
@@ -161,14 +161,27 @@
     {
       "school_name": "广州康大职业技术学院",
       "year": 2024,
-      "province": "福建",
+      "province": "湖南",
       "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 324,
+      "batch": "高职专科批",
+      "min_score": null,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "101",
       "note": null,
-      "origin": "ocr",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
       "fixes": []
     },
     {
@@ -180,6 +193,19 @@
       "min_score": 321,
       "min_rank": null,
       "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 324,
+      "min_rank": null,
+      "major_group": "002",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -471,19 +497,6 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 369,
-      "min_rank": null,
-      "major_group": "003",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "广州康大职业技术学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
       "min_score": 354,
       "min_rank": null,
       "major_group": "001",
@@ -511,6 +524,32 @@
       "school_name": "广州康大职业技术学院",
       "year": 2025,
       "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 369,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 317,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2025,
+      "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
       "min_score": 405,
@@ -529,19 +568,6 @@
       "min_score": 380,
       "min_rank": null,
       "major_group": "003",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "广州康大职业技术学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 317,
-      "min_rank": null,
-      "major_group": "001",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -679,6 +705,66 @@
     {
       "school_name": "广州康大职业技术学院",
       "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 372,
+      "min_rank": 188645,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 344,
+      "min_rank": 217110,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 248,
+      "min_rank": 425444,
+      "major_group": "503",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 222,
+      "min_rank": 429616,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
@@ -752,6 +838,162 @@
       "major_group": "04 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 311,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 309,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 326,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 253,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 354,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 383,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 386,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 369,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 371,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 362,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 399,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "广州康大职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 380,
+      "min_rank": null,
+      "major_group": "004",
+      "note": null,
+      "origin": "ocr",
       "fixes": []
     }
   ]

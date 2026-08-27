@@ -262,14 +262,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 664,
-      "min_rank": null,
-      "major_group": "203",
-      "note": null,
+      "min_score": 626,
+      "min_rank": 8917,
+      "major_group": "201",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -278,13 +277,29 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 626,
-      "min_rank": 8917,
-      "major_group": "201",
+      "min_score": 605,
+      "min_rank": 18515,
+      "major_group": "202",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 664,
+      "min_rank": 1117,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -324,28 +339,13 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 617,
-      "min_rank": null,
+      "min_rank": 12663,
       "major_group": "207",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 605,
-      "min_rank": 18515,
-      "major_group": "202",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -1263,19 +1263,17 @@
       "fixes": []
     },
     {
-      "school_name": "哈尔滨工业大学（威海）",
+      "school_name": "哈尔滨工业大学",
       "year": 2024,
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 639,
+      "min_score": 623,
       "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "major_group": "202",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
     },
     {
       "school_name": "哈尔滨工业大学",
@@ -1283,10 +1281,49 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 636,
+      "min_score": 598,
       "min_rank": null,
-      "major_group": "709",
-      "note": "民族班",
+      "major_group": "203",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 629,
+      "min_rank": null,
+      "major_group": "205",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 626,
+      "min_rank": null,
+      "major_group": "206",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "207",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1309,12 +1346,27 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 629,
+      "min_score": 636,
       "min_rank": null,
-      "major_group": "205",
-      "note": "中外合作办学或国际项目",
+      "major_group": "709",
+      "note": "民族班",
       "origin": "xlsx",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学（威海）",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 639,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "哈尔滨工业大学（威海）",
@@ -1332,32 +1384,6 @@
       ]
     },
     {
-      "school_name": "哈尔滨工业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 626,
-      "min_rank": null,
-      "major_group": "206",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 623,
-      "min_rank": null,
-      "major_group": "202",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
       "school_name": "哈尔滨工业大学（威海）",
       "year": 2024,
       "province": "湖南",
@@ -1371,32 +1397,6 @@
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 606,
-      "min_rank": null,
-      "major_group": "207",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 598,
-      "min_rank": null,
-      "major_group": "203",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
     },
     {
       "school_name": "哈尔滨工业大学（深圳）",
@@ -3422,24 +3422,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 630,
-      "min_rank": 9838,
-      "major_group": "212",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 628,
-      "min_rank": 10305,
-      "major_group": "211",
+      "min_score": 615,
+      "min_rank": 16621,
+      "major_group": "209",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -3467,9 +3452,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 615,
-      "min_rank": 16621,
-      "major_group": "209",
+      "min_score": 628,
+      "min_rank": 10305,
+      "major_group": "211",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 630,
+      "min_rank": 9838,
+      "major_group": "212",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -4729,60 +4729,15 @@
       "fixes": []
     },
     {
-      "school_name": "哈尔滨工业大学（深圳）",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 644,
-      "min_rank": null,
-      "major_group": "303",
-      "note": "国家专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（威海）",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 642,
-      "min_rank": null,
-      "major_group": "101",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（威海）",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 635,
-      "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
       "school_name": "哈尔滨工业大学",
       "year": 2025,
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 631,
+      "min_score": 625,
       "min_rank": null,
-      "major_group": "309",
-      "note": "国家专项",
+      "major_group": "202",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4792,10 +4747,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 631,
+      "min_score": 603,
       "min_rank": null,
-      "major_group": "710",
-      "note": "民族班",
+      "major_group": "203",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4811,34 +4766,6 @@
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 625,
-      "min_rank": null,
-      "major_group": "202",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "哈尔滨工业大学（威海）",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 621,
-      "min_rank": null,
-      "major_group": "304",
-      "note": "国家专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "哈尔滨工业大学",
@@ -4872,12 +4799,85 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 603,
+      "min_score": 631,
       "min_rank": null,
-      "major_group": "203",
-      "note": "中外合作办学或国际项目",
+      "major_group": "309",
+      "note": "国家专项",
       "origin": "xlsx",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 631,
+      "min_rank": null,
+      "major_group": "710",
+      "note": "民族班",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学（威海）",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 642,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（威海）",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 635,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（威海）",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 621,
+      "min_rank": null,
+      "major_group": "304",
+      "note": "国家专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（深圳）",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 644,
+      "min_rank": null,
+      "major_group": "303",
+      "note": "国家专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "哈尔滨工业大学",
@@ -6672,39 +6672,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 672,
-      "min_rank": 781,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 635,
       "min_rank": 8337,
       "major_group": "201",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 633,
-      "min_rank": 9129,
-      "major_group": "204",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -6721,6 +6691,36 @@
       "min_rank": 10945,
       "major_group": "202",
       "note": "高校专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 672,
+      "min_rank": 781,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 633,
+      "min_rank": 9129,
+      "major_group": "204",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -7938,180 +7938,6 @@
       "fixes": []
     },
     {
-      "school_name": "哈尔滨工业大学（深圳）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 666,
-      "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（深圳）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 656,
-      "min_rank": null,
-      "major_group": "306",
-      "note": "国家专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（深圳）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 652,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（深圳）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 651,
-      "min_rank": null,
-      "major_group": "V05",
-      "note": "高校专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（威海）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 648,
-      "min_rank": null,
-      "major_group": "101",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 646,
-      "min_rank": null,
-      "major_group": "V09",
-      "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 645,
-      "min_rank": null,
-      "major_group": "310",
-      "note": "国家专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 643,
-      "min_rank": null,
-      "major_group": "711",
-      "note": "民族班",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "哈尔滨工业大学（威海）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 643,
-      "min_rank": null,
-      "major_group": "105",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（深圳）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 639,
-      "min_rank": null,
-      "major_group": "204",
-      "note": "中外合作办学或国际项目",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（威海）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 638,
-      "min_rank": null,
-      "major_group": "V03",
-      "note": "高校专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "哈尔滨工业大学（威海）",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 633,
-      "min_rank": null,
-      "major_group": "304",
-      "note": "国家专项",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
       "school_name": "哈尔滨工业大学",
       "year": 2026,
       "province": "湖南",
@@ -8120,6 +7946,19 @@
       "min_score": 631,
       "min_rank": null,
       "major_group": "202",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "203",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
@@ -8156,19 +7995,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 619,
-      "min_rank": null,
-      "major_group": "208",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "哈尔滨工业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 617,
       "min_rank": null,
       "major_group": "207",
@@ -8182,12 +8008,186 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 606,
+      "min_score": 619,
       "min_rank": null,
-      "major_group": "203",
+      "major_group": "208",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 645,
+      "min_rank": null,
+      "major_group": "310",
+      "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 643,
+      "min_rank": null,
+      "major_group": "711",
+      "note": "民族班",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 646,
+      "min_rank": null,
+      "major_group": "V09",
+      "note": "高校专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨工业大学（威海）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 648,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（威海）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 643,
+      "min_rank": null,
+      "major_group": "105",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（威海）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 633,
+      "min_rank": null,
+      "major_group": "304",
+      "note": "国家专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（威海）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 638,
+      "min_rank": null,
+      "major_group": "V03",
+      "note": "高校专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（深圳）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 666,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（深圳）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 652,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（深圳）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 639,
+      "min_rank": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（深圳）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 656,
+      "min_rank": null,
+      "major_group": "306",
+      "note": "国家专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "哈尔滨工业大学（深圳）",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 651,
+      "min_rank": null,
+      "major_group": "V05",
+      "note": "高校专项",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "哈尔滨工业大学（深圳）",

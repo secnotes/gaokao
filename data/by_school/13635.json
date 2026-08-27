@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 91,
+  "count": 92,
   "records": [
     {
       "school_name": "长沙理工大学城南学院",
@@ -51,6 +51,22 @@
       "origin": "cleaned",
       "fixes": [
         "major_group"
+      ]
+    },
+    {
+      "school_name": "长沙理工大学城南学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 492,
+      "min_rank": 44142,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {

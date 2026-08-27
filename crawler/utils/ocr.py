@@ -511,9 +511,10 @@ class LLMVisionBackend(OCRBackend):
 def make_backend(kind: str = "auto", **kw) -> OCRBackend:
     if kind == "auto":
         _load_dotenv()
-        umi_url = kw.get("base_url", "http://127.0.0.1:1224")
+        umi_url = _resolve_umi_url(kw.get("base_url"))
         if _umi_alive(umi_url):
             kind = "umi"                # 本地 Umi-OCR 在跑 -> 最快最稳(实测主力)
+            kw["base_url"] = umi_url    # 把探测到的地址传下去, 避免后续再默认 1224
         elif os.getenv("OCR_API_KEY"):
             kind = "llm"                # 否则配了视觉 LLM key -> 走视觉后端
         elif _can("paddleocr"):
@@ -572,3 +573,34 @@ def _umi_alive(base_url: str, timeout: float = 0.4) -> bool:
             return True
     except OSError:
         return False
+
+
+# Umi-OCR 可能监听的端口(默认 1224; 容器/多实例/重启后端口漂移到 1225-1232)
+_UMI_PORTS = (1224, 1225, 1226, 1227, 1228, 1229, 1230, 1231, 1232)
+
+
+def _resolve_umi_url(explicit: str | None) -> str:
+    """auto 路由用: 定位正在运行的 Umi-OCR 服务地址。
+
+    优先级:
+      1. 调用方显式传入的 base_url(如爬虫 __init__ 的 umi_url)
+      2. .env 的 UMI_OCR_URL(完整地址) 或 UMI_OCR_PORT(只端口, 主机 127.0.0.1)
+      3. 扫描本地常见端口 _UMI_PORTS, 取第一个连得上的
+      4. 都没有 -> 回落默认 1224(保持原行为, _umi_alive 会判 False 走 llm/paddle)
+    """
+    if explicit:
+        return explicit
+    url = os.getenv("UMI_OCR_URL")
+    if url:
+        return url.rstrip("/")
+    port = os.getenv("UMI_OCR_PORT")
+    if port:
+        return f"http://127.0.0.1:{port}"
+    import socket
+    for p in _UMI_PORTS:
+        try:
+            with socket.create_connection(("127.0.0.1", p), timeout=0.3):
+                return f"http://127.0.0.1:{p}"
+        except OSError:
+            continue
+    return "http://127.0.0.1:1224"

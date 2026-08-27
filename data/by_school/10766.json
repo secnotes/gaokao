@@ -3,7 +3,7 @@
   "school_name": "新疆财经大学",
   "school_province": "新疆",
   "tags": [],
-  "count": 974,
+  "count": 977,
   "records": [
     {
       "school_name": "新疆财经大学",
@@ -166,6 +166,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 43047,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 492,
       "min_rank": 44229,
       "major_group": "202",
@@ -173,6 +188,37 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 150405,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 142435,
+      "major_group": "204",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -199,21 +245,6 @@
       "min_score": 502,
       "min_rank": 144765,
       "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆财经大学",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 150405,
-      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1578,9 +1609,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 485,
+      "min_score": 479,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1591,9 +1622,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 479,
+      "min_score": 485,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1630,9 +1661,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 466,
+      "min_score": 459,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -1643,9 +1674,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 459,
+      "min_score": 466,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4325,9 +4356,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 521,
-      "min_rank": 42363,
-      "major_group": "210",
+      "min_score": 529,
+      "min_rank": 36733,
+      "major_group": "208",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4353,26 +4384,11 @@
       "school_name": "新疆财经大学",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 156575,
-      "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆财经大学",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 158860,
-      "major_group": "212",
+      "min_score": 521,
+      "min_rank": 42363,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -4401,9 +4417,39 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 158860,
+      "major_group": "212",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 488,
       "min_rank": 185880,
       "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 156575,
+      "major_group": "214",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -5929,19 +5975,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 506,
-      "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "新疆财经大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 491,
       "min_rank": null,
       "major_group": "101",
@@ -5955,10 +5988,10 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 491,
+      "min_score": 506,
       "min_rank": null,
-      "major_group": "108",
-      "note": "语文成绩不低于95分",
+      "major_group": "102",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -5992,12 +6025,12 @@
       "school_name": "新疆财经大学",
       "year": 2025,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 468,
+      "min_score": 491,
       "min_rank": null,
-      "major_group": "110",
-      "note": "要求英语语种，外语成绩不低于90分",
+      "major_group": "108",
+      "note": "语文成绩不低于95分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -6007,10 +6040,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 463,
+      "min_score": 456,
       "min_rank": null,
-      "major_group": "109",
-      "note": "外语成绩不低于85分",
+      "major_group": "103",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -6046,10 +6079,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 456,
+      "min_score": 463,
       "min_rank": null,
-      "major_group": "103",
-      "note": null,
+      "major_group": "109",
+      "note": "外语成绩不低于85分",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 468,
+      "min_rank": null,
+      "major_group": "110",
+      "note": "要求英语语种，外语成绩不低于90分",
       "origin": "xlsx",
       "fixes": []
     },
@@ -8841,6 +8887,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 507,
+      "min_rank": 49125,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 516,
       "min_rank": 41701,
       "major_group": "202",
@@ -8854,11 +8915,26 @@
       "school_name": "新疆财经大学",
       "year": 2026,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 507,
-      "min_rank": 49125,
-      "major_group": "201",
+      "min_score": 490,
+      "min_rank": 197664,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 181470,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -8889,36 +8965,6 @@
       "min_score": 512,
       "min_rank": 158273,
       "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆财经大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 181470,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "新疆财经大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 490,
-      "min_rank": 197664,
-      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -10415,19 +10461,6 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 489,
-      "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "新疆财经大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 485,
       "min_rank": null,
       "major_group": "101",
@@ -10439,11 +10472,24 @@
       "school_name": "新疆财经大学",
       "year": 2026,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 489,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "新疆财经大学",
+      "year": 2026,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 458,
+      "min_score": 449,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -10467,9 +10513,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 449,
+      "min_score": 458,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []

@@ -3,7 +3,7 @@
   "school_name": "上海第二工业大学",
   "school_province": "上海",
   "tags": [],
-  "count": 336,
+  "count": 337,
   "records": [
     {
       "school_name": "上海第二工业大学",
@@ -68,11 +68,27 @@
       "school_name": "上海第二工业大学",
       "year": 2024,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 524,
+      "min_rank": 25471,
+      "major_group": "201",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "上海第二工业大学",
+      "year": 2024,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 550,
-      "min_rank": 70351,
-      "major_group": "203",
+      "min_score": 548,
+      "min_rank": 73436,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -85,9 +101,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 548,
-      "min_rank": 73436,
-      "major_group": "202",
+      "min_score": 550,
+      "min_rank": 70351,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1549,14 +1565,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 556,
-      "min_rank": 72618,
-      "major_group": "207",
+      "min_score": 544,
+      "min_rank": 90257,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -1565,13 +1580,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 544,
-      "min_rank": 90257,
-      "major_group": "206",
+      "min_score": 556,
+      "min_rank": 72618,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -2331,6 +2347,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 524,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "上海第二工业大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 542,
       "min_rank": null,
       "major_group": "103",
@@ -2347,19 +2376,6 @@
       "min_score": 528,
       "min_rank": null,
       "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "上海第二工业大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 524,
-      "min_rank": null,
-      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -3093,9 +3109,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 563,
-      "min_rank": 73224,
-      "major_group": "203",
+      "min_score": 551,
+      "min_rank": 90989,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3108,9 +3124,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 551,
-      "min_rank": 90989,
-      "major_group": "202",
+      "min_score": 563,
+      "min_rank": 73224,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3853,6 +3869,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 535,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "上海第二工业大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 557,
       "min_rank": null,
       "major_group": "103",
@@ -3869,19 +3898,6 @@
       "min_score": 537,
       "min_rank": null,
       "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "上海第二工业大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 535,
-      "min_rank": null,
-      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []

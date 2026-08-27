@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 255,
+  "count": 256,
   "records": [
     {
       "school_name": "广州南方学院",
@@ -85,6 +85,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 428,
+      "min_rank": 96236,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州南方学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 443,
       "min_rank": 82155,
       "major_group": "203",
@@ -98,15 +113,16 @@
       "school_name": "广州南方学院",
       "year": 2024,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 428,
-      "min_rank": 96236,
-      "major_group": "202",
+      "min_score": 479,
+      "min_rank": 186465,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -122,22 +138,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州南方学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 479,
-      "min_rank": null,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -162,7 +162,7 @@
       "category": "物理类",
       "batch": "本科批",
       "min_score": 469,
-      "min_rank": null,
+      "min_rank": 204666,
       "major_group": "207",
       "note": "联合培养",
       "origin": "cleaned",
@@ -541,6 +541,19 @@
       "school_name": "广州南方学院",
       "year": 2024,
       "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州南方学院",
+      "year": 2024,
+      "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
       "min_score": 447,
@@ -556,10 +569,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 441,
+      "min_score": 428,
       "min_rank": null,
-      "major_group": "206",
-      "note": "中外合作办学或国际项目",
+      "major_group": "105",
+      "note": null,
       "origin": "xlsx",
       "fixes": []
     },
@@ -582,10 +595,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 428,
+      "min_score": 441,
       "min_rank": null,
-      "major_group": "105",
-      "note": null,
+      "major_group": "206",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1648,21 +1661,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 488,
-      "min_rank": 68569,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州南方学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 487,
       "min_rank": 68870,
       "major_group": "201",
@@ -1693,10 +1691,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 468,
-      "min_rank": 87241,
-      "major_group": "206",
-      "note": "联合培养",
+      "min_score": 488,
+      "min_rank": 68569,
+      "major_group": "203",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1736,27 +1734,12 @@
       "school_name": "广州南方学院",
       "year": 2025,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 479,
-      "min_rank": 202472,
-      "major_group": "210",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州南方学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 474,
-      "min_rank": 212582,
-      "major_group": "209",
-      "note": null,
+      "min_score": 468,
+      "min_rank": 87241,
+      "major_group": "206",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1798,9 +1781,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 463,
-      "min_rank": 230851,
-      "major_group": "211",
+      "min_score": 474,
+      "min_rank": 212582,
+      "major_group": "209",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1813,10 +1796,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 444,
-      "min_rank": 262318,
-      "major_group": "215",
-      "note": "联合培养",
+      "min_score": 479,
+      "min_rank": 202472,
+      "major_group": "210",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州南方学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 463,
+      "min_rank": 230851,
+      "major_group": "211",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1835,22 +1833,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州南方学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 438,
-      "min_rank": 272656,
-      "major_group": "217",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1890,6 +1872,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 444,
+      "min_rank": 262318,
+      "major_group": "215",
+      "note": "联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州南方学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 436,
       "min_rank": 276021,
       "major_group": "216",
@@ -1897,6 +1894,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州南方学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 438,
+      "min_rank": 272656,
+      "major_group": "217",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -2366,9 +2379,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 437,
+      "min_score": 432,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2379,9 +2392,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 432,
+      "min_score": 437,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2974,9 +2987,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 478,
-      "min_rank": 219544,
-      "major_group": "210",
+      "min_score": 468,
+      "min_rank": 235988,
+      "major_group": "207",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2989,9 +3002,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 468,
-      "min_rank": 235988,
-      "major_group": "207",
+      "min_score": 478,
+      "min_rank": 219544,
+      "major_group": "210",
       "note": null,
       "origin": "cleaned",
       "fixes": [

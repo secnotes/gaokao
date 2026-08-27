@@ -1332,9 +1332,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 636,
-      "min_rank": 7609,
-      "major_group": "204",
+      "min_score": 632,
+      "min_rank": 8868,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1347,9 +1347,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 632,
-      "min_rank": 8868,
-      "major_group": "203",
+      "min_score": 636,
+      "min_rank": 7609,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2812,6 +2812,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 621,
+      "min_rank": 15051,
+      "major_group": "204",
+      "note": "高校专项计划",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "天津大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 641,
       "min_rank": 6438,
       "major_group": "205",
@@ -2831,21 +2846,6 @@
       "min_rank": 10457,
       "major_group": "206",
       "note": "内地香港合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "天津大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 621,
-      "min_rank": 15051,
-      "major_group": "204",
-      "note": "高校专项计划",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3472,9 +3472,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 639,
+      "min_score": 627,
       "min_rank": null,
-      "major_group": "204",
+      "major_group": "203",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
@@ -3485,22 +3485,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 637,
+      "min_score": 639,
       "min_rank": null,
-      "major_group": "V05",
-      "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "天津大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 627,
-      "min_rank": null,
-      "major_group": "203",
+      "major_group": "204",
       "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
@@ -3528,6 +3515,19 @@
       "min_rank": null,
       "major_group": "308",
       "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "天津大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 637,
+      "min_rank": null,
+      "major_group": "V05",
+      "note": "高校专项",
       "origin": "xlsx",
       "fixes": []
     },

@@ -3,7 +3,7 @@
   "school_name": "山东石油化工学院",
   "school_province": "山东",
   "tags": [],
-  "count": 364,
+  "count": 365,
   "records": [
     {
       "school_name": "山东石油化工学院",
@@ -72,6 +72,22 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东石油化工学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 498,
+      "min_rank": 150674,
+      "major_group": "202",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1821,9 +1837,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 507,
-      "min_rank": 151580,
-      "major_group": "206",
+      "min_score": 491,
+      "min_rank": 181033,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1836,9 +1852,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 181033,
-      "major_group": "205",
+      "min_score": 507,
+      "min_rank": 151580,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2574,9 +2590,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 489,
+      "min_score": 473,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2600,9 +2616,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 473,
+      "min_score": 489,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4295,6 +4311,19 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 488,
+      "min_rank": null,
+      "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "山东石油化工学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 498,
       "min_rank": null,
       "major_group": "103",
@@ -4311,19 +4340,6 @@
       "min_score": 498,
       "min_rank": null,
       "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "山东石油化工学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 488,
-      "min_rank": null,
-      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
