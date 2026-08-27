@@ -59,6 +59,21 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 551,
+      "min_rank": null,
+      "major_group": "04",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "北京交通大学",
+      "year": 2024,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 558,
       "min_rank": null,
       "major_group": "05",
@@ -86,28 +101,13 @@
     {
       "school_name": "北京交通大学",
       "year": 2024,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 551,
-      "min_rank": null,
-      "major_group": "04",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "北京交通大学",
-      "year": 2024,
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 651,
+      "min_score": 629,
       "min_rank": null,
-      "major_group": "08 物理＋化学",
-      "note": null,
+      "major_group": "01 物理＋化学",
+      "note": "中外合办",
       "origin": "pdf",
       "fixes": []
     },
@@ -117,10 +117,10 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 650,
+      "min_score": 625,
       "min_rank": null,
-      "major_group": "07 物理＋化学",
-      "note": null,
+      "major_group": "02 物理＋化学",
+      "note": "中外合办",
       "origin": "pdf",
       "fixes": []
     },
@@ -130,22 +130,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 648,
+      "min_score": 632,
       "min_rank": null,
-      "major_group": "06 物理＋化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "北京交通大学",
-      "year": 2024,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 639,
-      "min_rank": null,
-      "major_group": "05 物理＋化学",
+      "major_group": "03 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -169,9 +156,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 632,
+      "min_score": 639,
       "min_rank": null,
-      "major_group": "03 不限",
+      "major_group": "05 物理＋化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -182,10 +169,10 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 629,
+      "min_score": 648,
       "min_rank": null,
-      "major_group": "01 物理＋化学",
-      "note": "中外合办",
+      "major_group": "06 物理＋化学",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -195,10 +182,23 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 625,
+      "min_score": 650,
       "min_rank": null,
-      "major_group": "02 物理＋化学",
-      "note": "中外合办",
+      "major_group": "07 物理＋化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "北京交通大学",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 651,
+      "min_rank": null,
+      "major_group": "08 物理＋化学",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -2932,6 +2932,21 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 560,
+      "min_rank": null,
+      "major_group": "01",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "北京交通大学",
+      "year": 2025,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 580,
       "min_rank": null,
       "major_group": "02",
@@ -2950,21 +2965,6 @@
       "min_score": 577,
       "min_rank": null,
       "major_group": "03",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "北京交通大学",
-      "year": 2025,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 560,
-      "min_rank": null,
-      "major_group": "01",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3081,6 +3081,32 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 635,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "北京交通大学",
+      "year": 2025,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 640,
+      "min_rank": null,
+      "major_group": "02 物理＋化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "北京交通大学",
+      "year": 2025,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 651,
       "min_rank": null,
       "major_group": "03 物理＋化学",
@@ -3107,23 +3133,10 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 640,
+      "min_score": 630,
       "min_rank": null,
-      "major_group": "02 物理＋化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "北京交通大学",
-      "year": 2025,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 635,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
+      "major_group": "05 京物理＋化学",
+      "note": "中外合办",
       "origin": "pdf",
       "fixes": []
     },
@@ -3141,19 +3154,6 @@
       "fixes": [
         "school_name:fuzzy"
       ]
-    },
-    {
-      "school_name": "北京交通大学",
-      "year": 2025,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 630,
-      "min_rank": null,
-      "major_group": "05 京物理＋化学",
-      "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "北京交通大学",
@@ -6108,6 +6108,21 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 550,
+      "min_rank": null,
+      "major_group": "01",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "北京交通大学",
+      "year": 2026,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 571,
       "min_rank": null,
       "major_group": "02",
@@ -6150,17 +6165,15 @@
     {
       "school_name": "北京交通大学",
       "year": 2026,
-      "province": "上海",
+      "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 550,
+      "min_score": 631,
       "min_rank": null,
-      "major_group": "01",
+      "major_group": "01 不限",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "北京交通大学",
@@ -6168,9 +6181,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 651,
+      "min_score": 633,
       "min_rank": null,
-      "major_group": "05 物理＋化学",
+      "major_group": "02 思想政治",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -6207,6 +6220,19 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 651,
+      "min_rank": null,
+      "major_group": "05 物理＋化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "北京交通大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 640,
       "min_rank": null,
       "major_group": "06 物理＋化学",
@@ -6215,32 +6241,6 @@
       "fixes": [
         "school_name:fuzzy"
       ]
-    },
-    {
-      "school_name": "北京交通大学",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 633,
-      "min_rank": null,
-      "major_group": "02 思想政治",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "北京交通大学",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 631,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "北京交通大学",
@@ -6261,6 +6261,19 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 619,
+      "min_rank": null,
+      "major_group": "08 物理＋化学",
+      "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "北京交通大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 629,
       "min_rank": null,
       "major_group": "09 物理＋化学",
@@ -6269,19 +6282,6 @@
       "fixes": [
         "school_name:fuzzy"
       ]
-    },
-    {
-      "school_name": "北京交通大学",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 619,
-      "min_rank": null,
-      "major_group": "08 物理＋化学",
-      "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "北京交通大学（威海校区）",

@@ -81,7 +81,7 @@ python scripts/build_schools_ref.py    # 重新生成(交互选择年份)
 | 辽宁 | 3+1+2 | xlsx 附件（OLE2 经 LibreOffice 转） | 60808 条 |
 | 黑龙江 | 3+1+2 | xlsx 附件（download.jsp 需 Referer） | 15052 条 |
 | 河北 | 3+1+2 | xlsx 附件（tzgg 当年 + wnsj 往年） | 140776 条 |
-| 北京 | 3+3 | PDF / 内嵌 HTML 表格 | 5914 条 |
+| 北京 | 3+3 | PDF / 内嵌 HTML 表格 | 6003 条 |
 | 上海 | 3+3 | PDF 附件（cdn/www 直链） | 4376 条 |
 
 

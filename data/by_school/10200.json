@@ -59,32 +59,6 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 599,
-      "min_rank": null,
-      "major_group": "03 不限",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "东北师范大学",
-      "year": 2024,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 594,
-      "min_rank": null,
-      "major_group": "04 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "东北师范大学",
-      "year": 2024,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 590,
       "min_rank": null,
       "major_group": "01 不限",
@@ -102,6 +76,32 @@
       "min_rank": null,
       "major_group": "02 物理＋化学",
       "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "东北师范大学",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 599,
+      "min_rank": null,
+      "major_group": "03 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "东北师范大学",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 594,
+      "min_rank": null,
+      "major_group": "04 化学",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -2555,9 +2555,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 539,
+      "min_score": 531,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "01",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2570,9 +2570,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 531,
+      "min_score": 539,
       "min_rank": null,
-      "major_group": "01",
+      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2806,14 +2806,12 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 602,
+      "min_score": 596,
       "min_rank": null,
-      "major_group": "03 物理＋化学",
+      "major_group": "01 不限",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "东北师范大学",
@@ -2834,12 +2832,14 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 596,
+      "min_score": 602,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "03 物理＋化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "东北师范大学",
@@ -5837,21 +5837,6 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 531,
-      "min_rank": null,
-      "major_group": "02",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "东北师范大学",
-      "year": 2026,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 526,
       "min_rank": null,
       "major_group": "01",
@@ -5864,28 +5849,17 @@
     {
       "school_name": "东北师范大学",
       "year": 2026,
-      "province": "北京",
+      "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 597,
+      "min_score": 531,
       "min_rank": null,
-      "major_group": "02 思想政治",
+      "major_group": "02",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "东北师范大学",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 592,
-      "min_rank": null,
-      "major_group": "05 物理＋化学",
-      "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "东北师范大学",
@@ -5896,6 +5870,19 @@
       "min_score": 590,
       "min_rank": null,
       "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "东北师范大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 597,
+      "min_rank": null,
+      "major_group": "02 思想政治",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -5922,6 +5909,19 @@
       "min_score": 563,
       "min_rank": null,
       "major_group": "04 不限",
+      "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "东北师范大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 592,
+      "min_rank": null,
+      "major_group": "05 物理＋化学",
       "note": "中外合办",
       "origin": "pdf",
       "fixes": []

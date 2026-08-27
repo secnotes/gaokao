@@ -13,21 +13,6 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 523,
-      "min_rank": null,
-      "major_group": "03",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "南京林业大学",
-      "year": 2024,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 511,
       "min_rank": null,
       "major_group": "01",
@@ -46,6 +31,21 @@
       "min_score": 509,
       "min_rank": null,
       "major_group": "02",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "南京林业大学",
+      "year": 2024,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 523,
+      "min_rank": null,
+      "major_group": "03",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2372,9 +2372,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 529,
+      "min_score": 504,
       "min_rank": null,
-      "major_group": "03",
+      "major_group": "01",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2402,9 +2402,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 517,
+      "min_score": 529,
       "min_rank": null,
-      "major_group": "04",
+      "major_group": "03",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2417,9 +2417,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 504,
+      "min_score": 517,
       "min_rank": null,
-      "major_group": "01",
+      "major_group": "04",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2497,9 +2497,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 566,
+      "min_score": 554,
       "min_rank": null,
-      "major_group": "03 物理＋化学",
+      "major_group": "02 物理",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2510,9 +2510,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 554,
+      "min_score": 566,
       "min_rank": null,
-      "major_group": "02 物理",
+      "major_group": "03 物理＋化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -5598,36 +5598,6 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 515,
-      "min_rank": null,
-      "major_group": "04",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "南京林业大学",
-      "year": 2026,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 504,
-      "min_rank": null,
-      "major_group": "03",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "南京林业大学",
-      "year": 2026,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 495,
       "min_rank": null,
       "major_group": "01",
@@ -5655,15 +5625,32 @@
     {
       "school_name": "南京林业大学",
       "year": 2026,
-      "province": "北京",
+      "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 563,
+      "min_score": 504,
       "min_rank": null,
-      "major_group": "02 物理＋化学",
+      "major_group": "03",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "南京林业大学",
+      "year": 2026,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 515,
+      "min_rank": null,
+      "major_group": "04",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "南京林业大学",
@@ -5674,6 +5661,19 @@
       "min_score": 561,
       "min_rank": null,
       "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "南京林业大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 563,
+      "min_rank": null,
+      "major_group": "02 物理＋化学",
       "note": null,
       "origin": "pdf",
       "fixes": []

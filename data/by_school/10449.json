@@ -11,21 +11,6 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 435,
-      "min_rank": null,
-      "major_group": "02",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "山东航空学院",
-      "year": 2024,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 431,
       "min_rank": null,
       "major_group": "01",
@@ -38,15 +23,17 @@
     {
       "school_name": "山东航空学院",
       "year": 2024,
-      "province": "北京",
+      "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 498,
+      "min_score": 435,
       "min_rank": null,
-      "major_group": "02 物理＋化学",
+      "major_group": "02",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "山东航空学院",
@@ -57,6 +44,19 @@
       "min_score": 487,
       "min_rank": null,
       "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "山东航空学院",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 498,
+      "min_rank": null,
+      "major_group": "02 物理＋化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1019,9 +1019,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 503,
+      "min_score": 481,
       "min_rank": null,
-      "major_group": "02 物理＋化学",
+      "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1032,9 +1032,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 481,
+      "min_score": 503,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "02 物理＋化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2642,9 +2642,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 440,
+      "min_score": 438,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "01",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2657,9 +2657,24 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 438,
+      "min_score": 440,
       "min_rank": null,
-      "major_group": "01",
+      "major_group": "02",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "山东航空学院",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 481,
+      "min_rank": null,
+      "major_group": "01 不限",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2678,21 +2693,6 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
-    },
-    {
-      "school_name": "山东航空学院",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 481,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
     },
     {
       "school_name": "山东航空学院",

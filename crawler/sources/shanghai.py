@@ -203,8 +203,8 @@ class Crawler(BaseCrawler):
             if not name or len(name) < 2:
                 continue
             score, score_note = _parse_score(cells[2])
-            if score is None:                      # 无投档分(未投满等), 跳过
-                continue
+            # 投档分为空 = 未投满/无出档(缺额)。保留记录, min_score=null,
+            # 前端显示 "-"(同福建/广东/湖南/广西/贵州/山西/河北/北京口径)。
 
             info = resolve_school(name)
             origin, fixes = "pdf", []

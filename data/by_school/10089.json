@@ -3,23 +3,8 @@
   "school_name": "河北医科大学",
   "school_province": "河北",
   "tags": [],
-  "count": 296,
+  "count": 297,
   "records": [
-    {
-      "school_name": "河北医科大学",
-      "year": 2024,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 491,
-      "min_rank": null,
-      "major_group": "02",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
     {
       "school_name": "河北医科大学",
       "year": 2024,
@@ -38,15 +23,17 @@
     {
       "school_name": "河北医科大学",
       "year": 2024,
-      "province": "北京",
+      "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 604,
+      "min_score": 491,
       "min_rank": null,
-      "major_group": "03 物理＋化学＋生物",
+      "major_group": "02",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "河北医科大学",
@@ -70,6 +57,19 @@
       "min_score": 536,
       "min_rank": null,
       "major_group": "02 物理＋化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "河北医科大学",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 604,
+      "min_rank": null,
+      "major_group": "03 物理＋化学＋生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1302,6 +1302,19 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 548,
+      "min_rank": null,
+      "major_group": "01 生物",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "河北医科大学",
+      "year": 2025,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 572,
       "min_rank": null,
       "major_group": "02 物理＋化学",
@@ -1315,9 +1328,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 548,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "01 生物",
+      "major_group": "03 物理＋化学＋生物",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2631,21 +2644,6 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 470,
-      "min_rank": null,
-      "major_group": "03",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "河北医科大学",
-      "year": 2026,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 418,
       "min_rank": null,
       "major_group": "02",
@@ -2658,15 +2656,32 @@
     {
       "school_name": "河北医科大学",
       "year": 2026,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 470,
+      "min_rank": null,
+      "major_group": "03",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "河北医科大学",
+      "year": 2026,
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 590,
+      "min_score": 541,
       "min_rank": null,
-      "major_group": "03 物理＋化学＋生物",
+      "major_group": "01 生物",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "河北医科大学",
@@ -2687,14 +2702,12 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 541,
+      "min_score": 590,
       "min_rank": null,
-      "major_group": "01 生物",
+      "major_group": "03 物理＋化学＋生物",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "河北医科大学",

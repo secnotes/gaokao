@@ -196,8 +196,8 @@ class Crawler(BaseCrawler):
             if not name or len(name) < 2 or name.isdigit():
                 continue
             score = to_int(cells[5])
-            if score is None:                       # 无出档, 跳过
-                continue
+            # 总分为空 = 无出档考生(缺额, 未投出)。保留记录, min_score=null,
+            # 前端显示 "-"(同福建/广东/湖南/广西/贵州/山西/河北口径)。
 
             if is_zhuanke:
                 # 专科(按专业投档): 序号/代号/名/专业代号(3)/专业名称(4)/总分(5)/…

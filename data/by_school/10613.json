@@ -44,21 +44,6 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 535,
-      "min_rank": null,
-      "major_group": "04",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "西南交通大学",
-      "year": 2024,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 525,
       "min_rank": null,
       "major_group": "03",
@@ -71,15 +56,17 @@
     {
       "school_name": "西南交通大学",
       "year": 2024,
-      "province": "北京",
+      "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 616,
+      "min_score": 535,
       "min_rank": null,
-      "major_group": "03 物理＋化学",
+      "major_group": "04",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "西南交通大学",
@@ -104,6 +91,19 @@
       "min_rank": null,
       "major_group": "02 物理＋化学",
       "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西南交通大学",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 616,
+      "min_rank": null,
+      "major_group": "03 物理＋化学",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -4918,9 +4918,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 585,
+      "min_score": 577,
       "min_rank": null,
-      "major_group": "03 物理＋化学",
+      "major_group": "02 物理＋化学",
       "note": "中外合办",
       "origin": "pdf",
       "fixes": []
@@ -4931,9 +4931,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 577,
+      "min_score": 585,
       "min_rank": null,
-      "major_group": "02 物理＋化学",
+      "major_group": "03 物理＋化学",
       "note": "中外合办",
       "origin": "pdf",
       "fixes": []

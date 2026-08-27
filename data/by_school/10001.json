@@ -7,7 +7,7 @@
     "211",
     "双一流"
   ],
-  "count": 448,
+  "count": 449,
   "records": [
     {
       "school_name": "北京大学",
@@ -45,6 +45,19 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 688,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "北京大学",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 700,
       "min_rank": null,
       "major_group": "02 不限",
@@ -66,17 +79,19 @@
       "fixes": []
     },
     {
-      "school_name": "北京大学",
+      "school_name": "北京大学医学部",
       "year": 2024,
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 688,
+      "min_score": 639,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "02 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "北京大学医学部",
@@ -102,21 +117,6 @@
       "min_score": 671,
       "min_rank": null,
       "major_group": "05 物理＋化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "北京大学医学部",
-      "year": 2024,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 639,
-      "min_rank": null,
-      "major_group": "02 化学",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1820,6 +1820,19 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 686,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "北京大学",
+      "year": 2025,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 697,
       "min_rank": null,
       "major_group": "02 不限",
@@ -1841,17 +1854,19 @@
       "fixes": []
     },
     {
-      "school_name": "北京大学",
+      "school_name": "北京大学医学部",
       "year": 2025,
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 686,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "02 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "北京大学医学部",
@@ -4011,6 +4026,21 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 641,
+      "min_rank": null,
+      "major_group": "02 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "北京大学医学部",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 660,
       "min_rank": null,
       "major_group": "04 物理＋化学",
@@ -4033,21 +4063,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "北京大学医学部",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 641,
-      "min_rank": null,
-      "major_group": "02 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
       ]
     },
     {

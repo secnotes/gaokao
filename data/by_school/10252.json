@@ -26,6 +26,21 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 521,
+      "min_rank": null,
+      "major_group": "02",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "上海理工大学",
+      "year": 2024,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 525,
       "min_rank": null,
       "major_group": "03",
@@ -56,9 +71,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 521,
+      "min_score": 502,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "05",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -68,17 +83,28 @@
     {
       "school_name": "上海理工大学",
       "year": 2024,
-      "province": "上海",
+      "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 502,
+      "min_score": 578,
       "min_rank": null,
-      "major_group": "05",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "major_group": "01 不限",
+      "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海理工大学",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 580,
+      "min_rank": null,
+      "major_group": "02 物理＋化学",
+      "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "上海理工大学",
@@ -103,32 +129,6 @@
       "min_rank": null,
       "major_group": "04 物理＋化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海理工大学",
-      "year": 2024,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 580,
-      "min_rank": null,
-      "major_group": "02 物理＋化学",
-      "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海理工大学",
-      "year": 2024,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 578,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": "中外合办",
       "origin": "pdf",
       "fixes": []
     },
@@ -1314,6 +1314,21 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 531,
+      "min_rank": null,
+      "major_group": "02",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "上海理工大学",
+      "year": 2025,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 534,
       "min_rank": null,
       "major_group": "03",
@@ -1332,21 +1347,6 @@
       "min_score": 533,
       "min_rank": null,
       "major_group": "04",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "上海理工大学",
-      "year": 2025,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 531,
-      "min_rank": null,
-      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1400,9 +1400,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 586,
+      "min_score": 580,
       "min_rank": null,
-      "major_group": "03 物理＋化学",
+      "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1413,14 +1413,12 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 583,
+      "min_score": 566,
       "min_rank": null,
-      "major_group": "05 物理＋化学",
-      "note": "中外合办",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "major_group": "02 物理",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "上海理工大学",
@@ -1428,9 +1426,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 580,
+      "min_score": 586,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "03 物理＋化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1454,12 +1452,14 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 566,
+      "min_score": 583,
       "min_rank": null,
-      "major_group": "02 物理",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "major_group": "05 物理＋化学",
+      "note": "中外合办",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "上海理工大学",
@@ -2741,9 +2741,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 532,
+      "min_score": 531,
       "min_rank": null,
-      "major_group": "03",
+      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2756,9 +2756,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 531,
+      "min_score": 532,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "03",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2786,32 +2786,6 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 587,
-      "min_rank": null,
-      "major_group": "02 物理＋化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海理工大学",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 586,
-      "min_rank": null,
-      "major_group": "04 物理＋化学",
-      "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "上海理工大学",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 571,
       "min_rank": null,
       "major_group": "01 不限",
@@ -2825,9 +2799,35 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 587,
+      "min_rank": null,
+      "major_group": "02 物理＋化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海理工大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 561,
       "min_rank": null,
       "major_group": "03 不限",
+      "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "上海理工大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 586,
+      "min_rank": null,
+      "major_group": "04 物理＋化学",
       "note": "中外合办",
       "origin": "pdf",
       "fixes": []

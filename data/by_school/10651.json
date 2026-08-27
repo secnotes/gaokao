@@ -14,21 +14,6 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 552,
-      "min_rank": null,
-      "major_group": "02",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "西南财经大学",
-      "year": 2024,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 550,
       "min_rank": null,
       "major_group": "01",
@@ -44,9 +29,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 534,
+      "min_score": 552,
       "min_rank": null,
-      "major_group": "04",
+      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -71,13 +56,41 @@
     {
       "school_name": "西南财经大学",
       "year": 2024,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 534,
+      "min_rank": null,
+      "major_group": "04",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "西南财经大学",
+      "year": 2024,
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 624,
+      "min_score": 613,
       "min_rank": null,
-      "major_group": "05 物理＋化学",
-      "note": null,
+      "major_group": "01 不限",
+      "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西南财经大学",
+      "year": 2024,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 608,
+      "min_rank": null,
+      "major_group": "02 物理",
+      "note": "中外合办",
       "origin": "pdf",
       "fixes": []
     },
@@ -113,23 +126,10 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 613,
+      "min_score": 624,
       "min_rank": null,
-      "major_group": "01 不限",
-      "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "西南财经大学",
-      "year": 2024,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 608,
-      "min_rank": null,
-      "major_group": "02 物理",
-      "note": "中外合办",
+      "major_group": "05 物理＋化学",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -3428,9 +3428,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 563,
+      "min_score": 560,
       "min_rank": null,
-      "major_group": "03",
+      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3443,9 +3443,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 560,
+      "min_score": 563,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "03",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7560,21 +7560,6 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 552,
-      "min_rank": null,
-      "major_group": "03",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "西南财经大学",
-      "year": 2026,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
       "min_score": 549,
       "min_rank": null,
       "major_group": "02",
@@ -7587,15 +7572,17 @@
     {
       "school_name": "西南财经大学",
       "year": 2026,
-      "province": "北京",
+      "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 618,
+      "min_score": 552,
       "min_rank": null,
-      "major_group": "02 物理",
+      "major_group": "03",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "西南财经大学",
@@ -7606,6 +7593,19 @@
       "min_score": 615,
       "min_rank": null,
       "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "西南财经大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 618,
+      "min_rank": null,
+      "major_group": "02 物理",
       "note": null,
       "origin": "pdf",
       "fixes": []

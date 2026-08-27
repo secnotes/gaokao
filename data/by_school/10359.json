@@ -59,10 +59,10 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 599,
+      "min_score": 594,
       "min_rank": null,
-      "major_group": "02 物理",
-      "note": null,
+      "major_group": "01 不限",
+      "note": "中外合办",
       "origin": "pdf",
       "fixes": []
     },
@@ -72,10 +72,10 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 594,
+      "min_score": 599,
       "min_rank": null,
-      "major_group": "01 不限",
-      "note": "中外合办",
+      "major_group": "02 物理",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -3768,9 +3768,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 558,
+      "min_score": 548,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "01",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3783,9 +3783,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 548,
+      "min_score": 558,
       "min_rank": null,
-      "major_group": "01",
+      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3880,6 +3880,19 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
+      "min_score": 589,
+      "min_rank": null,
+      "major_group": "01 物理",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2025,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
       "min_score": 604,
       "min_rank": null,
       "major_group": "02 物理＋化学",
@@ -3897,19 +3910,6 @@
       "min_rank": null,
       "major_group": "03 不限",
       "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2025,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 589,
-      "min_rank": null,
-      "major_group": "01 物理",
-      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -8008,25 +8008,14 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 613,
+      "min_score": 574,
       "min_rank": null,
-      "major_group": "03 物理＋化学",
+      "major_group": "01 物理",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "合肥工业大学",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 582,
-      "min_rank": null,
-      "major_group": "05 物理",
-      "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "合肥工业大学",
@@ -8047,14 +8036,12 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 574,
+      "min_score": 613,
       "min_rank": null,
-      "major_group": "01 物理",
+      "major_group": "03 物理＋化学",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "合肥工业大学",
@@ -8065,6 +8052,19 @@
       "min_score": 564,
       "min_rank": null,
       "major_group": "04 不限",
+      "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "合肥工业大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 582,
+      "min_rank": null,
+      "major_group": "05 物理",
       "note": "中外合办",
       "origin": "pdf",
       "fixes": []
