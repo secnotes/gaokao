@@ -1,11 +1,11 @@
 {
   "school_code": "12657",
-  "school_name": "常德学院",
+  "school_name": "常德学院（民办）",
   "school_province": "湖南",
   "tags": [
     "民办"
   ],
-  "count": 176,
+  "count": 178,
   "records": [
     {
       "school_name": "湖南文理学院芙蓉学院",
@@ -1453,6 +1453,36 @@
       "note": null,
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "常德学院（民办）",
+      "year": 2026,
+      "province": "内蒙古",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 432,
+      "min_rank": null,
+      "major_group": "005",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "常德学院（民办）",
+      "year": 2026,
+      "province": "内蒙古",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 370,
+      "min_rank": null,
+      "major_group": "009",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "常德学院",

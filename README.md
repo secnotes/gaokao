@@ -76,7 +76,7 @@ python scripts/build_schools_ref.py    # 重新生成(交互选择年份)
 | 重庆 | 3+1+2 | 文本型 PDF 附件 | 65658 条 |
 | 贵州 | 3+1+2 | 文本型 PDF 附件 | 110446 条 |
 | 新疆 | 传统高考 | 文本型 PDF 附件（2026；2024-2025 图片待 OCR） | 2669 条 |
-| 内蒙古 | 3+1+2 | AJAX 加载 td.json | 5136 条 |
+| 内蒙古 | 3+1+2 | AJAX 加载 td.json | 9428 条 |
 | 山西 | 3+1+2 | 文本型 PDF 附件 | 16026 条 |
 | 辽宁 | 3+1+2 | xlsx 附件（OLE2 经 LibreOffice 转） | 60808 条 |
 | 黑龙江 | 3+1+2 | xlsx 附件（download.jsp 需 Referer） | 15052 条 |

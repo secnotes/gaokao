@@ -1,11 +1,11 @@
 {
   "school_code": "13504",
-  "school_name": "安阳学院",
+  "school_name": "安阳学院（民办）",
   "school_province": "河南",
   "tags": [
     "民办"
   ],
-  "count": 38,
+  "count": 40,
   "records": [
     {
       "school_name": "安阳学院",
@@ -390,6 +390,36 @@
       "note": null,
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "安阳学院（民办）",
+      "year": 2026,
+      "province": "内蒙古",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 443,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "安阳学院（民办）",
+      "year": 2026,
+      "province": "内蒙古",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 380,
+      "min_rank": null,
+      "major_group": "002",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "安阳学院",

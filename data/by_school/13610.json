@@ -1,11 +1,11 @@
 {
   "school_code": "13610",
-  "school_name": "辽宁何氏医学院",
+  "school_name": "辽宁何氏医学院（民办）",
   "school_province": "辽宁",
   "tags": [
     "民办"
   ],
-  "count": 241,
+  "count": 242,
   "records": [
     {
       "school_name": "辽宁何氏医学院",
@@ -938,10 +938,10 @@
       "year": 2025,
       "province": "内蒙古",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 388,
+      "batch": "高职（专科）批",
+      "min_score": 248,
       "min_rank": null,
-      "major_group": "001",
+      "major_group": "002",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -953,10 +953,10 @@
       "year": 2025,
       "province": "内蒙古",
       "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 248,
+      "batch": "本科批",
+      "min_score": 388,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "001",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2057,6 +2057,21 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "辽宁何氏医学院（民办）",
+      "year": 2026,
+      "province": "内蒙古",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 363,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
       ]
     },
     {

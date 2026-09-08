@@ -1,11 +1,11 @@
 {
   "school_code": "14327",
-  "school_name": "青岛电影学院",
+  "school_name": "青岛电影学院（民办）",
   "school_province": "山东",
   "tags": [
     "民办"
   ],
-  "count": 81,
+  "count": 82,
   "records": [
     {
       "school_name": "青岛电影学院",
@@ -791,6 +791,21 @@
       "note": null,
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "青岛电影学院（民办）",
+      "year": 2026,
+      "province": "内蒙古",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 403,
+      "min_rank": null,
+      "major_group": "006",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "青岛电影学院",
