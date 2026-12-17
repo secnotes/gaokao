@@ -219,21 +219,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 339,
-      "min_rank": 385652,
-      "major_group": "501",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广西质量工程职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 342,
       "min_rank": 383834,
       "major_group": "502",
@@ -242,6 +227,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广西质量工程职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 339,
+      "min_rank": 385652,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -276,9 +276,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "高职高专普通批",
-      "min_score": 307,
+      "min_score": 315,
       "min_rank": null,
-      "major_group": "151",
+      "major_group": "152",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -289,9 +289,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "高职高专普通批",
-      "min_score": 315,
+      "min_score": 307,
       "min_rank": null,
-      "major_group": "152",
+      "major_group": "151",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -328,19 +328,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 302,
-      "min_rank": null,
-      "major_group": "03",
-      "note": "食品检验检测技术",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广西质量工程职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 340,
       "min_rank": null,
       "major_group": "04",
@@ -354,10 +341,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 269,
+      "min_score": 302,
       "min_rank": null,
-      "major_group": "05",
-      "note": "采购与供应管理",
+      "major_group": "03",
+      "note": "食品检验检测技术",
       "origin": "xls",
       "fixes": []
     },
@@ -377,6 +364,19 @@
     {
       "school_name": "广西质量工程职业技术学院",
       "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 269,
+      "min_rank": null,
+      "major_group": "05",
+      "note": "采购与供应管理",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广西质量工程职业技术学院",
+      "year": 2026,
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
@@ -384,6 +384,19 @@
       "min_rank": 235689,
       "major_group": "501",
       "note": "机电一体化技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广西质量工程职业技术学院",
+      "year": 2026,
+      "province": "浙江",
+      "category": "综合",
+      "batch": "普通类第二段",
+      "min_score": 428,
+      "min_rank": 241283,
+      "major_group": "504",
+      "note": "计算机应用技术",
       "origin": "xls",
       "fixes": []
     },
@@ -410,19 +423,6 @@
       "min_rank": 248434,
       "major_group": "503",
       "note": "食品检验检测技术",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广西质量工程职业技术学院",
-      "year": 2026,
-      "province": "浙江",
-      "category": "综合",
-      "batch": "普通类第二段",
-      "min_score": 428,
-      "min_rank": 241283,
-      "major_group": "504",
-      "note": "计算机应用技术",
       "origin": "xls",
       "fixes": []
     },

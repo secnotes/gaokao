@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 3,
+  "count": 5,
   "records": [
     {
       "school_name": "河南科技职业大学",
@@ -45,6 +45,36 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "河南科技职业大学（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 474,
+      "min_rank": 79054,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "河南科技职业大学（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 430,
+      "min_rank": 338299,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     }
   ]
 }

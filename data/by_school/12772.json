@@ -41,6 +41,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 400,
+      "min_rank": 122823,
+      "major_group": "505",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 396,
       "min_rank": 127119,
       "major_group": "501",
@@ -49,6 +64,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 372,
+      "min_rank": 152960,
+      "major_group": "527",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -88,86 +118,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 400,
-      "min_rank": 122823,
-      "major_group": "505",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 372,
-      "min_rank": 152960,
-      "major_group": "527",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 314,
       "min_rank": 211917,
       "major_group": "531",
       "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 402,
-      "min_rank": 316579,
-      "major_group": "506",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 396,
-      "min_rank": 324666,
-      "major_group": "507",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 385,
-      "min_rank": 338705,
-      "major_group": "508",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -195,6 +149,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 402,
+      "min_rank": 316579,
+      "major_group": "506",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 400,
       "min_rank": 318379,
       "major_group": "524",
@@ -210,9 +179,40 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 396,
+      "min_rank": 324666,
+      "major_group": "507",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 389,
       "min_rank": 333846,
       "major_group": "528",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 385,
+      "min_rank": 338705,
+      "major_group": "508",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -282,10 +282,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 327,
+      "min_score": 328,
       "min_rank": null,
-      "major_group": "01",
-      "note": "财富管理",
+      "major_group": "02",
+      "note": "旅游管理",
       "origin": "xls",
       "fixes": []
     },
@@ -295,10 +295,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 328,
+      "min_score": 327,
       "min_rank": null,
-      "major_group": "02",
-      "note": "旅游管理",
+      "major_group": "01",
+      "note": "财富管理",
       "origin": "xls",
       "fixes": []
     },
@@ -386,9 +386,22 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 398,
+      "min_score": 420,
       "min_rank": null,
-      "major_group": "001",
+      "major_group": "004",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 417,
+      "min_rank": null,
+      "major_group": "006",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -412,32 +425,6 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 406,
-      "min_rank": null,
-      "major_group": "003",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2024,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 420,
-      "min_rank": null,
-      "major_group": "004",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2024,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
       "min_score": 408,
       "min_rank": null,
       "major_group": "005",
@@ -451,9 +438,22 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 417,
+      "min_score": 406,
       "min_rank": null,
-      "major_group": "006",
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2024,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 398,
+      "min_rank": null,
+      "major_group": "001",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -477,19 +477,6 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 301,
-      "min_rank": 92503,
-      "major_group": "102 农村电子商务",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "历史类",
-      "batch": "高职专科批",
       "min_score": 320,
       "min_rank": 89210,
       "major_group": "103 市场营销",
@@ -501,11 +488,11 @@
       "school_name": "河源职业技术学院",
       "year": 2024,
       "province": "贵州",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 295,
-      "min_rank": 200733,
-      "major_group": "501 嵌入式技术应用",
+      "min_score": 301,
+      "min_rank": 92503,
+      "major_group": "102 农村电子商务",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -532,6 +519,19 @@
       "min_score": 309,
       "min_rank": 196437,
       "major_group": "503 智能控制技术",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 295,
+      "min_rank": 200733,
+      "major_group": "501 嵌入式技术应用",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -624,6 +624,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 426,
+      "min_rank": 131883,
+      "major_group": "504",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 423,
       "min_rank": 135126,
       "major_group": "502",
@@ -643,21 +658,6 @@
       "min_rank": 135907,
       "major_group": "503",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 426,
-      "min_rank": 131883,
-      "major_group": "504",
-      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -729,6 +729,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 389,
+      "min_rank": 336936,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 385,
       "min_rank": 341657,
       "major_group": "509",
@@ -759,13 +774,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 389,
-      "min_rank": 336936,
-      "major_group": "511",
-      "note": "协同培养",
+      "min_score": 370,
+      "min_rank": 356305,
+      "major_group": "513",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -781,22 +797,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 370,
-      "min_rank": 356305,
-      "major_group": "513",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -846,19 +846,6 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 376,
-      "min_rank": null,
-      "major_group": "01",
-      "note": "市场营销",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2025,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 378,
       "min_rank": null,
       "major_group": "02",
@@ -870,12 +857,12 @@
       "school_name": "河源职业技术学院",
       "year": 2025,
       "province": "河北",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "专科批",
-      "min_score": 411,
+      "min_score": 376,
       "min_rank": null,
-      "major_group": "03",
-      "note": "智能控制技术",
+      "major_group": "01",
+      "note": "市场营销",
       "origin": "xls",
       "fixes": []
     },
@@ -889,6 +876,19 @@
       "min_rank": null,
       "major_group": "04",
       "note": "工业机器人技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 411,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "智能控制技术",
       "origin": "xls",
       "fixes": []
     },
@@ -950,19 +950,6 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 403,
-      "min_rank": null,
-      "major_group": "001",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
       "min_score": 418,
       "min_rank": null,
       "major_group": "002",
@@ -973,12 +960,25 @@
     {
       "school_name": "河源职业技术学院",
       "year": 2025,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 403,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2025,
       "province": "贵州",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 258,
-      "min_rank": 87710,
-      "major_group": "101 农村电子商务",
+      "min_score": 354,
+      "min_rank": 77789,
+      "major_group": "103 旅游管理",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1002,9 +1002,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 354,
-      "min_rank": 77789,
-      "major_group": "103 旅游管理",
+      "min_score": 258,
+      "min_rank": 87710,
+      "major_group": "101 农村电子商务",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1028,9 +1028,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": null,
-      "min_rank": null,
-      "major_group": "502 环境工程技术",
+      "min_score": 282,
+      "min_rank": 200747,
+      "major_group": "503 食品质量与安全",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1041,9 +1041,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 282,
-      "min_rank": 200747,
-      "major_group": "503 食品质量与安全",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "502 环境工程技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1097,6 +1097,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 434,
+      "min_rank": 120701,
+      "major_group": "504",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 423,
       "min_rank": 133388,
       "major_group": "502",
@@ -1116,21 +1131,6 @@
       "min_rank": 137218,
       "major_group": "503",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 434,
-      "min_rank": 120701,
-      "major_group": "504",
-      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1172,6 +1172,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 404,
+      "min_rank": 329761,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 394,
       "min_rank": 339965,
       "major_group": "508",
@@ -1202,9 +1217,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 364,
-      "min_rank": 368171,
-      "major_group": "510",
+      "min_score": 366,
+      "min_rank": 366601,
+      "major_group": "514",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1217,25 +1232,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 404,
-      "min_rank": 329761,
-      "major_group": "511",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 344,
-      "min_rank": 382383,
-      "major_group": "512",
-      "note": "学分互认",
+      "min_score": 364,
+      "min_rank": 368171,
+      "major_group": "510",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1262,10 +1262,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 366,
-      "min_rank": 366601,
-      "major_group": "514",
-      "note": null,
+      "min_score": 344,
+      "min_rank": 382383,
+      "major_group": "512",
+      "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1316,32 +1316,6 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 400,
-      "min_rank": null,
-      "major_group": "02",
-      "note": "传播与策划",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 399,
-      "min_rank": null,
-      "major_group": "03",
-      "note": "小学语文教育(师范)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 409,
       "min_rank": null,
       "major_group": "04",
@@ -1359,6 +1333,32 @@
       "min_rank": null,
       "major_group": "05",
       "note": "现代文秘",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 400,
+      "min_rank": null,
+      "major_group": "02",
+      "note": "传播与策划",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 399,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "小学语文教育(师范)",
       "origin": "xls",
       "fixes": []
     },
@@ -1420,22 +1420,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 349,
+      "min_score": 402,
       "min_rank": null,
-      "major_group": "001",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "河源职业技术学院",
-      "year": 2026,
-      "province": "福建",
-      "category": "物理类",
-      "batch": "高职（专科）批",
-      "min_score": 375,
-      "min_rank": null,
-      "major_group": "002",
+      "major_group": "005",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1459,9 +1446,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 319,
+      "min_score": 375,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "002",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1472,9 +1459,22 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 402,
+      "min_score": 349,
       "min_rank": null,
-      "major_group": "005",
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
+      "school_name": "河源职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 319,
+      "min_rank": null,
+      "major_group": "004",
       "note": null,
       "origin": "ocr",
       "fixes": []
@@ -1511,9 +1511,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 274,
-      "min_rank": 208130,
-      "major_group": "502 环境工程技术",
+      "min_score": 277,
+      "min_rank": 207641,
+      "major_group": "503 食品智能加工技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1524,9 +1524,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 277,
-      "min_rank": 207641,
-      "major_group": "503 食品智能加工技术",
+      "min_score": 274,
+      "min_rank": 208130,
+      "major_group": "502 环境工程技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []

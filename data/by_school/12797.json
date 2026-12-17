@@ -3,21 +3,8 @@
   "school_name": "内蒙古警察学院",
   "school_province": "内蒙古",
   "tags": [],
-  "count": 8,
+  "count": 10,
   "records": [
-    {
-      "school_name": "内蒙古警察学院",
-      "year": 2025,
-      "province": "内蒙古",
-      "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 438,
-      "min_rank": null,
-      "major_group": "028",
-      "note": null,
-      "origin": "json",
-      "fixes": []
-    },
     {
       "school_name": "内蒙古警察学院",
       "year": 2025,
@@ -35,11 +22,11 @@
       "school_name": "内蒙古警察学院",
       "year": 2025,
       "province": "内蒙古",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 367,
+      "min_score": 438,
       "min_rank": null,
-      "major_group": "027",
+      "major_group": "028",
       "note": null,
       "origin": "json",
       "fixes": []
@@ -53,6 +40,19 @@
       "min_score": 497,
       "min_rank": null,
       "major_group": "014",
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "内蒙古警察学院",
+      "year": 2025,
+      "province": "内蒙古",
+      "category": "物理类",
+      "batch": "高职（专科）批",
+      "min_score": 367,
+      "min_rank": null,
+      "major_group": "027",
       "note": null,
       "origin": "json",
       "fixes": []
@@ -108,6 +108,36 @@
       "note": "法学",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "内蒙古警察学院（原内蒙古警察职业学院）",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 536,
+      "min_rank": 31774,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": [
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "内蒙古警察学院（原内蒙古警察职业学院）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 509,
+      "min_rank": 173540,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": [
+        "school_name:core"
+      ]
     }
   ]
 }

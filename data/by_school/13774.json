@@ -3,7 +3,7 @@
   "school_name": "豫章师范学院",
   "school_province": "江西",
   "tags": [],
-  "count": 129,
+  "count": 131,
   "records": [
     {
       "school_name": "豫章师范学院",
@@ -67,6 +67,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 505,
+      "min_rank": 35538,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 496,
       "min_rank": 41226,
       "major_group": "201",
@@ -85,21 +100,6 @@
       "min_score": 496,
       "min_rank": 41471,
       "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 35538,
-      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -436,14 +436,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 510,
-      "min_rank": 50094,
-      "major_group": "210",
-      "note": "学分互认",
+      "min_score": 531,
+      "min_rank": 35034,
+      "major_group": "212",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -467,13 +466,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 531,
-      "min_rank": 35034,
-      "major_group": "212",
-      "note": null,
+      "min_score": 510,
+      "min_rank": 50094,
+      "major_group": "210",
+      "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -512,9 +512,9 @@
       "province": "广西",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 460,
+      "min_score": 469,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -525,9 +525,9 @@
       "province": "广西",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 469,
+      "min_score": 460,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -564,9 +564,22 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 426,
+      "min_score": 480,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "106",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2025,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 432,
+      "min_rank": null,
+      "major_group": "107",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -590,22 +603,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 480,
+      "min_score": 426,
       "min_rank": null,
-      "major_group": "106",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2025,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 432,
-      "min_rank": null,
-      "major_group": "107",
+      "major_group": "104",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -901,19 +901,6 @@
       "province": "重庆",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 488,
-      "min_rank": null,
-      "major_group": "101",
-      "note": "财务管理(中英联合培养)",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2025,
-      "province": "重庆",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 506,
       "min_rank": null,
       "major_group": "103",
@@ -951,29 +938,14 @@
       "school_name": "豫章师范学院",
       "year": 2025,
       "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 466,
-      "min_rank": null,
-      "major_group": "500",
-      "note": "财务管理(中英联合培养)",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
       "min_score": 488,
       "min_rank": null,
-      "major_group": "519",
-      "note": "生态学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "major_group": "101",
+      "note": "财务管理(中英联合培养)",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "豫章师范学院",
@@ -1007,6 +979,21 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 488,
+      "min_rank": null,
+      "major_group": "519",
+      "note": "生态学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 468,
       "min_rank": null,
       "major_group": "5H1",
@@ -1015,6 +1002,19 @@
       "fixes": [
         "school_name:fuzzy"
       ]
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 466,
+      "min_rank": null,
+      "major_group": "500",
+      "note": "财务管理(中英联合培养)",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "豫章师范学院",
@@ -1212,6 +1212,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 521,
+      "min_rank": 38182,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 513,
       "min_rank": 44303,
       "major_group": "201",
@@ -1240,11 +1255,11 @@
       "school_name": "豫章师范学院",
       "year": 2026,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 521,
-      "min_rank": 38182,
-      "major_group": "203",
+      "min_score": 509,
+      "min_rank": 163765,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1260,21 +1275,6 @@
       "min_score": 506,
       "min_rank": 170390,
       "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 163765,
-      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1341,19 +1341,6 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 460,
-      "min_rank": null,
-      "major_group": "103",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2026,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
       "min_score": 493,
       "min_rank": null,
       "major_group": "104",
@@ -1380,11 +1367,50 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": 460,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2026,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 449,
       "min_rank": null,
       "major_group": "106",
       "note": null,
       "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 540,
+      "min_rank": 29294,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 499,
+      "min_rank": 193885,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {
@@ -1675,19 +1701,6 @@
       "province": "重庆",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 501,
-      "min_rank": null,
-      "major_group": "102",
-      "note": "学前教育(师范类)",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2026,
-      "province": "重庆",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 502,
       "min_rank": null,
       "major_group": "121",
@@ -1701,10 +1714,49 @@
       "province": "重庆",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 501,
+      "min_rank": null,
+      "major_group": "102",
+      "note": "学前教育(师范类)",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2026,
+      "province": "重庆",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 499,
       "min_rank": null,
       "major_group": "128",
       "note": "旅游管理与服务教育",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2026,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 502,
+      "min_rank": null,
+      "major_group": "530",
+      "note": "光电信息材料与器件",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "豫章师范学院",
+      "year": 2026,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": null,
+      "major_group": "517",
+      "note": "数据科学与大数据技术",
       "origin": "pdf",
       "fixes": []
     },
@@ -1744,32 +1796,6 @@
       "min_rank": null,
       "major_group": "513",
       "note": "应急技术与管理",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2026,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 497,
-      "min_rank": null,
-      "major_group": "517",
-      "note": "数据科学与大数据技术",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "豫章师范学院",
-      "year": 2026,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 502,
-      "min_rank": null,
-      "major_group": "530",
-      "note": "光电信息材料与器件",
       "origin": "pdf",
       "fixes": []
     }

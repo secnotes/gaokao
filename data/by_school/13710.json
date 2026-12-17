@@ -26,14 +26,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 393,
-      "min_rank": 130749,
-      "major_group": "503",
-      "note": null,
+      "min_score": 458,
+      "min_rank": 69341,
+      "major_group": "505",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -42,13 +41,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 458,
-      "min_rank": 69341,
-      "major_group": "505",
-      "note": "协同培养",
+      "min_score": 393,
+      "min_rank": 130749,
+      "major_group": "503",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -85,6 +85,19 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
+      "min_score": 372,
+      "min_rank": 161759,
+      "major_group": "506 机械制造及自动化",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "高职专科批",
       "min_score": 339,
       "min_rank": 182903,
       "major_group": "501 化妆品技术",
@@ -111,6 +124,19 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
+      "min_score": 324,
+      "min_rank": 190233,
+      "major_group": "505 信息安全技术应用",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "高职专科批",
       "min_score": 322,
       "min_rank": 190778,
       "major_group": "503 物联网应用技术",
@@ -127,32 +153,6 @@
       "min_score": 316,
       "min_rank": 193449,
       "major_group": "504 现代通信技术",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "中山火炬职业技术学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 324,
-      "min_rank": 190233,
-      "major_group": "505 信息安全技术应用",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "中山火炬职业技术学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 372,
-      "min_rank": 161759,
-      "major_group": "506 机械制造及自动化",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -354,9 +354,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 349,
-      "min_rank": 182106,
-      "major_group": "501 应用电子技术",
+      "min_score": 361,
+      "min_rank": 175549,
+      "major_group": "505 模具设计与制造",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -370,6 +370,19 @@
       "min_score": 352,
       "min_rank": 180258,
       "major_group": "502 物联网应用技术",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2025,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 349,
+      "min_rank": 182106,
+      "major_group": "501 应用电子技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -396,19 +409,6 @@
       "min_score": 323,
       "min_rank": 192291,
       "major_group": "504 包装策划与设计",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "中山火炬职业技术学院",
-      "year": 2025,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 361,
-      "min_rank": 175549,
-      "major_group": "505 模具设计与制造",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -568,19 +568,6 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 361,
-      "min_rank": 180694,
-      "major_group": "501 智能光电技术应用",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "中山火炬职业技术学院",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "高职专科批",
       "min_score": 392,
       "min_rank": 158973,
       "major_group": "502 模具设计与制造",
@@ -597,6 +584,19 @@
       "min_score": 388,
       "min_rank": 162480,
       "major_group": "503 机电一体化技术",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "中山火炬职业技术学院",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 361,
+      "min_rank": 180694,
+      "major_group": "501 智能光电技术应用",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []

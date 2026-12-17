@@ -45,21 +45,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 284,
-      "min_rank": 236095,
-      "major_group": "511",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州东华职业学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 313,
       "min_rank": 212281,
       "major_group": "514",
@@ -73,11 +58,11 @@
       "school_name": "广州东华职业学院",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "专科批",
-      "min_score": 293,
-      "min_rank": 418090,
-      "major_group": "512",
+      "min_score": 284,
+      "min_rank": 236095,
+      "major_group": "511",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -93,6 +78,21 @@
       "min_score": 347,
       "min_rank": 377853,
       "major_group": "515",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州东华职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 293,
+      "min_rank": 418090,
+      "major_group": "512",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -172,36 +172,6 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": null,
-      "min_rank": null,
-      "major_group": "101 音像技术",
-      "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "广州东华职业学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "历史类",
-      "batch": "高职专科批",
-      "min_score": 288,
-      "min_rank": 94042,
-      "major_group": "102 学前教育",
-      "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "广州东华职业学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "历史类",
-      "batch": "高职专科批",
       "min_score": 326,
       "min_rank": 87921,
       "major_group": "101 智能网联汽车技术",
@@ -226,14 +196,31 @@
       "school_name": "广州东华职业学院",
       "year": 2024,
       "province": "贵州",
-      "category": "物理类",
+      "category": "历史类",
+      "batch": "高职专科批",
+      "min_score": 288,
+      "min_rank": 94042,
+      "major_group": "102 学前教育",
+      "note": "一般统考生",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "广州东华职业学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "历史类",
       "batch": "高职专科批",
       "min_score": null,
       "min_rank": null,
-      "major_group": "501 智能网联汽车技术",
+      "major_group": "101 音像技术",
       "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
     },
     {
       "school_name": "广州东华职业学院",
@@ -244,6 +231,19 @@
       "min_score": 263,
       "min_rank": 208101,
       "major_group": "502 建设工程管理",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州东华职业学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "501 智能网联汽车技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -325,13 +325,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 265,
-      "min_rank": 275878,
-      "major_group": "501",
+      "min_score": 300,
+      "min_rank": 257759,
+      "major_group": "509",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -340,9 +341,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 215,
-      "min_rank": 287476,
-      "major_group": "502",
+      "min_score": 265,
+      "min_rank": 275878,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -370,40 +371,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 300,
-      "min_rank": 257759,
-      "major_group": "509",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广州东华职业学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 206,
-      "min_rank": 436835,
-      "major_group": "503",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州东华职业学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 207,
-      "min_rank": 436667,
-      "major_group": "504",
+      "min_score": 215,
+      "min_rank": 287476,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -434,6 +404,36 @@
       "min_score": 209,
       "min_rank": 436518,
       "major_group": "510",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州东华职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 207,
+      "min_rank": 436667,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州东华职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 206,
+      "min_rank": 436835,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -576,9 +576,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 240,
-      "min_rank": 204160,
-      "major_group": "502 大数据与财务管理",
+      "min_score": 261,
+      "min_rank": 202951,
+      "major_group": "503 汽车制造与试验技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -589,9 +589,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 261,
-      "min_rank": 202951,
-      "major_group": "503 汽车制造与试验技术",
+      "min_score": 240,
+      "min_rank": 204160,
+      "major_group": "502 大数据与财务管理",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -749,10 +749,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 200,
-      "min_rank": 292030,
-      "major_group": "501",
-      "note": null,
+      "min_score": 204,
+      "min_rank": 291704,
+      "major_group": "503",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -779,24 +779,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 204,
-      "min_rank": 291704,
-      "major_group": "503",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州东华职业学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 205,
-      "min_rank": 431088,
-      "major_group": "504",
+      "min_score": 200,
+      "min_rank": 292030,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -828,6 +813,21 @@
       "min_rank": 429854,
       "major_group": "506",
       "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州东华职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 205,
+      "min_rank": 431088,
+      "major_group": "504",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"

@@ -1,11 +1,11 @@
 {
   "school_code": "13503",
-  "school_name": "信阳学院（民办）",
+  "school_name": "信阳学院",
   "school_province": "河南",
   "tags": [
     "民办"
   ],
-  "count": 72,
+  "count": 74,
   "records": [
     {
       "school_name": "信阳学院",
@@ -882,6 +882,36 @@
       "note": "人工智能",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "信阳学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 494,
+      "min_rank": 61962,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "信阳学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 446,
+      "min_rank": 305609,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "信阳学院",

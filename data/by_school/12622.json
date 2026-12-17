@@ -5,8 +5,23 @@
   "tags": [
     "民办"
   ],
-  "count": 109,
+  "count": 111,
   "records": [
+    {
+      "school_name": "湛江科技学院",
+      "year": 2024,
+      "province": "上海",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 411,
+      "min_rank": null,
+      "major_group": "03",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
     {
       "school_name": "湛江科技学院",
       "year": 2024,
@@ -40,16 +55,16 @@
     {
       "school_name": "湛江科技学院",
       "year": 2024,
-      "province": "上海",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 411,
-      "min_rank": null,
-      "major_group": "03",
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 430,
+      "min_rank": 93911,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy"
+        "school_name:exact"
       ]
     },
     {
@@ -66,21 +81,6 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "湛江科技学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 430,
-      "min_rank": 93911,
-      "major_group": "205",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -343,9 +343,22 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": null,
-      "min_rank": null,
-      "major_group": "101 国际经济与贸易",
+      "min_score": 453,
+      "min_rank": 37504,
+      "major_group": "105 汉语言文学",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "湛江科技学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 445,
+      "min_rank": 40969,
+      "major_group": "104 会计学",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -382,35 +395,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 445,
-      "min_rank": 40969,
-      "major_group": "104 会计学",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "湛江科技学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 453,
-      "min_rank": 37504,
-      "major_group": "105 汉语言文学",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "湛江科技学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 388,
-      "min_rank": 149086,
-      "major_group": "501 工商管理",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101 国际经济与贸易",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -447,6 +434,19 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 388,
+      "min_rank": 149086,
+      "major_group": "501 工商管理",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "湛江科技学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 382,
       "min_rank": 153300,
       "major_group": "504 计算机科学与技术",
@@ -464,6 +464,19 @@
       "min_rank": 155072,
       "major_group": "505 土木工程",
       "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "湛江科技学院",
+      "year": 2024,
+      "province": "重庆",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 443,
+      "min_rank": null,
+      "major_group": "103",
+      "note": "会计学",
       "origin": "pdf",
       "fixes": []
     },
@@ -499,49 +512,10 @@
       "province": "重庆",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 443,
-      "min_rank": null,
-      "major_group": "103",
-      "note": "会计学",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "湛江科技学院",
-      "year": 2024,
-      "province": "重庆",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 428,
       "min_rank": null,
       "major_group": "115",
       "note": "英语",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "湛江科技学院",
-      "year": 2024,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 431,
-      "min_rank": null,
-      "major_group": "501",
-      "note": "工商管理",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "湛江科技学院",
-      "year": 2024,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 452,
-      "min_rank": null,
-      "major_group": "504",
-      "note": "会计学",
       "origin": "pdf",
       "fixes": []
     },
@@ -564,10 +538,36 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 452,
+      "min_rank": null,
+      "major_group": "504",
+      "note": "会计学",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "湛江科技学院",
+      "year": 2024,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 432,
       "min_rank": null,
       "major_group": "530",
       "note": "计算机科学与技术",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "湛江科技学院",
+      "year": 2024,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 431,
+      "min_rank": null,
+      "major_group": "501",
+      "note": "工商管理",
       "origin": "pdf",
       "fixes": []
     },
@@ -605,9 +605,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 411,
+      "min_score": 412,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "03",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -620,9 +620,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 412,
+      "min_score": 411,
       "min_rank": null,
-      "major_group": "03",
+      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -650,9 +650,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": null,
-      "min_rank": null,
-      "major_group": "205",
+      "min_score": 464,
+      "min_rank": 90861,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -665,9 +665,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 464,
-      "min_rank": 90861,
-      "major_group": "206",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -984,9 +984,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 395,
-      "min_rank": 150445,
-      "major_group": "502 计算机科学与技术",
+      "min_score": 411,
+      "min_rank": 136662,
+      "major_group": "503 电气工程及其自动化",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -997,9 +997,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 411,
-      "min_rank": 136662,
-      "major_group": "503 电气工程及其自动化",
+      "min_score": 395,
+      "min_rank": 150445,
+      "major_group": "502 计算机科学与技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1036,10 +1036,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 441,
+      "min_score": 450,
       "min_rank": null,
-      "major_group": "515",
-      "note": "计算机科学与技术",
+      "major_group": "521",
+      "note": "电气工程及其自动化",
       "origin": "pdf",
       "fixes": []
     },
@@ -1049,10 +1049,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 450,
+      "min_score": 441,
       "min_rank": null,
-      "major_group": "521",
-      "note": "电气工程及其自动化",
+      "major_group": "515",
+      "note": "计算机科学与技术",
       "origin": "pdf",
       "fixes": []
     },
@@ -1077,9 +1077,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 410,
+      "min_score": 412,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "03",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1092,9 +1092,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 412,
+      "min_score": 410,
       "min_rank": null,
-      "major_group": "03",
+      "major_group": "02",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1167,6 +1167,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 426,
+      "min_rank": 302108,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "湛江科技学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 425,
       "min_rank": 303774,
       "major_group": "201",
@@ -1185,21 +1200,6 @@
       "min_score": 425,
       "min_rank": 303916,
       "major_group": "202",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "湛江科技学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 426,
-      "min_rank": 302108,
-      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1311,6 +1311,36 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "湛江科技学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 460,
+      "min_rank": 91753,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "湛江科技学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 433,
+      "min_rank": 332338,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "湛江科技学院",
@@ -1441,19 +1471,6 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 417,
-      "min_rank": 136813,
-      "major_group": "502 计算机科学与技术",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "湛江科技学院",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 418,
       "min_rank": 136400,
       "major_group": "503 电气工程及其自动化",
@@ -1464,13 +1481,13 @@
     {
       "school_name": "湛江科技学院",
       "year": 2026,
-      "province": "重庆",
-      "category": "历史类",
+      "province": "贵州",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 420,
-      "min_rank": null,
-      "major_group": "131",
-      "note": "英语",
+      "min_score": 417,
+      "min_rank": 136813,
+      "major_group": "502 计算机科学与技术",
+      "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
     },
@@ -1491,12 +1508,12 @@
       "school_name": "湛江科技学院",
       "year": 2026,
       "province": "重庆",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 406,
+      "min_score": 420,
       "min_rank": null,
-      "major_group": "513",
-      "note": "计算机科学与技术",
+      "major_group": "131",
+      "note": "英语",
       "origin": "pdf",
       "fixes": []
     },
@@ -1510,6 +1527,19 @@
       "min_rank": null,
       "major_group": "521",
       "note": "电气工程及其自动化",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "湛江科技学院",
+      "year": 2026,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 406,
+      "min_rank": null,
+      "major_group": "513",
+      "note": "计算机科学与技术",
       "origin": "pdf",
       "fixes": []
     }

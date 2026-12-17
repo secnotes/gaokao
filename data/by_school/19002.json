@@ -1,6 +1,6 @@
 {
   "school_code": "19002",
-  "school_name": "中国人民大学（苏州校区）",
+  "school_name": "中国人民大学（苏州校区）（中外合作办学",
   "school_province": "北京",
   "tags": [
     "985",
@@ -31,13 +31,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 638,
-      "min_rank": 5405,
-      "major_group": "202",
+      "min_score": 648,
+      "min_rank": 3153,
+      "major_group": "203",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
+        "school_name:branch",
         "school_name:watermark_or_core"
       ]
     },
@@ -47,13 +47,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 648,
-      "min_rank": 3153,
-      "major_group": "203",
+      "min_score": 638,
+      "min_rank": 5405,
+      "major_group": "202",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
-        "school_name:branch",
+        "school_name:fuzzy",
         "school_name:watermark_or_core"
       ]
     },
@@ -79,9 +79,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 635,
-      "min_rank": 7729,
-      "major_group": "205",
+      "min_score": 654,
+      "min_rank": 3035,
+      "major_group": "206",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -95,9 +95,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 654,
-      "min_rank": 3035,
-      "major_group": "206",
+      "min_score": 635,
+      "min_rank": 7729,
+      "major_group": "205",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -114,22 +114,6 @@
       "min_score": 615,
       "min_rank": 1436,
       "major_group": "201",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "中国人民大学（苏州校区）",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 639,
-      "min_rank": 6941,
-      "major_group": "202",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
@@ -162,6 +146,22 @@
       "min_score": 653,
       "min_rank": 3239,
       "major_group": "204",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "中国人民大学（苏州校区）",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 639,
+      "min_rank": 6941,
+      "major_group": "202",
       "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [

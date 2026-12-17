@@ -3,7 +3,7 @@
   "school_name": "哈尔滨体育学院",
   "school_province": "黑龙江",
   "tags": [],
-  "count": 65,
+  "count": 67,
   "records": [
     {
       "school_name": "哈尔滨体育学院",
@@ -24,14 +24,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 490,
-      "min_rank": 45247,
-      "major_group": "201",
+      "min_score": 491,
+      "min_rank": 44523,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -40,13 +39,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 491,
-      "min_rank": 44523,
-      "major_group": "202",
+      "min_score": 490,
+      "min_rank": 45247,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -83,10 +83,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 503,
+      "min_score": 518,
       "min_rank": null,
-      "major_group": "01",
-      "note": "英语",
+      "major_group": "02",
+      "note": "新闻学",
       "origin": "xls",
       "fixes": []
     },
@@ -96,10 +96,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 518,
+      "min_score": 503,
       "min_rank": null,
-      "major_group": "02",
-      "note": "新闻学",
+      "major_group": "01",
+      "note": "英语",
       "origin": "xls",
       "fixes": []
     },
@@ -350,10 +350,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 526,
+      "min_score": 537,
       "min_rank": null,
-      "major_group": "01",
-      "note": "英语",
+      "major_group": "02",
+      "note": "新闻学",
       "origin": "xls",
       "fixes": []
     },
@@ -363,10 +363,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 537,
+      "min_score": 526,
       "min_rank": null,
-      "major_group": "02",
-      "note": "新闻学",
+      "major_group": "01",
+      "note": "英语",
       "origin": "xls",
       "fixes": []
     },
@@ -736,6 +736,19 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 506,
+      "min_rank": null,
+      "major_group": "04",
+      "note": "智能体育工程",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨体育学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 501,
       "min_rank": null,
       "major_group": "02",
@@ -759,14 +772,27 @@
     {
       "school_name": "哈尔滨体育学院",
       "year": 2026,
-      "province": "河北",
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 516,
+      "min_rank": 45319,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "哈尔滨体育学院",
+      "year": 2026,
+      "province": "河南",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 506,
-      "min_rank": null,
-      "major_group": "04",
-      "note": "智能体育工程",
-      "origin": "xls",
+      "batch": "普通本科批",
+      "min_score": 479,
+      "min_rank": 235862,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {

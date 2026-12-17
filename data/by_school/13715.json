@@ -43,10 +43,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 298,
-      "min_rank": 225299,
-      "major_group": "501",
-      "note": null,
+      "min_score": 332,
+      "min_rank": 194264,
+      "major_group": "515",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -58,9 +58,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 276,
-      "min_rank": 241686,
-      "major_group": "505",
+      "min_score": 298,
+      "min_rank": 225299,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -103,6 +103,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 276,
+      "min_rank": 241686,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 260,
       "min_rank": 251389,
       "major_group": "513",
@@ -116,11 +131,11 @@
       "school_name": "广州涉外经济职业技术学院",
       "year": 2024,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "专科批",
-      "min_score": 332,
-      "min_rank": 194264,
-      "major_group": "515",
+      "min_score": 369,
+      "min_rank": 356823,
+      "major_group": "516",
       "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
@@ -133,14 +148,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 291,
-      "min_rank": 419462,
-      "major_group": "502",
+      "min_score": 336,
+      "min_rank": 387433,
+      "major_group": "508",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -152,6 +166,21 @@
       "min_score": 321,
       "min_rank": 399845,
       "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 307,
+      "min_rank": 409510,
+      "major_group": "510",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -180,28 +209,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 336,
-      "min_rank": 387433,
-      "major_group": "508",
+      "min_score": 291,
+      "min_rank": 419462,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 307,
-      "min_rank": 409510,
-      "major_group": "510",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -230,21 +245,6 @@
       "min_rank": 432223,
       "major_group": "514",
       "note": "联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 369,
-      "min_rank": 356823,
-      "major_group": "516",
-      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -321,10 +321,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 247,
+      "min_score": 248,
       "min_rank": null,
-      "major_group": "04",
-      "note": "国际经济与贸易",
+      "major_group": "05",
+      "note": "电子商务",
       "origin": "xls",
       "fixes": []
     },
@@ -334,10 +334,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 248,
+      "min_score": 247,
       "min_rank": null,
-      "major_group": "05",
-      "note": "电子商务",
+      "major_group": "04",
+      "note": "国际经济与贸易",
       "origin": "xls",
       "fixes": []
     },
@@ -386,10 +386,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 306,
+      "min_score": 308,
       "min_rank": null,
-      "major_group": "09",
-      "note": "国际经济与贸易",
+      "major_group": "10",
+      "note": "电子商务",
       "origin": "xls",
       "fixes": []
     },
@@ -399,10 +399,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 308,
+      "min_score": 306,
       "min_rank": null,
-      "major_group": "10",
-      "note": "电子商务",
+      "major_group": "09",
+      "note": "国际经济与贸易",
       "origin": "xls",
       "fixes": []
     },
@@ -464,6 +464,19 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
+      "min_score": 372,
+      "min_rank": 161721,
+      "major_group": "503 计算机应用技术",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "高职专科批",
       "min_score": 323,
       "min_rank": 190597,
       "major_group": "501 电子商务",
@@ -480,19 +493,6 @@
       "min_score": 226,
       "min_rank": 211825,
       "major_group": "502 口腔医学技术",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 372,
-      "min_rank": 161721,
-      "major_group": "503 计算机应用技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -637,9 +637,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 339,
-      "min_rank": 226127,
-      "major_group": "501",
+      "min_score": 358,
+      "min_rank": 207622,
+      "major_group": "505",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -667,24 +667,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 358,
-      "min_rank": 207622,
-      "major_group": "505",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 333,
-      "min_rank": 231978,
-      "major_group": "507",
+      "min_score": 339,
+      "min_rank": 226127,
+      "major_group": "501",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -700,6 +685,21 @@
       "min_score": 338,
       "min_rank": 227157,
       "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 333,
+      "min_rank": 231978,
+      "major_group": "507",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -757,9 +757,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 242,
-      "min_rank": 430672,
-      "major_group": "502",
+      "min_score": 339,
+      "min_rank": 381834,
+      "major_group": "506",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -787,9 +787,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 339,
-      "min_rank": 381834,
-      "major_group": "506",
+      "min_score": 310,
+      "min_rank": 401477,
+      "major_group": "510",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -817,9 +817,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 310,
-      "min_rank": 401477,
-      "major_group": "510",
+      "min_score": 247,
+      "min_rank": 429488,
+      "major_group": "514",
+      "note": "粤港合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 242,
+      "min_rank": 430672,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -836,21 +851,6 @@
       "min_rank": 435408,
       "major_group": "512",
       "note": "联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 247,
-      "min_rank": 429488,
-      "major_group": "514",
-      "note": "粤港合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -955,6 +955,19 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 227,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "口腔医学技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2025,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 200,
       "min_rank": null,
       "major_group": "01",
@@ -979,25 +992,12 @@
       "school_name": "广州涉外经济职业技术学院",
       "year": 2025,
       "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 227,
-      "min_rank": null,
-      "major_group": "03",
-      "note": "口腔医学技术",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2025,
-      "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 207,
+      "min_score": 281,
       "min_rank": null,
-      "major_group": "04",
-      "note": "城市轨道交通运营管理",
+      "major_group": "06",
+      "note": "口腔医学技术",
       "origin": "xls",
       "fixes": []
     },
@@ -1020,10 +1020,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 281,
+      "min_score": 207,
       "min_rank": null,
-      "major_group": "06",
-      "note": "口腔医学技术",
+      "major_group": "04",
+      "note": "城市轨道交通运营管理",
       "origin": "xls",
       "fixes": []
     },
@@ -1111,9 +1111,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": null,
-      "min_rank": null,
-      "major_group": "101 口腔医学技术",
+      "min_score": 328,
+      "min_rank": 82529,
+      "major_group": "102 城市轨道交通运营管理",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1124,9 +1124,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 328,
-      "min_rank": 82529,
-      "major_group": "102 城市轨道交通运营管理",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "101 口腔医学技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1325,36 +1325,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 267,
-      "min_rank": 275872,
-      "major_group": "503",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 339,
-      "min_rank": 222321,
-      "major_group": "505",
-      "note": "校企联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 351,
       "min_rank": 210426,
       "major_group": "507",
@@ -1385,6 +1355,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 339,
+      "min_rank": 222321,
+      "major_group": "505",
+      "note": "校企联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 334,
       "min_rank": 226621,
       "major_group": "511",
@@ -1400,10 +1385,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 217,
-      "min_rank": 290289,
-      "major_group": "513",
-      "note": "联合培养",
+      "min_score": 267,
+      "min_rank": 275872,
+      "major_group": "503",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1428,42 +1413,12 @@
       "school_name": "广州涉外经济职业技术学院",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "专科批",
-      "min_score": 203,
-      "min_rank": 431180,
-      "major_group": "502",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 204,
-      "min_rank": 431104,
-      "major_group": "504",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 287,
-      "min_rank": 412832,
-      "major_group": "506",
-      "note": "校企联合培养",
+      "min_score": 217,
+      "min_rank": 290289,
+      "major_group": "513",
+      "note": "联合培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1505,10 +1460,40 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 287,
+      "min_rank": 412832,
+      "major_group": "506",
+      "note": "校企联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 280,
       "min_rank": 415806,
       "major_group": "512",
       "note": "校企联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 215,
+      "min_rank": 430357,
+      "major_group": "516",
+      "note": "内地香港合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1535,10 +1520,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 215,
-      "min_rank": 430357,
-      "major_group": "516",
-      "note": "内地香港合作办学",
+      "min_score": 204,
+      "min_rank": 431104,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 203,
+      "min_rank": 431180,
+      "major_group": "502",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1607,6 +1607,45 @@
       "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 337,
+      "min_rank": null,
+      "major_group": "11",
+      "note": "酒店管理与数字化运营",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 263,
+      "min_rank": null,
+      "major_group": "09",
+      "note": "电子商务",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 232,
+      "min_rank": null,
+      "major_group": "12",
+      "note": "商务英语",
+      "origin": "xls",
       "fixes": []
     },
     {
@@ -1719,49 +1758,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 263,
-      "min_rank": null,
-      "major_group": "09",
-      "note": "电子商务",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": null,
       "min_rank": null,
       "major_group": "10",
       "note": "研学旅行管理与服务",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 337,
-      "min_rank": null,
-      "major_group": "11",
-      "note": "酒店管理与数字化运营",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 232,
-      "min_rank": null,
-      "major_group": "12",
-      "note": "商务英语",
       "origin": "xls",
       "fixes": []
     },
@@ -1788,6 +1788,32 @@
       "min_rank": null,
       "major_group": "14",
       "note": "中文",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 339,
+      "min_rank": null,
+      "major_group": "26",
+      "note": "商务英语",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 320,
+      "min_rank": null,
+      "major_group": "23",
+      "note": "电子商务",
       "origin": "xls",
       "fixes": []
     },
@@ -1901,19 +1927,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 320,
-      "min_rank": null,
-      "major_group": "23",
-      "note": "电子商务",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": null,
       "min_rank": null,
       "major_group": "24",
@@ -1931,19 +1944,6 @@
       "min_rank": null,
       "major_group": "25",
       "note": "酒店管理与数字化运营",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 339,
-      "min_rank": null,
-      "major_group": "26",
-      "note": "商务英语",
       "origin": "xls",
       "fixes": []
     },
@@ -1979,10 +1979,49 @@
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
-      "min_score": 276,
-      "min_rank": 290550,
-      "major_group": "501",
-      "note": "研学旅行管理与服务",
+      "min_score": 374,
+      "min_rank": 268250,
+      "major_group": "508",
+      "note": "电子商务",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "浙江",
+      "category": "综合",
+      "batch": "普通类第二段",
+      "min_score": 361,
+      "min_rank": 273049,
+      "major_group": "507",
+      "note": "商务英语",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "浙江",
+      "category": "综合",
+      "batch": "普通类第二段",
+      "min_score": 334,
+      "min_rank": 280280,
+      "major_group": "506",
+      "note": "城市轨道交通运营管理",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州涉外经济职业技术学院",
+      "year": 2026,
+      "province": "浙江",
+      "category": "综合",
+      "batch": "普通类第二段",
+      "min_score": 314,
+      "min_rank": 284361,
+      "major_group": "505",
+      "note": "新能源汽车技术",
       "origin": "xls",
       "fixes": []
     },
@@ -2031,49 +2070,10 @@
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
-      "min_score": 314,
-      "min_rank": 284361,
-      "major_group": "505",
-      "note": "新能源汽车技术",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "浙江",
-      "category": "综合",
-      "batch": "普通类第二段",
-      "min_score": 334,
-      "min_rank": 280280,
-      "major_group": "506",
-      "note": "城市轨道交通运营管理",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "浙江",
-      "category": "综合",
-      "batch": "普通类第二段",
-      "min_score": 361,
-      "min_rank": 273049,
-      "major_group": "507",
-      "note": "商务英语",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州涉外经济职业技术学院",
-      "year": 2026,
-      "province": "浙江",
-      "category": "综合",
-      "batch": "普通类第二段",
-      "min_score": 374,
-      "min_rank": 268250,
-      "major_group": "508",
-      "note": "电子商务",
+      "min_score": 276,
+      "min_rank": 290550,
+      "major_group": "501",
+      "note": "研学旅行管理与服务",
       "origin": "xls",
       "fixes": []
     },

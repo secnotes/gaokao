@@ -1,9 +1,9 @@
 {
   "school_code": "10831",
-  "school_name": "顺德职业技术大学",
+  "school_name": "顺德职业技术学院",
   "school_province": "广东",
   "tags": [],
-  "count": 87,
+  "count": 88,
   "records": [
     {
       "school_name": "顺德职业技术学院",
@@ -56,6 +56,36 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 495,
+      "min_rank": 42312,
+      "major_group": "515",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "顺德职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 471,
+      "min_rank": 58879,
+      "major_group": "504",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "顺德职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 463,
       "min_rank": 65380,
       "major_group": "503",
@@ -71,9 +101,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 471,
-      "min_rank": 58879,
-      "major_group": "504",
+      "min_score": 449,
+      "min_rank": 77359,
+      "major_group": "506",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -102,70 +132,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 449,
-      "min_rank": 77359,
-      "major_group": "506",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "顺德职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 412,
       "min_rank": 111317,
       "major_group": "507",
       "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "顺德职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 495,
-      "min_rank": 42312,
-      "major_group": "515",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "顺德职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 457,
-      "min_rank": 225209,
-      "major_group": "509",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "顺德职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 430,
-      "min_rank": 273735,
-      "major_group": "511",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -207,6 +177,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 457,
+      "min_rank": 225209,
+      "major_group": "509",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "顺德职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 437,
       "min_rank": 262426,
       "major_group": "523",
@@ -215,6 +200,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "顺德职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 430,
+      "min_rank": 273735,
+      "major_group": "511",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -303,9 +303,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 369,
-      "min_rank": 163743,
-      "major_group": "502 园林技术",
+      "min_score": 374,
+      "min_rank": 160054,
+      "major_group": "503 工业设计",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -316,9 +316,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 374,
-      "min_rank": 160054,
-      "major_group": "503 工业设计",
+      "min_score": 369,
+      "min_rank": 163743,
+      "major_group": "502 园林技术",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -385,21 +385,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 499,
-      "min_rank": 58774,
-      "major_group": "509",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "顺德职业技术大学（原顺德职业技术学院）",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 502,
       "min_rank": 56135,
       "major_group": "510",
@@ -415,10 +400,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 466,
-      "min_rank": 88641,
-      "major_group": "511",
-      "note": "中外合作办学",
+      "min_score": 499,
+      "min_rank": 58774,
+      "major_group": "509",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -460,6 +445,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 466,
+      "min_rank": 88641,
+      "major_group": "511",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "顺德职业技术大学（原顺德职业技术学院）",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 452,
       "min_rank": 103848,
       "major_group": "514",
@@ -475,9 +475,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 530,
-      "min_rank": 111625,
-      "major_group": "201",
+      "min_score": 533,
+      "min_rank": 106831,
+      "major_group": "203",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -490,9 +490,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 533,
-      "min_rank": 106831,
-      "major_group": "203",
+      "min_score": 530,
+      "min_rank": 111625,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -565,10 +565,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 353,
-      "min_rank": 371254,
-      "major_group": "507",
-      "note": null,
+      "min_score": 366,
+      "min_rank": 360371,
+      "major_group": "508",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -580,10 +580,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 366,
-      "min_rank": 360371,
-      "major_group": "508",
-      "note": "中外合作办学",
+      "min_score": 353,
+      "min_rank": 371254,
+      "major_group": "507",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -699,9 +699,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 400,
-      "min_rank": 146492,
-      "major_group": "501 护理",
+      "min_score": 406,
+      "min_rank": 141082,
+      "major_group": "502 药学",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -712,9 +712,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 406,
-      "min_rank": 141082,
-      "major_group": "502 药学",
+      "min_score": 400,
+      "min_rank": 146492,
+      "major_group": "501 护理",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -884,9 +884,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 536,
-      "min_rank": 115646,
-      "major_group": "201",
+      "min_score": 541,
+      "min_rank": 108147,
+      "major_group": "202",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -899,9 +899,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 108147,
-      "major_group": "202",
+      "min_score": 536,
+      "min_rank": 115646,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -944,10 +944,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 419,
-      "min_rank": 311647,
-      "major_group": "505",
-      "note": "中外合作办学",
+      "min_score": 458,
+      "min_rank": 252692,
+      "major_group": "506",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -959,10 +959,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 458,
-      "min_rank": 252692,
-      "major_group": "506",
+      "min_score": 434,
+      "min_rank": 290751,
+      "major_group": "515",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "顺德职业技术大学",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 419,
+      "min_rank": 311647,
+      "major_group": "505",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -993,21 +1008,6 @@
       "min_rank": 347532,
       "major_group": "508",
       "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "顺德职业技术大学",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 434,
-      "min_rank": 290751,
-      "major_group": "515",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1094,6 +1094,21 @@
       "fixes": []
     },
     {
+      "school_name": "顺德职业技术大学（原顺德职业技术学院）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 512,
+      "min_rank": 167372,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": [
+        "school_name:core"
+      ]
+    },
+    {
       "school_name": "顺德职业技术大学",
       "year": 2026,
       "province": "湖北",
@@ -1164,9 +1179,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 436,
-      "min_rank": 38755,
-      "major_group": "101 国际经济与贸易",
+      "min_score": 451,
+      "min_rank": 33305,
+      "major_group": "103 跨境电子商务",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1190,9 +1205,22 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 451,
-      "min_rank": 33305,
-      "major_group": "103 跨境电子商务",
+      "min_score": 436,
+      "min_rank": 38755,
+      "major_group": "101 国际经济与贸易",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "顺德职业技术大学",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 420,
+      "min_rank": 134413,
+      "major_group": "503 药学",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1219,19 +1247,6 @@
       "min_score": 398,
       "min_rank": 154015,
       "major_group": "502 护理",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "顺德职业技术大学",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 420,
-      "min_rank": 134413,
-      "major_group": "503 药学",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []

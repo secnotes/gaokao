@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 3,
+  "count": 4,
   "records": [
     {
       "school_name": "西湖大学",
@@ -45,6 +45,21 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "西湖大学（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 670,
+      "min_rank": 1483,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "school_code": "13501",
-  "school_name": "河南开封科技传媒学院（民办）",
+  "school_name": "河南开封科技传媒学院",
   "school_province": "河南",
   "tags": [
     "民办"
   ],
-  "count": 95,
+  "count": 97,
   "records": [
     {
       "school_name": "河南开封科技传媒学院",
@@ -97,10 +97,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 481,
+      "min_score": 482,
       "min_rank": null,
-      "major_group": "01",
-      "note": "金融学",
+      "major_group": "02",
+      "note": "学前教育",
       "origin": "xls",
       "fixes": []
     },
@@ -110,10 +110,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 482,
+      "min_score": 481,
       "min_rank": null,
-      "major_group": "02",
-      "note": "学前教育",
+      "major_group": "01",
+      "note": "金融学",
       "origin": "xls",
       "fixes": []
     },
@@ -136,10 +136,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 476,
+      "min_score": 482,
       "min_rank": null,
-      "major_group": "04",
-      "note": "金融学",
+      "major_group": "05",
+      "note": "学前教育",
       "origin": "xls",
       "fixes": []
     },
@@ -149,10 +149,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 482,
+      "min_score": 476,
       "min_rank": null,
-      "major_group": "05",
-      "note": "学前教育",
+      "major_group": "04",
+      "note": "金融学",
       "origin": "xls",
       "fixes": []
     },
@@ -1090,19 +1090,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 484,
-      "min_rank": null,
-      "major_group": "05",
-      "note": "学前教育(师范类)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "河南开封科技传媒学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 488,
       "min_rank": null,
       "major_group": "06",
@@ -1118,10 +1105,53 @@
       "batch": "本科批",
       "min_score": 484,
       "min_rank": null,
+      "major_group": "05",
+      "note": "学前教育(师范类)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "河南开封科技传媒学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 484,
+      "min_rank": null,
       "major_group": "07",
       "note": "旅游管理",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "河南开封科技传媒学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 479,
+      "min_rank": 74658,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "河南开封科技传媒学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 435,
+      "min_rank": 328227,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "河南开封科技传媒学院",

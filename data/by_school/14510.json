@@ -85,21 +85,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 378,
-      "min_rank": 346780,
-      "major_group": "505",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "惠州城市职业学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 407,
       "min_rank": 308432,
       "major_group": "510",
@@ -130,6 +115,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 378,
+      "min_rank": 346780,
+      "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "惠州城市职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 370,
       "min_rank": 355719,
       "major_group": "513",
@@ -145,9 +145,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "高职高专普通批",
-      "min_score": 287,
+      "min_score": 309,
       "min_rank": null,
-      "major_group": "150",
+      "major_group": "151",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -158,9 +158,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "高职高专普通批",
-      "min_score": 309,
+      "min_score": 287,
       "min_rank": null,
-      "major_group": "151",
+      "major_group": "150",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -292,14 +292,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 365,
-      "min_rank": 361060,
-      "major_group": "502",
-      "note": null,
+      "min_score": 387,
+      "min_rank": 338912,
+      "major_group": "505",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -338,13 +337,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 387,
-      "min_rank": 338912,
-      "major_group": "505",
-      "note": "协同培养",
+      "min_score": 365,
+      "min_rank": 361060,
+      "major_group": "502",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -353,22 +353,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "高职高专普通批",
-      "min_score": 321,
+      "min_score": 358,
       "min_rank": null,
-      "major_group": "101",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "惠州城市职业学院",
-      "year": 2025,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "高职高专普通批",
-      "min_score": 338,
-      "min_rank": null,
-      "major_group": "102",
+      "major_group": "104",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -392,22 +379,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "高职高专普通批",
-      "min_score": 358,
+      "min_score": 338,
       "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "惠州城市职业学院",
-      "year": 2025,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "高职高专普通批",
-      "min_score": 320,
-      "min_rank": null,
-      "major_group": "105",
+      "major_group": "102",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -434,6 +408,32 @@
       "min_score": 330,
       "min_rank": null,
       "major_group": "108",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "惠州城市职业学院",
+      "year": 2025,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "高职高专普通批",
+      "min_score": 321,
+      "min_rank": null,
+      "major_group": "101",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "惠州城市职业学院",
+      "year": 2025,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "高职高专普通批",
+      "min_score": 320,
+      "min_rank": null,
+      "major_group": "105",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -509,9 +509,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 367,
+      "min_score": 381,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -522,9 +522,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 381,
+      "min_score": 367,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -593,10 +593,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 349,
-      "min_rank": 379162,
-      "major_group": "502",
-      "note": null,
+      "min_score": 476,
+      "min_rank": 222063,
+      "major_group": "506",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "惠州城市职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 452,
+      "min_rank": 262551,
+      "major_group": "505",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -624,6 +639,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 349,
+      "min_rank": 379162,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "惠州城市职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 338,
       "min_rank": 386387,
       "major_group": "504",
@@ -636,42 +666,12 @@
     {
       "school_name": "惠州城市职业学院",
       "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 452,
-      "min_rank": 262551,
-      "major_group": "505",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "惠州城市职业学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 476,
-      "min_rank": 222063,
-      "major_group": "506",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "惠州城市职业学院",
-      "year": 2026,
       "province": "广西",
       "category": "物理类",
       "batch": "高职高专普通批",
-      "min_score": 320,
+      "min_score": 346,
       "min_rank": null,
-      "major_group": "101",
+      "major_group": "102",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -682,9 +682,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "高职高专普通批",
-      "min_score": 346,
+      "min_score": 320,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "101",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -708,19 +708,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 294,
-      "min_rank": null,
-      "major_group": "01",
-      "note": "工业设计",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "惠州城市职业学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 352,
       "min_rank": null,
       "major_group": "02",
@@ -731,14 +718,14 @@
     {
       "school_name": "惠州城市职业学院",
       "year": 2026,
-      "province": "湖南",
+      "province": "河北",
       "category": "物理类",
-      "batch": "高职专科批",
-      "min_score": 358,
+      "batch": "专科批",
+      "min_score": 294,
       "min_rank": null,
-      "major_group": "101",
-      "note": null,
-      "origin": "xlsx",
+      "major_group": "01",
+      "note": "工业设计",
+      "origin": "xls",
       "fixes": []
     },
     {
@@ -750,6 +737,19 @@
       "min_score": 375,
       "min_rank": null,
       "major_group": "102",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "惠州城市职业学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 358,
+      "min_rank": null,
+      "major_group": "101",
       "note": null,
       "origin": "xlsx",
       "fixes": []

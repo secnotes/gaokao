@@ -51,7 +51,8 @@ CATEGORY_TO_SCIENCE = {
     "文科": "文科", "理科": "理科", "综合": "综合",
 }
 
-# admission API 的科类名(带"类", 与 submit 不同)
+# admission API 的科类名(2024 及以前带"类"; 2025 带"类"; **2026 改为裸称**与 submit 一致,
+# 如 物理/历史 —— 传"物理类"接口返回 total=0)。运行时以 _sciences() 实测为准。
 CATEGORY_TO_ADMISSION_SCI = {
     "物理类": "物理类", "历史类": "历史类",
     "文科": "文科", "理科": "理科", "综合": "综合",
@@ -63,6 +64,12 @@ SUBMIT_TO_ADMISSION_BATCH = {
     "高职高专批": "高职高专批",
     "本科一批": "本科一批",
     "本科二批": "本科二批",
+}
+
+# submit 批次名跨年漂移(2025 普通本科批 -> 2026 本科批):
+# 项目层批次名 -> submit API 批次名(反向映射; 未登记的按原名传)
+PROJECT_TO_SUBMIT_BATCH = {
+    "普通本科批": "本科批",
 }
 
 # 数字 bootstrap 探测年份(并集覆盖 0-9): 2014(2014) 2016 2017 2018 2019 2023 2025
@@ -162,16 +169,30 @@ class Crawler(BaseCrawler):
             sub_batches = _batches(self.year, sub_sci, api="submit")
         except Exception:
             sub_batches = []
-        submit_has = bool(sub_batches) and (batch in sub_batches or any(b in batch for b in sub_batches))
+        # 2026 起 submit 批次名去"普通"前缀(本科批), 按映射转换后再比对
+        sub_batch = PROJECT_TO_SUBMIT_BATCH.get(batch, batch)
+        submit_has = bool(sub_batches) and (
+            sub_batch in sub_batches or batch in sub_batches
+            or any(b in batch or batch in b for b in sub_batches))
 
         if submit_has:
             self.api = "submit"
             self.science = sub_sci
-            self.batch_api = batch
+            self.batch_api = sub_batch if sub_batch in sub_batches else batch
         else:
-            # fallback 到 admission
-            adm_sci = CATEGORY_TO_ADMISSION_SCI.get(category, category)
+            # fallback 到 admission; 科类名按该年 _sciences() 实测选择
+            # (2026 起裸称 物理/历史, 旧年份带"类" 物理类/历史类)
             adm_batch = SUBMIT_TO_ADMISSION_BATCH.get(batch, batch)
+            try:
+                adm_sci_list = _sciences(self.year, api="admission")
+            except Exception:
+                adm_sci_list = []
+            adm_sci = CATEGORY_TO_ADMISSION_SCI.get(category, category)
+            if adm_sci_list and adm_sci not in adm_sci_list:
+                # 实测列表里找同根裸称(物理类 -> 物理)
+                bare = adm_sci[:-1] if adm_sci.endswith("类") else adm_sci
+                if bare in adm_sci_list:
+                    adm_sci = bare
             self.api = "admission"
             self.science = adm_sci
             self.batch_api = adm_batch

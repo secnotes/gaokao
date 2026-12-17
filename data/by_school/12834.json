@@ -3,7 +3,7 @@
   "school_name": "甘肃警察学院",
   "school_province": "甘肃",
   "tags": [],
-  "count": 27,
+  "count": 29,
   "records": [
     {
       "school_name": "甘肃警察学院",
@@ -192,6 +192,19 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 477,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "司法警务",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "甘肃警察学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 421,
       "min_rank": null,
       "major_group": "01",
@@ -216,25 +229,12 @@
       "school_name": "甘肃警察学院",
       "year": 2026,
       "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 477,
-      "min_rank": null,
-      "major_group": "03",
-      "note": "司法警务",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "甘肃警察学院",
-      "year": 2026,
-      "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 345,
+      "min_score": 418,
       "min_rank": null,
-      "major_group": "04",
-      "note": "建筑消防技术",
+      "major_group": "06",
+      "note": "司法警务",
       "origin": "xls",
       "fixes": []
     },
@@ -257,11 +257,37 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 418,
+      "min_score": 345,
       "min_rank": null,
-      "major_group": "06",
-      "note": "司法警务",
+      "major_group": "04",
+      "note": "建筑消防技术",
       "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "甘肃警察学院",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 549,
+      "min_rank": 24062,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "甘肃警察学院",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 508,
+      "min_rank": 175563,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {
@@ -296,19 +322,6 @@
       "province": "重庆",
       "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 391,
-      "min_rank": null,
-      "major_group": "100",
-      "note": "信息安全技术应用",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "甘肃警察学院",
-      "year": 2026,
-      "province": "重庆",
-      "category": "历史类",
-      "batch": "高职专科批",
       "min_score": 414,
       "min_rank": null,
       "major_group": "102",
@@ -333,11 +346,11 @@
       "school_name": "甘肃警察学院",
       "year": 2026,
       "province": "重庆",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职专科批",
-      "min_score": 382,
+      "min_score": 391,
       "min_rank": null,
-      "major_group": "501",
+      "major_group": "100",
       "note": "信息安全技术应用",
       "origin": "pdf",
       "fixes": []
@@ -348,10 +361,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "高职专科批",
-      "min_score": 377,
+      "min_score": 382,
       "min_rank": null,
-      "major_group": "503",
-      "note": "法律事务",
+      "major_group": "501",
+      "note": "信息安全技术应用",
       "origin": "pdf",
       "fixes": []
     },
@@ -369,6 +382,19 @@
       "fixes": [
         "school_name:fuzzy"
       ]
+    },
+    {
+      "school_name": "甘肃警察学院",
+      "year": 2026,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "高职专科批",
+      "min_score": 377,
+      "min_rank": null,
+      "major_group": "503",
+      "note": "法律事务",
+      "origin": "pdf",
+      "fixes": []
     }
   ]
 }

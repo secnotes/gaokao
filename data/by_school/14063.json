@@ -11,21 +11,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 401,
-      "min_rank": 121675,
-      "major_group": "510",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东科贸职业学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 410,
       "min_rank": 113057,
       "major_group": "511",
@@ -55,12 +40,27 @@
       "school_name": "广东科贸职业学院",
       "year": 2024,
       "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 401,
+      "min_rank": 121675,
+      "major_group": "510",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东科贸职业学院",
+      "year": 2024,
+      "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 379,
-      "min_rank": 345794,
-      "major_group": "501",
-      "note": null,
+      "min_score": 459,
+      "min_rank": 221884,
+      "major_group": "503",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -87,9 +87,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 459,
-      "min_rank": 221884,
-      "major_group": "503",
+      "min_score": 452,
+      "min_rank": 235919,
+      "major_group": "507",
       "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
@@ -118,6 +118,22 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 418,
+      "min_rank": 293167,
+      "major_group": "509",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东科贸职业学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 416,
       "min_rank": 295126,
       "major_group": "505",
@@ -133,29 +149,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 452,
-      "min_rank": 235919,
-      "major_group": "507",
-      "note": "协同培养",
+      "min_score": 379,
+      "min_rank": 345794,
+      "major_group": "501",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东科贸职业学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 418,
-      "min_rank": 293167,
-      "major_group": "509",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -367,10 +367,25 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 402,
-      "min_rank": 322335,
-      "major_group": "501",
-      "note": null,
+      "min_score": 470,
+      "min_rank": 219746,
+      "major_group": "507",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东科贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 467,
+      "min_rank": 224093,
+      "major_group": "506",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -412,6 +427,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
+      "min_score": 402,
+      "min_rank": 322335,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广东科贸职业学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
       "min_score": 400,
       "min_rank": 324341,
       "major_group": "504",
@@ -430,36 +460,6 @@
       "min_score": 396,
       "min_rank": 328937,
       "major_group": "505",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东科贸职业学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 467,
-      "min_rank": 224093,
-      "major_group": "506",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东科贸职业学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 470,
-      "min_rank": 219746,
-      "major_group": "507",
       "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
@@ -539,10 +539,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 437,
+      "min_score": 441,
       "min_rank": null,
-      "major_group": "05",
-      "note": "计算机网络技术",
+      "major_group": "06",
+      "note": "软件技术",
       "origin": "xls",
       "fixes": []
     },
@@ -552,10 +552,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 441,
+      "min_score": 437,
       "min_rank": null,
-      "major_group": "06",
-      "note": "软件技术",
+      "major_group": "05",
+      "note": "计算机网络技术",
       "origin": "xls",
       "fixes": []
     },
@@ -729,10 +729,26 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 395,
-      "min_rank": 338863,
-      "major_group": "501",
-      "note": null,
+      "min_score": 478,
+      "min_rank": 219894,
+      "major_group": "507",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广东科贸职业学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 471,
+      "min_rank": 231276,
+      "major_group": "506",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -774,21 +790,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 399,
-      "min_rank": 334622,
-      "major_group": "504",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广东科贸职业学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 401,
       "min_rank": 332343,
       "major_group": "505",
@@ -804,9 +805,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 471,
-      "min_rank": 231276,
-      "major_group": "506",
+      "min_score": 399,
+      "min_rank": 334622,
+      "major_group": "504",
       "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
@@ -819,14 +820,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 478,
-      "min_rank": 219894,
-      "major_group": "507",
-      "note": "协同培养",
+      "min_score": 395,
+      "min_rank": 338863,
+      "major_group": "501",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -863,23 +863,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 425,
+      "min_score": 436,
       "min_rank": null,
-      "major_group": "01",
-      "note": "工商企业管理",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广东科贸职业学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 426,
-      "min_rank": null,
-      "major_group": "02",
-      "note": "市场营销",
+      "major_group": "04",
+      "note": "文化创意与策划",
       "origin": "xls",
       "fixes": []
     },
@@ -902,10 +889,23 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 436,
+      "min_score": 426,
       "min_rank": null,
-      "major_group": "04",
-      "note": "文化创意与策划",
+      "major_group": "02",
+      "note": "市场营销",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广东科贸职业学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "专科批",
+      "min_score": 425,
+      "min_rank": null,
+      "major_group": "01",
+      "note": "工商企业管理",
       "origin": "xls",
       "fixes": []
     },

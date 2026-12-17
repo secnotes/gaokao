@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 125,
+  "count": 127,
   "records": [
     {
       "school_name": "江西服装学院",
@@ -84,9 +84,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": null,
+      "min_score": 392,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "103",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -97,9 +97,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 392,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "102",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -519,9 +519,9 @@
       "province": "山西",
       "category": "物理类",
       "batch": "普通本科批",
-      "min_score": null,
+      "min_score": 419,
       "min_rank": null,
-      "major_group": "301",
+      "major_group": "302",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -532,9 +532,9 @@
       "province": "山西",
       "category": "物理类",
       "batch": "普通本科批",
-      "min_score": 419,
+      "min_score": null,
       "min_rank": null,
-      "major_group": "302",
+      "major_group": "301",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -655,10 +655,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 482,
+      "min_score": 488,
       "min_rank": null,
-      "major_group": "01",
-      "note": "物流管理",
+      "major_group": "02",
+      "note": "电子商务",
       "origin": "xls",
       "fixes": []
     },
@@ -668,10 +668,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 488,
+      "min_score": 482,
       "min_rank": null,
-      "major_group": "02",
-      "note": "电子商务",
+      "major_group": "01",
+      "note": "物流管理",
       "origin": "xls",
       "fixes": []
     },
@@ -1018,6 +1018,19 @@
       "province": "重庆",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 444,
+      "min_rank": null,
+      "major_group": "1C1",
+      "note": "电子商务",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "江西服装学院",
+      "year": 2025,
+      "province": "重庆",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 442,
       "min_rank": null,
       "major_group": "1A3",
@@ -1035,19 +1048,6 @@
       "min_rank": null,
       "major_group": "1A4",
       "note": "服装设计与工艺教育",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "江西服装学院",
-      "year": 2025,
-      "province": "重庆",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 444,
-      "min_rank": null,
-      "major_group": "1C1",
-      "note": "电子商务",
       "origin": "pdf",
       "fixes": []
     },
@@ -1180,10 +1180,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 447,
-      "min_rank": 270706,
-      "major_group": "203",
-      "note": "中外合作办学",
+      "min_score": 455,
+      "min_rank": 257711,
+      "major_group": "204",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1195,10 +1195,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 455,
-      "min_rank": 257711,
-      "major_group": "204",
-      "note": null,
+      "min_score": 447,
+      "min_rank": 270706,
+      "major_group": "203",
+      "note": "中外合作办学",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -1344,10 +1344,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 457,
+      "min_score": 468,
       "min_rank": null,
-      "major_group": "04",
-      "note": "物联网工程",
+      "major_group": "05",
+      "note": "数据科学与大数据技术",
       "origin": "xls",
       "fixes": []
     },
@@ -1357,10 +1357,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 468,
+      "min_score": 457,
       "min_rank": null,
-      "major_group": "05",
-      "note": "数据科学与大数据技术",
+      "major_group": "04",
+      "note": "物联网工程",
       "origin": "xls",
       "fixes": []
     },
@@ -1376,6 +1376,36 @@
       "note": "服装设计与工程(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "江西服装学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 461,
+      "min_rank": 90830,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "江西服装学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 428,
+      "min_rank": 342348,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "江西服装学院",
@@ -1608,9 +1638,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 409,
-      "min_rank": 144703,
-      "major_group": "501 服装设计与工程",
+      "min_score": 436,
+      "min_rank": 118645,
+      "major_group": "502 区块链工程",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1621,10 +1651,23 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 436,
-      "min_rank": 118645,
-      "major_group": "502 区块链工程",
+      "min_score": 409,
+      "min_rank": 144703,
+      "major_group": "501 服装设计与工程",
       "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "江西服装学院",
+      "year": 2026,
+      "province": "重庆",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 428,
+      "min_rank": null,
+      "major_group": "1W2",
+      "note": "服装设计与工程(中外合作办学)",
       "origin": "pdf",
       "fixes": []
     },
@@ -1664,19 +1707,6 @@
       "min_rank": null,
       "major_group": "1D3",
       "note": "时尚传播",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "江西服装学院",
-      "year": 2026,
-      "province": "重庆",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 428,
-      "min_rank": null,
-      "major_group": "1W2",
-      "note": "服装设计与工程(中外合作办学)",
       "origin": "pdf",
       "fixes": []
     }

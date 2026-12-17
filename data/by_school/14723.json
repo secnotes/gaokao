@@ -123,14 +123,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 364,
-      "min_rank": 361492,
-      "major_group": "502",
+      "min_score": 370,
+      "min_rank": 355182,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -139,13 +138,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 370,
-      "min_rank": 355182,
-      "major_group": "503",
+      "min_score": 364,
+      "min_rank": 361492,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -362,9 +362,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 298,
+      "min_score": 311,
       "min_rank": null,
-      "major_group": "001",
+      "major_group": "002",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -378,9 +378,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 311,
+      "min_score": 298,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "001",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -898,6 +898,19 @@
       ]
     },
     {
+      "school_name": "广西物流职业技术学院",
+      "year": 2025,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 345,
+      "min_rank": null,
+      "major_group": "003",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_name": "西物流职业技术学院",
       "year": 2025,
       "province": "福建",
@@ -919,19 +932,6 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 345,
-      "min_rank": null,
-      "major_group": "003",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "广西物流职业技术学院",
-      "year": 2025,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
       "min_score": 339,
       "min_rank": null,
       "major_group": "004",
@@ -945,9 +945,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 379,
+      "min_score": 387,
       "min_rank": null,
-      "major_group": "001",
+      "major_group": "004",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -993,9 +993,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 387,
+      "min_score": 379,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "001",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1171,21 +1171,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 346,
-      "min_rank": 381337,
-      "major_group": "502",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广西物流职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 357,
       "min_rank": 373408,
       "major_group": "503",
@@ -1194,6 +1179,21 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广西物流职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 346,
+      "min_rank": 381337,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -1321,19 +1321,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": null,
-      "min_rank": null,
-      "major_group": "03",
-      "note": "物流工程技术",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广西物流职业技术学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "专科批",
       "min_score": 333,
       "min_rank": null,
       "major_group": "04",
@@ -1344,26 +1331,13 @@
     {
       "school_name": "广西物流职业技术学院",
       "year": 2026,
-      "province": "浙江",
-      "category": "综合",
-      "batch": "普通类第二段",
-      "min_score": 418,
-      "min_rank": 247195,
-      "major_group": "501",
-      "note": "现代物流管理",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广西物流职业技术学院",
-      "year": 2026,
-      "province": "浙江",
-      "category": "综合",
-      "batch": "普通类第二段",
-      "min_score": 407,
-      "min_rank": 253567,
-      "major_group": "502",
-      "note": "电子商务",
+      "province": "河北",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "物流工程技术",
       "origin": "xls",
       "fixes": []
     },
@@ -1386,10 +1360,36 @@
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
+      "min_score": 418,
+      "min_rank": 247195,
+      "major_group": "501",
+      "note": "现代物流管理",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广西物流职业技术学院",
+      "year": 2026,
+      "province": "浙江",
+      "category": "综合",
+      "batch": "普通类第二段",
       "min_score": 416,
       "min_rank": 248371,
       "major_group": "504",
       "note": "智能网联汽车技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广西物流职业技术学院",
+      "year": 2026,
+      "province": "浙江",
+      "category": "综合",
+      "batch": "普通类第二段",
+      "min_score": 415,
+      "min_rank": 248884,
+      "major_group": "506",
+      "note": "物联网应用技术",
       "origin": "xls",
       "fixes": []
     },
@@ -1412,23 +1412,10 @@
       "province": "浙江",
       "category": "综合",
       "batch": "普通类第二段",
-      "min_score": 415,
-      "min_rank": 248884,
-      "major_group": "506",
-      "note": "物联网应用技术",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广西物流职业技术学院",
-      "year": 2026,
-      "province": "海南",
-      "category": "综合",
-      "batch": "高职专科批",
-      "min_score": 433,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
+      "min_score": 407,
+      "min_rank": 253567,
+      "major_group": "502",
+      "note": "电子商务",
       "origin": "xls",
       "fixes": []
     },
@@ -1441,6 +1428,19 @@
       "min_score": 449,
       "min_rank": null,
       "major_group": "02 化学",
+      "note": null,
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广西物流职业技术学院",
+      "year": 2026,
+      "province": "海南",
+      "category": "综合",
+      "batch": "高职专科批",
+      "min_score": 433,
+      "min_rank": null,
+      "major_group": "01 不限",
       "note": null,
       "origin": "xls",
       "fixes": []
@@ -1524,35 +1524,6 @@
       "fixes": []
     },
     {
-      "school_name": "广西物流职业技术学院",
-      "year": 2026,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 379,
-      "min_rank": null,
-      "major_group": "001",
-      "note": null,
-      "origin": "ocr",
-      "fixes": []
-    },
-    {
-      "school_name": "西物流职业技术学院",
-      "year": 2026,
-      "province": "福建",
-      "category": "历史类",
-      "batch": "高职（专科）批",
-      "min_score": 386,
-      "min_rank": null,
-      "major_group": "002",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:core"
-      ]
-    },
-    {
       "school_name": "西物流职业技术学院",
       "year": 2026,
       "province": "福建",
@@ -1574,9 +1545,9 @@
       "province": "福建",
       "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 377,
+      "min_score": 386,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "002",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1585,14 +1556,27 @@
       ]
     },
     {
+      "school_name": "广西物流职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "历史类",
+      "batch": "高职（专科）批",
+      "min_score": 379,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "ocr",
+      "fixes": []
+    },
+    {
       "school_name": "西物流职业技术学院",
       "year": 2026,
       "province": "福建",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "高职（专科）批",
-      "min_score": 389,
+      "min_score": 377,
       "min_rank": null,
-      "major_group": "001",
+      "major_group": "004",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1622,6 +1606,22 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
+      "min_score": 389,
+      "min_rank": null,
+      "major_group": "001",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:core"
+      ]
+    },
+    {
+      "school_name": "西物流职业技术学院",
+      "year": 2026,
+      "province": "福建",
+      "category": "物理类",
+      "batch": "高职（专科）批",
       "min_score": 386,
       "min_rank": null,
       "major_group": "003",
@@ -1638,9 +1638,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 382,
+      "min_score": 384,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "005",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1654,9 +1654,9 @@
       "province": "福建",
       "category": "物理类",
       "batch": "高职（专科）批",
-      "min_score": 384,
+      "min_score": 382,
       "min_rank": null,
-      "major_group": "005",
+      "major_group": "004",
       "note": null,
       "origin": "cleaned",
       "fixes": [

@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 67,
+  "count": 69,
   "records": [
     {
       "school_name": "蚌埠工商学院",
@@ -111,10 +111,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 475,
+      "min_score": 487,
       "min_rank": null,
-      "major_group": "01",
-      "note": "金融学",
+      "major_group": "02",
+      "note": "会计学",
       "origin": "xls",
       "fixes": []
     },
@@ -124,10 +124,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 487,
+      "min_score": 475,
       "min_rank": null,
-      "major_group": "02",
-      "note": "会计学",
+      "major_group": "01",
+      "note": "金融学",
       "origin": "xls",
       "fixes": []
     },
@@ -429,10 +429,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 493,
+      "min_score": 503,
       "min_rank": null,
-      "major_group": "01",
-      "note": "金融学",
+      "major_group": "02",
+      "note": "会计学",
       "origin": "xls",
       "fixes": []
     },
@@ -442,10 +442,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 503,
+      "min_score": 493,
       "min_rank": null,
-      "major_group": "02",
-      "note": "会计学",
+      "major_group": "01",
+      "note": "金融学",
       "origin": "xls",
       "fixes": []
     },
@@ -785,9 +785,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 484,
+      "min_score": 486,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "03 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -798,11 +798,24 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 486,
+      "min_score": 484,
       "min_rank": null,
-      "major_group": "03 化学",
+      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "蚌埠工商学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": null,
+      "major_group": "02",
+      "note": "会计学",
+      "origin": "xls",
       "fixes": []
     },
     {
@@ -819,17 +832,34 @@
       "fixes": []
     },
     {
-      "school_name": "蚌埠工商学院",
+      "school_name": "蚌埠工商学院（民办）",
       "year": 2026,
-      "province": "河北",
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 501,
+      "min_rank": 56433,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "蚌埠工商学院（民办）",
+      "year": 2026,
+      "province": "河南",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 491,
-      "min_rank": null,
-      "major_group": "02",
-      "note": "会计学",
-      "origin": "xls",
-      "fixes": []
+      "batch": "普通本科批",
+      "min_score": 460,
+      "min_rank": 276187,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "蚌埠工商学院",

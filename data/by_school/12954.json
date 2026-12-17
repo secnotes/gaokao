@@ -125,10 +125,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 381,
+      "min_score": 424,
       "min_rank": null,
-      "major_group": "02",
-      "note": "建筑工程技术",
+      "major_group": "04",
+      "note": "数字媒体技术",
       "origin": "xls",
       "fixes": []
     },
@@ -151,10 +151,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 424,
+      "min_score": 381,
       "min_rank": null,
-      "major_group": "04",
-      "note": "数字媒体技术",
+      "major_group": "02",
+      "note": "建筑工程技术",
       "origin": "xls",
       "fixes": []
     },
@@ -246,10 +246,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 395,
-      "min_rank": 166978,
-      "major_group": "501",
-      "note": "学分互认",
+      "min_score": 412,
+      "min_rank": 147492,
+      "major_group": "502",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -261,10 +261,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 412,
-      "min_rank": 147492,
-      "major_group": "502",
-      "note": null,
+      "min_score": 395,
+      "min_rank": 166978,
+      "major_group": "501",
+      "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -343,10 +343,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 379,
+      "min_score": 427,
       "min_rank": null,
-      "major_group": "03",
-      "note": "建筑工程技术",
+      "major_group": "05",
+      "note": "数字媒体技术",
       "origin": "xls",
       "fixes": []
     },
@@ -369,10 +369,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 427,
+      "min_score": 379,
       "min_rank": null,
-      "major_group": "05",
-      "note": "数字媒体技术",
+      "major_group": "03",
+      "note": "建筑工程技术",
       "origin": "xls",
       "fixes": []
     },
@@ -488,6 +488,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
+      "min_score": 400,
+      "min_rank": 158185,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "汕头职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "专科批",
       "min_score": 399,
       "min_rank": 159790,
       "major_group": "501",
@@ -501,12 +516,27 @@
       "school_name": "汕头职业技术学院",
       "year": 2026,
       "province": "广东",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "专科批",
-      "min_score": 400,
-      "min_rank": 158185,
-      "major_group": "502",
-      "note": null,
+      "min_score": 480,
+      "min_rank": 216597,
+      "major_group": "511",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "汕头职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 424,
+      "min_rank": 305174,
+      "major_group": "510",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -537,36 +567,6 @@
       "min_rank": 428569,
       "major_group": "509",
       "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "汕头职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 424,
-      "min_rank": 305174,
-      "major_group": "510",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "汕头职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 480,
-      "min_rank": 216597,
-      "major_group": "511",
-      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -630,10 +630,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 387,
+      "min_score": 410,
       "min_rank": null,
-      "major_group": "01",
-      "note": "金融科技应用",
+      "major_group": "02",
+      "note": "大数据与会计",
       "origin": "xls",
       "fixes": []
     },
@@ -643,10 +643,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 410,
+      "min_score": 387,
       "min_rank": null,
-      "major_group": "02",
-      "note": "大数据与会计",
+      "major_group": "01",
+      "note": "金融科技应用",
       "origin": "xls",
       "fixes": []
     },

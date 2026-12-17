@@ -5,7 +5,7 @@
   "tags": [
     "民办"
   ],
-  "count": 6,
+  "count": 8,
   "records": [
     {
       "school_name": "黄河交通学院",
@@ -94,6 +94,36 @@
       "note": null,
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "黄河交通学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 476,
+      "min_rank": 77266,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "黄河交通学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 434,
+      "min_rank": 330296,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     }
   ]
 }

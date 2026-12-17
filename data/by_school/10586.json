@@ -27,6 +27,21 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 526,
+      "min_rank": 104470,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州美术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 520,
       "min_rank": 114605,
       "major_group": "205",
@@ -40,27 +55,12 @@
     {
       "school_name": "广州美术学院",
       "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 526,
-      "min_rank": 104470,
-      "major_group": "206",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州美术学院",
-      "year": 2024,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 571,
+      "min_score": 601,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "02 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -71,9 +71,9 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 601,
+      "min_score": 571,
       "min_rank": null,
-      "major_group": "02 化学",
+      "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -123,19 +123,6 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 549,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "广州美术学院",
-      "year": 2024,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
       "min_score": 584,
       "min_rank": null,
       "major_group": "02 化学",
@@ -146,14 +133,14 @@
     {
       "school_name": "广州美术学院",
       "year": 2024,
-      "province": "湖南",
+      "province": "湖北",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 511,
+      "batch": "本科普通批",
+      "min_score": 549,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "01 不限",
       "note": null,
-      "origin": "xlsx",
+      "origin": "pdf",
       "fixes": []
     },
     {
@@ -165,6 +152,19 @@
       "min_score": 590,
       "min_rank": null,
       "major_group": "103",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "广州美术学院",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 511,
+      "min_rank": null,
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -190,21 +190,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 522,
-      "min_rank": 125758,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州美术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 532,
       "min_rank": 109158,
       "major_group": "214",
@@ -217,15 +202,17 @@
     {
       "school_name": "广州美术学院",
       "year": 2025,
-      "province": "江苏",
+      "province": "广东",
       "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 211,
-      "min_rank": null,
-      "major_group": "01 不限",
+      "batch": "本科批",
+      "min_score": 522,
+      "min_rank": 125758,
+      "major_group": "213",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "广州美术学院",
@@ -243,10 +230,10 @@
     {
       "school_name": "广州美术学院",
       "year": 2025,
-      "province": "湖北",
+      "province": "江苏",
       "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 534,
+      "batch": "本科批次",
+      "min_score": 211,
       "min_rank": null,
       "major_group": "01 不限",
       "note": null,
@@ -262,6 +249,19 @@
       "min_score": 551,
       "min_rank": null,
       "major_group": "02 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州美术学院",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 534,
+      "min_rank": null,
+      "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -287,21 +287,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 523,
-      "min_rank": 138541,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州美术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 540,
       "min_rank": 108547,
       "major_group": "214",
@@ -314,15 +299,17 @@
     {
       "school_name": "广州美术学院",
       "year": 2026,
-      "province": "江苏",
+      "province": "广东",
       "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 508,
-      "min_rank": null,
-      "major_group": "01 不限",
+      "batch": "本科批",
+      "min_score": 523,
+      "min_rank": 138541,
+      "major_group": "213",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
     },
     {
       "school_name": "广州美术学院",
@@ -340,10 +327,10 @@
     {
       "school_name": "广州美术学院",
       "year": 2026,
-      "province": "湖北",
+      "province": "江苏",
       "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 538,
+      "batch": "本科批次",
+      "min_score": 508,
       "min_rank": null,
       "major_group": "01 不限",
       "note": null,
@@ -359,6 +346,19 @@
       "min_score": 571,
       "min_rank": null,
       "major_group": "02 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州美术学院",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 538,
+      "min_rank": null,
+      "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []

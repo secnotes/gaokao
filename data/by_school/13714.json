@@ -1,11 +1,11 @@
 {
   "school_code": "13714",
-  "school_name": "广州工商学院（民办）",
+  "school_name": "广州工商学院",
   "school_province": "广东",
   "tags": [
     "民办"
   ],
-  "count": 213,
+  "count": 215,
   "records": [
     {
       "school_name": "广州工商学院",
@@ -32,6 +32,38 @@
       "note": null,
       "origin": "ocr",
       "fixes": []
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 430,
+      "min_rank": 94185,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 430,
+      "min_rank": 93512,
+      "major_group": "206",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
     },
     {
       "school_name": "广州工商学院",
@@ -70,37 +102,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 430,
-      "min_rank": 94185,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": null,
-      "min_rank": null,
-      "major_group": "204",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 428,
       "min_rank": 96161,
       "major_group": "205",
@@ -116,14 +117,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 430,
-      "min_rank": 93512,
-      "major_group": "206",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "204",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -154,6 +154,52 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 446,
+      "min_rank": 245409,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 443,
+      "min_rank": 251764,
+      "major_group": "217",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 443,
+      "min_rank": 251557,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -224,21 +270,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 443,
-      "min_rank": 251764,
-      "major_group": "217",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 442,
       "min_rank": 253536,
       "major_group": "218",
@@ -270,21 +301,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 446,
-      "min_rank": 245409,
-      "major_group": "220",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 442,
       "min_rank": 253764,
       "major_group": "221",
@@ -292,22 +308,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 443,
-      "min_rank": 251557,
-      "major_group": "222",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -424,10 +424,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 449,
+      "min_score": 487,
       "min_rank": null,
-      "major_group": "01",
-      "note": "商务英语",
+      "major_group": "02",
+      "note": "跨境电子商务",
       "origin": "xls",
       "fixes": []
     },
@@ -437,10 +437,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 487,
+      "min_score": 449,
       "min_rank": null,
-      "major_group": "02",
-      "note": "跨境电子商务",
+      "major_group": "01",
+      "note": "商务英语",
       "origin": "xls",
       "fixes": []
     },
@@ -671,6 +671,19 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 457,
+      "min_rank": 35633,
+      "major_group": "103 商务英语",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 444,
       "min_rank": 41590,
       "major_group": "101 市场营销",
@@ -687,19 +700,6 @@
       "min_score": 443,
       "min_rank": 42262,
       "major_group": "102 电子商务",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 457,
-      "min_rank": 35633,
-      "major_group": "103 商务英语",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1176,6 +1176,38 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 437,
+      "min_rank": 274784,
+      "major_group": "215",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 437,
+      "min_rank": 273885,
+      "major_group": "223",
+      "note": "中外合作办学-联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 436,
       "min_rank": 276582,
       "major_group": "211",
@@ -1229,22 +1261,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 437,
-      "min_rank": 274784,
-      "major_group": "215",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -1358,22 +1374,6 @@
       "year": 2025,
       "province": "广东",
       "category": "物理类",
-      "batch": "本科批",
-      "min_score": 437,
-      "min_rank": 273885,
-      "major_group": "223",
-      "note": "中外合作办学-联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
       "batch": "专科批",
       "min_score": 346,
       "min_rank": 376625,
@@ -1429,19 +1429,6 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 477,
-      "min_rank": null,
-      "major_group": "01",
-      "note": "商务英语",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2025,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 487,
       "min_rank": null,
       "major_group": "02",
@@ -1453,12 +1440,12 @@
       "school_name": "广州工商学院",
       "year": 2025,
       "province": "河北",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 460,
+      "min_score": 477,
       "min_rank": null,
-      "major_group": "03",
-      "note": "人工智能",
+      "major_group": "01",
+      "note": "商务英语",
       "origin": "xls",
       "fixes": []
     },
@@ -1472,6 +1459,19 @@
       "min_rank": null,
       "major_group": "04",
       "note": "网络工程",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 460,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "人工智能",
       "origin": "xls",
       "fixes": []
     },
@@ -1777,9 +1777,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 399,
-      "min_rank": 147732,
-      "major_group": "501 电子信息工程",
+      "min_score": 403,
+      "min_rank": 144105,
+      "major_group": "502 通信工程",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1790,9 +1790,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 403,
-      "min_rank": 144105,
-      "major_group": "502 通信工程",
+      "min_score": 399,
+      "min_rank": 147732,
+      "major_group": "501 电子信息工程",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1948,9 +1948,9 @@
       "province": "内蒙古",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 381,
+      "min_score": 410,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "004",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1963,9 +1963,9 @@
       "province": "内蒙古",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 410,
+      "min_score": 381,
       "min_rank": null,
-      "major_group": "004",
+      "major_group": "002",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2099,6 +2099,19 @@
       "province": "山西",
       "category": "物理类",
       "batch": "普通本科批",
+      "min_score": 423,
+      "min_rank": null,
+      "major_group": "303",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2026,
+      "province": "山西",
+      "category": "物理类",
+      "batch": "普通本科批",
       "min_score": 415,
       "min_rank": null,
       "major_group": "301",
@@ -2125,40 +2138,12 @@
       "province": "山西",
       "category": "物理类",
       "batch": "普通本科批",
-      "min_score": 423,
-      "min_rank": null,
-      "major_group": "303",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2026,
-      "province": "山西",
-      "category": "物理类",
-      "batch": "普通本科批",
       "min_score": null,
       "min_rank": null,
       "major_group": "304",
       "note": "合作办学组",
       "origin": "pdf",
       "fixes": []
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 457,
-      "min_rank": 95545,
-      "major_group": "201",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
     },
     {
       "school_name": "广州工商学院",
@@ -2181,9 +2166,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 447,
-      "min_rank": 107026,
-      "major_group": "203",
+      "min_score": 457,
+      "min_rank": 95545,
+      "major_group": "201",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2211,9 +2196,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 447,
-      "min_rank": 106151,
-      "major_group": "205",
+      "min_score": 450,
+      "min_rank": 103108,
+      "major_group": "206",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2226,9 +2211,24 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 450,
-      "min_rank": 103108,
-      "major_group": "206",
+      "min_score": 447,
+      "min_rank": 107026,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 447,
+      "min_rank": 106151,
+      "major_group": "205",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2244,6 +2244,67 @@
       "min_score": 386,
       "min_rank": 173959,
       "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 431,
+      "min_rank": 295431,
+      "major_group": "213",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 430,
+      "min_rank": 296746,
+      "major_group": "220",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 429,
+      "min_rank": 298060,
+      "major_group": "223",
+      "note": "中外合作办学",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 426,
+      "min_rank": 301666,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2286,39 +2347,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 431,
-      "min_rank": 295431,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 425,
       "min_rank": 303849,
       "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 426,
-      "min_rank": 301666,
-      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2391,21 +2422,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 430,
-      "min_rank": 296746,
-      "major_group": "220",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 425,
       "min_rank": 302729,
       "major_group": "221",
@@ -2428,22 +2444,6 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 429,
-      "min_rank": 298060,
-      "major_group": "223",
-      "note": "中外合作办学",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -2480,6 +2480,21 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
+      "min_score": 462,
+      "min_rank": null,
+      "major_group": "04 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "广州工商学院",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
       "min_score": 456,
       "min_rank": null,
       "major_group": "02 不限",
@@ -2503,17 +2518,15 @@
     {
       "school_name": "广州工商学院",
       "year": 2026,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 462,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 492,
       "min_rank": null,
-      "major_group": "04 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
+      "major_group": "03",
+      "note": "跨境电子商务",
+      "origin": "xls",
+      "fixes": []
     },
     {
       "school_name": "广州工商学院",
@@ -2545,12 +2558,12 @@
       "school_name": "广州工商学院",
       "year": 2026,
       "province": "河北",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 492,
+      "min_score": 450,
       "min_rank": null,
-      "major_group": "03",
-      "note": "跨境电子商务",
+      "major_group": "05",
+      "note": "人工智能",
       "origin": "xls",
       "fixes": []
     },
@@ -2573,25 +2586,42 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 450,
-      "min_rank": null,
-      "major_group": "05",
-      "note": "人工智能",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "广州工商学院",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 446,
       "min_rank": null,
       "major_group": "06",
       "note": "跨境电子商务",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "广州工商学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 460,
+      "min_rank": 91753,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "广州工商学院（民办）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 419,
+      "min_rank": 359972,
+      "major_group": null,
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "广州工商学院",
@@ -2755,9 +2785,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 458,
+      "min_score": 468,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "03 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2768,9 +2798,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 468,
+      "min_score": 458,
       "min_rank": null,
-      "major_group": "03 化学",
+      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []

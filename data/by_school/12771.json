@@ -27,13 +27,14 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 362,
-      "min_rank": 163590,
-      "major_group": "512",
-      "note": null,
+      "min_score": 466,
+      "min_rank": 63261,
+      "major_group": "516",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -72,14 +73,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 466,
-      "min_rank": 63261,
-      "major_group": "516",
-      "note": "协同培养",
+      "min_score": 396,
+      "min_rank": 127200,
+      "major_group": "518",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -103,9 +103,70 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 396,
-      "min_rank": 127200,
-      "major_group": "518",
+      "min_score": 362,
+      "min_rank": 163590,
+      "major_group": "512",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "阳江职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 457,
+      "min_rank": 225266,
+      "major_group": "524",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "阳江职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 444,
+      "min_rank": 250107,
+      "major_group": "523",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "阳江职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 408,
+      "min_rank": 307778,
+      "major_group": "522",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "阳江职业技术学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 403,
+      "min_rank": 314415,
+      "major_group": "521",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -141,67 +202,6 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "阳江职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 403,
-      "min_rank": 314415,
-      "major_group": "521",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "阳江职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 408,
-      "min_rank": 307778,
-      "major_group": "522",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "阳江职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 444,
-      "min_rank": 250107,
-      "major_group": "523",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "阳江职业技术学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 457,
-      "min_rank": 225266,
-      "major_group": "524",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -309,10 +309,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 410,
-      "min_rank": 149955,
-      "major_group": "506",
-      "note": null,
+      "min_score": 502,
+      "min_rank": 56225,
+      "major_group": "509",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -339,10 +339,10 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 502,
-      "min_rank": 56225,
-      "major_group": "509",
-      "note": "协同培养",
+      "min_score": 410,
+      "min_rank": 149955,
+      "major_group": "506",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -358,6 +358,21 @@
       "min_rank": 190398,
       "major_group": "501",
       "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "阳江职业技术学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 413,
+      "min_rank": 307868,
+      "major_group": "504",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -387,21 +402,6 @@
       "min_score": 360,
       "min_rank": 365502,
       "major_group": "503",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "阳江职业技术学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 413,
-      "min_rank": 307868,
-      "major_group": "504",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -535,36 +535,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "专科批",
-      "min_score": 399,
-      "min_rank": 160032,
-      "major_group": "506",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "阳江职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
-      "min_score": 408,
-      "min_rank": 149826,
-      "major_group": "507",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "阳江职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "专科批",
       "min_score": 496,
       "min_rank": 58440,
       "major_group": "508",
@@ -593,11 +563,11 @@
       "school_name": "阳江职业技术学院",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "专科批",
-      "min_score": 344,
-      "min_rank": 382745,
-      "major_group": "501",
+      "min_score": 408,
+      "min_rank": 149826,
+      "major_group": "507",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -608,26 +578,11 @@
       "school_name": "阳江职业技术学院",
       "year": 2026,
       "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "专科批",
-      "min_score": 355,
-      "min_rank": 374857,
-      "major_group": "502",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "阳江职业技术学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "专科批",
-      "min_score": 341,
-      "min_rank": 384382,
-      "major_group": "503",
+      "min_score": 399,
+      "min_rank": 160032,
+      "major_group": "506",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -659,6 +614,51 @@
       "min_score": 393,
       "min_rank": 341361,
       "major_group": "505",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "阳江职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 355,
+      "min_rank": 374857,
+      "major_group": "502",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "阳江职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 344,
+      "min_rank": 382745,
+      "major_group": "501",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "阳江职业技术学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "专科批",
+      "min_score": 341,
+      "min_rank": 384382,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [

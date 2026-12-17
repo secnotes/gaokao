@@ -7,7 +7,7 @@
     "211",
     "双一流"
   ],
-  "count": 626,
+  "count": 629,
   "records": [
     {
       "school_name": "大连理工大学",
@@ -58,9 +58,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 627,
+      "min_score": 630,
       "min_rank": null,
-      "major_group": "02 物理＋化学",
+      "major_group": "03 物理＋化学",
       "note": "中外合办",
       "origin": "pdf",
       "fixes": []
@@ -71,9 +71,9 @@
       "province": "北京",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 630,
+      "min_score": 627,
       "min_rank": null,
-      "major_group": "03 物理＋化学",
+      "major_group": "02 物理＋化学",
       "note": "中外合办",
       "origin": "pdf",
       "fixes": []
@@ -268,6 +268,19 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "759",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 604,
       "min_rank": null,
       "major_group": "304",
@@ -291,25 +304,25 @@
     {
       "school_name": "大连理工大学",
       "year": 2024,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 606,
-      "min_rank": null,
-      "major_group": "759",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
       "min_score": 604,
       "min_rank": null,
       "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 648,
+      "min_rank": null,
+      "major_group": "03 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -328,17 +341,19 @@
       "fixes": []
     },
     {
-      "school_name": "大连理工大学",
+      "school_name": "大连理工大学（盘锦校区）",
       "year": 2024,
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 648,
+      "min_score": 635,
       "min_rank": null,
       "major_group": "03 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "大连理工大学（盘锦校区）",
@@ -371,21 +386,6 @@
       ]
     },
     {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2024,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 635,
-      "min_rank": null,
-      "major_group": "03 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
       "school_name": "大连理工大学",
       "year": 2024,
       "province": "河北",
@@ -395,6 +395,45 @@
       "min_rank": null,
       "major_group": "01",
       "note": "哲学类",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 621,
+      "min_rank": null,
+      "major_group": "04",
+      "note": "新闻传播学类",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 620,
+      "min_rank": null,
+      "major_group": "06",
+      "note": "公共事业管理",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 618,
+      "min_rank": null,
+      "major_group": "05",
+      "note": "建筑类",
       "origin": "xls",
       "fixes": []
     },
@@ -428,38 +467,12 @@
       "school_name": "大连理工大学",
       "year": 2024,
       "province": "河北",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 621,
+      "min_score": 641,
       "min_rank": null,
-      "major_group": "04",
-      "note": "新闻传播学类",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 618,
-      "min_rank": null,
-      "major_group": "05",
-      "note": "建筑类",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 620,
-      "min_rank": null,
-      "major_group": "06",
-      "note": "公共事业管理",
+      "major_group": "22",
+      "note": "电子信息类(创新班)",
       "origin": "xls",
       "fixes": []
     },
@@ -469,23 +482,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 632,
+      "min_score": 641,
       "min_rank": null,
-      "major_group": "15",
-      "note": "数学类(数学类及华罗庚拔尖计划班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 633,
-      "min_rank": null,
-      "major_group": "16",
-      "note": "工程力学(创新班)",
+      "major_group": "24",
+      "note": "人工智能(未来技术班)",
       "origin": "xls",
       "fixes": []
     },
@@ -499,32 +499,6 @@
       "min_rank": null,
       "major_group": "17",
       "note": "智能制造工程(创新班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 631,
-      "min_rank": null,
-      "major_group": "18",
-      "note": "智能制造工程",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 631,
-      "min_rank": null,
-      "major_group": "19",
-      "note": "能源与动力工程(创新班)",
       "origin": "xls",
       "fixes": []
     },
@@ -560,19 +534,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 641,
-      "min_rank": null,
-      "major_group": "22",
-      "note": "电子信息类(创新班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 634,
       "min_rank": null,
       "major_group": "23",
@@ -586,10 +547,23 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 641,
+      "min_score": 633,
       "min_rank": null,
-      "major_group": "24",
-      "note": "人工智能(未来技术班)",
+      "major_group": "16",
+      "note": "工程力学(创新班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 632,
+      "min_rank": null,
+      "major_group": "15",
+      "note": "数学类(数学类及华罗庚拔尖计划班)",
       "origin": "xls",
       "fixes": []
     },
@@ -612,10 +586,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 600,
+      "min_score": 631,
       "min_rank": null,
-      "major_group": "26",
-      "note": "应用物理学(中外合作办学)",
+      "major_group": "18",
+      "note": "智能制造工程",
       "origin": "xls",
       "fixes": []
     },
@@ -625,10 +599,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 601,
+      "min_score": 631,
       "min_rank": null,
-      "major_group": "27",
-      "note": "工程力学(中外合作办学)",
+      "major_group": "19",
+      "note": "能源与动力工程(创新班)",
       "origin": "xls",
       "fixes": []
     },
@@ -668,21 +642,6 @@
       "min_rank": null,
       "major_group": "01",
       "note": "经济学类",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 602,
-      "min_rank": null,
-      "major_group": "02",
-      "note": "海洋技术",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -739,6 +698,47 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 602,
+      "min_rank": null,
+      "major_group": "02",
+      "note": "海洋技术",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 601,
+      "min_rank": null,
+      "major_group": "27",
+      "note": "工程力学(中外合作办学)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 600,
+      "min_rank": null,
+      "major_group": "26",
+      "note": "应用物理学(中外合作办学)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 597,
       "min_rank": null,
       "major_group": "06",
@@ -754,10 +754,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 586,
+      "min_score": 589,
       "min_rank": null,
-      "major_group": "07",
-      "note": "应用化学(中外合作办学)",
+      "major_group": "08",
+      "note": "过程装备与控制工程(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -769,10 +769,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 589,
+      "min_score": 586,
       "min_rank": null,
-      "major_group": "08",
-      "note": "过程装备与控制工程(中外合作办学)",
+      "major_group": "07",
+      "note": "应用化学(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -1088,19 +1088,6 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 616,
-      "min_rank": null,
-      "major_group": "02 不限",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
       "min_score": 637,
       "min_rank": null,
       "major_group": "03 化学",
@@ -1140,27 +1127,12 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 614,
+      "min_score": 616,
       "min_rank": null,
-      "major_group": "06 化学",
+      "major_group": "02 不限",
       "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2024,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": null,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "大连理工大学（盘锦校区）",
@@ -1178,6 +1150,19 @@
       ]
     },
     {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 614,
+      "min_rank": null,
+      "major_group": "06 化学",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2024,
       "province": "湖北",
@@ -1186,6 +1171,21 @@
       "min_score": 605,
       "min_rank": null,
       "major_group": "03 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2024,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": null,
+      "min_rank": null,
+      "major_group": "01 不限",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1224,19 +1224,6 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": null,
-      "major_group": "203",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 609,
       "min_rank": null,
       "major_group": "304",
@@ -1254,6 +1241,19 @@
       "min_rank": null,
       "major_group": "305",
       "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 603,
+      "min_rank": null,
+      "major_group": "203",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -1431,6 +1431,125 @@
       "fixes": []
     },
     {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 627,
+      "min_rank": 3691,
+      "major_group": "512 智能制造工程",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 617,
+      "min_rank": 5237,
+      "major_group": "509 材料类",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 615,
+      "min_rank": 5710,
+      "major_group": "507 管理科学与工程类",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 614,
+      "min_rank": 5815,
+      "major_group": "514 少数民族预科",
+      "note": "预科",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 612,
+      "min_rank": 6126,
+      "major_group": "511 过程装备与控制工程",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 611,
+      "min_rank": 6310,
+      "major_group": "504 能源化学工程",
+      "note": "一般统考生",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 610,
+      "min_rank": 6621,
+      "major_group": "510 化工与制药类",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 609,
+      "min_rank": 6642,
+      "major_group": "508 智能建造",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 608,
+      "min_rank": 6964,
+      "major_group": "513 环境科学与工程类",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2024,
       "province": "贵州",
@@ -1474,125 +1593,6 @@
       "fixes": [
         "school_name:branch"
       ]
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 611,
-      "min_rank": 6310,
-      "major_group": "504 能源化学工程",
-      "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 615,
-      "min_rank": 5710,
-      "major_group": "507 管理科学与工程类",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 609,
-      "min_rank": 6642,
-      "major_group": "508 智能建造",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 617,
-      "min_rank": 5237,
-      "major_group": "509 材料类",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 610,
-      "min_rank": 6621,
-      "major_group": "510 化工与制药类",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 612,
-      "min_rank": 6126,
-      "major_group": "511 过程装备与控制工程",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 627,
-      "min_rank": 3691,
-      "major_group": "512 智能制造工程",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 608,
-      "min_rank": 6964,
-      "major_group": "513 环境科学与工程类",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 614,
-      "min_rank": 5815,
-      "major_group": "514 少数民族预科",
-      "note": "预科",
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "大连理工大学",
@@ -2115,10 +2115,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 609,
+      "min_score": 664,
       "min_rank": null,
-      "major_group": "528",
-      "note": "计算机类(中外合作办学)",
+      "major_group": "569",
+      "note": "人工智能(新工科大师班)",
       "origin": "pdf",
       "fixes": []
     },
@@ -2151,19 +2151,6 @@
       "fixes": []
     },
     {
-      "school_name": "大连理工大学",
-      "year": 2024,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 664,
-      "min_rank": null,
-      "major_group": "569",
-      "note": "人工智能(新工科大师班)",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2024,
       "province": "重庆",
@@ -2177,6 +2164,34 @@
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2024,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 614,
+      "min_rank": null,
+      "major_group": "521",
+      "note": "经济学类",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2024,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 609,
+      "min_rank": null,
+      "major_group": "528",
+      "note": "计算机类(中外合作办学)",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学（盘锦校区）（中",
@@ -2199,10 +2214,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 601,
+      "min_score": 605,
       "min_rank": null,
-      "major_group": "518",
-      "note": "应用化学(中外合作办学)",
+      "major_group": "520",
+      "note": "数理基础科学(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -2214,25 +2229,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 605,
+      "min_score": 601,
       "min_rank": null,
-      "major_group": "520",
-      "note": "数理基础科学(中外合作办学)",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2024,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 614,
-      "min_rank": null,
-      "major_group": "521",
-      "note": "经济学类",
+      "major_group": "518",
+      "note": "应用化学(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -2395,9 +2395,9 @@
       "province": "内蒙古",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 613,
+      "min_score": 630,
       "min_rank": null,
-      "major_group": "002",
+      "major_group": "900",
       "note": null,
       "origin": "json",
       "fixes": []
@@ -2434,9 +2434,9 @@
       "province": "内蒙古",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 630,
+      "min_score": 613,
       "min_rank": null,
-      "major_group": "900",
+      "major_group": "002",
       "note": null,
       "origin": "json",
       "fixes": []
@@ -3021,6 +3021,19 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": 602,
+      "min_rank": null,
+      "major_group": "759",
+      "note": "预科类",
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 599,
       "min_rank": null,
       "major_group": "300",
@@ -3038,19 +3051,6 @@
       "min_rank": null,
       "major_group": "502",
       "note": "国家专项计划",
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 602,
-      "min_rank": null,
-      "major_group": "759",
-      "note": "预科类",
       "origin": "html",
       "fixes": []
     },
@@ -3101,6 +3101,21 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
+      "min_score": 636,
+      "min_rank": null,
+      "major_group": "03 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2025,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
       "min_score": 630,
       "min_rank": null,
       "major_group": "01 不限",
@@ -3126,19 +3141,17 @@
       ]
     },
     {
-      "school_name": "大连理工大学（盘锦校区）",
+      "school_name": "大连理工大学",
       "year": 2025,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 636,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 626,
       "min_rank": null,
-      "major_group": "03 化学",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "major_group": "06",
+      "note": "公共事业管理",
+      "origin": "xls",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学",
@@ -3150,6 +3163,19 @@
       "min_rank": null,
       "major_group": "01",
       "note": "哲学类",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 625,
+      "min_rank": null,
+      "major_group": "04",
+      "note": "新闻传播学类",
       "origin": "xls",
       "fixes": []
     },
@@ -3185,19 +3211,6 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 625,
-      "min_rank": null,
-      "major_group": "04",
-      "note": "新闻传播学类",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 617,
       "min_rank": null,
       "major_group": "05",
@@ -3209,90 +3222,12 @@
       "school_name": "大连理工大学",
       "year": 2025,
       "province": "河北",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 626,
-      "min_rank": null,
-      "major_group": "06",
-      "note": "公共事业管理",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 649,
+      "min_score": 659,
       "min_rank": null,
-      "major_group": "14",
-      "note": "数学类(华罗庚数学国家基础学科拔尖计划班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 651,
-      "min_rank": null,
-      "major_group": "15",
-      "note": "工程力学(力学工科基础拔尖计划班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 649,
-      "min_rank": null,
-      "major_group": "16",
-      "note": "工程力学(创新班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 651,
-      "min_rank": null,
-      "major_group": "17",
-      "note": "智能制造工程(创新班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 651,
-      "min_rank": null,
-      "major_group": "18",
-      "note": "储能科学与工程(新工科拔尖班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 648,
-      "min_rank": null,
-      "major_group": "19",
-      "note": "电子信息类",
+      "major_group": "24",
+      "note": "人工智能(新工科大师班)",
       "origin": "xls",
       "fixes": []
     },
@@ -3306,19 +3241,6 @@
       "min_rank": null,
       "major_group": "20",
       "note": "电子信息类(创新班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 647,
-      "min_rank": null,
-      "major_group": "21",
-      "note": "电子科学与技术",
       "origin": "xls",
       "fixes": []
     },
@@ -3354,10 +3276,62 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 659,
+      "min_score": 651,
       "min_rank": null,
-      "major_group": "24",
-      "note": "人工智能(新工科大师班)",
+      "major_group": "15",
+      "note": "工程力学(力学工科基础拔尖计划班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 651,
+      "min_rank": null,
+      "major_group": "17",
+      "note": "智能制造工程(创新班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 651,
+      "min_rank": null,
+      "major_group": "18",
+      "note": "储能科学与工程(新工科拔尖班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 649,
+      "min_rank": null,
+      "major_group": "14",
+      "note": "数学类(华罗庚数学国家基础学科拔尖计划班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 649,
+      "min_rank": null,
+      "major_group": "16",
+      "note": "工程力学(创新班)",
       "origin": "xls",
       "fixes": []
     },
@@ -3380,49 +3354,36 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 648,
+      "min_rank": null,
+      "major_group": "19",
+      "note": "电子信息类",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 647,
+      "min_rank": null,
+      "major_group": "21",
+      "note": "电子科学与技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 646,
       "min_rank": null,
       "major_group": "26",
       "note": "大数据管理与应用(新工科拔尖班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 626,
-      "min_rank": null,
-      "major_group": "27",
-      "note": "数学与应用数学(中外合作办学)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 621,
-      "min_rank": null,
-      "major_group": "28",
-      "note": "应用物理学(中外合作办学)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 622,
-      "min_rank": null,
-      "major_group": "29",
-      "note": "工程力学(中外合作办学)",
       "origin": "xls",
       "fixes": []
     },
@@ -3445,10 +3406,36 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 626,
+      "min_rank": null,
+      "major_group": "27",
+      "note": "数学与应用数学(中外合作办学)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 625,
       "min_rank": null,
       "major_group": "31",
       "note": "计算机类(中外合作办学)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 622,
+      "min_rank": null,
+      "major_group": "29",
+      "note": "工程力学(中外合作办学)",
       "origin": "xls",
       "fixes": []
     },
@@ -3458,10 +3445,38 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 616,
+      "min_score": 622,
       "min_rank": null,
-      "major_group": "01",
-      "note": "经济学类",
+      "major_group": "04",
+      "note": "能源化学工程",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 621,
+      "min_rank": null,
+      "major_group": "28",
+      "note": "应用物理学(中外合作办学)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 620,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "生物科学类",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -3488,25 +3503,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 620,
+      "min_score": 616,
       "min_rank": null,
-      "major_group": "03",
-      "note": "生物科学类",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 622,
-      "min_rank": null,
-      "major_group": "04",
-      "note": "能源化学工程",
+      "major_group": "01",
+      "note": "经济学类",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -3533,10 +3533,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 604,
+      "min_score": 610,
       "min_rank": null,
-      "major_group": "06",
-      "note": "应用化学(中外合作办学)",
+      "major_group": "07",
+      "note": "过程装备与控制工程(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -3548,10 +3548,10 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 610,
+      "min_score": 604,
       "min_rank": null,
-      "major_group": "07",
-      "note": "过程装备与控制工程(中外合作办学)",
+      "major_group": "06",
+      "note": "应用化学(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -4125,17 +4125,19 @@
       "fixes": []
     },
     {
-      "school_name": "大连理工大学",
+      "school_name": "大连理工大学（盘锦校区）",
       "year": 2025,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 601,
+      "min_score": 609,
       "min_rank": null,
-      "major_group": "06 化学",
+      "major_group": "02 化学",
       "note": null,
-      "origin": "pdf",
-      "fixes": []
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "大连理工大学",
@@ -4146,19 +4148,6 @@
       "min_score": 607,
       "min_rank": null,
       "major_group": "07 不限",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 603,
-      "min_rank": null,
-      "major_group": "08 化学",
       "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
@@ -4179,19 +4168,30 @@
       ]
     },
     {
-      "school_name": "大连理工大学（盘锦校区）",
+      "school_name": "大连理工大学",
       "year": 2025,
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 609,
+      "min_score": 603,
       "min_rank": null,
-      "major_group": "02 化学",
+      "major_group": "08 化学",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 601,
+      "min_rank": null,
+      "major_group": "06 化学",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学（盘锦校区）",
@@ -4240,36 +4240,23 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 609,
-      "min_rank": null,
-      "major_group": "203",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 604,
-      "min_rank": null,
-      "major_group": "204",
-      "note": "中外合作办学或国际项目",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 616,
       "min_rank": null,
       "major_group": "305",
       "note": "国家专项",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 609,
+      "min_rank": null,
+      "major_group": "203",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -4300,6 +4287,19 @@
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 604,
+      "min_rank": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学",
@@ -4416,6 +4416,19 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 607,
+      "min_rank": 1741,
+      "major_group": "103 新闻传播学类",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "贵州",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 605,
       "min_rank": 1858,
       "major_group": "101 公共事业管理",
@@ -4440,11 +4453,11 @@
       "school_name": "大连理工大学",
       "year": 2025,
       "province": "贵州",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 607,
-      "min_rank": 1741,
-      "major_group": "103 新闻传播学类",
+      "min_score": 638,
+      "min_rank": 1556,
+      "major_group": "505 计算机科学与技术(国家基础学科拔尖计划班)",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -4481,61 +4494,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 638,
-      "min_rank": 1556,
-      "major_group": "505 计算机科学与技术(国家基础学科拔尖计划班)",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 611,
       "min_rank": 4978,
       "major_group": "506 大数据管理与应用(国家专项计划)",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 596,
-      "min_rank": 8074,
-      "major_group": "507 智能建造(国家专项计划)",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 600,
-      "min_rank": 7155,
-      "major_group": "508 化工与制药类(国家专项计划)",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 608,
-      "min_rank": 5556,
-      "major_group": "509 过程装备与控制工程(国家专项计划)",
       "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
@@ -4559,9 +4520,9 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 585,
-      "min_rank": 10832,
-      "major_group": "511 环境工程(国家专项计划)",
+      "min_score": 608,
+      "min_rank": 5556,
+      "major_group": "509 过程装备与控制工程(国家专项计划)",
       "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
@@ -4585,14 +4546,27 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 594,
-      "min_rank": 8389,
-      "major_group": "501 经济学类",
+      "min_score": 601,
+      "min_rank": 6862,
+      "major_group": "503 能源化学工程",
       "note": "一般统考生",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 600,
+      "min_rank": 7155,
+      "major_group": "508 化工与制药类(国家专项计划)",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学（盘锦校区）",
@@ -4610,19 +4584,45 @@
       ]
     },
     {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 596,
+      "min_rank": 8074,
+      "major_group": "507 智能建造(国家专项计划)",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2025,
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 601,
-      "min_rank": 6862,
-      "major_group": "503 能源化学工程",
+      "min_score": 594,
+      "min_rank": 8389,
+      "major_group": "501 经济学类",
       "note": "一般统考生",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 585,
+      "min_rank": 10832,
+      "major_group": "511 环境工程(国家专项计划)",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学",
@@ -5225,34 +5225,6 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 607,
-      "min_rank": null,
-      "major_group": "532",
-      "note": "计算机类(中外合作办学)",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy"
-      ]
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 650,
-      "min_rank": null,
-      "major_group": "567",
-      "note": "人工智能(未来技术班)",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 655,
       "min_rank": null,
       "major_group": "569",
@@ -5276,6 +5248,19 @@
       ]
     },
     {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 650,
+      "min_rank": null,
+      "major_group": "567",
+      "note": "人工智能(未来技术班)",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2025,
       "province": "重庆",
@@ -5285,6 +5270,36 @@
       "min_rank": null,
       "major_group": "501",
       "note": "能源化学工程",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 607,
+      "min_rank": null,
+      "major_group": "532",
+      "note": "计算机类(中外合作办学)",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 606,
+      "min_rank": null,
+      "major_group": "510",
+      "note": "过程装备与控制工程(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -5311,10 +5326,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 606,
+      "min_score": 603,
       "min_rank": null,
-      "major_group": "510",
-      "note": "过程装备与控制工程(中外合作办学)",
+      "major_group": "512",
+      "note": "数理基础科学(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -5330,21 +5345,6 @@
       "min_rank": null,
       "major_group": "511",
       "note": "应用化学(中外合作办学)",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 603,
-      "min_rank": null,
-      "major_group": "512",
-      "note": "数理基础科学(中外合作办学)",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -5599,19 +5599,6 @@
       ]
     },
     {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "北京",
-      "category": "综合",
-      "batch": "本科普通批",
-      "min_score": 619,
-      "min_rank": null,
-      "major_group": "03 物理＋化学",
-      "note": "中外合办",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2026,
       "province": "北京",
@@ -5625,6 +5612,19 @@
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "北京",
+      "category": "综合",
+      "batch": "本科普通批",
+      "min_score": 619,
+      "min_rank": null,
+      "major_group": "03 物理＋化学",
+      "note": "中外合办",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学（盘锦校区）",
@@ -6334,6 +6334,19 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": 632,
+      "min_rank": null,
+      "major_group": "701",
+      "note": "民族班",
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 605,
       "min_rank": null,
       "major_group": "302",
@@ -6351,19 +6364,6 @@
       "min_rank": null,
       "major_group": "502",
       "note": "国家专项计划",
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 632,
-      "min_rank": null,
-      "major_group": "701",
-      "note": "民族班",
       "origin": "html",
       "fixes": []
     },
@@ -6412,10 +6412,10 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 639,
+      "min_score": 654,
       "min_rank": null,
-      "major_group": "03 化学",
-      "note": "中外合作办学",
+      "major_group": "04 化学",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -6425,27 +6425,12 @@
       "province": "江苏",
       "category": "物理类",
       "batch": "本科批次",
-      "min_score": 654,
+      "min_score": 639,
       "min_rank": null,
-      "major_group": "04 化学",
-      "note": null,
+      "major_group": "03 化学",
+      "note": "中外合作办学",
       "origin": "pdf",
       "fixes": []
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2026,
-      "province": "江苏",
-      "category": "物理类",
-      "batch": "本科批次",
-      "min_score": 627,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "大连理工大学",
@@ -6460,6 +6445,21 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2026,
+      "province": "江苏",
+      "category": "物理类",
+      "batch": "本科批次",
+      "min_score": 627,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
       ]
     },
     {
@@ -6496,10 +6496,10 @@
       "province": "河北",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 618,
+      "min_score": 622,
       "min_rank": null,
-      "major_group": "02",
-      "note": "英语",
+      "major_group": "03",
+      "note": "新闻传播学类",
       "origin": "xls",
       "fixes": []
     },
@@ -6511,8 +6511,21 @@
       "batch": "本科批",
       "min_score": 622,
       "min_rank": null,
-      "major_group": "03",
-      "note": "新闻传播学类",
+      "major_group": "05",
+      "note": "公共事业管理",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "河北",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 618,
+      "min_rank": null,
+      "major_group": "02",
+      "note": "英语",
       "origin": "xls",
       "fixes": []
     },
@@ -6533,12 +6546,25 @@
       "school_name": "大连理工大学",
       "year": 2026,
       "province": "河北",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科批",
-      "min_score": 622,
+      "min_score": 664,
       "min_rank": null,
-      "major_group": "05",
-      "note": "公共事业管理",
+      "major_group": "10",
+      "note": "人工智能(新工科大师班)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 656,
+      "min_rank": null,
+      "major_group": "09",
+      "note": "电子信息类(创新班)",
       "origin": "xls",
       "fixes": []
     },
@@ -6587,32 +6613,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 656,
-      "min_rank": null,
-      "major_group": "09",
-      "note": "电子信息类(创新班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 664,
-      "min_rank": null,
-      "major_group": "10",
-      "note": "人工智能(新工科大师班)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 655,
       "min_rank": null,
       "major_group": "11",
@@ -6621,17 +6621,47 @@
       "fixes": []
     },
     {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 628,
+      "min_rank": null,
+      "major_group": "05",
+      "note": "智能海洋装备",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
       "school_name": "大连理工大学",
       "year": 2026,
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 617,
+      "min_score": 626,
       "min_rank": null,
-      "major_group": "12",
-      "note": "数学与应用数学(中外合作办学)",
+      "major_group": "15",
+      "note": "计算机类(中外合作办学)",
       "origin": "xls",
       "fixes": []
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 626,
+      "min_rank": null,
+      "major_group": "04",
+      "note": "能源化学工程",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "大连理工大学",
@@ -6658,34 +6688,6 @@
       "note": "工程力学(中外合作办学)",
       "origin": "xls",
       "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 626,
-      "min_rank": null,
-      "major_group": "15",
-      "note": "计算机类(中外合作办学)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 617,
-      "min_rank": null,
-      "major_group": "01",
-      "note": "经济学类",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
     },
     {
       "school_name": "大连理工大学（盘锦校区）",
@@ -6718,19 +6720,17 @@
       ]
     },
     {
-      "school_name": "大连理工大学（盘锦校区）",
+      "school_name": "大连理工大学",
       "year": 2026,
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 626,
+      "min_score": 617,
       "min_rank": null,
-      "major_group": "04",
-      "note": "能源化学工程",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
+      "major_group": "12",
+      "note": "数学与应用数学(中外合作办学)",
+      "origin": "xls",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学（盘锦校区）",
@@ -6738,10 +6738,51 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 628,
+      "min_score": 617,
       "min_rank": null,
-      "major_group": "05",
-      "note": "智能海洋装备",
+      "major_group": "01",
+      "note": "经济学类",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 617,
+      "min_rank": 2282,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 614,
+      "min_rank": 21610,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2026,
+      "province": "河南",
+      "category": "物理类",
+      "batch": "普通本科批",
+      "min_score": 590,
+      "min_rank": 42213,
+      "major_group": null,
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
@@ -7080,10 +7121,10 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 624,
+      "min_score": 640,
       "min_rank": null,
-      "major_group": "03 化学",
-      "note": "中外合作办学",
+      "major_group": "07 化学",
+      "note": "高校专项计划",
       "origin": "pdf",
       "fixes": []
     },
@@ -7108,10 +7149,38 @@
       "batch": "本科普通批",
       "min_score": 624,
       "min_rank": null,
+      "major_group": "03 化学",
+      "note": "中外合作办学",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 624,
+      "min_rank": null,
       "major_group": "05 不限",
       "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 621,
+      "min_rank": null,
+      "major_group": "02 化学",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "大连理工大学",
@@ -7127,19 +7196,6 @@
       "fixes": []
     },
     {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 640,
-      "min_rank": null,
-      "major_group": "07 化学",
-      "note": "高校专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2026,
       "province": "湖北",
@@ -7148,21 +7204,6 @@
       "min_score": 619,
       "min_rank": null,
       "major_group": "01 不限",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2026,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 621,
-      "min_rank": null,
-      "major_group": "02 化学",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -7231,10 +7272,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 606,
+      "min_score": 630,
       "min_rank": null,
-      "major_group": "203",
-      "note": "中外合作办学或国际项目",
+      "major_group": "V06",
+      "note": "高校专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7244,10 +7285,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 611,
+      "min_score": 623,
       "min_rank": null,
-      "major_group": "204",
-      "note": "中外合作办学或国际项目",
+      "major_group": "V05",
+      "note": "高校专项",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7272,6 +7313,19 @@
       "batch": "本科批",
       "min_score": 611,
       "min_rank": null,
+      "major_group": "204",
+      "note": "中外合作办学或国际项目",
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 611,
+      "min_rank": null,
       "major_group": "308",
       "note": "国家专项",
       "origin": "xlsx",
@@ -7283,23 +7337,10 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 623,
+      "min_score": 606,
       "min_rank": null,
-      "major_group": "V05",
-      "note": "高校专项",
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "湖南",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 630,
-      "min_rank": null,
-      "major_group": "V06",
-      "note": "高校专项",
+      "major_group": "203",
+      "note": "中外合作办学或国际项目",
       "origin": "xlsx",
       "fixes": []
     },
@@ -7501,6 +7542,45 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 648,
+      "min_rank": 1860,
+      "major_group": "511 电子信息类(国家专项计划)",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 646,
+      "min_rank": 2066,
+      "major_group": "513 电子科学与技术(民族班)",
+      "note": "民族班",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 633,
+      "min_rank": 3715,
+      "major_group": "512 大数据管理与应用(民族班)",
+      "note": "民族班",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 624,
       "min_rank": 5486,
       "major_group": "504 大数据管理与应用(国家专项计划)",
@@ -7527,25 +7607,42 @@
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": 10373,
-      "major_group": "506 环境工程(国家专项计划)",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 622,
       "min_rank": 5780,
       "major_group": "507 过程装备与控制工程(国家专项计划)",
       "note": "国家专项计划",
       "origin": "pdf",
       "fixes": []
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 619,
+      "min_rank": 6522,
+      "major_group": "505 能源化学工程",
+      "note": "一般统考生",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 616,
+      "min_rank": 7162,
+      "major_group": "503 智能海洋装备",
+      "note": "一般统考生",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
+      ]
     },
     {
       "school_name": "大连理工大学",
@@ -7574,73 +7671,6 @@
       "fixes": []
     },
     {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 609,
-      "min_rank": 8789,
-      "major_group": "510 智能建造(国家专项计划)",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 648,
-      "min_rank": 1860,
-      "major_group": "511 电子信息类(国家专项计划)",
-      "note": "国家专项计划",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 633,
-      "min_rank": 3715,
-      "major_group": "512 大数据管理与应用(民族班)",
-      "note": "民族班",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 646,
-      "min_rank": 2066,
-      "major_group": "513 电子科学与技术(民族班)",
-      "note": "民族班",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 605,
-      "min_rank": 9787,
-      "major_group": "501 经济学类",
-      "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2026,
       "province": "贵州",
@@ -7649,21 +7679,6 @@
       "min_score": 611,
       "min_rank": 8206,
       "major_group": "502 海洋技术",
-      "note": "一般统考生",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2026,
-      "province": "贵州",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 616,
-      "min_rank": 7162,
-      "major_group": "503 智能海洋装备",
       "note": "一般统考生",
       "origin": "cleaned",
       "fixes": [
@@ -7686,19 +7701,45 @@
       ]
     },
     {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 609,
+      "min_rank": 8789,
+      "major_group": "510 智能建造(国家专项计划)",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
       "school_name": "大连理工大学（盘锦校区）",
       "year": 2026,
       "province": "贵州",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 619,
-      "min_rank": 6522,
-      "major_group": "505 能源化学工程",
+      "min_score": 605,
+      "min_rank": 9787,
+      "major_group": "501 经济学类",
       "note": "一般统考生",
       "origin": "cleaned",
       "fixes": [
         "school_name:branch"
       ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 603,
+      "min_rank": 10373,
+      "major_group": "506 环境工程(国家专项计划)",
+      "note": "国家专项计划",
+      "origin": "pdf",
+      "fixes": []
     },
     {
       "school_name": "大连理工大学",
@@ -8405,34 +8446,6 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 603,
-      "min_rank": null,
-      "major_group": "504",
-      "note": "经济学类",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:branch"
-      ]
-    },
-    {
-      "school_name": "大连理工大学",
-      "year": 2026,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 604,
-      "min_rank": null,
-      "major_group": "564",
-      "note": "计算机类(中外合作办学)",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "大连理工大学（盘锦校区）",
-      "year": 2026,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 613,
       "min_rank": null,
       "major_group": "507",
@@ -8485,6 +8498,34 @@
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy"
+      ]
+    },
+    {
+      "school_name": "大连理工大学",
+      "year": 2026,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 604,
+      "min_rank": null,
+      "major_group": "564",
+      "note": "计算机类(中外合作办学)",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "大连理工大学（盘锦校区）",
+      "year": 2026,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 603,
+      "min_rank": null,
+      "major_group": "504",
+      "note": "经济学类",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:branch"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "school_name": "韶关学院",
   "school_province": "广东",
   "tags": [],
-  "count": 319,
+  "count": 321,
   "records": [
     {
       "school_name": "韶关学院",
@@ -11,9 +11,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 416,
+      "min_score": 426,
       "min_rank": null,
-      "major_group": "01",
+      "major_group": "02",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -24,9 +24,9 @@
       "province": "上海",
       "category": "综合",
       "batch": "本科普通批",
-      "min_score": 426,
+      "min_score": 416,
       "min_rank": null,
-      "major_group": "02",
+      "major_group": "01",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -136,6 +136,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 33555,
+      "major_group": "211",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 499,
       "min_rank": 39556,
       "major_group": "201",
@@ -167,70 +182,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 40570,
-      "major_group": "203",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 43701,
-      "major_group": "204",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 496,
-      "min_rank": 41809,
-      "major_group": "206",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 498,
       "min_rank": 40001,
       "major_group": "207",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 33555,
-      "major_group": "211",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -247,6 +201,37 @@
       "min_rank": 39953,
       "major_group": "212",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 40570,
+      "major_group": "203",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 41809,
+      "major_group": "206",
+      "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -303,57 +288,12 @@
       "school_name": "韶关学院",
       "year": 2024,
       "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 150084,
-      "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 131803,
-      "major_group": "215",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 145428,
-      "major_group": "217",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
       "min_score": 493,
-      "min_rank": 160299,
-      "major_group": "218",
-      "note": null,
+      "min_rank": 43701,
+      "major_group": "204",
+      "note": "学分互认",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -365,43 +305,14 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 157477,
-      "major_group": "219",
+      "min_score": 541,
+      "min_rank": 82372,
+      "major_group": "252",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 488,
-      "min_rank": 168364,
-      "major_group": "220",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 510,
-      "min_rank": 130370,
-      "major_group": "221",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
       ]
     },
     {
@@ -425,70 +336,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 506,
-      "min_rank": 137672,
-      "major_group": "223",
+      "min_score": 512,
+      "min_rank": 127820,
+      "major_group": "254",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 500,
-      "min_rank": 148138,
-      "major_group": "224",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 146576,
-      "major_group": "225",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 150371,
-      "major_group": "226",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 495,
-      "min_rank": 156107,
-      "major_group": "227",
-      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:fuzzy",
@@ -501,44 +352,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 504,
-      "min_rank": 140599,
-      "major_group": "228",
-      "note": "协同培养",
+      "min_score": 510,
+      "min_rank": 130370,
+      "major_group": "221",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 500,
-      "min_rank": 148151,
-      "major_group": "229",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 152924,
-      "major_group": "230",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
       ]
     },
     {
@@ -577,14 +397,13 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 142424,
-      "major_group": "234",
+      "min_score": 509,
+      "min_rank": 131803,
+      "major_group": "215",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -597,6 +416,36 @@
       "min_rank": 135894,
       "major_group": "250",
       "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 137672,
+      "major_group": "223",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 504,
+      "min_rank": 140599,
+      "major_group": "228",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -623,9 +472,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 541,
-      "min_rank": 82372,
-      "major_group": "252",
+      "min_score": 503,
+      "min_rank": 142424,
+      "major_group": "234",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -639,9 +488,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 149278,
-      "major_group": "253",
+      "min_score": 501,
+      "min_rank": 145428,
+      "major_group": "217",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -654,14 +503,43 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 512,
-      "min_rank": 127820,
-      "major_group": "254",
+      "min_score": 501,
+      "min_rank": 146576,
+      "major_group": "225",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 148138,
+      "major_group": "224",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 500,
+      "min_rank": 148151,
+      "major_group": "229",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
       ]
     },
     {
@@ -685,9 +563,131 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 150084,
+      "major_group": "214",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 150371,
+      "major_group": "226",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 149278,
+      "major_group": "253",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 149992,
+      "major_group": "263",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 152924,
+      "major_group": "230",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 497,
       "min_rank": 153236,
       "major_group": "256",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 157477,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 495,
+      "min_rank": 156107,
+      "major_group": "227",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 160299,
+      "major_group": "218",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -730,10 +730,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 149992,
-      "major_group": "263",
-      "note": null,
+      "min_score": 488,
+      "min_rank": 168364,
+      "major_group": "220",
+      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -788,6 +788,19 @@
       "province": "广西",
       "category": "历史类",
       "batch": "本科普通批",
+      "min_score": 479,
+      "min_rank": null,
+      "major_group": "103",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广西",
+      "category": "历史类",
+      "batch": "本科普通批",
       "min_score": 475,
       "min_rank": null,
       "major_group": "101",
@@ -799,11 +812,24 @@
       "school_name": "韶关学院",
       "year": 2024,
       "province": "广西",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 479,
+      "min_score": 480,
       "min_rank": null,
-      "major_group": "103",
+      "major_group": "155",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 452,
+      "min_rank": null,
+      "major_group": "152",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -840,32 +866,6 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 452,
-      "min_rank": null,
-      "major_group": "152",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 480,
-      "min_rank": null,
-      "major_group": "155",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
       "min_score": 445,
       "min_rank": null,
       "major_group": "156",
@@ -879,9 +879,9 @@
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
-      "min_score": 507,
+      "min_score": 509,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "02 地理",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -892,9 +892,9 @@
       "province": "江苏",
       "category": "历史类",
       "batch": "本科批次",
-      "min_score": 509,
+      "min_score": 507,
       "min_rank": null,
-      "major_group": "02 地理",
+      "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -931,32 +931,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 494,
-      "min_rank": null,
-      "major_group": "02",
-      "note": "物理学(师范)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 491,
-      "min_rank": null,
-      "major_group": "03",
-      "note": "生物科学(师范)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 513,
       "min_rank": null,
       "major_group": "04",
@@ -974,6 +948,32 @@
       "min_rank": null,
       "major_group": "05",
       "note": "医学检验技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": null,
+      "major_group": "02",
+      "note": "物理学(师范)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 491,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "生物科学(师范)",
       "origin": "xls",
       "fixes": []
     },
@@ -1152,35 +1152,9 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 493,
-      "min_rank": null,
-      "major_group": "01 不限",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "湖北",
-      "category": "历史类",
-      "batch": "本科普通批",
       "min_score": 508,
       "min_rank": null,
       "major_group": "02 不限",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "湖北",
-      "category": "历史类",
-      "batch": "本科普通批",
-      "min_score": 490,
-      "min_rank": null,
-      "major_group": "03 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1202,11 +1176,63 @@
       "school_name": "韶关学院",
       "year": 2024,
       "province": "湖北",
+      "category": "历史类",
+      "batch": "本科普通批",
+      "min_score": 493,
+      "min_rank": null,
+      "major_group": "01 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "湖北",
+      "category": "历史类",
+      "batch": "本科普通批",
+      "min_score": 490,
+      "min_rank": null,
+      "major_group": "03 不限",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
       "min_score": 500,
       "min_rank": null,
       "major_group": "05 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 492,
+      "min_rank": null,
+      "major_group": "09 生物",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 485,
+      "min_rank": null,
+      "major_group": "08 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -1234,32 +1260,6 @@
       "min_rank": null,
       "major_group": "07 化学",
       "note": "护理类",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 485,
-      "min_rank": null,
-      "major_group": "08 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 492,
-      "min_rank": null,
-      "major_group": "09 生物",
-      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -1325,19 +1325,6 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 482,
-      "min_rank": 25410,
-      "major_group": "101 社会工作",
-      "note": "一般统考生",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2024,
-      "province": "贵州",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 493,
       "min_rank": 21347,
       "major_group": "102 心理学",
@@ -1362,11 +1349,11 @@
       "school_name": "韶关学院",
       "year": 2024,
       "province": "贵州",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 464,
-      "min_rank": 78774,
-      "major_group": "501 机械设计制造及其自动化",
+      "min_score": 482,
+      "min_rank": 25410,
+      "major_group": "101 社会工作",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1380,6 +1367,19 @@
       "min_score": 467,
       "min_rank": 75954,
       "major_group": "502 数据科学与大数据技术",
+      "note": "一般统考生",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2024,
+      "province": "贵州",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 464,
+      "min_rank": 78774,
+      "major_group": "501 机械设计制造及其自动化",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -1431,10 +1431,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 492,
+      "min_score": 524,
       "min_rank": null,
-      "major_group": "50U",
-      "note": "食品质量与安全",
+      "major_group": "529",
+      "note": "医学检验技术",
       "origin": "pdf",
       "fixes": []
     },
@@ -1444,10 +1444,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 524,
+      "min_score": 492,
       "min_rank": null,
-      "major_group": "529",
-      "note": "医学检验技术",
+      "major_group": "50U",
+      "note": "食品质量与安全",
       "origin": "pdf",
       "fixes": []
     },
@@ -1591,6 +1591,22 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 532,
+      "min_rank": 34642,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 527,
       "min_rank": 37744,
       "major_group": "211",
@@ -1637,21 +1653,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 522,
-      "min_rank": 41433,
-      "major_group": "214",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 523,
       "min_rank": 40819,
       "major_group": "215",
@@ -1660,36 +1661,6 @@
       "fixes": [
         "school_name:fuzzy",
         "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 517,
-      "min_rank": 44951,
-      "major_group": "216",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 517,
-      "min_rank": 45039,
-      "major_group": "217",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
       ]
     },
     {
@@ -1713,14 +1684,13 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 532,
-      "min_rank": 34642,
-      "major_group": "219",
+      "min_score": 522,
+      "min_rank": 41433,
+      "major_group": "214",
       "note": null,
       "origin": "cleaned",
       "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
+        "school_name:exact"
       ]
     },
     {
@@ -1757,11 +1727,146 @@
       "school_name": "韶关学院",
       "year": 2025,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": 44951,
+      "major_group": "216",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": 45039,
+      "major_group": "217",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 158670,
-      "major_group": "222",
+      "min_score": 535,
+      "min_rank": 103733,
+      "major_group": "226",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 517,
+      "min_rank": 134927,
+      "major_group": "236",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 136630,
+      "major_group": "242",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 514,
+      "min_rank": 139437,
+      "major_group": "235",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 140709,
+      "major_group": "250",
+      "note": "校企联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 513,
+      "min_rank": 141878,
+      "major_group": "251",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 510,
+      "min_rank": 146893,
+      "major_group": "245",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 148712,
+      "major_group": "237",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1789,9 +1894,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 166090,
-      "major_group": "224",
+      "min_score": 507,
+      "min_rank": 151873,
+      "major_group": "247",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 506,
+      "min_rank": 153104,
+      "major_group": "231",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1804,24 +1924,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 170605,
-      "major_group": "225",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 535,
-      "min_rank": 103733,
-      "major_group": "226",
+      "min_score": 505,
+      "min_rank": 154921,
+      "major_group": "244",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1849,9 +1954,99 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 175047,
-      "major_group": "228",
+      "min_score": 504,
+      "min_rank": 157777,
+      "major_group": "243",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 158670,
+      "major_group": "222",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 160117,
+      "major_group": "232",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 502,
+      "min_rank": 161686,
+      "major_group": "240",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 501,
+      "min_rank": 163282,
+      "major_group": "246",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 166090,
+      "major_group": "224",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 499,
+      "min_rank": 166699,
+      "major_group": "239",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -1894,99 +2089,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 506,
-      "min_rank": 153104,
-      "major_group": "231",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 160117,
-      "major_group": "232",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 498,
       "min_rank": 168884,
       "major_group": "233",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 175204,
-      "major_group": "234",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 514,
-      "min_rank": 139437,
-      "major_group": "235",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 517,
-      "min_rank": 134927,
-      "major_group": "236",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 148712,
-      "major_group": "237",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2014,36 +2119,6 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 499,
-      "min_rank": 166699,
-      "major_group": "239",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 161686,
-      "major_group": "240",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 498,
       "min_rank": 169287,
       "major_group": "241",
@@ -2059,9 +2134,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 136630,
-      "major_group": "242",
+      "min_score": 498,
+      "min_rank": 168785,
+      "major_group": "252",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -2074,70 +2149,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 504,
-      "min_rank": 157777,
-      "major_group": "243",
+      "min_score": 497,
+      "min_rank": 170605,
+      "major_group": "225",
       "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 154921,
-      "major_group": "244",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 510,
-      "min_rank": 146893,
-      "major_group": "245",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 163282,
-      "major_group": "246",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 507,
-      "min_rank": 151873,
-      "major_group": "247",
-      "note": "协同培养",
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2164,55 +2179,40 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 175047,
+      "major_group": "228",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 175204,
+      "major_group": "234",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 491,
       "min_rank": 181346,
       "major_group": "249",
       "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 140709,
-      "major_group": "250",
-      "note": "校企联合培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 513,
-      "min_rank": 141878,
-      "major_group": "251",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 498,
-      "min_rank": 168785,
-      "major_group": "252",
-      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -2267,6 +2267,19 @@
       "province": "广西",
       "category": "历史类",
       "batch": "本科普通批",
+      "min_score": 490,
+      "min_rank": null,
+      "major_group": "106",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "广西",
+      "category": "历史类",
+      "batch": "本科普通批",
       "min_score": 485,
       "min_rank": null,
       "major_group": "104",
@@ -2278,11 +2291,11 @@
       "school_name": "韶关学院",
       "year": 2025,
       "province": "广西",
-      "category": "历史类",
+      "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 490,
+      "min_score": 481,
       "min_rank": null,
-      "major_group": "106",
+      "major_group": "105",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -2309,19 +2322,6 @@
       "min_score": 455,
       "min_rank": null,
       "major_group": "102",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 481,
-      "min_rank": null,
-      "major_group": "105",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -2371,32 +2371,6 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 514,
-      "min_rank": null,
-      "major_group": "02",
-      "note": "物理学(师范)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 508,
-      "min_rank": null,
-      "major_group": "03",
-      "note": "生物科学(师范)",
-      "origin": "xls",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 529,
       "min_rank": null,
       "major_group": "04",
@@ -2414,6 +2388,32 @@
       "min_rank": null,
       "major_group": "05",
       "note": "医学检验技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 514,
+      "min_rank": null,
+      "major_group": "02",
+      "note": "物理学(师范)",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 508,
+      "min_rank": null,
+      "major_group": "03",
+      "note": "生物科学(师范)",
       "origin": "xls",
       "fixes": []
     },
@@ -2641,9 +2641,9 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 518,
+      "min_score": 538,
       "min_rank": null,
-      "major_group": "01 不限",
+      "major_group": "02 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2654,9 +2654,9 @@
       "province": "湖北",
       "category": "历史类",
       "batch": "本科普通批",
-      "min_score": 538,
+      "min_score": 518,
       "min_rank": null,
-      "major_group": "02 不限",
+      "major_group": "01 不限",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -2693,10 +2693,10 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 484,
+      "min_score": 501,
       "min_rank": null,
-      "major_group": "05 化学",
-      "note": "护理类",
+      "major_group": "06 化学",
+      "note": null,
       "origin": "pdf",
       "fixes": []
     },
@@ -2706,10 +2706,10 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 501,
+      "min_score": 484,
       "min_rank": null,
-      "major_group": "06 化学",
-      "note": null,
+      "major_group": "05 化学",
+      "note": "护理类",
       "origin": "pdf",
       "fixes": []
     },
@@ -2784,9 +2784,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 463,
+      "min_score": 469,
       "min_rank": null,
-      "major_group": "104",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2797,9 +2797,9 @@
       "province": "湖南",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 469,
+      "min_score": 463,
       "min_rank": null,
-      "major_group": "105",
+      "major_group": "104",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -2840,9 +2840,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 20848,
-      "major_group": "101 社会工作",
+      "min_score": 511,
+      "min_rank": 18015,
+      "major_group": "102 心理学",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -2853,9 +2853,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 511,
-      "min_rank": 18015,
-      "major_group": "102 心理学",
+      "min_score": 502,
+      "min_rank": 20848,
+      "major_group": "101 社会工作",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -2933,6 +2933,19 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 514,
+      "min_rank": null,
+      "major_group": "529",
+      "note": "医学检验技术",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2025,
+      "province": "重庆",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 490,
       "min_rank": null,
       "major_group": "50U",
@@ -2941,19 +2954,6 @@
       "fixes": [
         "school_name:fuzzy"
       ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2025,
-      "province": "重庆",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 514,
-      "min_rank": null,
-      "major_group": "529",
-      "note": "医学检验技术",
-      "origin": "pdf",
-      "fixes": []
     },
     {
       "school_name": "韶关学院",
@@ -3095,6 +3095,21 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 524,
+      "min_rank": 36085,
+      "major_group": "219",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 517,
       "min_rank": 40938,
       "major_group": "211",
@@ -3125,36 +3140,6 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 514,
-      "min_rank": 43611,
-      "major_group": "213",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 509,
-      "min_rank": 46879,
-      "major_group": "216",
-      "note": "学分互认",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 515,
       "min_rank": 42459,
       "major_group": "218",
@@ -3170,9 +3155,9 @@
       "province": "广东",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 524,
-      "min_rank": 36085,
-      "major_group": "219",
+      "min_score": 514,
+      "min_rank": 43611,
+      "major_group": "213",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3213,11 +3198,26 @@
       "school_name": "韶关学院",
       "year": 2026,
       "province": "广东",
+      "category": "历史类",
+      "batch": "本科批",
+      "min_score": 509,
+      "min_rank": 46879,
+      "major_group": "216",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 178986,
-      "major_group": "222",
+      "min_score": 519,
+      "min_rank": 145318,
+      "major_group": "235",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3230,9 +3230,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 178593,
-      "major_group": "223",
+      "min_score": 517,
+      "min_rank": 149362,
+      "major_group": "243",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3245,9 +3245,24 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 496,
-      "min_rank": 188528,
-      "major_group": "224",
+      "min_score": 516,
+      "min_rank": 151410,
+      "major_group": "250",
+      "note": "校企联合培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": 152041,
+      "major_group": "251",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3275,177 +3290,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 494,
-      "min_rank": 190709,
-      "major_group": "226",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 501,
-      "min_rank": 178731,
-      "major_group": "231",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 502,
-      "min_rank": 177478,
-      "major_group": "232",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 496,
-      "min_rank": 187091,
-      "major_group": "233",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 192334,
-      "major_group": "234",
-      "note": "协同培养",
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 519,
-      "min_rank": 145318,
-      "major_group": "235",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
       "min_score": 514,
       "min_rank": 154867,
       "major_group": "236",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 503,
-      "min_rank": 175285,
-      "major_group": "237",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 185989,
-      "major_group": "238",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 497,
-      "min_rank": 186871,
-      "major_group": "239",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:exact"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 505,
-      "min_rank": 171623,
-      "major_group": "242",
-      "note": null,
-      "origin": "cleaned",
-      "fixes": [
-        "school_name:fuzzy",
-        "school_name:watermark_or_core"
-      ]
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广东",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 517,
-      "min_rank": 149362,
-      "major_group": "243",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3488,10 +3335,42 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 493,
-      "min_rank": 193517,
-      "major_group": "248",
-      "note": "学分互认",
+      "min_score": 505,
+      "min_rank": 171623,
+      "major_group": "242",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 503,
+      "min_rank": 175285,
+      "major_group": "237",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 502,
+      "min_rank": 177478,
+      "major_group": "232",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3503,10 +3382,10 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 151410,
-      "major_group": "250",
-      "note": "校企联合培养",
+      "min_score": 501,
+      "min_rank": 178986,
+      "major_group": "222",
+      "note": null,
       "origin": "cleaned",
       "fixes": [
         "school_name:exact"
@@ -3518,9 +3397,84 @@
       "province": "广东",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 516,
-      "min_rank": 152041,
-      "major_group": "251",
+      "min_score": 501,
+      "min_rank": 178593,
+      "major_group": "223",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 501,
+      "min_rank": 178731,
+      "major_group": "231",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 185989,
+      "major_group": "238",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 497,
+      "min_rank": 186871,
+      "major_group": "239",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 188528,
+      "major_group": "224",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 496,
+      "min_rank": 187091,
+      "major_group": "233",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3547,6 +3501,52 @@
       "year": 2026,
       "province": "广东",
       "category": "物理类",
+      "batch": "本科批",
+      "min_score": 494,
+      "min_rank": 190709,
+      "major_group": "226",
+      "note": null,
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 192334,
+      "major_group": "234",
+      "note": "协同培养",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:fuzzy",
+        "school_name:watermark_or_core"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 493,
+      "min_rank": 193517,
+      "major_group": "248",
+      "note": "学分互认",
+      "origin": "cleaned",
+      "fixes": [
+        "school_name:exact"
+      ]
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广东",
+      "category": "物理类",
       "batch": "专科批",
       "min_score": 471,
       "min_rank": 231891,
@@ -3563,9 +3563,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 447,
-      "min_rank": 270877,
-      "major_group": "502",
+      "min_score": 462,
+      "min_rank": 246561,
+      "major_group": "503",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3578,9 +3578,9 @@
       "province": "广东",
       "category": "物理类",
       "batch": "专科批",
-      "min_score": 462,
-      "min_rank": 246561,
-      "major_group": "503",
+      "min_score": 447,
+      "min_rank": 270877,
+      "major_group": "502",
       "note": null,
       "origin": "cleaned",
       "fixes": [
@@ -3619,9 +3619,48 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 464,
+      "min_score": 504,
       "min_rank": null,
-      "major_group": "102",
+      "major_group": "121",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 497,
+      "min_rank": null,
+      "major_group": "110",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 493,
+      "min_rank": null,
+      "major_group": "122",
+      "note": null,
+      "origin": "html",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "广西",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 492,
+      "min_rank": null,
+      "major_group": "112",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -3658,48 +3697,9 @@
       "province": "广西",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 497,
+      "min_score": 464,
       "min_rank": null,
-      "major_group": "110",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 492,
-      "min_rank": null,
-      "major_group": "112",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 504,
-      "min_rank": null,
-      "major_group": "121",
-      "note": null,
-      "origin": "html",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "广西",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 493,
-      "min_rank": null,
-      "major_group": "122",
+      "major_group": "102",
       "note": null,
       "origin": "html",
       "fixes": []
@@ -3775,6 +3775,32 @@
       "province": "河北",
       "category": "物理类",
       "batch": "本科批",
+      "min_score": 527,
+      "min_rank": null,
+      "major_group": "04",
+      "note": "电子信息科学与技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 516,
+      "min_rank": null,
+      "major_group": "05",
+      "note": "医学检验技术",
+      "origin": "xls",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "河北",
+      "category": "物理类",
+      "batch": "本科批",
       "min_score": 505,
       "min_rank": null,
       "major_group": "02",
@@ -3798,27 +3824,27 @@
     {
       "school_name": "韶关学院",
       "year": 2026,
-      "province": "河北",
-      "category": "物理类",
-      "batch": "本科批",
-      "min_score": 527,
-      "min_rank": null,
-      "major_group": "04",
-      "note": "电子信息科学与技术",
-      "origin": "xls",
+      "province": "河南",
+      "category": "历史类",
+      "batch": "普通本科批",
+      "min_score": 523,
+      "min_rank": 40413,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {
       "school_name": "韶关学院",
       "year": 2026,
-      "province": "河北",
+      "province": "河南",
       "category": "物理类",
-      "batch": "本科批",
+      "batch": "普通本科批",
       "min_score": 516,
-      "min_rank": null,
-      "major_group": "05",
-      "note": "医学检验技术",
-      "origin": "xls",
+      "min_rank": 159452,
+      "major_group": null,
+      "note": null,
+      "origin": "json",
       "fixes": []
     },
     {
@@ -4035,35 +4061,9 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
-      "min_score": 496,
-      "min_rank": null,
-      "major_group": "04 化学",
-      "note": "护理类",
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
       "min_score": 523,
       "min_rank": null,
       "major_group": "05 化学",
-      "note": null,
-      "origin": "pdf",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "湖北",
-      "category": "物理类",
-      "batch": "本科普通批",
-      "min_score": 502,
-      "min_rank": null,
-      "major_group": "06 化学",
       "note": null,
       "origin": "pdf",
       "fixes": []
@@ -4087,6 +4087,32 @@
       "province": "湖北",
       "category": "物理类",
       "batch": "本科普通批",
+      "min_score": 502,
+      "min_rank": null,
+      "major_group": "06 化学",
+      "note": null,
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
+      "min_score": 496,
+      "min_rank": null,
+      "major_group": "04 化学",
+      "note": "护理类",
+      "origin": "pdf",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "湖北",
+      "category": "物理类",
+      "batch": "本科普通批",
       "min_score": 496,
       "min_rank": null,
       "major_group": "08 生物",
@@ -4100,48 +4126,9 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 492,
-      "min_rank": null,
-      "major_group": "102",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
       "min_score": 512,
       "min_rank": null,
       "major_group": "103",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 495,
-      "min_rank": null,
-      "major_group": "104",
-      "note": null,
-      "origin": "xlsx",
-      "fixes": []
-    },
-    {
-      "school_name": "韶关学院",
-      "year": 2026,
-      "province": "湖南",
-      "category": "历史类",
-      "batch": "本科批",
-      "min_score": 488,
-      "min_rank": null,
-      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4165,6 +4152,19 @@
       "province": "湖南",
       "category": "历史类",
       "batch": "本科批",
+      "min_score": 495,
+      "min_rank": null,
+      "major_group": "104",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "历史类",
+      "batch": "本科批",
       "min_score": 493,
       "min_rank": null,
       "major_group": "107",
@@ -4176,11 +4176,11 @@
       "school_name": "韶关学院",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 475,
+      "min_score": 492,
       "min_rank": null,
-      "major_group": "108",
+      "major_group": "102",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4189,11 +4189,11 @@
       "school_name": "韶关学院",
       "year": 2026,
       "province": "湖南",
-      "category": "物理类",
+      "category": "历史类",
       "batch": "本科批",
-      "min_score": 473,
+      "min_score": 488,
       "min_rank": null,
-      "major_group": "109",
+      "major_group": "105",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4220,6 +4220,32 @@
       "min_score": 476,
       "min_rank": null,
       "major_group": "111",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 475,
+      "min_rank": null,
+      "major_group": "108",
+      "note": null,
+      "origin": "xlsx",
+      "fixes": []
+    },
+    {
+      "school_name": "韶关学院",
+      "year": 2026,
+      "province": "湖南",
+      "category": "物理类",
+      "batch": "本科批",
+      "min_score": 473,
+      "min_rank": null,
+      "major_group": "109",
       "note": null,
       "origin": "xlsx",
       "fixes": []
@@ -4324,9 +4350,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 492,
-      "min_rank": 18727,
-      "major_group": "101 社会工作",
+      "min_score": 504,
+      "min_rank": 15205,
+      "major_group": "102 汉语言文学(师范类)",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -4337,9 +4363,9 @@
       "province": "贵州",
       "category": "历史类",
       "batch": "本科批",
-      "min_score": 504,
-      "min_rank": 15205,
-      "major_group": "102 汉语言文学(师范类)",
+      "min_score": 492,
+      "min_rank": 18727,
+      "major_group": "101 社会工作",
       "note": "一般统考生",
       "origin": "pdf",
       "fixes": []
@@ -4443,10 +4469,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 489,
+      "min_score": 503,
       "min_rank": null,
-      "major_group": "50N",
-      "note": "食品质量与安全",
+      "major_group": "51Z",
+      "note": "医学检验技术",
       "origin": "pdf",
       "fixes": []
     },
@@ -4456,10 +4482,10 @@
       "province": "重庆",
       "category": "物理类",
       "batch": "本科批",
-      "min_score": 503,
+      "min_score": 489,
       "min_rank": null,
-      "major_group": "51Z",
-      "note": "医学检验技术",
+      "major_group": "50N",
+      "note": "食品质量与安全",
       "origin": "pdf",
       "fixes": []
     }
